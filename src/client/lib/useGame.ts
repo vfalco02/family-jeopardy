@@ -1,0 +1,65 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import type { ClientMsg, ServerMsg } from '../../shared/protocol.js'
+import type { GameState, PublicState } from '../../shared/types.js'
+
+type Status = 'connecting' | 'open' | 'denied' | 'closed'
+
+/**
+ * One socket per screen, with reconnect — the TV will suspend the page and we
+ * want it to come back on its own rather than needing the remote.
+ */
+export function useGame<S extends GameState | PublicState>(role: 'board' | 'host', pin: string) {
+  const [state, setState] = useState<S | null>(null)
+  const [canUndo, setCanUndo] = useState(false)
+  const [status, setStatus] = useState<Status>('connecting')
+  const [denyReason, setDenyReason] = useState('')
+  const ws = useRef<WebSocket | null>(null)
+
+  useEffect(() => {
+    let closed = false
+    let retry: ReturnType<typeof setTimeout>
+    let attempt = 0
+
+    const open = () => {
+      if (closed) return
+      const proto = location.protocol === 'https:' ? 'wss' : 'ws'
+      const sock = new WebSocket(`${proto}://${location.host}/ws`)
+      ws.current = sock
+
+      sock.onopen = () => {
+        attempt = 0
+        setStatus('open')
+        sock.send(JSON.stringify(role === 'host' ? { t: 'hello', role, pin } : { t: 'hello', role }))
+      }
+      sock.onmessage = (e) => {
+        const msg: ServerMsg = JSON.parse(e.data)
+        if (msg.t === 'state') {
+          setState(msg.state as S)
+          setCanUndo(msg.canUndo)
+        } else if (msg.t === 'denied') {
+          setStatus('denied')
+          setDenyReason(msg.reason)
+        }
+      }
+      sock.onclose = () => {
+        if (closed) return
+        setStatus('closed')
+        retry = setTimeout(open, Math.min(1000 * 2 ** attempt++, 10_000))
+      }
+    }
+
+    open()
+    return () => {
+      closed = true
+      clearTimeout(retry)
+      ws.current?.close()
+    }
+  }, [role, pin])
+
+  const send = useCallback((msg: ClientMsg) => {
+    const sock = ws.current
+    if (sock?.readyState === WebSocket.OPEN) sock.send(JSON.stringify(msg))
+  }, [])
+
+  return { state, canUndo, status, denyReason, send }
+}

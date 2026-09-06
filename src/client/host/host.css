@@ -1,0 +1,115 @@
+:root {
+  --bg: #0b1020;
+  --panel: #161d36;
+  --panel-2: #1f2a4a;
+  --line: #2c3760;
+  --ink: #eef1fa;
+  --muted: #9aa4c4;
+  --gold: #ffcf5c;
+  --green: #2fbf71;
+  --red: #e5484d;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.4 -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+  /* Room for the home indicator; the host holds this thing one-handed. */
+  padding: env(safe-area-inset-top) 12px calc(env(safe-area-inset-bottom) + 12px);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 12px;
+  min-height: 52px;
+  cursor: pointer;
+}
+button:active { transform: scale(.97); }
+button:disabled { opacity: .35; }
+
+input {
+  font: inherit;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 12px;
+  min-height: 52px;
+  width: 100%;
+}
+
+.status { text-align: center; font-size: 13px; color: var(--muted); padding: 10px 0; }
+.status.bad { color: var(--red); }
+
+/* --- gate --- */
+.gate { display: grid; gap: 12px; padding-top: 22vh; }
+.gate h1 { font-size: 24px; text-align: center; }
+.gate p { text-align: center; color: var(--muted); font-size: 14px; }
+
+/* --- players --- */
+.players { display: grid; gap: 8px; }
+.player-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  align-items: center;
+  gap: 8px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.player-row .who { min-width: 0; }
+.player-row .nm { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.player-row .sc { font-size: 13px; color: var(--gold); }
+.player-row .sc.neg { color: var(--red); }
+.tiny { min-height: 40px; padding: 6px 10px; font-size: 14px; border-radius: 9px; }
+
+.add { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+
+/* --- board picker --- */
+.picker { display: grid; grid-auto-flow: column; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.col { display: grid; gap: 6px; grid-template-rows: auto repeat(5, 1fr); min-width: 96px; }
+.col .head {
+  font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--muted); text-align: center; min-height: 34px; display: grid; place-items: center;
+  line-height: 1.1;
+}
+.sq {
+  background: #0f1a44; border: 1px solid var(--line); color: var(--gold);
+  font-weight: 800; border-radius: 10px; min-height: 46px; padding: 4px;
+}
+.sq.played { background: #0a0f26; color: #3b456b; }
+.sq.cursor { outline: 2px solid var(--gold); outline-offset: 1px; }
+
+/* --- clue --- */
+.clue-card { display: grid; gap: 12px; }
+.meta { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.prompt { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; font-size: 17px; }
+.answer {
+  background: #123020; border: 1px solid #2b6b47; border-radius: 14px; padding: 16px;
+}
+.answer .label { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #7fd6a4; margin-bottom: 6px; }
+.answer .text { font-size: 26px; font-weight: 800; line-height: 1.2; }
+.answer .alts { margin-top: 8px; font-size: 13px; color: #9fd9ba; }
+
+.award { display: grid; gap: 8px; }
+.award-row { display: grid; grid-template-columns: 1fr 68px 68px; gap: 8px; align-items: stretch; }
+.award-row .nm { display: grid; align-content: center; padding-left: 4px; font-weight: 700; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.yes { background: var(--green); border-color: var(--green); color: #06210f; font-size: 22px; }
+.no  { background: var(--red); border-color: var(--red); color: #2b0507; font-size: 22px; }
+
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.footer { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); }
+.ghost { background: transparent; color: var(--muted); }

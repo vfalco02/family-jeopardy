@@ -1,0 +1,40 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import { resolve } from 'node:path'
+
+const root = import.meta.dirname
+
+export default defineConfig({
+  plugins: [
+    react(),
+    {
+      // Keep dev URLs identical to production: /board, not /board.html.
+      name: 'pretty-urls',
+      configureServer(server) {
+        server.middlewares.use((req, _res, next) => {
+          if (req.url === '/board') req.url = '/board.html'
+          else if (req.url === '/host') req.url = '/host.html'
+          next()
+        })
+      },
+    },
+  ],
+  server: {
+    port: 5173,
+    proxy: {
+      '/api': 'http://localhost:3000',
+      '/ws': { target: 'ws://localhost:3000', ws: true },
+    },
+  },
+  build: {
+    outDir: 'dist/client',
+    emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        index: resolve(root, 'index.html'),
+        board: resolve(root, 'board.html'),
+        host: resolve(root, 'host.html'),
+      },
+    },
+  },
+})

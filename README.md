@@ -1,0 +1,43 @@
+# Family Jeopardy
+
+Jeopardy board for the TV, host controls on a phone. See [PLAN.md](PLAN.md).
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+The server prints the LAN URLs on startup:
+
+```
+  TV     http://192.168.x.x:5173/board
+  Host   http://192.168.x.x:5173/host
+```
+
+Open the board on the TV (or a browser at 1920×1080), the host page on your phone.
+
+For a real game night, build once and serve everything from a single port:
+
+```bash
+npm run build && npm start   # both pages on :3000
+```
+
+## Config
+
+Copy `.env.example` to `.env`:
+
+- `PORT` — server port (default 3000)
+- `HOST_PIN` — required to open `/host`. Leave unset in dev. **Set it before a real
+  game**, otherwise anyone on the Wi-Fi can read the answers.
+- `ANTHROPIC_API_KEY` — phase 2, board generation
+
+## Controls
+
+**TV** — arrow keys move the highlight, Enter reveals, Escape backs out. The Google TV
+remote's D-pad arrives in a WebView as exactly these keys.
+
+**Host** — tap a square to reveal it, then ✓ or ✕ next to whoever answered.
+A wrong answer keeps the clue open so someone else can steal it; "Nobody got it"
+closes it with no score change. `Undo` reverts the last scoring action.

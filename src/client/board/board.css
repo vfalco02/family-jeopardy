@@ -1,0 +1,141 @@
+:root {
+  /* Everything scales off the viewport so 1080p, 4K and a laptop all match. */
+  font-size: calc(100vw / 96);
+  --board-blue: #060ce9;
+  --board-blue-dark: #030873;
+  --gold: #d9a441;
+  --gold-bright: #ffcf5c;
+  --ink: #f7f7f7;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: #000;
+  color: var(--ink);
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* 4% / 3% keeps the board inside TV overscan. */
+.screen {
+  height: 100vh;
+  padding: 4vh 3vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  grid-template-rows: 1.15fr repeat(var(--rows), 1fr);
+  gap: 0.4rem;
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: var(--board-blue);
+  border-radius: 0.2rem;
+  padding: 0.4rem;
+  transition: transform 90ms ease-out, box-shadow 90ms ease-out;
+}
+
+.cell.category {
+  background: var(--board-blue-dark);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-shadow: 0 0.12rem 0 rgba(0, 0, 0, 0.6);
+}
+
+.cell.value {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--gold);
+  text-shadow: 0 0.16rem 0 rgba(0, 0, 0, 0.65);
+}
+
+.cell.played { background: #01043a; color: transparent; text-shadow: none; }
+
+.cell.cursor {
+  transform: scale(1.045);
+  box-shadow: 0 0 0 0.22rem var(--gold-bright), 0 0 2.2rem rgba(255, 207, 92, 0.55);
+  z-index: 2;
+}
+
+/* --- revealed clue --- */
+.clue {
+  position: fixed;
+  inset: 0;
+  background: var(--board-blue);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 6vh 8vw;
+  gap: 2rem;
+  animation: rise 220ms ease-out;
+}
+
+@keyframes rise { from { transform: translateY(3%); opacity: 0.2; } to { transform: none; opacity: 1; } }
+
+.clue-meta {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.clue-text {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1.22;
+  text-transform: uppercase;
+  text-shadow: 0 0.18rem 0 rgba(0, 0, 0, 0.6);
+}
+
+.clue-hint { text-align: center; font-size: 1.1rem; opacity: 0.55; letter-spacing: 0.1em; }
+
+/* --- scores --- */
+.scores { display: flex; gap: 0.6rem; height: 6.5rem; }
+
+.player {
+  flex: 1;
+  background: var(--board-blue-dark);
+  border-radius: 0.25rem;
+  display: grid;
+  place-content: center;
+  gap: 0.15rem;
+  text-align: center;
+  border-top: 0.28rem solid var(--gold);
+}
+
+.player .name { font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.player .score { font-size: 2.1rem; font-weight: 800; color: var(--gold-bright); }
+.player .score.neg { color: #ff6b6b; }
+.player.empty { color: rgba(255, 255, 255, 0.35); font-size: 1.1rem; place-content: center; border-top-color: rgba(217,164,65,.3); }
+
+/* --- overlays --- */
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 1rem;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.82);
+  font-size: 1.6rem;
+}
+.overlay h1 { font-size: 3rem; color: var(--gold); }
+.final { display: grid; gap: 0.6rem; font-size: 2rem; }
+.final .row { display: grid; grid-template-columns: 1fr auto; gap: 3rem; }
