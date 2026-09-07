@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
-import type { PublicFinal, PublicState } from '../../shared/types.js'
+import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
 import './board.css'
 
 export default function Board() {
@@ -37,20 +37,23 @@ export default function Board() {
   }
 
   if (state.final) return <FinalScreen final={state.final} players={state.players} />
+  if (state.phase === 'roundEnd') return <RoundBreak state={state} />
 
-  const cols = state.categories.length
-  const rows = state.categories[0]?.clues.length ?? 0
-  const active = state.active ? state.categories[state.active.cat]?.clues[state.active.clue] : null
-  const activeCategory = state.active ? state.categories[state.active.cat]?.title : null
+  const board = activeBoard(state)
+  const cols = board.length
+  const rows = board[0]?.clues.length ?? 0
+  const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
+  const activeCategory = state.active ? board[state.active.cat]?.title : null
 
   return (
     <div className="screen">
+      {state.round > 0 && <div className="round-banner">{ROUND_NAMES[state.round]}</div>}
       <div className="grid" style={{ '--cols': cols, '--rows': rows } as React.CSSProperties}>
-        {state.categories.map((c) => (
+        {board.map((c) => (
           <div key={c.title} className="cell category">{c.title}</div>
         ))}
         {Array.from({ length: rows }, (_, row) =>
-          state.categories.map((c, col) => {
+          board.map((c, col) => {
             const clue = c.clues[row]!
             const isCursor = !state.active && state.cursor.cat === col && state.cursor.clue === row
             return (
@@ -97,6 +100,29 @@ export default function Board() {
           </div>
         </div>
       )}
+    </div>
+  )
+}
+
+function RoundBreak({ state }: { state: PublicState }) {
+  const standings = [...state.players].sort((a, b) => b.score - a.score)
+  return (
+    <div className="final-screen">
+      <div className="kicker">End of {ROUND_NAMES[state.round]}</div>
+      <div className="body">
+        <div className="category">{ROUND_NAMES[state.round + 1] ?? 'Final Jeopardy'} is next</div>
+        <div className="results">
+          {standings.map((p) => (
+            <div key={p.id} className="row">
+              <span>{p.name}</span>
+              <span />
+              <span />
+              <span className={`total${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="sub">Waiting on the host</div>
     </div>
   )
 }

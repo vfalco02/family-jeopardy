@@ -2,7 +2,14 @@ import { useEffect, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
 import type { ClientMsg } from '../../shared/protocol.js'
-import { wagerCap, type FinalRound, type GameState, type Player } from '../../shared/types.js'
+import {
+  activeBoard,
+  ROUND_NAMES,
+  wagerCap,
+  type FinalRound,
+  type GameState,
+  type Player,
+} from '../../shared/types.js'
 import './host.css'
 
 const PIN_KEY = 'fj.hostPin'
@@ -43,8 +50,9 @@ export default function Host() {
 
   if (!state) return <div className="status">Connecting…</div>
 
-  const active = state.active ? state.categories[state.active.cat]?.clues[state.active.clue] : null
-  const activeCategory = state.active ? state.categories[state.active.cat]?.title : null
+  const board = activeBoard(state)
+  const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
+  const activeCategory = state.active ? board[state.active.cat]?.title : null
 
   return (
     <>
@@ -87,9 +95,9 @@ export default function Host() {
         </div>
       ) : (
         <>
-          <h2>Pick a clue</h2>
+          <h2>{ROUND_NAMES[state.round]} — pick a clue</h2>
           <div className="picker">
-            {state.categories.map((c, col) => (
+            {board.map((c, col) => (
               <div className="col" key={c.title}>
                 <div className="head">{c.title}</div>
                 {c.clues.map((q, row) => {
@@ -111,7 +119,18 @@ export default function Host() {
               </div>
             ))}
           </div>
-          {state.phase === 'done' && <div className="status">Board cleared. Start a new game below.</div>}
+          {state.phase === 'roundEnd' && (
+            <button
+              className="advance"
+              style={{ width: '100%', marginTop: 12 }}
+              onClick={() => send({ t: 'round:next' })}
+            >
+              Start {ROUND_NAMES[state.round + 1]}
+            </button>
+          )}
+          {state.phase === 'done' && (
+            <div className="status">Both rounds are done. Final Jeopardy is below.</div>
+          )}
         </>
       )}
 
@@ -143,10 +162,15 @@ export default function Host() {
       </div>
 
       {state.players.length > 0 && (
+        // Loud once the boards are done, quiet while a round is still running —
+        // it's reachable early on purpose, but shouldn't invite a stray thumb.
         <button
-          className="advance"
+          className={state.phase === 'done' ? 'advance' : 'ghost'}
           style={{ width: '100%', marginTop: 18 }}
-          onClick={() => send({ t: 'final:start' })}
+          onClick={() =>
+            (state.phase === 'done' || confirm('Skip to Final Jeopardy? The rest of the board is left unplayed.')) &&
+            send({ t: 'final:start' })
+          }
         >
           Start Final Jeopardy
         </button>

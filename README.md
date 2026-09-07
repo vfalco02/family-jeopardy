@@ -42,6 +42,10 @@ remote's D-pad arrives in a WebView as exactly these keys.
 A wrong answer keeps the clue open so someone else can steal it; "Nobody got it"
 closes it with no score change. `Undo` reverts the last scoring action.
 
+**Rounds** — a game is Jeopardy ($200–$1000), then Double Jeopardy ($400–$2000),
+then Final Jeopardy. Clearing a board pauses at a round break; the host taps
+"Start Double Jeopardy" when everyone's ready. Scores carry across all three.
+
 **Final Jeopardy** — "Start Final Jeopardy" on the host page, any time. It walks
 through five stages: the TV shows the category, you enter each wager on the phone,
 the clue is revealed, you mark who got it, then the results land. Wagers are capped

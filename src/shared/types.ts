@@ -1,9 +1,14 @@
-export const VALUES = [200, 400, 600, 800, 1000] as const
-export type Value = (typeof VALUES)[number]
+/** Row values per round. Double Jeopardy doubles them, as it should. */
+export const ROUND_VALUES: number[][] = [
+  [200, 400, 600, 800, 1000],
+  [400, 800, 1200, 1600, 2000],
+]
+
+export const ROUND_NAMES = ['Jeopardy', 'Double Jeopardy']
 
 /** A single square on the board. `answer`/`acceptable` are host-only. */
 export type Clue = {
-  value: Value
+  value: number
   /** Shown on the TV. Phrased as a statement, Jeopardy-style. */
   prompt: string
   /** The response. Never sent to board clients. */
@@ -26,7 +31,7 @@ export type Player = {
 
 export type Cursor = { cat: number; clue: number }
 
-export type Phase = 'lobby' | 'board' | 'clue' | 'final' | 'done'
+export type Phase = 'lobby' | 'board' | 'clue' | 'roundEnd' | 'final' | 'done'
 
 export type FinalStage = 'category' | 'wagers' | 'clue' | 'adjudicate' | 'results'
 
@@ -46,8 +51,11 @@ export type FinalRound = {
 export type GameState = {
   phase: Phase
   players: Player[]
-  categories: Category[]
-  /** Highlighted square on the TV. Always in range once a board exists. */
+  /** One board per round: [Jeopardy, Double Jeopardy]. */
+  rounds: Category[][]
+  /** Index into `rounds`. */
+  round: number
+  /** Highlighted square on the TV, within the active round's board. */
   cursor: Cursor
   /** The revealed square, if any. */
   active: Cursor | null
@@ -55,6 +63,9 @@ export type GameState = {
   boardId: string | null
   final: FinalRound | null
 }
+
+export const activeBoard = <T extends { rounds: unknown[][]; round: number }>(s: T) =>
+  (s.rounds[s.round] ?? []) as T['rounds'][number]
 
 /** What board clients receive: identical, minus the answers. */
 export type PublicClue = Omit<Clue, 'answer' | 'acceptable'>
@@ -68,8 +79,8 @@ export type PublicFinal = Omit<FinalRound, 'prompt' | 'answer' | 'acceptable'> &
   answer: string | null
 }
 
-export type PublicState = Omit<GameState, 'categories' | 'final'> & {
-  categories: { title: string; clues: PublicClue[] }[]
+export type PublicState = Omit<GameState, 'rounds' | 'final'> & {
+  rounds: { title: string; clues: PublicClue[] }[][]
   final: PublicFinal | null
 }
 
@@ -77,5 +88,5 @@ export type PublicState = Omit<GameState, 'categories' | 'final'> & {
  *  house rule, so nobody is locked out of the last question. */
 export const wagerCap = (score: number) => Math.max(score, 1000)
 
-export const isBoardComplete = (s: GameState): boolean =>
-  s.categories.length > 0 && s.categories.every((c) => c.clues.every((q) => q.played))
+export const isRoundComplete = (board: { clues: { played: boolean }[] }[]): boolean =>
+  board.length > 0 && board.every((c) => c.clues.every((q) => q.played))

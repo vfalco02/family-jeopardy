@@ -1,20 +1,22 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../shared/protocol.js'
 import {
-  isBoardComplete,
+  activeBoard,
+  isRoundComplete,
   wagerCap,
   type FinalStage,
   type GameState,
   type PublicState,
 } from '../shared/types.js'
-import { sampleBoard, sampleFinal } from './sampleBoard.js'
+import { sampleFinal, sampleRounds } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
 
 export const newGame = (): GameState => ({
   phase: 'board',
   players: [],
-  categories: sampleBoard(),
+  rounds: sampleRounds(),
+  round: 0,
   cursor: { cat: 0, clue: 0 },
   active: null,
   boardId: null,
@@ -26,10 +28,12 @@ const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 
 /** Board clients get everything except the answers. */
 export const publicView = (s: GameState): PublicState => ({
   ...s,
-  categories: s.categories.map((c) => ({
-    title: c.title,
-    clues: c.clues.map(({ value, prompt, played }) => ({ value, prompt, played })),
-  })),
+  rounds: s.rounds.map((board) =>
+    board.map((c) => ({
+      title: c.title,
+      clues: c.clues.map(({ value, prompt, played }) => ({ value, prompt, played })),
+    })),
+  ),
   final: s.final && {
     stage: s.final.stage,
     category: s.final.category,
@@ -46,7 +50,7 @@ const revealedFrom = (stage: FinalStage, from: FinalStage) =>
   FINAL_STAGES.indexOf(stage) >= FINAL_STAGES.indexOf(from)
 
 const clueAt = (s: GameState, at: { cat: number; clue: number }) =>
-  s.categories[at.cat]?.clues[at.clue]
+  activeBoard(s)[at.cat]?.clues[at.clue]
 
 export class Game {
   state: GameState = newGame()
@@ -84,9 +88,10 @@ export class Game {
 
     switch (msg.t) {
       case 'cursor:move': {
-        if (s.active || s.final || s.categories.length === 0) return false
-        const cols = s.categories.length
-        const rows = s.categories[0]!.clues.length
+        const board = activeBoard(s)
+        if (s.active || s.final || board.length === 0) return false
+        const cols = board.length
+        const rows = board[0]!.clues.length
         const cat = clamp(s.cursor.cat + msg.dx, 0, cols - 1)
         const clue = clamp(s.cursor.clue + msg.dy, 0, rows - 1)
         if (cat === s.cursor.cat && clue === s.cursor.clue) return false
@@ -165,6 +170,16 @@ export class Game {
         return true
       }
 
+      case 'round:next': {
+        if (from !== 'host' || s.final || s.round >= s.rounds.length - 1) return false
+        this.snapshot()
+        s.round += 1
+        s.cursor = { cat: 0, clue: 0 }
+        s.active = null
+        s.phase = 'board'
+        return true
+      }
+
       case 'final:start': {
         if (from !== 'host' || s.final || s.players.length === 0) return false
         this.snapshot()
@@ -232,7 +247,13 @@ export class Game {
     const clue = clueAt(s, s.active)
     if (clue) clue.played = true
     s.active = null
-    s.phase = isBoardComplete(s) ? 'done' : 'board'
+    // A finished board pauses at roundEnd so the host can announce Double
+    // Jeopardy; only the last round drops straight through to done.
+    s.phase = !isRoundComplete(activeBoard(s))
+      ? 'board'
+      : s.round < s.rounds.length - 1
+        ? 'roundEnd'
+        : 'done'
     this.parkCursor()
   }
 
@@ -242,15 +263,16 @@ export class Game {
    */
   private parkCursor() {
     const s = this.state
-    const cols = s.categories.length
-    const rows = s.categories[0]?.clues.length ?? 0
+    const board = activeBoard(s)
+    const cols = board.length
+    const rows = board[0]?.clues.length ?? 0
     const total = cols * rows
     if (total === 0) return
     const start = s.cursor.clue * cols + s.cursor.cat
     for (let k = 0; k < total; k++) {
       const i = (start + k) % total
       const at = { cat: i % cols, clue: Math.floor(i / cols) }
-      if (!s.categories[at.cat]!.clues[at.clue]!.played) {
+      if (!board[at.cat]!.clues[at.clue]!.played) {
         s.cursor = at
         return
       }

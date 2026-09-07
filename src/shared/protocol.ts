@@ -14,6 +14,8 @@ export type ClientMsg =
   | { t: 'player:add'; name: string }
   | { t: 'player:remove'; id: string }
   | { t: 'score:adjust'; id: string; delta: number }
+  /** Advance to the next round's board (Jeopardy -> Double Jeopardy). */
+  | { t: 'round:next' }
   | { t: 'final:start' }
   | { t: 'final:wager'; playerId: string; amount: number }
   | { t: 'final:mark'; playerId: string; correct: boolean }

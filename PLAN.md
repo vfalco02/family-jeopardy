@@ -9,7 +9,7 @@ Claude generates the questions; a Node server on the Mac is the referee.
 |---|---|
 | TV delivery | Thin Android TV WebView APK, sideloaded |
 | Hosting | Node server on the Mac, LAN only |
-| v1 scope | Core: board, TV picker, host adjudication, scores. Plus Final Jeopardy (added after the first playtest). No timer, no Daily Double |
+| v1 scope | Two rounds (Jeopardy + Double Jeopardy), TV picker, host adjudication, scores, Final Jeopardy. No timer, no Daily Double |
 | Age target | 9–15, difficulty ramping with the dollar value |
 
 ## Architecture
@@ -42,11 +42,16 @@ can't read the board.
       `max(score, 1000)` so nobody at zero is locked out. Game state now persists
       to `data/session.json` on every change and reloads on boot, so a restart
       or crash mid-game no longer costs everyone their scores.
+- [x] **1c — Double Jeopardy + fresh content.** Two boards per game
+      ($200–1000, then $400–2000) with a `roundEnd` break between them, and 60
+      new clues across 12 categories including MARVEL UNIVERSE and SATURDAY
+      CARTOONS. State moved from a single `categories` to `rounds[round]`.
 - [ ] **2 — Claude generation.** `messages.parse()` + `zodOutputFormat`, `claude-opus-5`,
       adaptive thinking. Zod schema for 6×5; validate shape in code and retry once
       (structured outputs don't reliably enforce `.length()` refinements). Cache boards
       to `data/boards/`, keep a used-category ledger, accept optional topic seeds.
-      Generate the Final Jeopardy clue alongside the grid (harder, but fair).
+      Generate both round boards and the Final Jeopardy clue in one pass, with
+      round 2 pitched harder than round 1.
       ~4k output tokens ≈ **$0.10–0.15 per board**.
 - [ ] **3 — TV visual pass.** Proper board typography, reveal animation, category
       intro, better cursor motion, 4K check.

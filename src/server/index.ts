@@ -23,14 +23,14 @@ const game = new Game()
  * least want to be re-typing them.
  */
 const SESSION_FILE = resolve(import.meta.dirname, '../../data/session.json')
-const SESSION_VERSION = 2
+const SESSION_VERSION = 3
 
 const loadSession = () => {
   try {
     const saved = JSON.parse(readFileSync(SESSION_FILE, 'utf8'))
     if (saved.version !== SESSION_VERSION) return
     const state = saved.state as GameState
-    if (!Array.isArray(state.categories) || !Array.isArray(state.players)) return
+    if (!Array.isArray(state.rounds) || !Array.isArray(state.players)) return
     game.restore(state)
     console.log(`  restored session: ${state.players.length} players, phase ${state.phase}`)
   } catch {

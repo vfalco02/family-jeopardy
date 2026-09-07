@@ -210,3 +210,16 @@ body {
 .results .mark.bad { color: #ff6b6b; }
 .results .total { text-align: right; color: var(--gold-bright); font-size: 2rem; }
 .results .total.neg { color: #ff6b6b; }
+
+/* Round 2 gets a permanent marker — the doubled values alone are easy to miss.
+   In flow rather than floated, so it can't sit on top of a category header. */
+.round-banner {
+  flex: 0 0 auto;
+  margin-top: -0.6rem;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
