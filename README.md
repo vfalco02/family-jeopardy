@@ -56,14 +56,16 @@ mind while marking.
 ## Generating boards
 
 Needs `ANTHROPIC_API_KEY` in `.env`. Each board costs about **$0.15** and takes
-**90–110 seconds** on `claude-opus-5`.
+**2–5 minutes** on `claude-opus-5` — nearer the top of that range once the ledger
+has a few games in it and the model has more to avoid, or when a board fails
+validation and gets regenerated.
 
 From the host page, "Generate with Claude" writes a fresh two-round board plus a
 Final Jeopardy clue, optionally seeded with topics ("marvel, minecraft, baseball").
 The TV shows progress while it works.
 
-Because a minute and a half is a long time with everyone sitting on the couch,
-pre-generate before game night instead:
+That is a long time with everyone sitting on the couch, so pre-generate before
+game night instead:
 
 ```bash
 COUNT=3 npm run generate -- "space, marvel, baseball"

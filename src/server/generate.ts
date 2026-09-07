@@ -227,7 +227,9 @@ export class GenerationError extends Error {}
 export async function generateGame(topics = '', onProgress?: (s: string) => void): Promise<GeneratedBoard> {
   let client: Anthropic
   try {
-    client = new Anthropic()
+    // Generous ceiling: a constrained board with a long avoid list has taken
+    // well over ten minutes, and the default would cut it off mid-flight.
+    client = new Anthropic({ timeout: 20 * 60 * 1000, maxRetries: 1 })
   } catch {
     throw new GenerationError('No ANTHROPIC_API_KEY. Add one to .env and restart the server.')
   }
@@ -238,14 +240,19 @@ export async function generateGame(topics = '', onProgress?: (s: string) => void
   for (let attempt = 1; attempt <= 2; attempt++) {
     onProgress?.(attempt === 1 ? 'Writing the board…' : 'Fixing a few clues…')
 
-    const res = await client.messages.parse({
-      model: 'claude-opus-5',
-      max_tokens: 16000,
-      thinking: { type: 'adaptive' },
-      system: SYSTEM,
-      messages: [{ role: 'user', content: buildUserPrompt(topics, ledger, problems) }],
-      output_config: { format: zodOutputFormat(GenGame) },
-    })
+    // Streamed rather than a plain parse: 60 clues is a long generation and a
+    // non-streaming request of this size is the documented way to hit an HTTP
+    // timeout. finalMessage() still carries the parsed structured output.
+    const res = await client.messages
+      .stream({
+        model: 'claude-opus-5',
+        max_tokens: 16000,
+        thinking: { type: 'adaptive' },
+        system: SYSTEM,
+        messages: [{ role: 'user', content: buildUserPrompt(topics, ledger, problems) }],
+        output_config: { format: zodOutputFormat(GenGame) },
+      })
+      .finalMessage()
 
     const game = res.parsed_output
     if (!game) {

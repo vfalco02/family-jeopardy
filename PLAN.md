@@ -53,7 +53,8 @@ can't read the board.
       or category already in the ledger; failures are handed back to the model for
       one retry. Boards cache to `data/boards/`, the ledger lives in
       `data/ledger.json`, and the built-in board seeds the avoid list permanently
-      since it's always one tap away. Roughly **90–110s and ~$0.15 per board**.
+      since it's always one tap away. Roughly **2–5 minutes and ~$0.15 per board**; streamed, because a
+      generation this size is the documented way to hit an HTTP timeout.
 - [ ] **3 — TV visual pass.** Proper board typography, reveal animation, category
       intro, better cursor motion, 4K check.
 - [ ] **4 — Host polish.** PIN gate flow, add-to-home-screen PWA, undo affordance,
