@@ -46,13 +46,14 @@ can't read the board.
       ($200–1000, then $400–2000) with a `roundEnd` break between them, and 60
       new clues across 12 categories including MARVEL UNIVERSE and SATURDAY
       CARTOONS. State moved from a single `categories` to `rounds[round]`.
-- [ ] **2 — Claude generation.** `messages.parse()` + `zodOutputFormat`, `claude-opus-5`,
-      adaptive thinking. Zod schema for 6×5; validate shape in code and retry once
-      (structured outputs don't reliably enforce `.length()` refinements). Cache boards
-      to `data/boards/`, keep a used-category ledger, accept optional topic seeds.
-      Generate both round boards and the Final Jeopardy clue in one pass, with
-      round 2 pitched harder than round 1.
-      ~4k output tokens ≈ **$0.10–0.15 per board**.
+- [x] **2 — Claude generation.** `messages.parse()` + `zodOutputFormat` on
+      `claude-opus-5` with adaptive thinking, generating both rounds and the final
+      in one call. Values are assigned in code from `ROUND_VALUES`, not asked for.
+      A validator rejects wrong shapes, over-long category titles, and any answer
+      or category already in the ledger; failures are handed back to the model for
+      one retry. Boards cache to `data/boards/`, the ledger lives in
+      `data/ledger.json`, and the built-in board seeds the avoid list permanently
+      since it's always one tap away. Roughly **90–110s and ~$0.15 per board**.
 - [ ] **3 — TV visual pass.** Proper board typography, reveal animation, category
       intro, better cursor motion, 4K check.
 - [ ] **4 — Host polish.** PIN gate flow, add-to-home-screen PWA, undo affordance,
@@ -84,6 +85,18 @@ can't read the board.
   reservation on the router so it doesn't move.
 - Fallback if ADB-over-network is locked down: sideload the same APK via the
   Downloader app from a URL the Mac serves.
+
+## Generation notes
+
+- The ledger holds the last 72 categories and 360 answers; the whole thing goes
+  into every prompt, which is why it's windowed.
+- Answer matching is deliberately over-eager (articles stripped, plurals folded,
+  accents and punctuation dropped). A false positive costs one regenerated clue;
+  a false negative puts a question the family already played back on the board.
+- No server-side `fallbacks` on the call. It's the documented default for
+  `claude-opus-5`, but a children's quiz generator has no realistic refusal path,
+  and skipping it keeps this on the stable `messages.parse` surface instead of
+  the beta one. Worth revisiting if a run ever comes back refused.
 
 ## Deferred
 

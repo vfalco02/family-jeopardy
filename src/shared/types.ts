@@ -62,6 +62,12 @@ export type GameState = {
   /** Set when a board came from Claude; null for the built-in sample. */
   boardId: string | null
   final: FinalRound | null
+  /** Claude is writing a board right now. */
+  generating: string | null
+  /** Why the last generation failed, for the host to read. */
+  genError: string | null
+  /** Pre-generated boards on disk that haven't been played. */
+  savedBoards: number
 }
 
 export const activeBoard = <T extends { rounds: unknown[][]; round: number }>(s: T) =>

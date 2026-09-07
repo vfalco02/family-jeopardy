@@ -22,6 +22,10 @@ export type ClientMsg =
   /** Move the final round to its next stage. */
   | { t: 'final:advance' }
   | { t: 'game:new' }
+  /** Ask Claude for a fresh two-round board. */
+  | { t: 'game:generate'; topics: string }
+  /** Play the newest board sitting in data/boards/. */
+  | { t: 'game:useSaved' }
   | { t: 'undo' }
 
 export type ServerMsg =

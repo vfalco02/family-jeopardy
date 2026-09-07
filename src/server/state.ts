@@ -1,5 +1,6 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../shared/protocol.js'
+import type { Category } from '../shared/types.js'
 import {
   activeBoard,
   isRoundComplete,
@@ -21,6 +22,9 @@ export const newGame = (): GameState => ({
   active: null,
   boardId: null,
   final: null,
+  generating: null,
+  genError: null,
+  savedBoards: 0,
 })
 
 const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 'results']
@@ -63,6 +67,13 @@ export class Game {
   private snapshot() {
     this.history.push(structuredClone(this.state))
     if (this.history.length > UNDO_DEPTH) this.history.shift()
+  }
+
+  /** Swap in a generated board, keeping the roster but resetting the game. */
+  installBoard(board: { id: string; rounds: Category[][] }) {
+    const players = this.state.players.map((p) => ({ ...p, score: 0 }))
+    this.state = { ...newGame(), players, rounds: board.rounds, boardId: board.id }
+    this.history = []
   }
 
   /** Adopt a state loaded from disk. Undo history does not survive a restart. */

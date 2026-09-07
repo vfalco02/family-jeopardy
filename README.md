@@ -53,6 +53,30 @@ at your score, or $1000 if you're at or below zero, so nobody sits out the last
 question. Scores only move when you advance to the results, so you can change your
 mind while marking.
 
+## Generating boards
+
+Needs `ANTHROPIC_API_KEY` in `.env`. Each board costs about **$0.15** and takes
+**90–110 seconds** on `claude-opus-5`.
+
+From the host page, "Generate with Claude" writes a fresh two-round board plus a
+Final Jeopardy clue, optionally seeded with topics ("marvel, minecraft, baseball").
+The TV shows progress while it works.
+
+Because a minute and a half is a long time with everyone sitting on the couch,
+pre-generate before game night instead:
+
+```bash
+COUNT=3 npm run generate -- "space, marvel, baseball"
+```
+
+Those land in `data/boards/` and the host page offers "Use a saved board", which
+loads instantly. Topics are optional — with none, Claude picks the mix itself.
+
+**Repeats** are tracked in `data/ledger.json`: every category and answer from
+generated boards, plus everything on the built-in board. New boards are checked
+against it and regenerated once if they collide, so the family shouldn't see the
+same question twice. Delete the ledger to forget everything.
+
 ## Session persistence
 
 The game is saved to `data/session.json` on every change and reloaded when the

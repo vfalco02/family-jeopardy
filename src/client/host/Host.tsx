@@ -18,6 +18,7 @@ export default function Host() {
   const [pin, setPin] = useState(() => localStorage.getItem(PIN_KEY) ?? '')
   const [pinDraft, setPinDraft] = useState('')
   const [name, setName] = useState('')
+  const [topics, setTopics] = useState('')
   const { state, canUndo, status, denyReason, send } = useGame<GameState>('host', pin)
 
   // Keep the screen awake — a host phone that sleeps mid-round is useless.
@@ -176,13 +177,44 @@ export default function Host() {
         </button>
       )}
 
+      <h2>New board</h2>
+      {state.genError && <div className="status bad">{state.genError}</div>}
+      <div className="players">
+        <input
+          placeholder="Optional: topics, e.g. space, marvel, baseball"
+          value={topics}
+          onChange={(e) => setTopics(e.target.value)}
+        />
+        <button
+          className="advance"
+          disabled={!!state.generating}
+          onClick={() =>
+            confirm('Have Claude write a new board? This replaces the current game and takes a minute or two.') &&
+            send({ t: 'game:generate', topics })
+          }
+        >
+          {state.generating ?? 'Generate with Claude'}
+        </button>
+        {state.savedBoards > 0 && (
+          <button
+            disabled={!!state.generating}
+            onClick={() =>
+              confirm('Load a pre-generated board? This replaces the current game.') &&
+              send({ t: 'game:useSaved' })
+            }
+          >
+            Use a saved board ({state.savedBoards})
+          </button>
+        )}
+      </div>
+
       <div className="footer">
         <button disabled={!canUndo} onClick={() => send({ t: 'undo' })}>Undo</button>
         <button
           className="ghost"
-          onClick={() => confirm('Start a new game? Scores reset to zero.') && send({ t: 'game:new' })}
+          onClick={() => confirm('Restart on the built-in board? Scores reset to zero.') && send({ t: 'game:new' })}
         >
-          New game
+          Built-in board
         </button>
       </div>
     </>

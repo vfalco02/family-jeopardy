@@ -6,6 +6,7 @@ import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
 import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
 import type { GameState } from '../shared/types.js'
+import { generateGame, GenerationError, markBoardUsed, unplayedBoards } from './generate.js'
 import { Game, publicView } from './state.js'
 
 // Node's built-in .env loader; the file is optional in dev.
@@ -23,7 +24,7 @@ const game = new Game()
  * least want to be re-typing them.
  */
 const SESSION_FILE = resolve(import.meta.dirname, '../../data/session.json')
-const SESSION_VERSION = 3
+const SESSION_VERSION = 4
 
 const loadSession = () => {
   try {
@@ -77,6 +78,40 @@ const broadcast = () => {
   saveSession()
 }
 
+const refreshSavedCount = () => {
+  game.state.savedBoards = unplayedBoards().length
+}
+
+/**
+ * Generation takes a minute or two, so the state carries a progress string and
+ * both screens react to it. Only one run at a time.
+ */
+const runGeneration = async (topics: string) => {
+  if (game.state.generating) return
+  game.state.genError = null
+  game.state.generating = 'Asking Claude for a board…'
+  broadcast()
+
+  try {
+    const board = await generateGame(topics, (step) => {
+      game.state.generating = step
+      broadcast()
+    })
+    markBoardUsed(board.id)
+    game.installBoard(board)
+    game.state.final = null
+    console.log(`generated board ${board.id}`)
+  } catch (err) {
+    game.state.genError =
+      err instanceof GenerationError ? err.message : `Generation failed: ${String(err)}`
+    console.error(err)
+  } finally {
+    game.state.generating = null
+    refreshSavedCount()
+    broadcast()
+  }
+}
+
 wss.on('connection', (ws) => {
   ws.on('message', (raw) => {
     let msg: ClientMsg
@@ -96,6 +131,25 @@ wss.on('connection', (ws) => {
 
     const role = roles.get(ws)
     if (!role) return send(ws, { t: 'denied', reason: 'Say hello first' })
+
+    if (msg.t === 'game:generate') {
+      if (role !== 'host') return
+      void runGeneration(msg.topics)
+      return
+    }
+
+    if (msg.t === 'game:useSaved') {
+      if (role !== 'host') return
+      const board = unplayedBoards()[0]
+      if (!board) {
+        game.state.genError = 'No saved boards. Run `npm run generate` first.'
+      } else {
+        markBoardUsed(board.id)
+        game.installBoard(board)
+      }
+      refreshSavedCount()
+      return broadcast()
+    }
 
     const changed = msg.t === 'undo' ? role === 'host' && game.undo() : game.apply(msg, role)
     if (changed) broadcast()
@@ -121,6 +175,7 @@ const lanAddress = () =>
     .find((i) => i && i.family === 'IPv4' && !i.internal)?.address ?? 'localhost'
 
 loadSession()
+refreshSavedCount()
 
 server.listen(PORT, () => {
   const web = PROD ? PORT : 5173

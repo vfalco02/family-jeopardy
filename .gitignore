@@ -3,4 +3,5 @@ dist/
 .env
 data/boards/*.json
 data/session.json
+data/ledger.json
 .DS_Store

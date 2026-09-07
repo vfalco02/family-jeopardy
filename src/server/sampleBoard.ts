@@ -149,4 +149,20 @@ const SAMPLE_FINALS = [
   },
 ]
 
+/**
+ * Everything the built-in board can put on screen. Generated games must avoid
+ * all of it — "Built-in board" stays one tap away, so its clues are effectively
+ * always in play even when nobody has drawn them yet.
+ */
+export const builtInContent = () => {
+  const cats = sampleRounds().flat()
+  return {
+    categories: [...cats.map((c) => c.title), ...SAMPLE_FINALS.map((f) => f.category)],
+    answers: [
+      ...cats.flatMap((c) => c.clues.map((q) => q.answer)),
+      ...SAMPLE_FINALS.map((f) => f.answer),
+    ],
+  }
+}
+
 export const sampleFinal = () => SAMPLE_FINALS[Math.floor(Math.random() * SAMPLE_FINALS.length)]!
