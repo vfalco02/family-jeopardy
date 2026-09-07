@@ -25,11 +25,11 @@ const double = make(1)
 
 const round1 = (): Category[] => [
   single('ANIMAL PLANET', [
-    ['With its long neck, it is the tallest animal on land.', 'The giraffe', 'Giraffe'],
+    ['The male of this big African cat grows a thick mane around his head.', 'The lion', 'Lion'],
     ['This black-and-white bird cannot fly, but it swims and huddles in Antarctica.', 'The penguin', 'Penguin'],
     ['This lizard is famous for changing color to match its surroundings.', 'The chameleon', 'Chameleon'],
-    ['It is the only mammal that can truly fly.', 'The bat', 'Bat', 'Bats'],
-    ['With eight arms and three hearts, it can squeeze through a gap the size of its eye.', 'The octopus', 'Octopus'],
+    ['The fastest animal on land, it can hit 70 miles an hour in short bursts.', 'The cheetah', 'Cheetah'],
+    ['It spends its days in African rivers, and its closest living relative is the whale.', 'The hippopotamus', 'Hippo', 'Hippopotamus'],
   ]),
   single('SATURDAY CARTOONS', [
     ['This yellow sponge lives in a pineapple under the sea.', 'SpongeBob SquarePants', 'SpongeBob'],
@@ -41,9 +41,9 @@ const round1 = (): Category[] => [
   single('THE SOLAR SYSTEM', [
     ["It is Earth's only natural satellite.", 'The Moon', 'Moon'],
     ['Dusty and red, this neighbor of Earth is nicknamed the Red Planet.', 'Mars'],
-    ['The biggest planet in the solar system, it has a storm called the Great Red Spot.', 'Jupiter'],
+    ['Almost exactly the size of Earth, it is the hottest planet in the solar system.', 'Venus'],
     ['This belt of rocky leftovers orbits between Mars and Jupiter.', 'The asteroid belt', 'Asteroid belt'],
-    ['In 2006 astronomers demoted this icy world to dwarf planet status.', 'Pluto'],
+    ['Tipped over on its side, this ice giant rolls around the Sun like a barrel.', 'Uranus'],
   ]),
   single('AROUND THE WORLD', [
     ['Kangaroos and koalas live in the wild only on this country-sized continent.', 'Australia'],
@@ -52,12 +52,12 @@ const round1 = (): Category[] => [
     ['Stretching across northern Africa, it is the largest hot desert on Earth.', 'The Sahara', 'Sahara', 'Sahara Desert'],
     ['Made of more than 17,000 islands, this country has its capital at Jakarta.', 'Indonesia'],
   ]),
-  single('WORD PLAY', [
-    ["'Racecar' and 'level' read the same in both directions, making them these.", 'Palindromes', 'Palindrome'],
-    ["'As busy as a bee' uses the word 'as', which makes it this figure of speech.", 'A simile', 'Simile'],
-    ["'Big' and 'large' mean nearly the same thing, so the two words are these.", 'Synonyms', 'Synonym'],
-    ["'Buzz', 'splash' and 'hiss' imitate sounds; that is this tongue-twisting term.", 'Onomatopoeia'],
-    ["'Listen' and 'silent' are built from exactly the same letters, making them these.", 'Anagrams', 'Anagram'],
+  single('IN THE KITCHEN', [
+    ['Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.', 'Corn', 'Maize'],
+    ['This Italian favorite is a flat round of dough baked with sauce and cheese on top.', 'Pizza'],
+    ['Chocolate is made from the roasted beans of this tropical tree.', 'Cacao', 'Cocoa', 'The cacao tree'],
+    ['This Japanese dish rolls rice and raw fish up in a sheet of seaweed.', 'Sushi'],
+    ['Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.', 'Saffron'],
   ]),
   single('SPORTS BALL', [
     ['You score in this sport by putting a ball through a hoop ten feet off the floor.', 'Basketball'],
@@ -80,7 +80,7 @@ const round2 = (): Category[] => [
     ['He was the first president of the United States.', 'George Washington', 'Washington'],
     ['Adopted on July 4, 1776, it announced that the colonies were free of Britain.', 'The Declaration of Independence', 'Declaration of Independence'],
     ['He gave the Gettysburg Address and led the country through the Civil War.', 'Abraham Lincoln', 'Lincoln'],
-    ['This NASA program landed the first humans on the Moon in 1969.', 'Apollo', 'The Apollo program'],
+    ['Bought from France in 1803, this stretch of land doubled the size of the country.', 'The Louisiana Purchase', 'Louisiana Purchase'],
     ['In 1955 she refused to give up her bus seat in Montgomery, Alabama.', 'Rosa Parks'],
   ]),
   double('MYTHS & LEGENDS', [
@@ -105,7 +105,7 @@ const round2 = (): Category[] => [
     ['A hundred players drop onto an island and build ramps in this battle royale.', 'Fortnite'],
   ]),
   double('BOOKS & AUTHORS', [
-    ['This orphan with a lightning scar goes to school at Hogwarts.', 'Harry Potter'],
+    ['This bear from darkest Peru turns up at a London train station loving marmalade.', 'Paddington', 'Paddington Bear'],
     ["He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.", 'Dr. Seuss', 'Theodor Geisel'],
     ['Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.', 'The Hunger Games', 'Hunger Games'],
     ["Bilbo Baggins leaves his hole to hunt dragon treasure in this Tolkien novel.", 'The Hobbit', 'Hobbit'],
