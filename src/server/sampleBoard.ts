@@ -66,11 +66,39 @@ export const sampleBoard = (): Category[] => [
   ]),
 ]
 
-/** Final Jeopardy clue for the built-in board. Phase 2 generates this alongside the grid. */
-export const sampleFinal = () => ({
-  category: 'WORLD-CHANGING INVENTIONS',
-  prompt:
-    'Built in Germany around 1440, this machine let a single workshop produce more books in a year than a monastery could copy by hand in a lifetime.',
-  answer: 'The printing press',
-  acceptable: ['Printing press', "Gutenberg's printing press", 'Movable type'],
-})
+/**
+ * Final Jeopardy clues for the built-in board, picked at random so back-to-back
+ * games don't repeat. Deliberately easier than a real final — everyone wagers,
+ * so a question only one person can answer makes for a flat ending.
+ * Phase 2 generates this alongside the grid.
+ */
+const SAMPLE_FINALS = [
+  {
+    category: 'GIANTS OF NATURE',
+    prompt: 'It is the largest animal that has ever lived on Earth — bigger than any dinosaur.',
+    answer: 'The blue whale',
+    acceptable: ['Blue whale', 'Whale'],
+  },
+  {
+    category: 'THE SOLAR SYSTEM',
+    prompt: 'Sixth planet from the Sun, it is famous for the bright rings circling it.',
+    answer: 'Saturn',
+    acceptable: [],
+  },
+  {
+    category: 'WORLD LANDMARKS',
+    prompt:
+      'An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.',
+    answer: 'The Taj Mahal',
+    acceptable: ['Taj Mahal'],
+  },
+  {
+    category: 'THE HUMAN BODY',
+    prompt:
+      'About the size of your two fists together, this organ beats roughly 100,000 times a day.',
+    answer: 'The heart',
+    acceptable: ['Heart'],
+  },
+]
+
+export const sampleFinal = () => SAMPLE_FINALS[Math.floor(Math.random() * SAMPLE_FINALS.length)]!
