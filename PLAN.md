@@ -9,7 +9,7 @@ Claude generates the questions; a Node server on the Mac is the referee.
 |---|---|
 | TV delivery | Thin Android TV WebView APK, sideloaded |
 | Hosting | Node server on the Mac, LAN only |
-| v1 scope | Core: board, TV picker, host adjudication, scores. No timer, no Daily Double, no Final Jeopardy |
+| v1 scope | Core: board, TV picker, host adjudication, scores. Plus Final Jeopardy (added after the first playtest). No timer, no Daily Double |
 | Age target | 9–15, difficulty ramping with the dollar value |
 
 ## Architecture
@@ -37,10 +37,16 @@ can't read the board.
       functional. Verified end-to-end in two browser tabs: D-pad picker, clue reveal,
       wrong-answer-keeps-clue-open, correct-answer-closes, live scores, undo,
       cursor parking, and no answer leakage to the board client.
+- [x] **1b — Final Jeopardy + session persistence.** Five-stage final round
+      (category → wagers → clue → adjudicate → results), wagers capped at
+      `max(score, 1000)` so nobody at zero is locked out. Game state now persists
+      to `data/session.json` on every change and reloads on boot, so a restart
+      or crash mid-game no longer costs everyone their scores.
 - [ ] **2 — Claude generation.** `messages.parse()` + `zodOutputFormat`, `claude-opus-5`,
       adaptive thinking. Zod schema for 6×5; validate shape in code and retry once
       (structured outputs don't reliably enforce `.length()` refinements). Cache boards
       to `data/boards/`, keep a used-category ledger, accept optional topic seeds.
+      Generate the Final Jeopardy clue alongside the grid (harder, but fair).
       ~4k output tokens ≈ **$0.10–0.15 per board**.
 - [ ] **3 — TV visual pass.** Proper board typography, reveal animation, category
       intro, better cursor motion, 4K check.
@@ -76,6 +82,6 @@ can't read the board.
 
 ## Deferred
 
-- Countdown timer, Daily Double / wagering, Final Jeopardy.
+- Countdown timer, Daily Double / wagering.
 - Buzzers (would need a third screen per player).
 - Cloud deploy — everything is env-var driven, so it stays possible.

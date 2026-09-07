@@ -41,3 +41,16 @@ remote's D-pad arrives in a WebView as exactly these keys.
 **Host** — tap a square to reveal it, then ✓ or ✕ next to whoever answered.
 A wrong answer keeps the clue open so someone else can steal it; "Nobody got it"
 closes it with no score change. `Undo` reverts the last scoring action.
+
+**Final Jeopardy** — "Start Final Jeopardy" on the host page, any time. It walks
+through five stages: the TV shows the category, you enter each wager on the phone,
+the clue is revealed, you mark who got it, then the results land. Wagers are capped
+at your score, or $1000 if you're at or below zero, so nobody sits out the last
+question. Scores only move when you advance to the results, so you can change your
+mind while marking.
+
+## Session persistence
+
+The game is saved to `data/session.json` on every change and reloaded when the
+server starts, so a restart or crash mid-game doesn't cost you the scores.
+Delete that file (or use "New game") to start over.

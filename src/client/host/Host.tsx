@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
-import type { GameState } from '../../shared/types.js'
+import type { ClientMsg } from '../../shared/protocol.js'
+import { wagerCap, type FinalRound, type GameState, type Player } from '../../shared/types.js'
 import './host.css'
 
 const PIN_KEY = 'fj.hostPin'
@@ -49,7 +50,9 @@ export default function Host() {
     <>
       {status !== 'open' && <div className="status bad">Reconnecting…</div>}
 
-      {active ? (
+      {state.final ? (
+        <FinalPanel final={state.final} players={state.players} send={send} canUndo={canUndo} />
+      ) : active ? (
         <div className="clue-card">
           <div className="meta">{activeCategory} — ${active.value}</div>
           <div className="prompt">{active.prompt}</div>
@@ -139,6 +142,16 @@ export default function Host() {
         </form>
       </div>
 
+      {state.players.length > 0 && (
+        <button
+          className="advance"
+          style={{ width: '100%', marginTop: 18 }}
+          onClick={() => send({ t: 'final:start' })}
+        >
+          Start Final Jeopardy
+        </button>
+      )}
+
       <div className="footer">
         <button disabled={!canUndo} onClick={() => send({ t: 'undo' })}>Undo</button>
         <button
@@ -149,5 +162,167 @@ export default function Host() {
         </button>
       </div>
     </>
+  )
+}
+
+const ADVANCE_LABEL: Record<FinalRound['stage'], string | null> = {
+  category: 'Take wagers',
+  wagers: 'Reveal the clue',
+  clue: 'Pencils down',
+  adjudicate: 'Show results',
+  results: null,
+}
+
+function FinalPanel({
+  final,
+  players,
+  send,
+  canUndo,
+}: {
+  final: FinalRound
+  players: Player[]
+  send: (m: ClientMsg) => void
+  canUndo: boolean
+}) {
+  const label = ADVANCE_LABEL[final.stage]
+  const standings = [...players].sort((a, b) => b.score - a.score)
+  const top = standings[0]?.score
+
+  return (
+    <>
+      <div className="final-head">
+        <div className="kicker">Final Jeopardy</div>
+        <div className="cat">{final.category}</div>
+      </div>
+
+      <div className="prompt">{final.prompt}</div>
+      <div className="answer" style={{ marginTop: 10 }}>
+        <div className="label">Answer</div>
+        <div className="text">{final.answer}</div>
+        {final.acceptable.length > 0 && (
+          <div className="alts">also accept: {final.acceptable.join(' · ')}</div>
+        )}
+      </div>
+
+      {final.stage === 'category' && (
+        <div className="status">The TV is showing the category only. Let everyone think.</div>
+      )}
+
+      {final.stage === 'wagers' && (
+        <>
+          <h2>Wagers</h2>
+          <div className="players">
+            {players.map((p) => (
+              <WagerInput key={p.id} player={p} value={final.wagers[p.id] ?? 0} send={send} />
+            ))}
+          </div>
+        </>
+      )}
+
+      {final.stage === 'clue' && (
+        <div className="status">Clue is on the TV. Give them time to write.</div>
+      )}
+
+      {final.stage === 'adjudicate' && (
+        <>
+          <h2>Who got it?</h2>
+          <div className="award">
+            {players.map((p) => {
+              const mark = final.marks[p.id]
+              return (
+                <div className="award-row" key={p.id}>
+                  <div className="nm">
+                    {p.name}{' '}
+                    <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                      bet {money(final.wagers[p.id] ?? 0)}
+                    </span>
+                  </div>
+                  <button
+                    className={`yes${mark === true ? ' marked-yes' : ''}`}
+                    onClick={() => send({ t: 'final:mark', playerId: p.id, correct: true })}
+                  >
+                    ✓
+                  </button>
+                  <button
+                    className={`no${mark === false ? ' marked-no' : ''}`}
+                    onClick={() => send({ t: 'final:mark', playerId: p.id, correct: false })}
+                  >
+                    ✕
+                  </button>
+                </div>
+              )
+            })}
+          </div>
+          <div className="status">Anyone left unmarked simply doesn't move.</div>
+        </>
+      )}
+
+      {final.stage === 'results' && (
+        <>
+          <h2>Final standings</h2>
+          <div className="stand">
+            {standings.map((p) => (
+              <div className={`row${p.score === top ? ' winner' : ''}`} key={p.id}>
+                <span style={{ fontWeight: 700 }}>{p.name}</span>
+                <span style={{ color: 'var(--muted)', fontSize: 13 }}>
+                  {final.marks[p.id] === true ? '+' : final.marks[p.id] === false ? '−' : '±'}
+                  {money(final.wagers[p.id] ?? 0).replace('-', '')}
+                </span>
+                <span className={`tot${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+
+      <div className="footer">
+        {label ? (
+          <button className="advance" onClick={() => send({ t: 'final:advance' })}>
+            {label}
+          </button>
+        ) : (
+          <button
+            className="ghost"
+            onClick={() => confirm('Start a new game? Scores reset to zero.') && send({ t: 'game:new' })}
+          >
+            New game
+          </button>
+        )}
+        <button disabled={!canUndo} onClick={() => send({ t: 'undo' })}>
+          Undo
+        </button>
+      </div>
+    </>
+  )
+}
+
+/** Local draft so the server's clamp doesn't fight the host mid-keystroke. */
+function WagerInput({
+  player,
+  value,
+  send,
+}: {
+  player: Player
+  value: number
+  send: (m: ClientMsg) => void
+}) {
+  const [draft, setDraft] = useState(String(value))
+  useEffect(() => setDraft(String(value)), [value])
+  const commit = () => send({ t: 'final:wager', playerId: player.id, amount: Number(draft) || 0 })
+
+  return (
+    <div className="wager-row">
+      <div>
+        <div className="nm" style={{ fontWeight: 700 }}>{player.name}</div>
+        <div className="cap">{money(player.score)} · max {money(wagerCap(player.score))}</div>
+      </div>
+      <input
+        type="number" inputMode="numeric" min={0} max={wagerCap(player.score)}
+        value={draft}
+        onChange={(e) => setDraft(e.target.value)}
+        onBlur={commit}
+        onKeyDown={(e) => e.key === 'Enter' && (e.currentTarget.blur(), commit())}
+      />
+    </div>
   )
 }

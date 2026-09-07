@@ -139,3 +139,74 @@ body {
 .overlay h1 { font-size: 3rem; color: var(--gold); }
 .final { display: grid; gap: 0.6rem; font-size: 2rem; }
 .final .row { display: grid; grid-template-columns: 1fr auto; gap: 3rem; }
+
+/* --- final jeopardy --- */
+.final-screen {
+  position: fixed;
+  inset: 0;
+  background: var(--board-blue);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.6rem;
+  padding: 6vh 7vw;
+  text-align: center;
+  animation: rise 260ms ease-out;
+}
+
+.final-screen .kicker {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.final-screen .body { display: grid; place-items: center; gap: 1.6rem; }
+
+.final-screen .category {
+  font-size: 4.6rem;
+  font-weight: 800;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-shadow: 0 0.2rem 0 rgba(0, 0, 0, 0.6);
+}
+
+.final-screen .prompt {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.24;
+  text-transform: uppercase;
+  text-shadow: 0 0.16rem 0 rgba(0, 0, 0, 0.6);
+}
+
+.final-screen .sub { font-size: 1.35rem; letter-spacing: 0.12em; opacity: 0.6; text-transform: uppercase; }
+
+.final-screen .solution {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  text-shadow: 0 0.16rem 0 rgba(0, 0, 0, 0.6);
+}
+
+.results { display: grid; gap: 0.5rem; width: 100%; max-width: 62rem; }
+
+.results .row {
+  display: grid;
+  grid-template-columns: 1fr 7rem 3rem 9rem;
+  align-items: center;
+  gap: 1rem;
+  background: var(--board-blue-dark);
+  border-radius: 0.25rem;
+  padding: 0.75rem 1.2rem;
+  font-size: 1.7rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.results .row.winner { background: #1a1f8f; box-shadow: inset 0 0 0 0.16rem var(--gold); }
+.results .wager { color: var(--muted, #9aa4c4); font-size: 1.2rem; text-align: right; }
+.results .mark { text-align: center; font-size: 1.5rem; }
+.results .mark.ok { color: #6ee7a5; }
+.results .mark.bad { color: #ff6b6b; }
+.results .total { text-align: right; color: var(--gold-bright); font-size: 2rem; }
+.results .total.neg { color: #ff6b6b; }

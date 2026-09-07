@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
-import type { PublicState } from '../../shared/types.js'
+import type { PublicFinal, PublicState } from '../../shared/types.js'
 import './board.css'
 
 export default function Board() {
@@ -35,6 +35,8 @@ export default function Board() {
       </div>
     )
   }
+
+  if (state.final) return <FinalScreen final={state.final} players={state.players} />
 
   const cols = state.categories.length
   const rows = state.categories[0]?.clues.length ?? 0
@@ -95,6 +97,66 @@ export default function Board() {
           </div>
         </div>
       )}
+    </div>
+  )
+}
+
+function FinalScreen({
+  final,
+  players,
+}: {
+  final: PublicFinal
+  players: { id: string; name: string; score: number }[]
+}) {
+  const sub = {
+    category: 'Make your wagers',
+    wagers: 'Locking in wagers…',
+    clue: 'Write down your response',
+    adjudicate: 'Pencils down',
+    results: '',
+  }[final.stage]
+
+  if (final.stage === 'results') {
+    // Scores are already settled by the time this renders, so the top row wins.
+    const standings = [...players].sort((a, b) => b.score - a.score)
+    const top = standings[0]?.score
+    return (
+      <div className="final-screen">
+        <div className="kicker">Final Jeopardy</div>
+        <div className="body">
+          <div className="solution">{final.answer}</div>
+          <div className="results">
+            {standings.map((p) => {
+              const mark = final.marks[p.id]
+              return (
+                <div key={p.id} className={`row${p.score === top ? ' winner' : ''}`}>
+                  <span>{p.name}</span>
+                  <span className="wager">{money(final.wagers[p.id] ?? 0)}</span>
+                  <span className={`mark ${mark === true ? 'ok' : mark === false ? 'bad' : ''}`}>
+                    {mark === true ? '✓' : mark === false ? '✕' : '—'}
+                  </span>
+                  <span className={`total${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+        <div className="sub">Game over</div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="final-screen">
+      <div className="kicker">Final Jeopardy</div>
+      <div className="body">
+        {final.prompt ? (
+          <div className="prompt">{final.prompt}</div>
+        ) : (
+          <div className="category">{final.category}</div>
+        )}
+      </div>
+      <div className="sub">{sub}</div>
     </div>
   )
 }

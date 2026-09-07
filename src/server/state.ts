@@ -1,7 +1,13 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../shared/protocol.js'
-import { isBoardComplete, type GameState, type PublicState } from '../shared/types.js'
-import { sampleBoard } from './sampleBoard.js'
+import {
+  isBoardComplete,
+  wagerCap,
+  type FinalStage,
+  type GameState,
+  type PublicState,
+} from '../shared/types.js'
+import { sampleBoard, sampleFinal } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
 
@@ -12,7 +18,10 @@ export const newGame = (): GameState => ({
   cursor: { cat: 0, clue: 0 },
   active: null,
   boardId: null,
+  final: null,
 })
+
+const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 'results']
 
 /** Board clients get everything except the answers. */
 export const publicView = (s: GameState): PublicState => ({
@@ -21,7 +30,20 @@ export const publicView = (s: GameState): PublicState => ({
     title: c.title,
     clues: c.clues.map(({ value, prompt, played }) => ({ value, prompt, played })),
   })),
+  final: s.final && {
+    stage: s.final.stage,
+    category: s.final.category,
+    // The clue appears when it is revealed; the answer and the wagers only at
+    // the very end, so nobody on the couch can read them off the TV early.
+    prompt: revealedFrom(s.final.stage, 'clue') ? s.final.prompt : null,
+    answer: s.final.stage === 'results' ? s.final.answer : null,
+    wagers: s.final.stage === 'results' ? s.final.wagers : {},
+    marks: s.final.stage === 'results' ? s.final.marks : {},
+  },
 })
+
+const revealedFrom = (stage: FinalStage, from: FinalStage) =>
+  FINAL_STAGES.indexOf(stage) >= FINAL_STAGES.indexOf(from)
 
 const clueAt = (s: GameState, at: { cat: number; clue: number }) =>
   s.categories[at.cat]?.clues[at.clue]
@@ -37,6 +59,12 @@ export class Game {
   private snapshot() {
     this.history.push(structuredClone(this.state))
     if (this.history.length > UNDO_DEPTH) this.history.shift()
+  }
+
+  /** Adopt a state loaded from disk. Undo history does not survive a restart. */
+  restore(state: GameState) {
+    this.state = state
+    this.history = []
   }
 
   undo(): boolean {
@@ -56,7 +84,7 @@ export class Game {
 
     switch (msg.t) {
       case 'cursor:move': {
-        if (s.active || s.categories.length === 0) return false
+        if (s.active || s.final || s.categories.length === 0) return false
         const cols = s.categories.length
         const rows = s.categories[0]!.clues.length
         const cat = clamp(s.cursor.cat + msg.dx, 0, cols - 1)
@@ -67,14 +95,14 @@ export class Game {
       }
 
       case 'cursor:set': {
-        if (s.active) return false
+        if (s.active || s.final) return false
         if (!clueAt(s, { cat: msg.cat, clue: msg.clue })) return false
         s.cursor = { cat: msg.cat, clue: msg.clue }
         return true
       }
 
       case 'cursor:select': {
-        if (s.active) return false
+        if (s.active || s.final) return false
         const clue = clueAt(s, s.cursor)
         if (!clue || clue.played) return false
         this.snapshot()
@@ -134,6 +162,54 @@ export class Game {
         if (!player) return false
         this.snapshot()
         player.score += msg.delta
+        return true
+      }
+
+      case 'final:start': {
+        if (from !== 'host' || s.final || s.players.length === 0) return false
+        this.snapshot()
+        s.final = { ...sampleFinal(), stage: 'category', wagers: {}, marks: {} }
+        for (const p of s.players) s.final.wagers[p.id] = 0
+        s.active = null
+        s.phase = 'final'
+        return true
+      }
+
+      case 'final:wager': {
+        if (from !== 'host' || !s.final || s.final.stage !== 'wagers') return false
+        const player = s.players.find((p) => p.id === msg.playerId)
+        if (!player || !Number.isFinite(msg.amount)) return false
+        const amount = clamp(Math.round(msg.amount), 0, wagerCap(player.score))
+        if (s.final.wagers[player.id] === amount) return false
+        this.snapshot()
+        s.final.wagers[player.id] = amount
+        return true
+      }
+
+      case 'final:mark': {
+        if (from !== 'host' || !s.final || s.final.stage !== 'adjudicate') return false
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        this.snapshot()
+        s.final.marks[msg.playerId] = msg.correct
+        return true
+      }
+
+      case 'final:advance': {
+        if (from !== 'host' || !s.final) return false
+        const next = FINAL_STAGES[FINAL_STAGES.indexOf(s.final.stage) + 1]
+        if (!next) return false
+        this.snapshot()
+        // Scores move exactly once, on the way into results, so the host can
+        // freely change their mind while adjudicating.
+        if (next === 'results') {
+          for (const p of s.players) {
+            const mark = s.final.marks[p.id]
+            if (mark === undefined) continue
+            p.score += mark ? (s.final.wagers[p.id] ?? 0) : -(s.final.wagers[p.id] ?? 0)
+          }
+          s.phase = 'done'
+        }
+        s.final.stage = next
         return true
       }
 

@@ -1,9 +1,11 @@
 import { createServer } from 'node:http'
+import { readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { networkInterfaces } from 'node:os'
 import { resolve } from 'node:path'
 import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
 import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
+import type { GameState } from '../shared/types.js'
 import { Game, publicView } from './state.js'
 
 // Node's built-in .env loader; the file is optional in dev.
@@ -14,6 +16,43 @@ const HOST_PIN = process.env.HOST_PIN ?? ''
 const PROD = process.env.NODE_ENV === 'production'
 
 const game = new Game()
+
+/**
+ * The game survives a server restart. Without this, a crash or a code reload
+ * mid-game throws away everyone's scores — which is exactly the moment you
+ * least want to be re-typing them.
+ */
+const SESSION_FILE = resolve(import.meta.dirname, '../../data/session.json')
+const SESSION_VERSION = 2
+
+const loadSession = () => {
+  try {
+    const saved = JSON.parse(readFileSync(SESSION_FILE, 'utf8'))
+    if (saved.version !== SESSION_VERSION) return
+    const state = saved.state as GameState
+    if (!Array.isArray(state.categories) || !Array.isArray(state.players)) return
+    game.restore(state)
+    console.log(`  restored session: ${state.players.length} players, phase ${state.phase}`)
+  } catch {
+    // No session yet, or an unreadable one. Start fresh.
+  }
+}
+
+let saveTimer: ReturnType<typeof setTimeout> | null = null
+const saveSession = () => {
+  if (saveTimer) return
+  saveTimer = setTimeout(() => {
+    saveTimer = null
+    try {
+      const tmp = `${SESSION_FILE}.tmp`
+      writeFileSync(tmp, JSON.stringify({ version: SESSION_VERSION, state: game.state }))
+      renameSync(tmp, SESSION_FILE) // atomic, so a crash mid-write can't corrupt it
+    } catch (err) {
+      console.error('could not save session', err)
+    }
+  }, 150)
+}
+
 const app = express()
 const server = createServer(app)
 const wss = new WebSocketServer({ server, path: '/ws' })
@@ -35,6 +74,7 @@ const broadcast = () => {
     const role = roles.get(ws)
     if (role) send(ws, stateFor(role))
   }
+  saveSession()
 }
 
 wss.on('connection', (ws) => {
@@ -79,6 +119,8 @@ const lanAddress = () =>
   Object.values(networkInterfaces())
     .flat()
     .find((i) => i && i.family === 'IPv4' && !i.internal)?.address ?? 'localhost'
+
+loadSession()
 
 server.listen(PORT, () => {
   const web = PROD ? PORT : 5173

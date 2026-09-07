@@ -14,6 +14,11 @@ export type ClientMsg =
   | { t: 'player:add'; name: string }
   | { t: 'player:remove'; id: string }
   | { t: 'score:adjust'; id: string; delta: number }
+  | { t: 'final:start' }
+  | { t: 'final:wager'; playerId: string; amount: number }
+  | { t: 'final:mark'; playerId: string; correct: boolean }
+  /** Move the final round to its next stage. */
+  | { t: 'final:advance' }
   | { t: 'game:new' }
   | { t: 'undo' }
 

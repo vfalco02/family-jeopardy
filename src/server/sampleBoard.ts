@@ -65,3 +65,12 @@ export const sampleBoard = (): Category[] => [
     ["This Japanese animation studio co-founded by Hayao Miyazaki made 'My Neighbor Totoro'.", 'Studio Ghibli', 'Ghibli'],
   ]),
 ]
+
+/** Final Jeopardy clue for the built-in board. Phase 2 generates this alongside the grid. */
+export const sampleFinal = () => ({
+  category: 'WORLD-CHANGING INVENTIONS',
+  prompt:
+    'Built in Germany around 1440, this machine let a single workshop produce more books in a year than a monastery could copy by hand in a lifetime.',
+  answer: 'The printing press',
+  acceptable: ['Printing press', "Gutenberg's printing press", 'Movable type'],
+})
