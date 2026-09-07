@@ -53,9 +53,31 @@ at your score, or $1000 if you're at or below zero, so nobody sits out the last
 question. Scores only move when you advance to the results, so you can change your
 mind while marking.
 
+## Where questions come from
+
+Boards are dealt from a local **clue bank** in `data/clues/` — instant, offline,
+and free. 300 clues across 60 categories, plus 22 Final Jeopardy clues.
+
+Each game draws 6 tier-1 categories for round 1 and 6 tier-2 for Double
+Jeopardy, least-played first, spreading across topics so you don't get three
+animal categories in one round. That's **5 completely fresh games**; after that
+it rotates back to the least-played categories rather than stopping.
+
+Adding more is a drop-in: put another `pack-NN.json` in `data/clues/` with the
+same shape. Then check it:
+
+```bash
+npm run check:bank
+```
+
+That validates every pack — five clues per category, titles short enough for the
+TV, nothing phrased as a question, and no duplicate answer anywhere in the bank.
+It reports how many fresh games you have.
+
 ## Generating boards
 
-Needs `ANTHROPIC_API_KEY` in `.env`. Each board costs about **$0.15** and takes
+This is the top-up path — the bank covers normal game nights, and this is for
+themed one-offs or restocking. Needs `ANTHROPIC_API_KEY` in `.env`. Each board costs about **$0.15** and takes
 **2–5 minutes** on `claude-opus-5` — nearer the top of that range once the ledger
 has a few games in it and the model has more to avoid, or when a board fails
 validation and gets regenerated.

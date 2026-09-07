@@ -1,0 +1,124 @@
+{
+  "categories": [
+    { "title": "DINOSAUR DAYS", "tier": 1, "topic": "nature", "clues": [
+      { "prompt": "This three-horned dinosaur had a huge bony frill around its neck.", "answer": "Triceratops", "acceptable": [] },
+      { "prompt": "The name of this famous predator means 'tyrant lizard king'.", "answer": "Tyrannosaurus rex", "acceptable": ["T. rex", "T-rex"] },
+      { "prompt": "This plated dinosaur had four sharp spikes on the end of its tail.", "answer": "Stegosaurus", "acceptable": [] },
+      { "prompt": "Scientists who dig up and study dinosaur bones work in this field.", "answer": "Paleontology", "acceptable": ["Paleontologist"] },
+      { "prompt": "Most scientists now agree that birds are the living descendants of this group of dinosaurs.", "answer": "Theropods", "acceptable": ["Theropod"] }
+    ]},
+    { "title": "COLORS & LIGHT", "tier": 1, "topic": "science", "clues": [
+      { "prompt": "Mixing red and yellow paint gives you this color.", "answer": "Orange", "acceptable": [] },
+      { "prompt": "Rain and sunshine together can bend light into this arc of seven colors.", "answer": "A rainbow", "acceptable": ["Rainbow"] },
+      { "prompt": "Red, yellow and blue are known as these kinds of colors, because you cannot mix them from others.", "answer": "Primary colors", "acceptable": ["Primary"] },
+      { "prompt": "This triangle of glass splits white light into a spread of colors.", "answer": "A prism", "acceptable": ["Prism"] },
+      { "prompt": "The sky looks blue because air scatters short wavelengths, an effect named for this British physicist.", "answer": "Rayleigh", "acceptable": ["Lord Rayleigh", "Rayleigh scattering"] }
+    ]},
+    { "title": "FRUITS & VEGGIES", "tier": 1, "topic": "food", "clues": [
+      { "prompt": "This orange root vegetable is a favorite of both rabbits and snowmen.", "answer": "Carrot", "acceptable": [] },
+      { "prompt": "Bunches of these small green or purple fruits are dried to make raisins.", "answer": "Grapes", "acceptable": ["Grape"] },
+      { "prompt": "Botanically a fruit, this red ingredient is the base of ketchup and pizza sauce.", "answer": "Tomato", "acceptable": [] },
+      { "prompt": "Cutting into this vegetable releases a gas that makes cooks cry.", "answer": "Onion", "acceptable": [] },
+      { "prompt": "This spiky tropical fruit grows from the ground on a low plant, not on a tree.", "answer": "Pineapple", "acceptable": [] }
+    ]},
+    { "title": "ON FOUR LEGS", "tier": 1, "topic": "animals", "clues": [
+      { "prompt": "This striped African animal looks like a horse in pyjamas.", "answer": "Zebra", "acceptable": [] },
+      { "prompt": "A baby of this animal is a joey, and it carries it in a pouch.", "answer": "Kangaroo", "acceptable": [] },
+      { "prompt": "This desert animal stores fat, not water, in the hump on its back.", "answer": "Camel", "acceptable": [] },
+      { "prompt": "The black-and-white bear of the Chinese mountains eats almost nothing but bamboo.", "answer": "Giant panda", "acceptable": ["Panda"] },
+      { "prompt": "This South American relative of the camel is famous for spitting when annoyed.", "answer": "Llama", "acceptable": [] }
+    ]},
+    { "title": "MAP OF THE U.S.A.", "tier": 1, "topic": "geography", "clues": [
+      { "prompt": "This sunny state at the far southeast is shaped like a long peninsula.", "answer": "Florida", "acceptable": [] },
+      { "prompt": "The Statue of Liberty stands in the harbor of this city.", "answer": "New York City", "acceptable": ["New York"] },
+      { "prompt": "This state is the largest by area and was bought from Russia in 1867.", "answer": "Alaska", "acceptable": [] },
+      { "prompt": "This mile-deep canyon in Arizona was carved by the Colorado River.", "answer": "The Grand Canyon", "acceptable": ["Grand Canyon"] },
+      { "prompt": "Four presidents' faces are carved into this South Dakota mountain.", "answer": "Mount Rushmore", "acceptable": ["Rushmore"] }
+    ]},
+    { "title": "BOARD GAME NIGHT", "tier": 1, "topic": "games", "clues": [
+      { "prompt": "In this property game you can land on Boardwalk or go straight to jail.", "answer": "Monopoly", "acceptable": [] },
+      { "prompt": "This game's pieces include a king, a queen, and eight pawns per side.", "answer": "Chess", "acceptable": [] },
+      { "prompt": "Players spell words on a 15-by-15 grid for points in this tile game.", "answer": "Scrabble", "acceptable": [] },
+      { "prompt": "In this mystery game you accuse someone in the ballroom with the candlestick.", "answer": "Clue", "acceptable": ["Cluedo"] },
+      { "prompt": "This Japanese number puzzle fills a nine-by-nine grid without repeating a digit.", "answer": "Sudoku", "acceptable": [] }
+    ]},
+    { "title": "IDIOMS & SAYINGS", "tier": 1, "topic": "language", "clues": [
+      { "prompt": "If it is raining very hard, people say it is raining these two animals.", "answer": "Cats and dogs", "acceptable": [] },
+      { "prompt": "To 'let the cat out of the bag' means to do this.", "answer": "Reveal a secret", "acceptable": ["Give away a secret", "Tell a secret"] },
+      { "prompt": "Doing something very rarely is doing it 'once in a' one of these moons.", "answer": "Blue moon", "acceptable": ["A blue moon"] },
+      { "prompt": "'Break a leg' is what you tell a performer instead of wishing them this.", "answer": "Good luck", "acceptable": ["Luck"] },
+      { "prompt": "To 'bite off more than you can chew' means you have taken on too much of this.", "answer": "Work", "acceptable": ["Too much work", "A task"] }
+    ]},
+    { "title": "SUPERHERO SCHOOL", "tier": 1, "topic": "comics", "clues": [
+      { "prompt": "This caped hero from Krypton is faster than a speeding bullet.", "answer": "Superman", "acceptable": ["Clark Kent"] },
+      { "prompt": "This hero fights crime in Gotham City and has no superpowers at all.", "answer": "Batman", "acceptable": ["Bruce Wayne"] },
+      { "prompt": "This Amazon princess carries a golden lasso that forces people to tell the truth.", "answer": "Wonder Woman", "acceptable": ["Diana"] },
+      { "prompt": "Batman's young partner goes by this bird's name.", "answer": "Robin", "acceptable": [] },
+      { "prompt": "This bald professor runs a school for mutants in the X-Men stories.", "answer": "Professor X", "acceptable": ["Charles Xavier", "Professor Xavier"] }
+    ]},
+    { "title": "ANCIENT EGYPT", "tier": 2, "topic": "history", "clues": [
+      { "prompt": "Egyptian rulers went by this title.", "answer": "Pharaoh", "acceptable": [] },
+      { "prompt": "This boy king's untouched tomb was found in 1922, packed with gold.", "answer": "Tutankhamun", "acceptable": ["King Tut", "Tut"] },
+      { "prompt": "Egyptians preserved bodies by this drying-and-wrapping process.", "answer": "Mummification", "acceptable": ["Mummifying", "Embalming"] },
+      { "prompt": "This giant statue near Giza has a lion's body and a human head.", "answer": "The Sphinx", "acceptable": ["Sphinx", "Great Sphinx"] },
+      { "prompt": "The last active ruler of ancient Egypt, she allied with Rome and lost.", "answer": "Cleopatra", "acceptable": [] }
+    ]},
+    { "title": "CELLS & GENES", "tier": 2, "topic": "science", "clues": [
+      { "prompt": "This twisted ladder molecule carries the instructions for building a living thing.", "answer": "DNA", "acceptable": [] },
+      { "prompt": "Often called the powerhouse of the cell, this part makes its energy.", "answer": "Mitochondria", "acceptable": ["Mitochondrion"] },
+      { "prompt": "Plants make their own food from sunlight through this process.", "answer": "Photosynthesis", "acceptable": [] },
+      { "prompt": "This Austrian monk worked out how traits pass on by breeding pea plants.", "answer": "Gregor Mendel", "acceptable": ["Mendel"] },
+      { "prompt": "Green plant cells contain this pigment, which absorbs light for photosynthesis.", "answer": "Chlorophyll", "acceptable": [] }
+    ]},
+    { "title": "NORSE MYTHOLOGY", "tier": 2, "topic": "myth", "clues": [
+      { "prompt": "One-eyed and wise, he is the chief of the Norse gods.", "answer": "Odin", "acceptable": [] },
+      { "prompt": "This rainbow bridge connects Asgard to the world of humans.", "answer": "Bifrost", "acceptable": ["The Bifrost"] },
+      { "prompt": "Warriors who died bravely feasted in this great hall.", "answer": "Valhalla", "acceptable": [] },
+      { "prompt": "This enormous ash tree holds all nine worlds in its branches and roots.", "answer": "Yggdrasil", "acceptable": [] },
+      { "prompt": "Norse myth calls the final battle that destroys and remakes the world by this name.", "answer": "Ragnarok", "acceptable": ["Ragnarök"] }
+    ]},
+    { "title": "CODES & COMPUTERS", "tier": 2, "topic": "tech", "clues": [
+      { "prompt": "Computers store everything using only these two digits.", "answer": "0 and 1", "acceptable": ["Zero and one", "Binary"] },
+      { "prompt": "Eight bits together make up one of these.", "answer": "A byte", "acceptable": ["Byte"] },
+      { "prompt": "This British mathematician cracked the Enigma code and helped invent computer science.", "answer": "Alan Turing", "acceptable": ["Turing"] },
+      { "prompt": "A mistake in a program goes by this insect's name.", "answer": "A bug", "acceptable": ["Bug"] },
+      { "prompt": "This language, named after a snake, is one of the most popular for beginners.", "answer": "Python", "acceptable": [] }
+    ]},
+    { "title": "RIVERS & MOUNTAINS", "tier": 2, "topic": "geography", "clues": [
+      { "prompt": "This mountain range separates France from Spain.", "answer": "The Pyrenees", "acceptable": ["Pyrenees"] },
+      { "prompt": "The longest river in the United States shares its name with a state.", "answer": "The Missouri River", "acceptable": ["Missouri"] },
+      { "prompt": "Japan's tallest mountain is this snow-capped volcano near Tokyo.", "answer": "Mount Fuji", "acceptable": ["Fuji"] },
+      { "prompt": "This African river's name means 'great river' and it plunges over Victoria Falls.", "answer": "The Zambezi", "acceptable": ["Zambezi"] },
+      { "prompt": "Tanzania's highest point is this free-standing volcano, snow-capped despite the equator.", "answer": "Mount Kilimanjaro", "acceptable": ["Kilimanjaro"] }
+    ]},
+    { "title": "MUSICAL NOTES", "tier": 2, "topic": "music", "clues": [
+      { "prompt": "A standard piano has 88 of these, black and white.", "answer": "Keys", "acceptable": ["Key"] },
+      { "prompt": "This deaf German composer wrote nine symphonies, including the Ninth with its 'Ode to Joy'.", "answer": "Beethoven", "acceptable": ["Ludwig van Beethoven"] },
+      { "prompt": "A standard orchestra is led by this person holding a baton.", "answer": "The conductor", "acceptable": ["Conductor"] },
+      { "prompt": "This four-piece band from Liverpool recorded 'Hey Jude' and 'Let It Be'.", "answer": "The Beatles", "acceptable": ["Beatles"] },
+      { "prompt": "This Italian word on sheet music tells a player to perform very quietly.", "answer": "Pianissimo", "acceptable": [] }
+    ]},
+    { "title": "GREAT INVENTIONS", "tier": 2, "topic": "tech", "clues": [
+      { "prompt": "The Wright brothers made the first powered flight in one of these in 1903.", "answer": "An airplane", "acceptable": ["Airplane", "Aeroplane", "Plane"] },
+      { "prompt": "Alexander Graham Bell is credited with inventing this device for talking at a distance.", "answer": "The telephone", "acceptable": ["Telephone", "Phone"] },
+      { "prompt": "This Serbian-American inventor championed alternating current against Edison.", "answer": "Nikola Tesla", "acceptable": ["Tesla"] },
+      { "prompt": "Johannes Gutenberg's press used this reusable technology to print books quickly.", "answer": "Movable type", "acceptable": ["The printing press", "Printing press"] },
+      { "prompt": "This scientist accidentally discovered penicillin on a moldy dish in 1928.", "answer": "Alexander Fleming", "acceptable": ["Fleming"] }
+    ]},
+    { "title": "TRACK & FIELD", "tier": 2, "topic": "sports", "clues": [
+      { "prompt": "A marathon covers this many miles, rounded to the nearest whole number.", "answer": "26", "acceptable": ["26 miles", "26.2", "26.2 miles"] },
+      { "prompt": "This Jamaican sprinter set world records in the 100m and 200m that still stand.", "answer": "Usain Bolt", "acceptable": ["Bolt"] },
+      { "prompt": "In this event athletes clear a bar using a long flexible pole.", "answer": "Pole vault", "acceptable": ["The pole vault"] },
+      { "prompt": "Four runners hand off a baton in this kind of race.", "answer": "A relay", "acceptable": ["Relay", "Relay race"] },
+      { "prompt": "This American won four gold medals at the 1936 Berlin Olympics.", "answer": "Jesse Owens", "acceptable": ["Owens"] }
+    ]}
+  ],
+  "finals": [
+    { "category": "THE ELEMENTS", "prompt": "It is the lightest and most abundant element in the universe, and it fuels the Sun.", "answer": "Hydrogen", "acceptable": [] },
+    { "category": "FAMOUS SHIPS", "prompt": "Called unsinkable, this ocean liner struck an iceberg on its first voyage in 1912.", "answer": "The Titanic", "acceptable": ["Titanic"] },
+    { "category": "ANIMAL RECORDS", "prompt": "The fastest animal of any kind, it reaches over 200 miles an hour in a hunting dive.", "answer": "The peregrine falcon", "acceptable": ["Peregrine falcon", "Falcon"] },
+    { "category": "GREAT WALLS", "prompt": "Built over centuries to keep out northern invaders, it winds thousands of miles across Asia.", "answer": "The Great Wall of China", "acceptable": ["Great Wall of China", "The Great Wall"] },
+    { "category": "SPACE FIRSTS", "prompt": "In 1961 this Soviet cosmonaut became the first human to travel into space.", "answer": "Yuri Gagarin", "acceptable": ["Gagarin"] },
+    { "category": "AMERICAN SYMBOLS", "prompt": "This bird was chosen as the national emblem of the United States in 1782.", "answer": "The bald eagle", "acceptable": ["Bald eagle", "Eagle"] }
+  ]
+}

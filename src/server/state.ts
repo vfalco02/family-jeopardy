@@ -9,11 +9,26 @@ import {
   type GameState,
   type PublicState,
 } from '../shared/types.js'
+import { assembleBoard } from './bank.js'
 import { sampleFinal, sampleRounds } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
 
-export const newGame = (): GameState => ({
+/**
+ * Boards come from the local clue bank — instant, offline and free. The
+ * hard-coded sample is only a fallback for an empty or unreadable data/clues.
+ */
+export const newGame = (): GameState => {
+  const dealt = assembleBoard()
+  return {
+    ...blankGame(),
+    rounds: dealt?.rounds ?? sampleRounds(),
+    boardId: dealt?.id ?? null,
+    bankFinal: dealt?.final ?? null,
+  }
+}
+
+const blankGame = (): GameState => ({
   phase: 'board',
   players: [],
   rounds: sampleRounds(),
@@ -25,13 +40,16 @@ export const newGame = (): GameState => ({
   generating: null,
   genError: null,
   savedBoards: 0,
+  bankFinal: null,
 })
 
 const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 'results']
 
 /** Board clients get everything except the answers. */
-export const publicView = (s: GameState): PublicState => ({
-  ...s,
+export const publicView = (s: GameState): PublicState => {
+  const { bankFinal: _withheld, ...rest } = s
+  return {
+  ...rest,
   rounds: s.rounds.map((board) =>
     board.map((c) => ({
       title: c.title,
@@ -48,7 +66,8 @@ export const publicView = (s: GameState): PublicState => ({
     wagers: s.final.stage === 'results' ? s.final.wagers : {},
     marks: s.final.stage === 'results' ? s.final.marks : {},
   },
-})
+  }
+}
 
 const revealedFrom = (stage: FinalStage, from: FinalStage) =>
   FINAL_STAGES.indexOf(stage) >= FINAL_STAGES.indexOf(from)
@@ -70,9 +89,19 @@ export class Game {
   }
 
   /** Swap in a generated board, keeping the roster but resetting the game. */
-  installBoard(board: { id: string; rounds: Category[][] }) {
+  installBoard(board: {
+    id: string
+    rounds: Category[][]
+    final?: { category: string; prompt: string; answer: string; acceptable: string[] }
+  }) {
     const players = this.state.players.map((p) => ({ ...p, score: 0 }))
-    this.state = { ...newGame(), players, rounds: board.rounds, boardId: board.id }
+    this.state = {
+      ...newGame(),
+      players,
+      rounds: board.rounds,
+      boardId: board.id,
+      bankFinal: board.final ?? null,
+    }
     this.history = []
   }
 
@@ -194,7 +223,7 @@ export class Game {
       case 'final:start': {
         if (from !== 'host' || s.final || s.players.length === 0) return false
         this.snapshot()
-        s.final = { ...sampleFinal(), stage: 'category', wagers: {}, marks: {} }
+        s.final = { ...(s.bankFinal ?? sampleFinal()), stage: 'category', wagers: {}, marks: {} }
         for (const p of s.players) s.final.wagers[p.id] = 0
         s.active = null
         s.phase = 'final'

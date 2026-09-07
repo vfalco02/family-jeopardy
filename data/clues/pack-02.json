@@ -1,0 +1,688 @@
+{
+  "categories": [
+    {
+      "title": "WEATHER WATCH",
+      "tier": 1,
+      "topic": "science",
+      "clues": [
+        {
+          "prompt": "Frozen rain that falls as soft white flakes.",
+          "answer": "Snow",
+          "acceptable": []
+        },
+        {
+          "prompt": "This spinning column of air drops from a thundercloud to the ground.",
+          "answer": "A tornado",
+          "acceptable": [
+            "Tornado",
+            "Twister"
+          ]
+        },
+        {
+          "prompt": "You count the seconds after lightning to guess how far away this is.",
+          "answer": "Thunder",
+          "acceptable": [
+            "The storm"
+          ]
+        },
+        {
+          "prompt": "This instrument measures how hot or cold the air is.",
+          "answer": "A thermometer",
+          "acceptable": [
+            "Thermometer"
+          ]
+        },
+        {
+          "prompt": "A hurricane's calm center goes by this body-part name.",
+          "answer": "The eye",
+          "acceptable": [
+            "Eye"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UNDER THE SEA",
+      "tier": 1,
+      "topic": "nature",
+      "clues": [
+        {
+          "prompt": "This sea creature has five arms and can regrow one it loses.",
+          "answer": "A starfish",
+          "acceptable": [
+            "Starfish",
+            "Sea star"
+          ]
+        },
+        {
+          "prompt": "Clownfish shelter safely among the stinging arms of this sea animal.",
+          "answer": "A sea anemone",
+          "acceptable": [
+            "Sea anemone",
+            "Anemone"
+          ]
+        },
+        {
+          "prompt": "Australia's Great Barrier one of these is the largest living structure on Earth.",
+          "answer": "Reef",
+          "acceptable": [
+            "Coral reef",
+            "The Great Barrier Reef"
+          ]
+        },
+        {
+          "prompt": "This shelled sea creature can snap its claws and walks sideways.",
+          "answer": "A crab",
+          "acceptable": [
+            "Crab"
+          ]
+        },
+        {
+          "prompt": "Dolphins and whales find their way by making sounds and listening for echoes, called this.",
+          "answer": "Echolocation",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "BREAKFAST TABLE",
+      "tier": 1,
+      "topic": "food",
+      "clues": [
+        {
+          "prompt": "These flat round cakes are cooked on a griddle and stacked with syrup.",
+          "answer": "Pancakes",
+          "acceptable": [
+            "Pancake"
+          ]
+        },
+        {
+          "prompt": "Maple syrup is boiled down from the sap of this tree.",
+          "answer": "The maple tree",
+          "acceptable": [
+            "Maple",
+            "Maple tree"
+          ]
+        },
+        {
+          "prompt": "This breakfast drink is squeezed from a citrus fruit and is full of vitamin C.",
+          "answer": "Orange juice",
+          "acceptable": [
+            "OJ"
+          ]
+        },
+        {
+          "prompt": "Eggs cooked and stirred in a pan until fluffy are called this.",
+          "answer": "Scrambled",
+          "acceptable": [
+            "Scrambled eggs"
+          ]
+        },
+        {
+          "prompt": "This breakfast grain is rolled flat and cooked into porridge.",
+          "answer": "Oats",
+          "acceptable": [
+            "Oatmeal",
+            "Oat"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TOON TIME",
+      "tier": 1,
+      "topic": "screen",
+      "clues": [
+        {
+          "prompt": "This Disney mouse first appeared on screen in 'Steamboat Willie'.",
+          "answer": "Mickey Mouse",
+          "acceptable": [
+            "Mickey"
+          ]
+        },
+        {
+          "prompt": "This coyote never catches the Road Runner despite endless gadgets.",
+          "answer": "Wile E. Coyote",
+          "acceptable": [
+            "The coyote",
+            "Wile E"
+          ]
+        },
+        {
+          "prompt": "In 'Kung Fu Panda' this clumsy panda becomes the Dragon Warrior.",
+          "answer": "Po",
+          "acceptable": []
+        },
+        {
+          "prompt": "In 'Avatar: The Last Airbender' this flying six-legged bison carries Aang.",
+          "answer": "Appa",
+          "acceptable": []
+        },
+        {
+          "prompt": "In this Studio Ghibli film a girl named Chihiro works in a bathhouse for spirits.",
+          "answer": "Spirited Away",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "FLAGS OF THE WORLD",
+      "tier": 1,
+      "topic": "geography",
+      "clues": [
+        {
+          "prompt": "This country's flag shows a red maple leaf between two red bands.",
+          "answer": "Canada",
+          "acceptable": []
+        },
+        {
+          "prompt": "A red circle on a white field is the flag of this Asian country.",
+          "answer": "Japan",
+          "acceptable": []
+        },
+        {
+          "prompt": "This country's flag has 50 stars for its states.",
+          "answer": "The United States",
+          "acceptable": [
+            "United States",
+            "USA",
+            "America"
+          ]
+        },
+        {
+          "prompt": "Green, white and orange stripes make the flag of this island nation west of Britain.",
+          "answer": "Ireland",
+          "acceptable": []
+        },
+        {
+          "prompt": "The Union Jack and four red stars of the Southern Cross make up this Pacific nation's flag.",
+          "answer": "New Zealand",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CASTLES & KNIGHTS",
+      "tier": 1,
+      "topic": "history",
+      "clues": [
+        {
+          "prompt": "A water-filled ditch dug around a castle for defense.",
+          "answer": "A moat",
+          "acceptable": [
+            "Moat"
+          ]
+        },
+        {
+          "prompt": "Knights wore this metal suit into battle.",
+          "answer": "Armor",
+          "acceptable": [
+            "Armour",
+            "A suit of armor"
+          ]
+        },
+        {
+          "prompt": "Knights charged each other with long lances in this contest.",
+          "answer": "Jousting",
+          "acceptable": [
+            "A joust",
+            "Joust"
+          ]
+        },
+        {
+          "prompt": "This legendary British king pulled a sword from a stone.",
+          "answer": "King Arthur",
+          "acceptable": [
+            "Arthur"
+          ]
+        },
+        {
+          "prompt": "This heavy grated gate dropped down to block a castle's entrance.",
+          "answer": "A portcullis",
+          "acceptable": [
+            "Portcullis"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SAY IT IN SPANISH",
+      "tier": 1,
+      "topic": "language",
+      "clues": [
+        {
+          "prompt": "Spanish speakers greet you with this word.",
+          "answer": "Hola",
+          "acceptable": []
+        },
+        {
+          "prompt": "This Spanish word for 'thank you' is one of the first anyone learns.",
+          "answer": "Gracias",
+          "acceptable": []
+        },
+        {
+          "prompt": "'Uno, dos' and then this number.",
+          "answer": "Tres",
+          "acceptable": [
+            "Three"
+          ]
+        },
+        {
+          "prompt": "'Perro' is Spanish for this common pet.",
+          "answer": "Dog",
+          "acceptable": []
+        },
+        {
+          "prompt": "The Spanish word 'biblioteca' names this quiet building full of books.",
+          "answer": "A library",
+          "acceptable": [
+            "Library"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MINECRAFT WORLD",
+      "tier": 1,
+      "topic": "games",
+      "clues": [
+        {
+          "prompt": "This green explosive mob hisses right before it blows up.",
+          "answer": "A creeper",
+          "acceptable": [
+            "Creeper"
+          ]
+        },
+        {
+          "prompt": "You mine this black-speckled stone to get the fuel for torches.",
+          "answer": "Coal",
+          "acceptable": [
+            "Coal ore"
+          ]
+        },
+        {
+          "prompt": "The strongest common tool material in the game, found deep underground.",
+          "answer": "Diamond",
+          "acceptable": []
+        },
+        {
+          "prompt": "This fiery red dimension is reached by building a portal of obsidian.",
+          "answer": "The Nether",
+          "acceptable": [
+            "Nether"
+          ]
+        },
+        {
+          "prompt": "This tall black mob teleports and hates being looked at.",
+          "answer": "An Enderman",
+          "acceptable": [
+            "Enderman"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ANCIENT ROME",
+      "tier": 2,
+      "topic": "history",
+      "clues": [
+        {
+          "prompt": "Gladiators fought in this huge oval arena in Rome.",
+          "answer": "The Colosseum",
+          "acceptable": [
+            "Colosseum"
+          ]
+        },
+        {
+          "prompt": "This general crossed the Rubicon and was later assassinated on the Ides of March.",
+          "answer": "Julius Caesar",
+          "acceptable": [
+            "Caesar"
+          ]
+        },
+        {
+          "prompt": "Romans built these arched stone channels to carry water into their cities.",
+          "answer": "Aqueducts",
+          "acceptable": [
+            "Aqueduct"
+          ]
+        },
+        {
+          "prompt": "This Carthaginian general marched elephants over the Alps to attack Rome.",
+          "answer": "Hannibal",
+          "acceptable": []
+        },
+        {
+          "prompt": "Rome's first emperor took this name, meaning 'revered one'.",
+          "answer": "Augustus",
+          "acceptable": [
+            "Caesar Augustus",
+            "Octavian"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "FORCES & MOTION",
+      "tier": 2,
+      "topic": "science",
+      "clues": [
+        {
+          "prompt": "This force pulls everything on Earth toward the ground.",
+          "answer": "Gravity",
+          "acceptable": []
+        },
+        {
+          "prompt": "This force slows things down when two surfaces rub together.",
+          "answer": "Friction",
+          "acceptable": []
+        },
+        {
+          "prompt": "He described three laws of motion and was supposedly inspired by a falling apple.",
+          "answer": "Isaac Newton",
+          "acceptable": [
+            "Newton"
+          ]
+        },
+        {
+          "prompt": "Newton's third law says every action has an equal and opposite one of these.",
+          "answer": "Reaction",
+          "acceptable": [
+            "A reaction"
+          ]
+        },
+        {
+          "prompt": "This property of an object resists any change in its motion.",
+          "answer": "Inertia",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MYTHIC CREATURES",
+      "tier": 2,
+      "topic": "myth",
+      "clues": [
+        {
+          "prompt": "This white horse with a single spiral horn appears across European legend.",
+          "answer": "A unicorn",
+          "acceptable": [
+            "Unicorn"
+          ]
+        },
+        {
+          "prompt": "This bird bursts into flame and is reborn from its own ashes.",
+          "answer": "A phoenix",
+          "acceptable": [
+            "Phoenix"
+          ]
+        },
+        {
+          "prompt": "Greek myth's snake-haired Medusa was one of these three sisters.",
+          "answer": "The Gorgons",
+          "acceptable": [
+            "Gorgons",
+            "Gorgon"
+          ]
+        },
+        {
+          "prompt": "This creature has the head and wings of an eagle and the body of a lion.",
+          "answer": "A griffin",
+          "acceptable": [
+            "Griffin",
+            "Gryphon"
+          ]
+        },
+        {
+          "prompt": "Half horse and half human, these beings tutored Greek heroes.",
+          "answer": "Centaurs",
+          "acceptable": [
+            "Centaur"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "EUROPEAN CITIES",
+      "tier": 2,
+      "topic": "geography",
+      "clues": [
+        {
+          "prompt": "This city's canals are crossed by more than 400 bridges and it has no roads.",
+          "answer": "Venice",
+          "acceptable": []
+        },
+        {
+          "prompt": "The Acropolis and the Parthenon stand above this Greek capital.",
+          "answer": "Athens",
+          "acceptable": []
+        },
+        {
+          "prompt": "This German capital was split by a wall until 1989.",
+          "answer": "Berlin",
+          "acceptable": []
+        },
+        {
+          "prompt": "Gaudi's unfinished Sagrada Familia rises over this Spanish city.",
+          "answer": "Barcelona",
+          "acceptable": []
+        },
+        {
+          "prompt": "This Czech capital on the Vltava river is known as the city of a hundred spires.",
+          "answer": "Prague",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "HOMOPHONES",
+      "tier": 2,
+      "topic": "language",
+      "clues": [
+        {
+          "prompt": "This word sounds like 'to' and 'too' but means the number after one.",
+          "answer": "Two",
+          "acceptable": []
+        },
+        {
+          "prompt": "Words that sound alike but have different meanings and spellings go by this term.",
+          "answer": "Homophones",
+          "acceptable": [
+            "Homophone"
+          ]
+        },
+        {
+          "prompt": "You listen with this, while over there is spelled h-e-r-e.",
+          "answer": "Hear",
+          "acceptable": []
+        },
+        {
+          "prompt": "This word for writing paper sounds exactly like the word for standing still.",
+          "answer": "Stationery",
+          "acceptable": [
+            "Stationary"
+          ]
+        },
+        {
+          "prompt": "A group of musicians and a sports arena share this sound, spelled b-a-n-d and b-a-n-n-e-d.",
+          "answer": "Band",
+          "acceptable": [
+            "Banned"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "OLYMPIC MOMENTS",
+      "tier": 2,
+      "topic": "sports",
+      "clues": [
+        {
+          "prompt": "The modern Olympic Games were revived in 1896 in this country.",
+          "answer": "Greece",
+          "acceptable": []
+        },
+        {
+          "prompt": "This American swimmer has won more Olympic gold medals than anyone.",
+          "answer": "Michael Phelps",
+          "acceptable": [
+            "Phelps"
+          ]
+        },
+        {
+          "prompt": "The Olympic flame is carried to the host city in this event before the Games.",
+          "answer": "The torch relay",
+          "acceptable": [
+            "Torch relay",
+            "The relay"
+          ]
+        },
+        {
+          "prompt": "In gymnastics a perfect routine was once scored as this number.",
+          "answer": "10",
+          "acceptable": [
+            "Ten",
+            "A perfect 10"
+          ]
+        },
+        {
+          "prompt": "This Romanian gymnast scored the first perfect 10 in Olympic history in 1976.",
+          "answer": "Nadia Comaneci",
+          "acceptable": [
+            "Comaneci"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MONEY MATTERS",
+      "tier": 2,
+      "topic": "misc",
+      "clues": [
+        {
+          "prompt": "This currency is used across most of the European Union.",
+          "answer": "The euro",
+          "acceptable": [
+            "Euro"
+          ]
+        },
+        {
+          "prompt": "The Japanese currency goes by this three-letter name.",
+          "answer": "Yen",
+          "acceptable": [
+            "The yen"
+          ]
+        },
+        {
+          "prompt": "Before money existed, people swapped goods directly in this kind of trade.",
+          "answer": "Barter",
+          "acceptable": [
+            "Bartering"
+          ]
+        },
+        {
+          "prompt": "This digital currency was invented in 2009 by someone called Satoshi Nakamoto.",
+          "answer": "Bitcoin",
+          "acceptable": []
+        },
+        {
+          "prompt": "This word describes prices rising over time so money buys less.",
+          "answer": "Inflation",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "SPACE EXPLORERS",
+      "tier": 2,
+      "topic": "space",
+      "clues": [
+        {
+          "prompt": "This rover has been exploring Mars since landing in 2012.",
+          "answer": "Curiosity",
+          "acceptable": []
+        },
+        {
+          "prompt": "Astronauts live and work aboard this orbiting laboratory, abbreviated ISS.",
+          "answer": "The International Space Station",
+          "acceptable": [
+            "ISS",
+            "International Space Station"
+          ]
+        },
+        {
+          "prompt": "This American became the first woman in space in 1983.",
+          "answer": "Sally Ride",
+          "acceptable": [
+            "Ride"
+          ]
+        },
+        {
+          "prompt": "Launched in 1977, these twin probes have now left the solar system.",
+          "answer": "Voyager",
+          "acceptable": [
+            "The Voyagers",
+            "Voyager 1 and 2"
+          ]
+        },
+        {
+          "prompt": "This infrared observatory, launched in 2021, succeeded Hubble as NASA's flagship telescope.",
+          "answer": "The James Webb Space Telescope",
+          "acceptable": [
+            "James Webb",
+            "JWST",
+            "Webb"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": [
+    {
+      "category": "WORLD RIVERS",
+      "prompt": "Flowing through eleven countries, it is the longest river in Africa and ancient Egypt grew up along it.",
+      "answer": "The Nile",
+      "acceptable": [
+        "Nile",
+        "Nile River"
+      ]
+    },
+    {
+      "category": "CLASSIC TOYS",
+      "prompt": "Invented in Denmark, these interlocking plastic bricks take their name from words meaning 'play well'.",
+      "answer": "LEGO",
+      "acceptable": [
+        "Lego bricks"
+      ]
+    },
+    {
+      "category": "THE FIFTY STATES",
+      "prompt": "This state joined last, in 1959, and is the only one made entirely of islands.",
+      "answer": "Hawaii",
+      "acceptable": []
+    },
+    {
+      "category": "WONDERS OF NATURE",
+      "prompt": "On the border of Argentina and Brazil, this horseshoe of 275 waterfalls dwarfs Niagara.",
+      "answer": "Iguazu Falls",
+      "acceptable": [
+        "Iguazu",
+        "Iguacu Falls"
+      ]
+    },
+    {
+      "category": "FAMOUS PAINTINGS",
+      "prompt": "Leonardo da Vinci painted this small portrait, famous for its ambiguous smile.",
+      "answer": "The Mona Lisa",
+      "acceptable": [
+        "Mona Lisa"
+      ]
+    },
+    {
+      "category": "READING LIST",
+      "prompt": "E.B. White wrote this novel about a pig named Wilbur saved by a clever spider.",
+      "answer": "Charlotte's Web",
+      "acceptable": []
+    }
+  ]
+}

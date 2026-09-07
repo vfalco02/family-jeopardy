@@ -68,6 +68,8 @@ export type GameState = {
   genError: string | null
   /** Pre-generated boards on disk that haven't been played. */
   savedBoards: number
+  /** The Final Jeopardy clue dealt with this board, if it came with one. */
+  bankFinal: { category: string; prompt: string; answer: string; acceptable: string[] } | null
 }
 
 export const activeBoard = <T extends { rounds: unknown[][]; round: number }>(s: T) =>
@@ -85,7 +87,9 @@ export type PublicFinal = Omit<FinalRound, 'prompt' | 'answer' | 'acceptable'> &
   answer: string | null
 }
 
-export type PublicState = Omit<GameState, 'rounds' | 'final'> & {
+// bankFinal is omitted, not nulled: it holds the Final Jeopardy answer for the
+// board currently in play, and publicView spreads GameState wholesale.
+export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal'> & {
   rounds: { title: string; clues: PublicClue[] }[][]
   final: PublicFinal | null
 }

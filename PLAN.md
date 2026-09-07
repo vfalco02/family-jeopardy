@@ -87,6 +87,17 @@ can't read the board.
 - Fallback if ADB-over-network is locked down: sideload the same APK via the
   Downloader app from a URL the Mac serves.
 
+## Clue bank
+
+Boards deal from `data/clues/` rather than the API, because $0.15 was never the
+real cost — the 2–5 minute wait with everyone on the couch was. 300 clues / 60
+categories / 22 finals, drawn least-played-first with topic spread as a
+tiebreak. API generation stays as the restock path.
+
+Freshness must dominate topic spread in the draw. Sorting globally by play count
+and then filtering for unseen topics looks equivalent but reaches past an
+unplayed category to reuse a played one whose topic isn't on the board yet.
+
 ## Generation notes
 
 - The ledger holds the last 72 categories and 360 answers; the whole thing goes
