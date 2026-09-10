@@ -47,6 +47,17 @@ export default function Board() {
       </div>
     )
 
+  if (state.phase === 'lobby' || state.rounds[state.round]?.length === 0)
+    return (
+      <div className="final-screen">
+        <div className="kicker">Family Jeopardy</div>
+        <div className="body">
+          <div className="category">Pick the categories</div>
+        </div>
+        <div className="sub">Waiting on the host</div>
+      </div>
+    )
+
   if (state.final) return <FinalScreen final={state.final} players={state.players} />
   if (state.phase === 'roundEnd') return <RoundBreak state={state} />
 

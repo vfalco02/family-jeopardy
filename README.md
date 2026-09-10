@@ -58,10 +58,21 @@ mind while marking.
 Boards are dealt from a local **clue bank** in `data/clues/` — instant, offline,
 and free. 300 clues across 60 categories, plus 22 Final Jeopardy clues.
 
-Each game draws 6 tier-1 categories for round 1 and 6 tier-2 for Double
-Jeopardy, least-played first, spreading across topics so you don't get three
-animal categories in one round. That's **5 completely fresh games**; after that
-it rotates back to the least-played categories rather than stopping.
+**The host picks the categories.** Tap "Pick categories" to open the builder:
+choose 6 for round 1, 6 for Double Jeopardy, and optionally a Final Jeopardy
+clue. Anything you have already played is dimmed and badged `played 2×`, with
+unplayed categories sorted to the top — so you can avoid repeats without having
+to remember what you used. Replaying one on purpose is still allowed.
+
+"Auto-pick for me" deals a board instead, least-played first and spread across
+topics. "Reset played marks" inside the builder clears the history when you've
+worked through the bank.
+
+There is no board until the host picks one; the TV shows a waiting screen, and
+categories are only marked played when a game actually starts with them.
+
+At 60 categories that's **5 completely fresh games**; after that you're choosing
+which ones to bring back.
 
 Adding more is a drop-in: put another `pack-NN.json` in `data/clues/` with the
 same shape. Then check it:

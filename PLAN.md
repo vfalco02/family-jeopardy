@@ -91,8 +91,12 @@ can't read the board.
 
 Boards deal from `data/clues/` rather than the API, because $0.15 was never the
 real cost — the 2–5 minute wait with everyone on the couch was. 300 clues / 60
-categories / 22 finals, drawn least-played-first with topic spread as a
-tiebreak. API generation stays as the restock path.
+categories / 22 finals.
+
+The host chooses the categories from a picker that marks what's been played;
+auto-deal (least-played first, topic spread as a tiebreak) is the shortcut.
+Nothing is marked played until a game actually starts with it, which is why the
+server boots to an empty board instead of dealing one.
 
 Freshness must dominate topic spread in the draw. Sorting globally by play count
 and then filtering for unseen topics looks equivalent but reaches past an

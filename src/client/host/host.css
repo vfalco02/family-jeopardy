@@ -144,3 +144,37 @@ input {
 .advance { background: var(--gold); border-color: var(--gold); color: #241a00; font-size: 17px; }
 .marked-yes { outline: 2px solid var(--green); }
 .marked-no { outline: 2px solid var(--red); }
+
+/* --- category picker --- */
+.build-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.build-head .count { font-size: 13px; color: var(--muted); }
+.build-head .count.done { color: var(--green); font-weight: 700; }
+
+.chips { display: grid; gap: 6px; }
+
+.chip {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 11px 12px;
+  min-height: 48px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+.chip .t { font-weight: 700; font-size: 15px; }
+.chip .m { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.chip.used { opacity: .5; }
+.chip.used .t { font-weight: 600; }
+.chip.on { border-color: var(--gold); background: #241d05; opacity: 1; }
+.chip .badge {
+  font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 20px;
+  background: #232c4a; white-space: nowrap;
+}
+.chip .badge.played { background: #3a2f10; color: var(--gold); }
+.chip .badge.fresh { background: #14321f; color: #6ee7a5; }
+.chip .tick { color: var(--gold); font-size: 18px; font-weight: 800; }
+
+.build-actions { position: sticky; bottom: 0; background: var(--bg); padding: 10px 0; display: grid; gap: 8px; }

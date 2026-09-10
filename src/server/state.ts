@@ -22,16 +22,21 @@ export const newGame = (): GameState => {
   const dealt = assembleBoard()
   return {
     ...blankGame(),
+    phase: 'board',
     rounds: dealt?.rounds ?? sampleRounds(),
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
   }
 }
 
+/**
+ * No board at all. Booting into this rather than a dealt board keeps "played"
+ * meaning exactly one thing: the host started a game with this category.
+ */
 const blankGame = (): GameState => ({
-  phase: 'board',
+  phase: 'lobby',
   players: [],
-  rounds: sampleRounds(),
+  rounds: [[], []],
   round: 0,
   cursor: { cat: 0, clue: 0 },
   active: null,
@@ -76,7 +81,8 @@ const clueAt = (s: GameState, at: { cat: number; clue: number }) =>
   activeBoard(s)[at.cat]?.clues[at.clue]
 
 export class Game {
-  state: GameState = newGame()
+  // A real deal happens at boot only when there is no session to restore.
+  state: GameState = blankGame()
   private history: GameState[] = []
 
   get canUndo() {
@@ -95,8 +101,12 @@ export class Game {
     final?: { category: string; prompt: string; answer: string; acceptable: string[] }
   }) {
     const players = this.state.players.map((p) => ({ ...p, score: 0 }))
+    // blankGame, not newGame: newGame deals from the bank and marks those
+    // categories played, which would burn a random 12 every time the host
+    // installs a board they chose themselves.
     this.state = {
-      ...newGame(),
+      ...blankGame(),
+      phase: 'board',
       players,
       rounds: board.rounds,
       boardId: board.id,
@@ -275,6 +285,13 @@ export class Game {
         this.state = { ...newGame(), players }
         return true
       }
+
+      case 'bank:reset':
+      case 'catalog:get':
+      case 'game:build':
+      case 'game:generate':
+      case 'game:useSaved':
+        return false // handled in the server, not the state machine
 
       default:
         return false

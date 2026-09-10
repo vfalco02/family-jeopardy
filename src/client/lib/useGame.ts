@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import type { CatalogEntry, CatalogFinal } from '../../server/bank.js'
 import type { ClientMsg, ServerMsg } from '../../shared/protocol.js'
 import type { GameState, PublicState } from '../../shared/types.js'
 
@@ -10,6 +11,10 @@ type Status = 'connecting' | 'open' | 'denied' | 'closed'
  */
 export function useGame<S extends GameState | PublicState>(role: 'board' | 'host', pin: string) {
   const [state, setState] = useState<S | null>(null)
+  const [catalog, setCatalog] = useState<{
+    categories: CatalogEntry[]
+    finals: CatalogFinal[]
+  } | null>(null)
   const [canUndo, setCanUndo] = useState(false)
   const [status, setStatus] = useState<Status>('connecting')
   const [denyReason, setDenyReason] = useState('')
@@ -36,6 +41,8 @@ export function useGame<S extends GameState | PublicState>(role: 'board' | 'host
         if (msg.t === 'state') {
           setState(msg.state as S)
           setCanUndo(msg.canUndo)
+        } else if (msg.t === 'catalog') {
+          setCatalog({ categories: msg.categories, finals: msg.finals })
         } else if (msg.t === 'denied') {
           setStatus('denied')
           setDenyReason(msg.reason)
@@ -61,5 +68,5 @@ export function useGame<S extends GameState | PublicState>(role: 'board' | 'host
     if (sock?.readyState === WebSocket.OPEN) sock.send(JSON.stringify(msg))
   }, [])
 
-  return { state, canUndo, status, denyReason, send }
+  return { state, catalog, canUndo, status, denyReason, send }
 }

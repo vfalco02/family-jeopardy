@@ -6,6 +6,7 @@ import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
 import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
 import type { GameState } from '../shared/types.js'
+import { buildBoard, catalog, resetUsage } from './bank.js'
 import { generateGame, GenerationError, markBoardUsed, unplayedBoards } from './generate.js'
 import { Game, publicView } from './state.js'
 
@@ -34,9 +35,11 @@ const loadSession = () => {
     if (!Array.isArray(state.rounds) || !Array.isArray(state.players)) return
     game.restore(state)
     console.log(`  restored session: ${state.players.length} players, phase ${state.phase}`)
+    return true
   } catch {
-    // No session yet, or an unreadable one. Start fresh.
+    // No session yet, or an unreadable one.
   }
+  return false
 }
 
 let saveTimer: ReturnType<typeof setTimeout> | null = null
@@ -126,11 +129,37 @@ wss.on('connection', (ws) => {
         return send(ws, { t: 'denied', reason: 'Wrong PIN' })
       }
       roles.set(ws, msg.role)
-      return send(ws, stateFor(msg.role))
+      send(ws, stateFor(msg.role))
+      // The host's category picker needs the bank up front.
+      if (msg.role === 'host') send(ws, { t: 'catalog', ...catalog() })
+      return
     }
 
     const role = roles.get(ws)
     if (!role) return send(ws, { t: 'denied', reason: 'Say hello first' })
+
+    if (msg.t === 'catalog:get') {
+      if (role !== 'host') return
+      return send(ws, { t: 'catalog', ...catalog() })
+    }
+
+    if (msg.t === 'game:build') {
+      if (role !== 'host') return
+      const board = buildBoard(msg.round1, msg.round2, msg.finalAnswer)
+      if (!board) {
+        game.state.genError = 'That board could not be built — pick 6 categories per round.'
+      } else {
+        game.installBoard(board)
+      }
+      broadcast()
+      return send(ws, { t: 'catalog', ...catalog() })
+    }
+
+    if (msg.t === 'bank:reset') {
+      if (role !== 'host') return
+      resetUsage()
+      return send(ws, { t: 'catalog', ...catalog() })
+    }
 
     if (msg.t === 'game:generate') {
       if (role !== 'host') return
@@ -174,6 +203,8 @@ const lanAddress = () =>
     .flat()
     .find((i) => i && i.family === 'IPv4' && !i.internal)?.address ?? 'localhost'
 
+// No board until the host picks one — a boot-time deal would mark twelve
+// categories played that nobody ever saw.
 loadSession()
 refreshSavedCount()
 

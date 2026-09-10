@@ -98,7 +98,88 @@ const toRound = (cats: BankCategory[], round: number): Category[] =>
 
 export type AssembledBoard = { id: string; rounds: Category[][]; final: BankFinal }
 
-/** Build a game from the bank. Instant, offline, and free. */
+const writeUsage = (usage: Usage) => {
+  try {
+    writeFileSync(USAGE, JSON.stringify(usage, null, 2))
+  } catch {
+    // A read-only data dir just means less rotation, not a broken game.
+  }
+}
+
+const boardId = () => `bank-${Date.now().toString(36)}`
+
+/** Mark a set of categories and a final as played once more. */
+const recordUse = (titles: string[], finalAnswer: string) => {
+  const usage = readUsage()
+  for (const t of titles) usage.categories[t] = (usage.categories[t] ?? 0) + 1
+  usage.finals[finalAnswer] = (usage.finals[finalAnswer] ?? 0) + 1
+  writeUsage(usage)
+}
+
+export const resetUsage = () => writeUsage({ categories: {}, finals: {} })
+
+/**
+ * What the host page shows in the picker: enough to choose from, without
+ * shipping 300 clues to the phone on every refresh.
+ */
+export type CatalogEntry = { title: string; tier: 1 | 2; topic: string; plays: number }
+export type CatalogFinal = { answer: string; category: string; plays: number }
+
+export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] } => {
+  const bank = loadBank()
+  const usage = readUsage()
+  return {
+    categories: bank.categories
+      .map((c) => ({
+        title: c.title,
+        tier: c.tier,
+        topic: c.topic,
+        plays: usage.categories[c.title] ?? 0,
+      }))
+      // Unplayed first, then alphabetical — the host is usually looking for
+      // something they haven't used yet.
+      .sort((a, b) => a.plays - b.plays || a.title.localeCompare(b.title)),
+    finals: bank.finals
+      .map((f) => ({ answer: f.answer, category: f.category, plays: usage.finals[f.answer] ?? 0 }))
+      .sort((a, b) => a.plays - b.plays || a.category.localeCompare(b.category)),
+  }
+}
+
+/** Build a board from categories the host chose by title. */
+export const buildBoard = (
+  round1: string[],
+  round2: string[],
+  finalAnswer: string | null,
+): AssembledBoard | null => {
+  const bank = loadBank()
+  const byTitle = new Map(bank.categories.map((c) => [c.title, c]))
+
+  const pick = (titles: string[], tier: 1 | 2) => {
+    const cats = titles.map((t) => byTitle.get(t)).filter((c): c is BankCategory => !!c)
+    return cats.length === 6 && cats.every((c) => c.tier === tier) ? cats : null
+  }
+
+  const r1 = pick(round1, 1)
+  const r2 = pick(round2, 2)
+  if (!r1 || !r2) return null
+
+  const usage = readUsage()
+  const final =
+    bank.finals.find((f) => f.answer === finalAnswer) ??
+    // No explicit choice: take the least-played final.
+    [...bank.finals].sort(
+      (a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0),
+    )[0]
+  if (!final) return null
+
+  recordUse([...round1, ...round2], final.answer)
+  return { id: boardId(), rounds: [toRound(r1, 0), toRound(r2, 1)], final }
+}
+
+/**
+ * Auto-deal, kept as a shortcut for when the host doesn't want to choose.
+ * Least-played first, spreading across topics.
+ */
 export const assembleBoard = (): AssembledBoard | null => {
   const bank = loadBank()
   const usage = readUsage()
@@ -112,19 +193,8 @@ export const assembleBoard = (): AssembledBoard | null => {
     .sort(() => Math.random() - 0.5)
     .sort((a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0))[0]!
 
-  for (const c of [...r1, ...r2]) usage.categories[c.title] = (usage.categories[c.title] ?? 0) + 1
-  usage.finals[final.answer] = (usage.finals[final.answer] ?? 0) + 1
-  try {
-    writeFileSync(USAGE, JSON.stringify(usage, null, 2))
-  } catch {
-    // A read-only data dir just means less rotation, not a broken game.
-  }
-
-  return {
-    id: `bank-${Date.now().toString(36)}`,
-    rounds: [toRound(r1, 0), toRound(r2, 1)],
-    final,
-  }
+  recordUse([...r1, ...r2].map((c) => c.title), final.answer)
+  return { id: boardId(), rounds: [toRound(r1, 0), toRound(r2, 1)], final }
 }
 
 /** How many full games the bank can deal before any category comes back. */
