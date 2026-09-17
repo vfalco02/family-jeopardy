@@ -20,7 +20,10 @@ export default defineConfig({
     },
   ],
   server: {
+    // 5173 is this game's. the-chase holds 5174 and boss-night 5175, so all
+    // three can sit in `npm run dev` at the same time.
     port: 5173,
+    strictPort: true,
     proxy: {
       '/api': 'http://localhost:3000',
       '/ws': { target: 'ws://localhost:3000', ws: true },
