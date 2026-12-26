@@ -89,7 +89,12 @@
       {"difficulty":2,"prompt":"Voiced by Eddie Murphy, this nonstop-talking equine tags along on Shrek's quest and promises to make waffles in the morning.","answer":"Donkey","acceptable":[]},
       {"difficulty":3,"prompt":"Standing over seven feet tall, this loyal Wookiee co-pilots the Millennium Falcon alongside Han Solo.","answer":"Chewbacca","acceptable":["Chewie"]},
       {"difficulty":4,"prompt":"This upbeat blue tang fish suffers from short-term memory loss yet helps Marlin swim all the way to Sydney to find his son.","answer":"Dory","acceptable":[]},
-      {"difficulty":5,"prompt":"Voiced by Eddie Murphy, this tiny red guardian dragon tries to help Mulan pass as a soldier in the Imperial Army.","answer":"Mushu","acceptable":[]}
+      {"difficulty":5,"prompt":"Voiced by Eddie Murphy, this tiny red guardian dragon tries to help Mulan pass as a soldier in the Imperial Army.","answer":"Mushu","acceptable":[]},
+      {"difficulty":1,"prompt":"Dusting the Darling children with pixie dust so they can soar past the second star to the right, this feisty fairy zips everywhere with Peter Pan.","answer":"Tinker Bell","acceptable":["Tinkerbell","Tink"]},
+      {"difficulty":2,"prompt":"Speaking only in chirps, beeps, and whistles, this resourceful blue-and-white astromech droid projects Princess Leia's hologram beside C-3PO.","answer":"R2-D2","acceptable":["Artoo","Artoo-Detoo"]},
+      {"difficulty":3,"prompt":"Simply called Sam by his closest companions, this devoted Shire gardener refuses to leave Frodo Baggins and carries him up the slopes of Mount Doom.","answer":"Samwise Gamgee","acceptable":["Sam","Sam Gamgee"]},
+      {"difficulty":4,"prompt":"Though technically Yzma's muscular henchman, this spinach-puff-baking guy who can converse with squirrels steals nearly every scene in 'The Emperor's New Groove.'","answer":"Kronk","acceptable":[]},
+      {"difficulty":5,"prompt":"Sporting a New York Yankees cap in 'Indiana Jones and the Temple of Doom,' this quick-thinking kid ties wooden blocks to his shoes to drive the getaway car.","answer":"Short Round","acceptable":[]}
     ]},
     { "title": "WORKPLACE COMEDIES", "tier": 2, "topic": "screen", "clues": [
       {"difficulty":1,"prompt":"A documentary crew films the everyday chaos of Dunder Mifflin's Scranton paper branch under regional manager Michael Scott.","answer":"The Office","acceptable":["Office"]},
@@ -168,7 +173,12 @@
       {"difficulty":2,"prompt":"Known for striped gothic visuals and quirky outsiders, he directed 'Beetlejuice', 'Edward Scissorhands', and 'Charlie and the Chocolate Factory'.","answer":"Tim Burton","acceptable":["Burton"]},
       {"difficulty":3,"prompt":"This mind-bending British-American filmmaker directed 'The Dark Knight', 'Interstellar', and Best Picture winner 'Oppenheimer'.","answer":"Christopher Nolan","acceptable":["Nolan"]},
       {"difficulty":4,"prompt":"After directing 'Lady Bird' and 'Little Women', she shattered box-office records in 2023 by directing 'Barbie'.","answer":"Greta Gerwig","acceptable":["Gerwig"]},
-      {"difficulty":5,"prompt":"Before winning a screenwriting Oscar for 'Get Out' and directing 'Nope', he starred in the sketch show 'Key & Peele'.","answer":"Jordan Peele","acceptable":["Peele"]}
+      {"difficulty":5,"prompt":"Before winning a screenwriting Oscar for 'Get Out' and directing 'Nope', he starred in the sketch show 'Key & Peele'.","answer":"Jordan Peele","acceptable":["Peele"]},
+      {"difficulty":1,"prompt":"An avid deep-sea explorer as well as a box-office titan, he steered both 1997's 'Titanic' and the blockbuster 'Avatar' saga.","answer":"James Cameron","acceptable":[]},
+      {"difficulty":2,"prompt":"This New Zealand filmmaker brought Middle-earth to sweeping cinematic life across 'The Lord of the Rings' and 'The Hobbit' trilogies, plus 2005's 'King Kong.'","answer":"Peter Jackson","acceptable":[]},
+      {"difficulty":3,"prompt":"Known for pastel color palettes, deadpan wit, and dead-center symmetrical frames, he crafted 'The Grand Budapest Hotel' and 'Fantastic Mr. Fox.'","answer":"Wes Anderson","acceptable":[]},
+      {"difficulty":4,"prompt":"Merging fairy-tale wonder with handcrafted practical creatures, this Mexican director won Oscars for 'The Shape of Water' and his stop-motion 'Pinocchio.'","answer":"Guillermo del Toro","acceptable":["Del Toro"]},
+      {"difficulty":5,"prompt":"After steering 'Harry Potter and the Prisoner of Azkaban' and 'Gravity,' this Mexican auteur personally won both Best Director and Best Cinematography Oscars for 2018's 'Roma.'","answer":"Alfonso Cuarón","acceptable":["Alfonso Cuaron","Cuaron"]}
     ]},
     { "title": "VIDEO GAME MOVIES", "tier": 2, "topic": "screen", "clues": [
       {"difficulty":1,"prompt":"Chris Pratt voices a Brooklyn plumber sucked down a green warp pipe into the Mushroom Kingdom in this 2023 animated smash.","answer":"The Super Mario Bros. Movie","acceptable":["Super Mario Bros Movie","Super Mario Bros.","Super Mario"]},

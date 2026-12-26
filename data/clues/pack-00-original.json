@@ -5,7 +5,12 @@
       {"difficulty":2,"prompt":"This black-and-white bird cannot fly, but it swims and huddles in Antarctica.","answer":"The penguin","acceptable":["Penguin"]},
       {"difficulty":3,"prompt":"This lizard is famous for changing color to match its surroundings.","answer":"The chameleon","acceptable":["Chameleon"]},
       {"difficulty":4,"prompt":"The fastest animal on land, it can hit 70 miles an hour in short bursts.","answer":"The cheetah","acceptable":["Cheetah"]},
-      {"difficulty":5,"prompt":"It spends its days in African rivers, and its closest living relative is the whale.","answer":"The hippopotamus","acceptable":["Hippo","Hippopotamus"]}
+      {"difficulty":5,"prompt":"It spends its days in African rivers, and its closest living relative is the whale.","answer":"The hippopotamus","acceptable":["Hippo","Hippopotamus"]},
+      {"difficulty":1,"prompt":"Moving in family packs across northern forests and tundra, this largest wild member of the dog family communicates across miles with haunting choruses of howls.","answer":"The gray wolf","acceptable":["wolf","a wolf","grey wolf"]},
+      {"difficulty":2,"prompt":"Known as caribou in North America, this Arctic-dwelling herd animal is the only species of deer in which females regularly grow antlers too.","answer":"The reindeer","acceptable":["caribou","a caribou"]},
+      {"difficulty":3,"prompt":"The largest cat in the Americas, this golden, rosette-spotted swimmer packs a bite so strong it can pierce straight through a turtle's shell.","answer":"The jaguar","acceptable":[]},
+      {"difficulty":4,"prompt":"Roaming a handful of sun-baked islands in Indonesia, this heavy-bodied predator—which can top 150 pounds—is the world's largest living lizard.","answer":"The Komodo dragon","acceptable":["Komodo dragon"]},
+      {"difficulty":5,"prompt":"Sporting a bony helmet called a casque and three-toed feet tipped with dagger-like inner claws, this tall, flightless blue-necked bird roams the rainforests of New Guinea and northern Australia.","answer":"The cassowary","acceptable":["cassowary","a cassowary"]}
     ]},
     { "title": "SATURDAY CARTOONS", "tier": 1, "topic": "screen", "clues": [
       {"difficulty":1,"prompt":"This yellow sponge lives in a pineapple under the sea.","answer":"SpongeBob SquarePants","acceptable":["SpongeBob"]},
@@ -24,28 +29,48 @@
       {"difficulty":2,"prompt":"Dusty and red, this neighbor of Earth is nicknamed the Red Planet.","answer":"Mars","acceptable":[]},
       {"difficulty":3,"prompt":"Almost exactly the size of Earth, it is the hottest planet in the solar system.","answer":"Venus","acceptable":[]},
       {"difficulty":4,"prompt":"This belt of rocky leftovers orbits between Mars and Jupiter.","answer":"The asteroid belt","acceptable":["Asteroid belt"]},
-      {"difficulty":5,"prompt":"Tipped over on its side, this ice giant rolls around the Sun like a barrel.","answer":"Uranus","acceptable":[]}
+      {"difficulty":5,"prompt":"Tipped over on its side, this ice giant rolls around the Sun like a barrel.","answer":"Uranus","acceptable":[]},
+      {"difficulty":1,"prompt":"Orbiting in the cozy 'Goldilocks zone' where liquid water can pool on its surface, this third planet from the Sun is the only world known to harbor life.","answer":"Earth","acceptable":[]},
+      {"difficulty":2,"prompt":"Bowl-shaped and formed when space rocks slam into a solid surface, thousands of these dented pits pockmark the Moon and Mercury.","answer":"Craters","acceptable":["crater","a crater","impact craters"]},
+      {"difficulty":3,"prompt":"Created by astronomers as an official category in 2006, this smaller class of round world orbits the Sun without having cleared its neighborhood—like Pluto and Eris.","answer":"A dwarf planet","acceptable":["dwarf planet","dwarf planets"]},
+      {"difficulty":4,"prompt":"Circling Jupiter, this icy world is the largest moon in our entire solar system—even wider across than the planet Mercury.","answer":"Ganymede","acceptable":[]},
+      {"difficulty":5,"prompt":"Discovered in 1801 between Mars and Jupiter, this largest object in the asteroid belt is the only recognized dwarf planet in the inner solar system.","answer":"Ceres","acceptable":[]}
     ]},
     { "title": "AROUND THE WORLD", "tier": 1, "topic": "geography", "clues": [
       {"difficulty":1,"prompt":"Kangaroos and koalas live in the wild only on this country-sized continent.","answer":"Australia","acceptable":[]},
       {"difficulty":2,"prompt":"This South American river shares its name with the rainforest around it.","answer":"The Amazon","acceptable":["Amazon","Amazon River"]},
       {"difficulty":3,"prompt":"Mount Everest sits on the border of China and this country.","answer":"Nepal","acceptable":[]},
       {"difficulty":4,"prompt":"Stretching across northern Africa, it is the largest hot desert on Earth.","answer":"The Sahara","acceptable":["Sahara","Sahara Desert"]},
-      {"difficulty":5,"prompt":"Made of more than 17,000 islands, this country has its capital at Jakarta.","answer":"Indonesia","acceptable":[]}
+      {"difficulty":5,"prompt":"Made of more than 17,000 islands, this country has its capital at Jakarta.","answer":"Indonesia","acceptable":[]},
+      {"difficulty":1,"prompt":"This European country is home to the Eiffel Tower, the Louvre, and the Arc de Triomphe.","answer":"France","acceptable":[]},
+      {"difficulty":2,"prompt":"Tacos, mariachi music, and the ancient city of Chichén Itzá all hail from this country just south of the U.S.","answer":"Mexico","acceptable":[]},
+      {"difficulty":3,"prompt":"Nearly all of this North African country's population lives along the fertile valley and delta of the Nile River.","answer":"Egypt","acceptable":[]},
+      {"difficulty":4,"prompt":"Sitting more than 1,400 feet below sea level between Jordan and Israel, this super-salty lake makes swimmers float effortlessly.","answer":"The Dead Sea","acceptable":["Dead Sea"]},
+      {"difficulty":5,"prompt":"Sitting right on the Mid-Atlantic Ridge, this volcanic Nordic island nation generates virtually all of its electricity from geothermal and hydroelectric power.","answer":"Iceland","acceptable":[]}
     ]},
     { "title": "IN THE KITCHEN", "tier": 1, "topic": "food", "clues": [
       {"difficulty":1,"prompt":"Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.","answer":"Corn","acceptable":["Maize"]},
       {"difficulty":2,"prompt":"This Italian favorite is a flat round of dough baked with sauce and cheese on top.","answer":"Pizza","acceptable":[]},
       {"difficulty":3,"prompt":"Chocolate is made from the roasted beans of this tropical tree.","answer":"Cacao","acceptable":["Cocoa","The cacao tree"]},
       {"difficulty":4,"prompt":"This Japanese dish rolls rice and raw fish up in a sheet of seaweed.","answer":"Sushi","acceptable":[]},
-      {"difficulty":5,"prompt":"Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.","answer":"Saffron","acceptable":[]}
+      {"difficulty":5,"prompt":"Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.","answer":"Saffron","acceptable":[]},
+      {"difficulty":1,"prompt":"Churned from cream, this rich yellow spread melts over warm toast and helps baked cookies turn golden.","answer":"Butter","acceptable":[]},
+      {"difficulty":2,"prompt":"Sold in papery white heads made of individual cloves, this pungent member of the onion family is said to keep vampires away.","answer":"Garlic","acceptable":[]},
+      {"difficulty":3,"prompt":"Named for its quick sweeping motion, this handheld tool uses curved wire loops to beat eggs and whip cream fluffy.","answer":"A whisk","acceptable":["whisk"]},
+      {"difficulty":4,"prompt":"One of the world's costliest spices after saffron, this sweet flavoring comes from the cured seed pods of a climbing tropical orchid.","answer":"Vanilla","acceptable":["vanilla bean"]},
+      {"difficulty":5,"prompt":"Grated fresh into eggnog and cream sauces, this warm spice shares its tropical evergreen seed with mace, which forms the lacy red coating around it.","answer":"Nutmeg","acceptable":[]}
     ]},
     { "title": "SPORTS BALL", "tier": 1, "topic": "sports", "clues": [
       {"difficulty":1,"prompt":"You score in this sport by putting a ball through a hoop ten feet off the floor.","answer":"Basketball","acceptable":[]},
       {"difficulty":2,"prompt":"A hat trick means scoring three of these in one game of hockey or soccer.","answer":"Goals","acceptable":["Goal"]},
       {"difficulty":3,"prompt":"Held every four years, these games use a logo of five interlocking rings.","answer":"The Olympics","acceptable":["Olympics","The Olympic Games"]},
       {"difficulty":4,"prompt":"In baseball, three strikes gives the batter one of these.","answer":"A strikeout","acceptable":["Strikeout"]},
-      {"difficulty":5,"prompt":"Every four years this tournament crowns the champion nation of soccer.","answer":"The World Cup","acceptable":["World Cup"]}
+      {"difficulty":5,"prompt":"Every four years this tournament crowns the champion nation of soccer.","answer":"The World Cup","acceptable":["World Cup"]},
+      {"difficulty":1,"prompt":"Knocking down all ten pins with your very first roll earns a strike in this classic alley sport.","answer":"Bowling","acceptable":[]},
+      {"difficulty":2,"prompt":"A soccer referee flashes this brightly colored rectangle to eject a player for a serious foul.","answer":"Red card","acceptable":["A red card"]},
+      {"difficulty":3,"prompt":"Named for its California inventor, this hefty rink machine shaves, sweeps, and floods the ice between hockey periods.","answer":"Zamboni","acceptable":["Zamboni machine","Ice resurfacer"]},
+      {"difficulty":4,"prompt":"A basketball player who posts at least ten in three stat categories—such as points, rebounds, and assists—achieves this standout line.","answer":"Triple-double","acceptable":["A triple-double","Triple double"]},
+      {"difficulty":5,"prompt":"In rugby union, eight forwards from each team bind together heads-down and shove for possession in this packed restart.","answer":"Scrum","acceptable":["A scrum","Scrummage"]}
     ]},
     { "title": "MARVEL UNIVERSE", "tier": 2, "topic": "screen", "clues": [
       {"difficulty":1,"prompt":"Bitten by a radioactive spider, this teenager swings between New York skyscrapers.","answer":"Spider-Man","acceptable":["Spiderman","Peter Parker"]},
@@ -57,28 +82,53 @@
       {"difficulty":2,"prompt":"A former spy turned founding Avenger, this red-haired hero fights with electro-shock wrist gauntlets nicknamed her 'Bite'.","answer":"Black Widow","acceptable":["Natasha Romanoff"]},
       {"difficulty":3,"prompt":"Led on screen for years by Nick Fury, this Marvel peacekeeping agency's acronym stands for Strategic Homeland Intervention, Enforcement and Logistics Division.","answer":"S.H.I.E.L.D.","acceptable":["SHIELD"]},
       {"difficulty":4,"prompt":"Guarded by Doctor Strange at 177A Bleecker Street in Greenwich Village, this three-story mystical townhouse shields Earth from interdimensional threats.","answer":"The Sanctum Sanctorum","acceptable":["Sanctum Sanctorum","New York Sanctum"]},
-      {"difficulty":5,"prompt":"Nestled in the Carpathian Mountains near neighboring Symkaria, this isolated fictional European country is ruled by Doctor Doom.","answer":"Latveria","acceptable":[]}
+      {"difficulty":5,"prompt":"Nestled in the Carpathian Mountains near neighboring Symkaria, this isolated fictional European country is ruled by Doctor Doom.","answer":"Latveria","acceptable":[]},
+      {"difficulty":1,"prompt":"After a car crash damages his hands, this former neurosurgeon trains at Kamar-Taj to master the mystic arts as Earth's Sorcerer Supreme.","answer":"Doctor Strange","acceptable":["Dr. Strange","Stephen Strange"]},
+      {"difficulty":2,"prompt":"Wielding chaos magic and reality-bending hex powers, Marvel's Wanda Maximoff fights beside her twin brother Quicksilver under this alias.","answer":"Scarlet Witch","acceptable":["The Scarlet Witch"]},
+      {"difficulty":3,"prompt":"Known as the Devourer of Worlds, this colossal cosmic being dispatches heralds like the Silver Surfer to hunt down planets that can feed his hunger.","answer":"Galactus","acceptable":[]},
+      {"difficulty":4,"prompt":"Distinct from Wakanda's vibranium, this nearly indestructible fictional alloy coats Wolverine's skeleton and claws—and, in classic comics, Ultron's outer shell.","answer":"Adamantium","acceptable":[]},
+      {"difficulty":5,"prompt":"Once concealed in the Himalayas and later relocated to the Blue Area of the Moon, this advanced Marvel Comics city serves as the royal capital of Black Bolt and the Inhumans.","answer":"Attilan","acceptable":[]}
     ]},
     { "title": "U.S. HISTORY", "tier": 2, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"He was the first president of the United States.","answer":"George Washington","acceptable":["Washington"]},
       {"difficulty":2,"prompt":"Adopted on July 4, 1776, it announced that the colonies were free of Britain.","answer":"The Declaration of Independence","acceptable":["Declaration of Independence"]},
       {"difficulty":3,"prompt":"He gave the Gettysburg Address and led the country through the Civil War.","answer":"Abraham Lincoln","acceptable":["Lincoln"]},
       {"difficulty":4,"prompt":"Bought from France in 1803, this stretch of land doubled the size of the country.","answer":"The Louisiana Purchase","acceptable":["Louisiana Purchase"]},
-      {"difficulty":5,"prompt":"In 1955 she refused to give up her bus seat in Montgomery, Alabama.","answer":"Rosa Parks","acceptable":[]}
+      {"difficulty":5,"prompt":"In 1955 she refused to give up her bus seat in Montgomery, Alabama.","answer":"Rosa Parks","acceptable":[]},
+      {"difficulty":1,"prompt":"Cast in London in 1752 and silenced by its famous crack in 1846, this Philadelphia bronze bell bears a biblical inscription reading \"Proclaim Liberty Throughout All the Land.\"","answer":"The Liberty Bell","acceptable":["Liberty Bell"]},
+      {"difficulty":1,"prompt":"A gift from France dedicated in 1886, this towering copper landmark in New York Harbor holds a glowing torch high in her raised right hand.","answer":"The Statue of Liberty","acceptable":["Statue of Liberty"]},
+      {"difficulty":2,"prompt":"Drafted in Philadelphia in 1787 and opening with \"We the People,\" this supreme law of the United States replaced the weaker Articles of Confederation.","answer":"The U.S. Constitution","acceptable":["The Constitution","Constitution","United States Constitution"]},
+      {"difficulty":2,"prompt":"Using coded terms like \"conductors\" and \"stations,\" this secret 19th-century network helped enslaved people escape to freedom in the North and Canada.","answer":"The Underground Railroad","acceptable":["Underground Railroad"]},
+      {"difficulty":3,"prompt":"Completed in 1869 when a golden spike was driven at Promontory Summit, Utah, this railway finally linked America's east and west coasts.","answer":"The Transcontinental Railroad","acceptable":["Transcontinental Railroad"]},
+      {"difficulty":3,"prompt":"Born into slavery in Maryland, this famed orator and writer founded the abolitionist newspaper The North Star and advised Abraham Lincoln during the Civil War.","answer":"Frederick Douglass","acceptable":["Douglass"]},
+      {"difficulty":4,"prompt":"Organized in upstate New York in July 1848 by Elizabeth Cady Stanton, Lucretia Mott, and local abolitionists, this landmark gathering issued the \"Declaration of Sentiments\" for women's rights.","answer":"The Seneca Falls Convention","acceptable":["Seneca Falls Convention","Seneca Falls"]},
+      {"difficulty":4,"prompt":"Brokered in 1820 to preserve Senate balance, this agreement admitted Maine as a free state alongside a new slave state and drew a boundary along latitude 36°30′ north.","answer":"The Missouri Compromise","acceptable":["Missouri Compromise"]},
+      {"difficulty":5,"prompt":"Passed by the Confederation Congress in 1787, this landmark law laid out the path to statehood for lands north of the Ohio River and prohibited slavery across that territory.","answer":"The Northwest Ordinance","acceptable":["Northwest Ordinance"]},
+      {"difficulty":5,"prompt":"Signed by President Herbert Hoover in 1930 despite a petition signed by 1,028 economists, this protectionist law raised duties on over 20,000 imported goods and deepened the Great Depression.","answer":"The Smoot-Hawley Tariff","acceptable":["Smoot-Hawley Tariff","Smoot-Hawley Tariff Act","Hawley-Smoot Tariff"]}
     ]},
     { "title": "MYTHS & LEGENDS", "tier": 2, "topic": "myth", "clues": [
       {"difficulty":1,"prompt":"King of the Greek gods, he hurls lightning bolts from Mount Olympus.","answer":"Zeus","acceptable":[]},
       {"difficulty":2,"prompt":"This Greek strongman had to complete twelve labors.","answer":"Hercules","acceptable":["Heracles"]},
       {"difficulty":3,"prompt":"Half man and half bull, it prowled a labyrinth on the island of Crete.","answer":"The Minotaur","acceptable":["Minotaur"]},
       {"difficulty":4,"prompt":"This Norse trickster is Thor's adopted brother and a constant problem.","answer":"Loki","acceptable":[]},
-      {"difficulty":5,"prompt":"This jackal-headed Egyptian god guided the dead and weighed their hearts.","answer":"Anubis","acceptable":[]}
+      {"difficulty":5,"prompt":"This jackal-headed Egyptian god guided the dead and weighed their hearts.","answer":"Anubis","acceptable":[]},
+      {"difficulty":1,"prompt":"In Arthurian legend, this gleaming sword was presented to the king by the Lady of the Lake and cast back into the waters after his final battle.","answer":"Excalibur","acceptable":[]},
+      {"difficulty":2,"prompt":"Famed for his quick wits, this king of Ithaca spent ten stormy years dodging Sirens, Cyclopes, and angry gods to sail home after the Trojan War.","answer":"Odysseus","acceptable":["Ulysses"]},
+      {"difficulty":3,"prompt":"In one of the world's oldest surviving epics, this mighty king of ancient Uruk sets out on a quest for immortality after losing his close friend Enkidu.","answer":"Gilgamesh","acceptable":[]},
+      {"difficulty":4,"prompt":"In a beloved Japanese folktale, this boy born from a giant floating peach shares millet dumplings with a dog, monkey, and pheasant before sailing to Onigashima to battle ogres.","answer":"Momotaro","acceptable":[]},
+      {"difficulty":5,"prompt":"Originally named Setanta, this Irish Ulster Cycle hero wielded the barbed spear Gáe Bulg and earned his famous name after replacing a smith's lost guard dog.","answer":"Cú Chulainn","acceptable":["Cu Chulainn","Cuchulain","Cuchulainn"]}
     ]},
     { "title": "THE HUMAN BODY", "tier": 2, "topic": "science", "clues": [
       {"difficulty":1,"prompt":"An adult human skeleton contains 206 of these.","answer":"Bones","acceptable":["Bone"]},
       {"difficulty":2,"prompt":"Protected by the skull, this organ runs everything you think and do.","answer":"The brain","acceptable":["Brain"]},
       {"difficulty":3,"prompt":"Red blood cells carry this gas from your lungs out to the rest of your body.","answer":"Oxygen","acceptable":[]},
       {"difficulty":4,"prompt":"Weighing about eight pounds, it is the largest organ of the human body.","answer":"The skin","acceptable":["Skin"]},
-      {"difficulty":5,"prompt":"The smallest bone in your body, the stirrup, sits inside this part of you.","answer":"The ear","acceptable":["Ear"]}
+      {"difficulty":5,"prompt":"The smallest bone in your body, the stirrup, sits inside this part of you.","answer":"The ear","acceptable":["Ear"]},
+      {"difficulty":1,"prompt":"Sitting in the upper-right abdomen, this largest internal organ filters your blood, stores reserve fuel, and makes bile to help digest fats.","answer":"The liver","acceptable":["liver"]},
+      {"difficulty":2,"prompt":"Softer and more flexible than bone, this rubbery connective tissue shapes your outer ears and the tip of your nose while cushioning your joints.","answer":"Cartilage","acceptable":[]},
+      {"difficulty":3,"prompt":"Hiccups are sudden spasms of this dome-shaped sheet of muscle beneath your lungs that contracts and flattens every time you inhale.","answer":"The diaphragm","acceptable":["diaphragm"]},
+      {"difficulty":4,"prompt":"Tucked beneath the back of the brain and literally meaning 'little brain' in Latin, this wrinkly region fine-tunes your balance, posture, and smooth movement.","answer":"The cerebellum","acceptable":["cerebellum"]},
+      {"difficulty":5,"prompt":"Wrapped around nerve fibers like insulation on a wire, this fatty sheath lets signals jump rapidly down axons between tiny gaps called nodes of Ranvier.","answer":"Myelin","acceptable":["myelin sheath","the myelin sheath"]}
     ]},
     { "title": "VIDEO GAMES", "tier": 2, "topic": "games", "clues": [
       {"difficulty":1,"prompt":"This mustachioed Nintendo plumber keeps rescuing Princess Peach.","answer":"Mario","acceptable":[]},
@@ -97,7 +147,12 @@
       {"difficulty":2,"prompt":"He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.","answer":"Dr. Seuss","acceptable":["Theodor Geisel"]},
       {"difficulty":3,"prompt":"Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.","answer":"The Hunger Games","acceptable":["Hunger Games"]},
       {"difficulty":4,"prompt":"Bilbo Baggins leaves his hole to hunt dragon treasure in this Tolkien novel.","answer":"The Hobbit","acceptable":["Hobbit"]},
-      {"difficulty":5,"prompt":"This author sent Percy Jackson to Camp Half-Blood.","answer":"Rick Riordan","acceptable":[]}
+      {"difficulty":5,"prompt":"This author sent Percy Jackson to Camp Half-Blood.","answer":"Rick Riordan","acceptable":[]},
+      {"difficulty":1,"prompt":"Born in Portland, Maine, this bestselling author chilled millions with 'It' and 'The Shining'—and also wrote the novella behind 'The Shawshank Redemption'.","answer":"Stephen King","acceptable":["King"]},
+      {"difficulty":2,"prompt":"This prolific British mystery author introduced readers to both fastidious Belgian detective Hercule Poirot and sharp-witted villager Miss Marple.","answer":"Agatha Christie","acceptable":["Christie"]},
+      {"difficulty":3,"prompt":"Born Eric Arthur Blair, this English novelist coined enduring phrases like 'Big Brother' and 'Newspeak' in his dystopian 1949 book '1984'.","answer":"George Orwell","acceptable":["Orwell"]},
+      {"difficulty":4,"prompt":"In 1993, this celebrated author of 'Song of Solomon' and 'Beloved' became the first Black woman to win the Nobel Prize in Literature.","answer":"Toni Morrison","acceptable":["Morrison"]},
+      {"difficulty":5,"prompt":"This trailblazing American author created the archipelago magic of 'Earthsea' and the wintry world of Gethen in her 1969 classic 'The Left Hand of Darkness'.","answer":"Ursula K. Le Guin","acceptable":["Ursula Le Guin","Le Guin"]}
     ]}
   ],
   "finals": [

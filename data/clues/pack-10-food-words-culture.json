@@ -5,84 +5,144 @@
       {"difficulty":2,"prompt":"Served over ice with a maraschino cherry, this bubbly pink mocktail mixes ginger ale or lemon-lime soda with grenadine and honors a 1930s child star.","answer":"Shirley Temple","acceptable":["A Shirley Temple"]},
       {"difficulty":3,"prompt":"This vivid green Japanese powdered tea is whisked with hot water in ceremonies and flavors lattes, pastries, and ice cream.","answer":"Matcha","acceptable":["Matcha tea","Matcha green tea"]},
       {"difficulty":4,"prompt":"This half-and-half blend of iced tea and lemonade bears the name of a Hall of Fame golfer who brought a thermos of it onto the course.","answer":"Arnold Palmer","acceptable":["An Arnold Palmer"]},
-      {"difficulty":5,"prompt":"In Valencia, Spain, this milky chilled beverage is pressed from tiger nuts, while Mexico's spiced version uses soaked white rice and cinnamon.","answer":"Horchata","acceptable":["Agua de horchata"]}
+      {"difficulty":5,"prompt":"In Valencia, Spain, this milky chilled beverage is pressed from tiger nuts, while Mexico's spiced version uses soaked white rice and cinnamon.","answer":"Horchata","acceptable":["Agua de horchata"]},
+      {"difficulty":1,"prompt":"Sold by entrepreneurial kids at cardboard driveway stands, this tart-sweet summer classic mixes fresh citrus juice with water and sugar.","answer":"Lemonade","acceptable":[]},
+      {"difficulty":2,"prompt":"Often crowned with a floating handful of mini marshmallows after sledding, this cozy winter mug warms you up with melted cocoa and milk.","answer":"Hot chocolate","acceptable":["hot cocoa","cocoa"]},
+      {"difficulty":3,"prompt":"Born in Taiwan in the 1980s, this chilled drink pairs sweetened milk tea with chewy dark tapioca pearls sipped through an oversized straw.","answer":"Bubble tea","acceptable":["boba","boba tea"]},
+      {"difficulty":4,"prompt":"In Hindi, this word simply means 'tea,' though in Western cafés it refers to a black tea simmered with milk, cardamom, ginger, and cinnamon.","answer":"Chai","acceptable":["masala chai","chai tea"]},
+      {"difficulty":5,"prompt":"Sipped through a filtered metal straw called a bombilla from a hollowed-out calabash gourd, this caffeinated herbal infusion is beloved in Argentina and Uruguay.","answer":"Yerba mate","acceptable":["mate"]}
     ]},
     { "title": "SILENT LETTERS", "tier": 1, "topic": "language", "clues": [
       {"difficulty":1,"prompt":"You raise this short, opposable digit to signal approval, though its final 'B' stays completely quiet.","answer":"Thumb","acceptable":["A thumb"]},
       {"difficulty":2,"prompt":"This pink-fleshed fish famous for leaping upstream to spawn hides a silent 'L' right in the middle of its name.","answer":"Salmon","acceptable":["A salmon"]},
       {"difficulty":3,"prompt":"Hang on to this printed proof of purchase in case you need to make a return, silent 'P' and all.","answer":"Receipt","acceptable":["A receipt"]},
       {"difficulty":4,"prompt":"A sneaky silent 'T' kicks off this Japanese word for a towering ocean wave typically triggered by an undersea earthquake.","answer":"Tsunami","acceptable":["A tsunami"]},
-      {"difficulty":5,"prompt":"Used by authors like Mark Twain and George Orwell, this term for a fictitious pen name starts with a silent 'P' and comes from Greek for 'false name.'","answer":"Pseudonym","acceptable":["A pseudonym"]}
+      {"difficulty":5,"prompt":"Used by authors like Mark Twain and George Orwell, this term for a fictitious pen name starts with a silent 'P' and comes from Greek for 'false name.'","answer":"Pseudonym","acceptable":["A pseudonym"]},
+      {"difficulty":1,"prompt":"You bend this hinged leg joint every time you sit down, even though its opening 'K' stays completely silent.","answer":"Knee","acceptable":["A knee","The knee"]},
+      {"difficulty":2,"prompt":"Home to fairy-tale monarchs, moats, and stone towers, this royal fortress hides a silent 'T' right between its 'S' and 'L.'","answer":"Castle","acceptable":["A castle"]},
+      {"difficulty":3,"prompt":"Sixteenth-century spelling reformers slipped a silent 'S' into this word for water-surrounded land by falsely linking it to Latin 'insula.'","answer":"Island","acceptable":["An island"]},
+      {"difficulty":4,"prompt":"Borrowed from a Dutch word for a fast 'hunting ship,' this sleek five-letter pleasure boat sails along with a silent 'CH.'","answer":"Yacht","acceptable":["A yacht"]},
+      {"difficulty":5,"prompt":"Memory helpers like 'ROY G. BIV' for rainbow colors share this Greek-derived term that kicks off with a silent 'M.'","answer":"Mnemonic","acceptable":["A mnemonic","Mnemonic device","A mnemonic device"]}
     ]},
     { "title": "YOUNG ADULT SHELF", "tier": 1, "topic": "books", "clues": [
       {"difficulty":1,"prompt":"Jeff Kinney's illustrated hit series follows middle-schooler Greg Heffley surviving cafeteria drama, the Cheese Touch, and chaotic family trips.","answer":"Diary of a Wimpy Kid","acceptable":[]},
       {"difficulty":2,"prompt":"In R.J. Palacio's uplifting bestseller, fifth-grader Auggie Pullman enters a mainstream school for the first time and inspires classmates to 'choose kind.'","answer":"Wonder","acceptable":[]},
       {"difficulty":3,"prompt":"Wrongly accused of stealing sneakers, Stanley Yelnats must dig one five-foot-deep trench every day at Camp Green Lake in this Louis Sachar novel.","answer":"Holes","acceptable":[]},
       {"difficulty":4,"prompt":"At age twelve, Jonas is chosen as the Receiver of Memory in a seemingly perfect, colorless society in this Lois Lowry dystopian novel.","answer":"The Giver","acceptable":["Giver"]},
-      {"difficulty":5,"prompt":"S.E. Hinton was still a teenager when she wrote this 1967 novel following Ponyboy Curtis and the Greasers' rivalry with the wealthy Socs.","answer":"The Outsiders","acceptable":["Outsiders"]}
+      {"difficulty":5,"prompt":"S.E. Hinton was still a teenager when she wrote this 1967 novel following Ponyboy Curtis and the Greasers' rivalry with the wealthy Socs.","answer":"The Outsiders","acceptable":["Outsiders"]},
+      {"difficulty":1,"prompt":"In Veronica Roth's dystopian Chicago, teenagers take an aptitude test before choosing among five factions—Abnegation, Amity, Candor, Dauntless, and Erudite.","answer":"Divergent","acceptable":[]},
+      {"difficulty":2,"prompt":"After a small plane crashes in the Canadian wilderness, thirteen-year-old Brian Robeson survives with little more than his grit and this title tool by Gary Paulsen.","answer":"Hatchet","acceptable":[]},
+      {"difficulty":3,"prompt":"Guided across the cosmos by Mrs. Whatsit, Mrs. Who, and Mrs. Which, Meg Murry journeys to save her missing father in Madeleine L'Engle's 1962 sci-fi classic.","answer":"A Wrinkle in Time","acceptable":["Wrinkle in Time"]},
+      {"difficulty":4,"prompt":"Known as 'Northern Lights' in the U.K., Philip Pullman's fantasy follows Lyra Belacqua heading far north with her daemon Pantalaimon and an armored bear.","answer":"The Golden Compass","acceptable":["Golden Compass"]},
+      {"difficulty":5,"prompt":"Winner of the 1979 Newbery Medal, this Ellen Raskin puzzle mystery gathers sixteen heirs living in Sunset Towers to compete for a $200 million fortune.","answer":"The Westing Game","acceptable":["Westing Game"]}
     ]},
     { "title": "COMICS & MANGA", "tier": 1, "topic": "comics", "clues": [
       {"difficulty":1,"prompt":"Created by Jim Davis in 1978, this plump orange tabby loathes Mondays, teases Odie, and lives for lasagna.","answer":"Garfield","acceptable":[]},
       {"difficulty":2,"prompt":"Dav Pilkey's wildly popular graphic novel series stars a part-canine, part-police-officer hero who protects the city alongside a cat named Petey.","answer":"Dog Man","acceptable":[]},
       {"difficulty":3,"prompt":"During its ten-year newspaper run by Bill Watterson, this beloved comic strip chronicled an imaginative six-year-old boy and his witty stuffed tiger.","answer":"Calvin and Hobbes","acceptable":[]},
       {"difficulty":4,"prompt":"Guinness World Records honors this Eiichiro Oda pirate epic—led by stretchy captain Monkey D. Luffy—as the best-selling manga series of all time.","answer":"One Piece","acceptable":[]},
-      {"difficulty":5,"prompt":"Drawn by Belgian cartoonist Hergé beginning in 1929, this quiff-haired young reporter circles the globe with his loyal white wire fox terrier, Snowy.","answer":"Tintin","acceptable":["The Adventures of Tintin"]}
+      {"difficulty":5,"prompt":"Drawn by Belgian cartoonist Hergé beginning in 1929, this quiff-haired young reporter circles the globe with his loyal white wire fox terrier, Snowy.","answer":"Tintin","acceptable":["The Adventures of Tintin"]},
+      {"difficulty":1,"prompt":"Sporting an orange jumpsuit and a metal headband, Masashi Kishimoto's loud, ramen-loving ninja strives to become Hokage in this hit manga series.","answer":"Naruto","acceptable":[]},
+      {"difficulty":2,"prompt":"Caught for generations in a cheerful love triangle with Betty Cooper and Veronica Lodge at Riverdale High, this freckled redhead headlines a classic American comic.","answer":"Archie","acceptable":["Archie Andrews","Archie Comics"]},
+      {"difficulty":3,"prompt":"Cartoonist Gary Larson stuffed this iconic single-panel newspaper comic with bewildered scientists, nerdy kids, and upright cows shouting 'Car.'","answer":"The Far Side","acceptable":["Far Side"]},
+      {"difficulty":4,"prompt":"Created by Naoko Takeuchi in 1991, a klutzy schoolgirl transforms into this tiara-wearing lunar guardian alongside four teammates and a talking black cat named Luna.","answer":"Sailor Moon","acceptable":["Pretty Guardian Sailor Moon"]},
+      {"difficulty":5,"prompt":"Created by René Goscinny and Albert Uderzo in 1959, this winged-helmeted Gaul sips magic potion brewed by Getafix to outwit Julius Caesar's legions.","answer":"Asterix","acceptable":[]}
     ]},
     { "title": "BRANDS & LOGOS", "tier": 1, "topic": "misc", "clues": [
       {"difficulty":1,"prompt":"A cheerful white miniature bull terrier named Bullseye serves as the mascot for this retail giant known for its concentric red-and-white logo.","answer":"Target","acceptable":[]},
       {"difficulty":2,"prompt":"Combining the French word for chalk with 'ola,' Edwin Binney's wife Alice coined this brand name for a nickel eight-pack of wax crayons introduced in 1903.","answer":"Crayola","acceptable":[]},
       {"difficulty":3,"prompt":"Founded in Seattle's Pike Place Market in 1971, this coffeehouse chain picked a mythical twin-tailed siren as its green-and-white emblem.","answer":"Starbucks","acceptable":[]},
       {"difficulty":4,"prompt":"This Swedish furniture giant's name is an acronym combining founder Ingvar Kamprad's initials with his family farm and home parish, Elmtaryd and Agunnaryd.","answer":"IKEA","acceptable":[]},
-      {"difficulty":5,"prompt":"To get early motorists driving farther and wearing out treads, two French brothers launched this tire company's red travel guide—now famed for three-star restaurants—in 1900.","answer":"Michelin","acceptable":["Michelin Guide","The Michelin Guide"]}
+      {"difficulty":5,"prompt":"To get early motorists driving farther and wearing out treads, two French brothers launched this tire company's red travel guide—now famed for three-star restaurants—in 1900.","answer":"Michelin","acceptable":["Michelin Guide","The Michelin Guide"]},
+      {"difficulty":1,"prompt":"Evolving from two neon-trimmed roadside curves first built at a Phoenix franchise in 1953, this fast-food giant's bright yellow 'M' logo is famed worldwide as the Golden Arches.","answer":"McDonald's","acceptable":["McDonalds"]},
+      {"difficulty":2,"prompt":"Designed by Lindon Leader in 1994, this courier's bold purple-and-orange wordmark hides a sleek white arrow between the uppercase E and lowercase x.","answer":"FedEx","acceptable":["Federal Express"]},
+      {"difficulty":3,"prompt":"The 'BR' emblem of this ice cream chain uses contrasting pink strokes to hide the number 31, celebrating a different flavor for every day of the month.","answer":"Baskin-Robbins","acceptable":["Baskin Robbins"]},
+      {"difficulty":4,"prompt":"Taking its name from the Japanese word for the Pleiades star cluster, this automaker features six silver stars on its dark blue oval badge.","answer":"Subaru","acceptable":[]},
+      {"difficulty":5,"prompt":"Launched in New York in 1960 by Reuben and Rose Mattus, this premium ice cream brand uses an invented Danish-sounding name and originally put a map of Denmark on its carton.","answer":"Häagen-Dazs","acceptable":["Haagen-Dazs","Haagen Dazs"]}
     ]},
     { "title": "SAY CHEESE", "tier": 1, "topic": "food", "clues": [
       {"difficulty":1,"prompt":"Traditionally made in southern Italy from water buffalo milk, this stretchy white cheese crowns a classic Neapolitan pizza Margherita.","answer":"Mozzarella","acceptable":[]},
       {"difficulty":2,"prompt":"Britain's most famous cheese takes its name from a Somerset village and gorge, where wheels were traditionally matured in cool limestone caves.","answer":"Cheddar","acceptable":["Cheddar cheese"]},
       {"difficulty":3,"prompt":"Crumbled over cucumbers, tomatoes, and olives in a Greek salad, this tangy white cheese is cured in brine and made chiefly from sheep's milk.","answer":"Feta","acceptable":["Feta cheese"]},
       {"difficulty":4,"prompt":"Named for a Dutch trading city and often wrapped in bright red or yellow wax, this semi-hard cow's milk cheese is pronounced closer to 'HOW-duh' in Dutch.","answer":"Gouda","acceptable":["Gouda cheese"]},
-      {"difficulty":5,"prompt":"Protected under strict French law, this pungent blue-veined ewe's milk cheese must be aged inside the natural limestone caves of Mount Combalou.","answer":"Roquefort","acceptable":["Roquefort cheese"]}
+      {"difficulty":5,"prompt":"Protected under strict French law, this pungent blue-veined ewe's milk cheese must be aged inside the natural limestone caves of Mount Combalou.","answer":"Roquefort","acceptable":["Roquefort cheese"]},
+      {"difficulty":1,"prompt":"Bacteria release bubbles of carbon dioxide gas while this mild, nutty cheese ages, creating the iconic 'eyes' that cartoons love to draw.","answer":"Swiss cheese","acceptable":["swiss","emmental","emmentaler"]},
+      {"difficulty":2,"prompt":"Grated snowy white over pasta and salads, the authentic Italian original of this hard aged cheese is officially called Parmigiano-Reggiano.","answer":"Parmesan","acceptable":["parmigiano","parmigiano-reggiano"]},
+      {"difficulty":3,"prompt":"Crowned 'King of Cheeses' after diplomat Talleyrand served it at the 1815 Congress of Vienna, this soft French wheel wears a powdery white edible rind.","answer":"Brie","acceptable":[]},
+      {"difficulty":4,"prompt":"Because of its unusually high melting point, this salty Cypriot cheese can be sliced thick and browned straight on a hot grill without turning into a puddle.","answer":"Halloumi","acceptable":[]},
+      {"difficulty":5,"prompt":"Stamped with a zigzag basket-weave pattern along its rind, this firm Spanish sheep's-milk cheese comes from the arid plains immortalized by Don Quixote.","answer":"Manchego","acceptable":["queso manchego"]}
     ]},
     { "title": "CULINARY TERMS", "tier": 2, "topic": "food", "clues": [
       {"difficulty":1,"prompt":"Italian for 'to the tooth,' this two-word phrase describes pasta cooked until it stays pleasantly firm when bitten.","answer":"Al dente","acceptable":[]},
       {"difficulty":2,"prompt":"Borrowed from French, this knife cut slices carrots, celery, or bell peppers into crisp, uniform strips the size of matchsticks.","answer":"Julienne","acceptable":["Julienne cut"]},
       {"difficulty":3,"prompt":"Meaning 'under vacuum' in French, this precision cooking method seals food in a bag and warms it slowly in a temperature-controlled water bath.","answer":"Sous-vide","acceptable":["Sous vide"]},
       {"difficulty":4,"prompt":"One of Escoffier's five French mother sauces, this velvety white sauce thickens milk with a butter-and-flour roux and forms the base of classic lasagna and macaroni and cheese sauces.","answer":"Béchamel","acceptable":["Bechamel","Béchamel sauce","Bechamel sauce"]},
-      {"difficulty":5,"prompt":"Named for a French chemist, this high-heat browning process between amino acids and sugars creates the savory crust on seared steaks and toasted bread.","answer":"Maillard reaction","acceptable":["The Maillard reaction"]}
+      {"difficulty":5,"prompt":"Named for a French chemist, this high-heat browning process between amino acids and sugars creates the savory crust on seared steaks and toasted bread.","answer":"Maillard reaction","acceptable":["The Maillard reaction"]},
+      {"difficulty":1,"prompt":"From the French verb meaning 'to jump,' this quick cooking method tosses food over high heat in a shallow pan with a little oil or butter.","answer":"Sauté","acceptable":["saute","sautéing","sauteing"]},
+      {"difficulty":2,"prompt":"This two-step method first sears meat in hot fat to build flavor, then finishes it slowly inside a covered pot with a modest amount of liquid.","answer":"Braise","acceptable":["braising"]},
+      {"difficulty":3,"prompt":"Literally 'putting in place,' this French kitchen phrase describes chopping, measuring, and lining up every ingredient before you ever turn on a burner.","answer":"Mise en place","acceptable":[]},
+      {"difficulty":4,"prompt":"French for 'little ribbons,' this delicate cutting technique stacks leafy herbs like basil, rolls them tightly, and slices them into wispy strips.","answer":"Chiffonade","acceptable":[]},
+      {"difficulty":5,"prompt":"Often paired with rich roast duck, this tangy French sweet-and-sour sauce is made by caramelizing sugar and deglazing the pan with vinegar.","answer":"Gastrique","acceptable":[]}
     ]},
     { "title": "CLASSIC NOVELS", "tier": 2, "topic": "books", "clues": [
       {"difficulty":1,"prompt":"Still 18 when she began writing it in 1816, Mary Shelley subtitled this gothic tale of a scientist and his creation 'The Modern Prometheus.'","answer":"Frankenstein","acceptable":[]},
       {"difficulty":2,"prompt":"Narrated by Scout Finch, Harper Lee's 1960 Pulitzer winner follows her lawyer father Atticus defending a wrongly accused man in Maycomb, Alabama.","answer":"To Kill a Mockingbird","acceptable":[]},
       {"difficulty":3,"prompt":"In F. Scott Fitzgerald's Jazz Age classic, narrator Nick Carraway sees his mysterious West Egg neighbor reach toward a glowing green light across the bay.","answer":"The Great Gatsby","acceptable":["Great Gatsby"]},
       {"difficulty":4,"prompt":"In Franz Kafka's 1915 novella, dutiful traveling salesman Gregor Samsa wakes up one morning inexplicably transformed into a monstrous insect.","answer":"The Metamorphosis","acceptable":["Metamorphosis"]},
-      {"difficulty":5,"prompt":"Published in 1967, Gabriel García Márquez's magical-realist masterpiece chronicles seven generations of the Buendía family in the fictional town of Macondo.","answer":"One Hundred Years of Solitude","acceptable":["100 Years of Solitude"]}
+      {"difficulty":5,"prompt":"Published in 1967, Gabriel García Márquez's magical-realist masterpiece chronicles seven generations of the Buendía family in the fictional town of Macondo.","answer":"One Hundred Years of Solitude","acceptable":["100 Years of Solitude"]},
+      {"difficulty":1,"prompt":"In Jane Austen's 1813 romance, witty Elizabeth Bennet trades sharp words with reserved Mr. Darcy before misgivings fade at his estate, Pemberley.","answer":"Pride and Prejudice","acceptable":[]},
+      {"difficulty":2,"prompt":"Opening with 'Call me Ishmael', Herman Melville's 1851 epic follows the whaling ship Pequod and Captain Ahab's relentless chase of a giant white whale.","answer":"Moby-Dick","acceptable":["Moby Dick"]},
+      {"difficulty":3,"prompt":"Wrongly jailed in the island fortress Château d'If, sailor Edmond Dantès escapes to claim hidden treasure and plot revenge in this Alexandre Dumas classic.","answer":"The Count of Monte Cristo","acceptable":["Count of Monte Cristo"]},
+      {"difficulty":4,"prompt":"Chinua Achebe's landmark 1958 novel follows proud Igbo wrestler Okonkwo as European missionaries and colonial rule reach the village of Umuofia.","answer":"Things Fall Apart","acceptable":[]},
+      {"difficulty":5,"prompt":"Ralph Ellison's 1952 National Book Award winner centers on an unnamed narrator living in a Harlem basement illuminated by exactly 1,369 light bulbs.","answer":"Invisible Man","acceptable":[]}
     ]},
     { "title": "DOUBLE DOUBLES", "tier": 2, "topic": "language", "clues": [
       {"difficulty":1,"prompt":"Often inflated with helium for birthday parties, this floating party favorite contains two doubled-letter pairs—one of consonants, one of vowels.","answer":"Balloon","acceptable":["A balloon"]},
       {"difficulty":2,"prompt":"Named for the color of the hooded brown robes worn by Capuchin friars, this frothy espresso-and-milk drink doubles two separate consonants in its Italian name.","answer":"Cappuccino","acceptable":["A cappuccino"]},
       {"difficulty":3,"prompt":"This famously misspelled verb meaning to provide lodging or adapt to someone's needs pairs two different doubled consonants near its middle.","answer":"Accommodate","acceptable":[]},
       {"difficulty":4,"prompt":"Derived from the Latin words for 'thousand' and 'year,' this noun for a ten-century span packs two separate doubled-consonant pairs.","answer":"Millennium","acceptable":["A millennium"]},
-      {"difficulty":5,"prompt":"This office specialist who logs a business's daily financial ledgers bears the most familiar unhyphenated English word with three back-to-back doubled-letter pairs.","answer":"Bookkeeper","acceptable":["A bookkeeper"]}
+      {"difficulty":5,"prompt":"This office specialist who logs a business's daily financial ledgers bears the most familiar unhyphenated English word with three back-to-back doubled-letter pairs.","answer":"Bookkeeper","acceptable":["A bookkeeper"]},
+      {"difficulty":1,"prompt":"Known for its bandit eye mask and ringed tail, this clever nocturnal mammal doubles both a consonant and a vowel in its seven-letter name.","answer":"Raccoon","acceptable":["A raccoon"]},
+      {"difficulty":2,"prompt":"Able to leap impressive distances across summer lawns, this green garden insect pairs two separate doubled-consonant clusters.","answer":"Grasshopper","acceptable":["A grasshopper"]},
+      {"difficulty":3,"prompt":"As the old joke goes, a camel is just a horse designed by one of these—a planning group whose spelling packs three separate doubled-letter pairs.","answer":"Committee","acceptable":["A committee"]},
+      {"difficulty":4,"prompt":"Not Miami or Orlando, this Florida state capital actually packs three separate doubled-letter pairs into its 11-letter name.","answer":"Tallahassee","acceptable":[]},
+      {"difficulty":5,"prompt":"Borrowed from French for 'one who knows,' this term for a discerning expert in fine food or art contains two separate doubled-consonant pairs.","answer":"Connoisseur","acceptable":["A connoisseur"]}
     ]},
     { "title": "PORTMANTEAUS", "tier": 2, "topic": "language", "clues": [
       {"difficulty":1,"prompt":"Coined by British writer Guy Beringer in 1895 as 'a plea' for late Sunday risers, this appetizing blend merges breakfast and lunch.","answer":"Brunch","acceptable":[]},
       {"difficulty":2,"prompt":"First coined for the Milestone roadside lodge in San Luis Obispo, California in 1925, this travelers' staple fuses motor and hotel.","answer":"Motel","acceptable":["A motel"]},
       {"difficulty":3,"prompt":"Journalist Ben Hammersley blended Apple's portable music player with 'broadcast' in a 2004 Guardian article to coin this episodic audio format.","answer":"Podcast","acceptable":["A podcast"]},
       {"difficulty":4,"prompt":"Blending 'chuckle' and 'snort,' Lewis Carroll invented this delighted verb in his 1871 nonsense poem 'Jabberwocky.'","answer":"Chortle","acceptable":[]},
-      {"difficulty":5,"prompt":"An 1812 Boston Gazette cartoon mashed a Massachusetts governor's surname with 'salamander' to coin this term for twisting voting-district maps.","answer":"Gerrymander","acceptable":["Gerrymandering"]}
+      {"difficulty":5,"prompt":"An 1812 Boston Gazette cartoon mashed a Massachusetts governor's surname with 'salamander' to coin this term for twisting voting-district maps.","answer":"Gerrymander","acceptable":["Gerrymandering"]},
+      {"difficulty":1,"prompt":"Coined in London in July 1905 by physician Henry Antoine Des Voeux, this hazy urban blend fuses 'smoke' and 'fog.'","answer":"Smog","acceptable":[]},
+      {"difficulty":2,"prompt":"First recorded in a 1909 supplement to 'The Century Dictionary,' this takeout-friendly utensil merges 'spoon' and 'fork.'","answer":"Spork","acceptable":["A spork"]},
+      {"difficulty":3,"prompt":"In 1965, JPL engineer Frederic Billingsley helped cement this digital-screen term blending 'picture' and 'element.'","answer":"Pixel","acceptable":["A pixel"]},
+      {"difficulty":4,"prompt":"Before sci-fi movies took it over, researchers Manfred Clynes and Nathan Kline coined this 1960 blend of 'cybernetic' and 'organism' for space travel.","answer":"Cyborg","acceptable":["A cyborg"]},
+      {"difficulty":5,"prompt":"Formed by a 1964 union in East Africa, this nation's name blends the openings of the two merged states—Tanganyika and Zanzibar.","answer":"Tanzania","acceptable":[]}
     ]},
     { "title": "ARCHITECTURAL TERMS", "tier": 2, "topic": "misc", "clues": [
       {"difficulty":1,"prompt":"Carved like stone monsters along medieval Gothic rooflines, these spooky cathedral sculptures actually function as rainwater spouts.","answer":"Gargoyle","acceptable":["A gargoyle","Gargoyles"]},
       {"difficulty":2,"prompt":"Common at Buddhist temples across China, Japan, and Korea, this multi-tiered tower features upturned, layered eaves on every story.","answer":"Pagoda","acceptable":["A pagoda"]},
       {"difficulty":3,"prompt":"Fitted last at the very crown of a masonry arch, this wedge-shaped block locks every surrounding stone safely into place.","answer":"Keystone","acceptable":["A keystone"]},
       {"difficulty":4,"prompt":"This exterior arched stone brace leaps across open air to absorb sideways thrust, letting Gothic cathedrals like Notre-Dame soar with vast stained glass.","answer":"Flying buttress","acceptable":["A flying buttress","Flying buttresses"]},
-      {"difficulty":5,"prompt":"Six sculpted marble maidens act as supporting columns on the south porch of the Erechtheion on Athens's Acropolis, exemplifying this architectural term.","answer":"Caryatid","acceptable":["Caryatids","A caryatid"]}
+      {"difficulty":5,"prompt":"Six sculpted marble maidens act as supporting columns on the south porch of the Erechtheion on Athens's Acropolis, exemplifying this architectural term.","answer":"Caryatid","acceptable":["Caryatids","A caryatid"]},
+      {"difficulty":1,"prompt":"Once the open central courtyard of an ancient Roman home, this word now describes a soaring, glass-roofed lobby inside modern hotels and malls.","answer":"Atrium","acceptable":[]},
+      {"difficulty":2,"prompt":"Rising alongside traditional mosques, this tall, slender tower often features a wraparound balcony from which the call to prayer is sounded.","answer":"Minaret","acceptable":[]},
+      {"difficulty":3,"prompt":"Literally Latin for 'eye', this circular opening crowns the dome of Rome's Pantheon, letting both sunlight and occasional rain drop straight to the marble floor.","answer":"Oculus","acceptable":[]},
+      {"difficulty":4,"prompt":"Rising above neighboring side-aisle roofs, this elevated wall section is lined with tall windows designed to flood a cathedral nave with natural daylight.","answer":"Clerestory","acceptable":[]},
+      {"difficulty":5,"prompt":"Masterfully scaled at Istanbul's Hagia Sophia, this curved, triangular stone surface transitions smoothly from a square base of four arches up to a circular dome.","answer":"Pendentive","acceptable":[]}
     ]},
     { "title": "ART MOVEMENTS", "tier": 2, "topic": "misc", "clues": [
       {"difficulty":1,"prompt":"Andy Warhol's soup cans and Roy Lichtenstein's comic-book dots defined this bold 1950s and '60s movement lifted from mass media and consumer culture.","answer":"Pop art","acceptable":[]},
       {"difficulty":2,"prompt":"Quick, visible brushstrokes capturing fleeting outdoor light gave this French movement its name, taken from an 1872 Monet painting of Le Havre harbor.","answer":"Impressionism","acceptable":[]},
       {"difficulty":3,"prompt":"Melting pocket watches by Salvador Dalí and floating bowler hats by René Magritte typify this dream-fueled movement launched in Paris in the 1920s.","answer":"Surrealism","acceptable":[]},
       {"difficulty":4,"prompt":"Celebrated for sinuous 'whiplash' curves and botanical flourishes, this turn-of-the-century style shines in Alphonse Mucha's posters and Hector Guimard's Paris Métro entrances.","answer":"Art Nouveau","acceptable":[]},
-      {"difficulty":5,"prompt":"Founded by Walter Gropius in Weimar in 1919, this influential German school sought to unite fine art, craft, and mass-producible modern architecture.","answer":"Bauhaus","acceptable":["The Bauhaus"]}
+      {"difficulty":5,"prompt":"Founded by Walter Gropius in Weimar in 1919, this influential German school sought to unite fine art, craft, and mass-producible modern architecture.","answer":"Bauhaus","acceptable":["The Bauhaus"]},
+      {"difficulty":1,"prompt":"Sleek vertical lines, sunbursts, and gleaming chrome define this Jazz Age design style crowning New York's Chrysler Building and the Empire State Building.","answer":"Art Deco","acceptable":[]},
+      {"difficulty":2,"prompt":"Georges Seurat pioneered this painstaking technique, applying thousands of tiny dots of pure color side by side so the viewer's eye blends them from afar.","answer":"Pointillism","acceptable":[]},
+      {"difficulty":3,"prompt":"Centered in postwar New York, this bold movement encompassed both Jackson Pollock's energetic drip paintings and Mark Rothko's glowing blocks of color.","answer":"Abstract Expressionism","acceptable":[]},
+      {"difficulty":4,"prompt":"A shocked French critic nicknamed Henri Matisse and André Derain 'wild beasts' at a 1905 Paris exhibition, coining the name for this explosively colorful movement.","answer":"Fauvism","acceptable":[]},
+      {"difficulty":5,"prompt":"Meaning 'the Style' in Dutch, this 1917 movement championed by Piet Mondrian pared painting down to horizontal and vertical black lines, white space, and the three primary colors.","answer":"De Stijl","acceptable":["Neoplasticism"]}
     ]}
   ],
   "finals": [

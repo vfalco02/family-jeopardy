@@ -5,21 +5,46 @@
       {"difficulty":2,"prompt":"This spinning column of air drops from a thundercloud to the ground.","answer":"A tornado","acceptable":["Tornado","Twister"]},
       {"difficulty":3,"prompt":"You count the seconds after lightning to guess how far away this is.","answer":"Thunder","acceptable":["The storm"]},
       {"difficulty":4,"prompt":"This instrument measures how hot or cold the air is.","answer":"A thermometer","acceptable":["Thermometer"]},
-      {"difficulty":5,"prompt":"A hurricane's calm center goes by this body-part name.","answer":"The eye","acceptable":["Eye"]}
+      {"difficulty":5,"prompt":"A hurricane's calm center goes by this body-part name.","answer":"The eye","acceptable":["Eye"]},
+      {"difficulty":1,"prompt":"When air rushes from a region of high pressure toward low pressure—sometimes barely rustling leaves, sometimes flying a kite—you feel it as this.","answer":"Wind","acceptable":[]},
+      {"difficulty":2,"prompt":"When a region goes months or even years with far less rain or snow than usual, leaving reservoirs low and soil cracked, it's gripped by one of these dry spells.","answer":"A drought","acceptable":["Drought"]},
+      {"difficulty":3,"prompt":"Forecasts report this sticky measure as a percentage, comparing how much water vapor the air holds to the maximum it can hold at that temperature.","answer":"Humidity","acceptable":["Relative humidity"]},
+      {"difficulty":4,"prompt":"Racing west to east miles above the ground, this fast-moving ribbon of high-altitude wind steers storms across North America—and shaves time off eastbound flights.","answer":"The jet stream","acceptable":["Jet stream"]},
+      {"difficulty":5,"prompt":"Towering miles high until its flat top spreads into a dramatic anvil shape, this dense storm cloud brews lightning, heavy downpours, hail, and even tornadoes.","answer":"Cumulonimbus","acceptable":["Cumulonimbus cloud","Cumulonimbus clouds","A cumulonimbus","A cumulonimbus cloud"]}
     ]},
     { "title": "UNDER THE SEA", "tier": 1, "topic": "nature", "clues": [
       {"difficulty":1,"prompt":"This sea creature has five arms and can regrow one it loses.","answer":"A starfish","acceptable":["Starfish","Sea star"]},
       {"difficulty":2,"prompt":"Clownfish shelter safely among the stinging arms of this sea animal.","answer":"A sea anemone","acceptable":["Sea anemone","Anemone"]},
       {"difficulty":3,"prompt":"Australia's Great Barrier one of these is the largest living structure on Earth.","answer":"Reef","acceptable":["Coral reef","The Great Barrier Reef"]},
       {"difficulty":4,"prompt":"This shelled sea creature can snap its claws and walks sideways.","answer":"A crab","acceptable":["Crab"]},
-      {"difficulty":5,"prompt":"Dolphins and whales find their way by making sounds and listening for echoes, called this.","answer":"Echolocation","acceptable":[]}
+      {"difficulty":5,"prompt":"Dolphins and whales find their way by making sounds and listening for echoes, called this.","answer":"Echolocation","acceptable":[]},
+      {"difficulty":1,"prompt":"Equipped with three hearts, blue blood, and a doughnut-shaped brain, this clever eight-armed sea creature can squeeze its boneless body through openings the size of its beak.","answer":"An octopus","acceptable":[]},
+      {"difficulty":1,"prompt":"Clinging to seagrass with a curly, grasping tail, this tiny upright-swimming fish flips the script on parenting—the father carries the eggs in a brood pouch until they hatch.","answer":"A seahorse","acceptable":[]},
+      {"difficulty":2,"prompt":"Drifting on ocean currents without a brain, heart, or bones, this translucent, bell-shaped creature trails stinging tentacles and has floated in Earth's seas for over 500 million years.","answer":"A jellyfish","acceptable":[]},
+      {"difficulty":2,"prompt":"One of the smartest mammals in the sea, this playful toothed whale sleeps with just half of its brain at a time so it can swim up to breathe through its blowhole.","answer":"A dolphin","acceptable":[]},
+      {"difficulty":3,"prompt":"Hauling up onto Arctic ice floes, this whiskered marine mammal uses tusks up to three feet long to pull itself out of the water and scrape open breathing holes.","answer":"A walrus","acceptable":[]},
+      {"difficulty":3,"prompt":"Gliding smoothly like an underwater kite with wingspans topping 20 feet, this gentle filter feeder is a close cousin of sharks and holds the biggest brain of any fish.","answer":"A manta ray","acceptable":[]},
+      {"difficulty":4,"prompt":"Sporting eyes the size of dinner plates—among the biggest in the animal kingdom—this elusive ten-limbed mollusk inspired centuries of sailor legends about sea monsters.","answer":"A giant squid","acceptable":[]},
+      {"difficulty":4,"prompt":"Crunching algae off coral reefs with a fused, beak-like mouth, this colorful tropical fish helps create white-sand beaches—and often sleeps wrapped inside a protective mucus bubble.","answer":"A parrotfish","acceptable":[]},
+      {"difficulty":5,"prompt":"Packing spring-loaded, club-like claws that strike at over 50 miles per hour underwater—so fast they create popping bubbles that briefly flash with light—this rainbow-colored crustacean sees with 12 to 16 types of color receptors.","answer":"A mantis shrimp","acceptable":[]},
+      {"difficulty":5,"prompt":"Thought to have vanished alongside the dinosaurs 66 million years ago, this lobe-finned 'living fossil' fish stunned scientists when a live specimen turned up off South Africa in 1938.","answer":"A coelacanth","acceptable":[]}
     ]},
     { "title": "BREAKFAST TABLE", "tier": 1, "topic": "food", "clues": [
       {"difficulty":1,"prompt":"These flat round cakes are cooked on a griddle and stacked with syrup.","answer":"Pancakes","acceptable":["Pancake"]},
       {"difficulty":2,"prompt":"Maple syrup is boiled down from the sap of this tree.","answer":"The maple tree","acceptable":["Maple","Maple tree"]},
       {"difficulty":3,"prompt":"This breakfast drink is squeezed from a citrus fruit and is full of vitamin C.","answer":"Orange juice","acceptable":["OJ"]},
       {"difficulty":4,"prompt":"Eggs cooked and stirred in a pan until fluffy are called this.","answer":"Scrambled","acceptable":["Scrambled eggs"]},
-      {"difficulty":5,"prompt":"This breakfast grain is rolled flat and cooked into porridge.","answer":"Oats","acceptable":["Oatmeal","Oat"]}
+      {"difficulty":5,"prompt":"This breakfast grain is rolled flat and cooked into porridge.","answer":"Oats","acceptable":["Oatmeal","Oat"]},
+      {"difficulty":1,"prompt":"Cooked between two hinged metal plates, these crispy golden cakes come stamped with a checkerboard of deep pockets for syrup.","answer":"Waffles","acceptable":["belgian waffles"]},
+      {"difficulty":1,"prompt":"Crisped in a skillet until it sizzles, these smoky cured strips of pork often sit right beside eggs on a classic diner plate.","answer":"Bacon","acceptable":[]},
+      {"difficulty":2,"prompt":"Warm sliced bread in a pop-up appliance until it turns golden and crunchy, and it earns this simple morning name.","answer":"Toast","acceptable":[]},
+      {"difficulty":2,"prompt":"Baked into a gooey spiral and drizzled with thick white icing, this spicy sweet bun makes mall food courts smell irresistible.","answer":"Cinnamon roll","acceptable":["cinnamon bun"]},
+      {"difficulty":3,"prompt":"Despite its geographic name, this custard-dipped sliced bread is known in France as 'pain perdu,' meaning 'lost bread.'","answer":"French toast","acceptable":["pain perdu"]},
+      {"difficulty":3,"prompt":"Grated or shredded from potatoes and crisped in butter or oil, this golden diner side dish gets its name from its chopped-up pieces.","answer":"Hash browns","acceptable":["hashbrowns"]},
+      {"difficulty":4,"prompt":"This rich brunch classic stacks Canadian bacon and a poached egg on a toasted English muffin, crowned with warm hollandaise sauce.","answer":"Eggs Benedict","acceptable":[]},
+      {"difficulty":4,"prompt":"Renamed by John Harvey Kellogg after a rival trademarked 'granula,' this crunchy oat-and-nut blend has evolved into a favorite yogurt-parfait topper.","answer":"Granola","acceptable":[]},
+      {"difficulty":5,"prompt":"Popular across North Africa and the Middle East, this vibrant skillet breakfast poaches eggs right inside a spiced sauce of tomatoes, peppers, and onions.","answer":"Shakshuka","acceptable":["shakshouka"]},
+      {"difficulty":5,"prompt":"This traditional Mexican morning dish simmers fried corn tortilla quarters in red or green salsa, then tops them with crema, cheese, and eggs.","answer":"Chilaquiles","acceptable":[]}
     ]},
     { "title": "TOON TIME", "tier": 1, "topic": "screen", "clues": [
       {"difficulty":1,"prompt":"This Disney mouse first appeared on screen in 'Steamboat Willie'.","answer":"Mickey Mouse","acceptable":["Mickey"]},
@@ -31,28 +56,48 @@
       {"difficulty":2,"prompt":"In exchange for namesake dog treats, this cowardly Great Dane teams up with Shaggy and Mystery Inc. to unmask spooky villains.","answer":"Scooby-Doo","acceptable":["Scooby"]},
       {"difficulty":3,"prompt":"Known to his alien creator as Experiment 626, this mischievous blue troublemaker poses as a shelter dog adopted in Hawaii by a girl named Lilo.","answer":"Stitch","acceptable":["Experiment 626"]},
       {"difficulty":4,"prompt":"In Aardman's Oscar-winning shorts 'The Wrong Trousers' and 'A Close Shave,' this silent, knitting beagle repeatedly rescues his cheese-loving inventor owner, Wallace.","answer":"Gromit","acceptable":[]},
-      {"difficulty":5,"prompt":"In Brad Bird's 1999 animated debut set in 1957 Maine, nine-year-old Hogarth Hughes befriends this towering, 50-foot metal robot who idolizes Superman.","answer":"The Iron Giant","acceptable":["Iron Giant"]}
+      {"difficulty":5,"prompt":"In Brad Bird's 1999 animated debut set in 1957 Maine, nine-year-old Hogarth Hughes befriends this towering, 50-foot metal robot who idolizes Superman.","answer":"The Iron Giant","acceptable":["Iron Giant"]},
+      {"difficulty":1,"prompt":"First paired together by William Hanna and Joseph Barbera in 1940, this cat-and-mouse duo spent decades chasing each other through nearly wordless shorts.","answer":"Tom and Jerry","acceptable":[]},
+      {"difficulty":2,"prompt":"Though owned by Charlie Brown, this imaginative white beagle prefers typing novels atop his red doghouse or soaring as a World War I Flying Ace.","answer":"Snoopy","acceptable":[]},
+      {"difficulty":3,"prompt":"Every night on this 1990s cartoon spinoff, two lab mice scheme to take over the world, though one is a genius and the other mostly squeaks 'Narf.'","answer":"Pinky and the Brain","acceptable":[]},
+      {"difficulty":4,"prompt":"Created by Genndy Tartakovsky for Cartoon Network, this series follows a boy genius hiding a vast high-tech workshop behind his bedroom bookshelf from his meddling sister Dee Dee.","answer":"Dexter's Laboratory","acceptable":["Dexter's Lab"]},
+      {"difficulty":5,"prompt":"Elijah Wood voices Wirt, a shy teen wandering the autumn woods of the Unknown with his frog-carrying little brother Greg, in this 10-episode 2014 Cartoon Network miniseries.","answer":"Over the Garden Wall","acceptable":[]}
     ]},
     { "title": "FLAGS OF THE WORLD", "tier": 1, "topic": "geography", "clues": [
       {"difficulty":1,"prompt":"This country's flag shows a red maple leaf between two red bands.","answer":"Canada","acceptable":[]},
       {"difficulty":2,"prompt":"A red circle on a white field is the flag of this Asian country.","answer":"Japan","acceptable":[]},
       {"difficulty":3,"prompt":"This country's flag has 50 stars for its states.","answer":"The United States","acceptable":["United States","USA","America"]},
       {"difficulty":4,"prompt":"Green, white and orange stripes make the flag of this island nation west of Britain.","answer":"Ireland","acceptable":[]},
-      {"difficulty":5,"prompt":"The Union Jack and four red stars of the Southern Cross make up this Pacific nation's flag.","answer":"New Zealand","acceptable":[]}
+      {"difficulty":5,"prompt":"The Union Jack and four red stars of the Southern Cross make up this Pacific nation's flag.","answer":"New Zealand","acceptable":[]},
+      {"difficulty":1,"prompt":"Known as the Union Jack, this country's flag combines the crosses of St. George, St. Andrew, and St. Patrick.","answer":"The United Kingdom","acceptable":["United Kingdom","UK","Britain","Great Britain"]},
+      {"difficulty":2,"prompt":"Its white flag centers on a red-and-blue circle surrounded by four black sets of bars called trigrams.","answer":"South Korea","acceptable":["Republic of Korea"]},
+      {"difficulty":3,"prompt":"Along with Vatican City, this Alpine nation is one of only two sovereign countries whose national flag is a perfect square.","answer":"Switzerland","acceptable":[]},
+      {"difficulty":4,"prompt":"Adopted in 1994, this nation's bold flag uses a green Y-shape alongside black, gold, red, white, and blue — six colors in all.","answer":"South Africa","acceptable":[]},
+      {"difficulty":5,"prompt":"Divided diagonally into yellow and orange, this Himalayan kingdom's flag features Druk, a white dragon clutching jewels in its claws.","answer":"Bhutan","acceptable":[]}
     ]},
     { "title": "CASTLES & KNIGHTS", "tier": 1, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"A water-filled ditch dug around a castle for defense.","answer":"A moat","acceptable":["Moat"]},
       {"difficulty":2,"prompt":"Knights wore this metal suit into battle.","answer":"Armor","acceptable":["Armour","A suit of armor"]},
       {"difficulty":3,"prompt":"Knights charged each other with long lances in this contest.","answer":"Jousting","acceptable":["A joust","Joust"]},
       {"difficulty":4,"prompt":"This legendary British king pulled a sword from a stone.","answer":"King Arthur","acceptable":["Arthur"]},
-      {"difficulty":5,"prompt":"This heavy grated gate dropped down to block a castle's entrance.","answer":"A portcullis","acceptable":["Portcullis"]}
+      {"difficulty":5,"prompt":"This heavy grated gate dropped down to block a castle's entrance.","answer":"A portcullis","acceptable":["Portcullis"]},
+      {"difficulty":1,"prompt":"Hinged above a castle's moat, this heavy wooden plank entrance could be cranked up with chains to seal out approaching attackers.","answer":"A drawbridge","acceptable":["Drawbridge"]},
+      {"difficulty":2,"prompt":"Before full suits of solid steel took over, warriors wore this flexible shirt knitted together from thousands of tiny interlocking metal rings.","answer":"Chain mail","acceptable":["Chainmail","Mail"]},
+      {"difficulty":3,"prompt":"Painted across shields, tunics, and fluttering banners, this colorful personal emblem identified a knight's noble family on the battlefield.","answer":"A coat of arms","acceptable":["Coat of arms"]},
+      {"difficulty":4,"prompt":"Unlike a simple twisted-rope catapult, this medieval siege engine used a massive swinging counterweight to sling boulders high over castle walls.","answer":"A trebuchet","acceptable":["Trebuchet"]},
+      {"difficulty":5,"prompt":"Sharing its name with a famous London arts center, this fortified outer tower guarded the narrow approach leading up to a castle's main gatehouse.","answer":"A barbican","acceptable":["Barbican"]}
     ]},
     { "title": "SAY IT IN SPANISH", "tier": 1, "topic": "language", "clues": [
       {"difficulty":1,"prompt":"Spanish speakers greet you with this word.","answer":"Hola","acceptable":[]},
       {"difficulty":2,"prompt":"This Spanish word for 'thank you' is one of the first anyone learns.","answer":"Gracias","acceptable":[]},
       {"difficulty":3,"prompt":"'Uno, dos' and then this number.","answer":"Tres","acceptable":["Three"]},
       {"difficulty":4,"prompt":"'Perro' is Spanish for this common pet.","answer":"Dog","acceptable":[]},
-      {"difficulty":5,"prompt":"The Spanish word 'biblioteca' names this quiet building full of books.","answer":"A library","acceptable":["Library"]}
+      {"difficulty":5,"prompt":"The Spanish word 'biblioteca' names this quiet building full of books.","answer":"A library","acceptable":["Library"]},
+      {"difficulty":1,"prompt":"Spanish speakers wave farewell with 'adiós,' which translates to this English parting word.","answer":"Goodbye","acceptable":["Bye","Good-bye"]},
+      {"difficulty":2,"prompt":"Literally meaning 'by favor,' this polite two-word Spanish phrase is how you say 'please.'","answer":"Por favor","acceptable":[]},
+      {"difficulty":3,"prompt":"Stop by a Spanish bakery advertising fresh 'pan' and you'll leave with a loaf of this staple, not kitchen cookware.","answer":"Bread","acceptable":[]},
+      {"difficulty":4,"prompt":"Sharing its root with the planet Mars and the Roman god of war, 'martes' is the Spanish name for this day of the week.","answer":"Tuesday","acceptable":[]},
+      {"difficulty":5,"prompt":"English speakers often mix it up with 'biblioteca,' but if you want to buy a novel at a bookstore in Spain, ask for this eight-letter Spanish word.","answer":"Librería","acceptable":["Libreria","La librería","La libreria","Una librería","Una libreria"]}
     ]},
     { "title": "MINECRAFT WORLD", "tier": 1, "topic": "games", "clues": [
       {"difficulty":1,"prompt":"This green explosive mob hisses right before it blows up.","answer":"A creeper","acceptable":["Creeper"]},
@@ -71,56 +116,101 @@
       {"difficulty":2,"prompt":"This general crossed the Rubicon and was later assassinated on the Ides of March.","answer":"Julius Caesar","acceptable":["Caesar"]},
       {"difficulty":3,"prompt":"Romans built these arched stone channels to carry water into their cities.","answer":"Aqueducts","acceptable":["Aqueduct"]},
       {"difficulty":4,"prompt":"This Carthaginian general marched elephants over the Alps to attack Rome.","answer":"Hannibal","acceptable":[]},
-      {"difficulty":5,"prompt":"Rome's first emperor took this name, meaning 'revered one'.","answer":"Augustus","acceptable":["Caesar Augustus","Octavian"]}
+      {"difficulty":5,"prompt":"Rome's first emperor took this name, meaning 'revered one'.","answer":"Augustus","acceptable":["Caesar Augustus","Octavian"]},
+      {"difficulty":1,"prompt":"Draped in careful folds over one shoulder from a giant semicircle of wool, this formal white garment marked male citizens in Roman public life.","answer":"A toga","acceptable":["Toga"]},
+      {"difficulty":2,"prompt":"According to Rome's founding legend, these twin brothers were nursed by a she-wolf before a fierce quarrel decided whose name the new city would carry.","answer":"Romulus and Remus","acceptable":["Romulus & Remus"]},
+      {"difficulty":3,"prompt":"Rebuilt under Emperor Hadrian, this Roman temple still boasts the world's largest unreinforced concrete dome, lit by a round ceiling opening called an oculus.","answer":"The Pantheon","acceptable":["Pantheon"]},
+      {"difficulty":4,"prompt":"Widely regarded as Rome's greatest orator, this statesman and lawyer delivered blistering Senate speeches exposing the Catiline conspiracy in 63 BCE.","answer":"Cicero","acceptable":["Marcus Tullius Cicero"]},
+      {"difficulty":5,"prompt":"After splitting administration into the four-ruler Tetrarchy in 293 CE, this emperor voluntarily abdicated in 305 and retired to a palace in modern-day Croatia to grow cabbages.","answer":"Diocletian","acceptable":[]}
     ]},
     { "title": "FORCES & MOTION", "tier": 2, "topic": "science", "clues": [
       {"difficulty":1,"prompt":"This force pulls everything on Earth toward the ground.","answer":"Gravity","acceptable":[]},
       {"difficulty":2,"prompt":"This force slows things down when two surfaces rub together.","answer":"Friction","acceptable":[]},
       {"difficulty":3,"prompt":"He described three laws of motion and was supposedly inspired by a falling apple.","answer":"Isaac Newton","acceptable":["Newton"]},
       {"difficulty":4,"prompt":"Newton's third law says every action has an equal and opposite one of these.","answer":"Reaction","acceptable":["A reaction"]},
-      {"difficulty":5,"prompt":"This property of an object resists any change in its motion.","answer":"Inertia","acceptable":[]}
+      {"difficulty":5,"prompt":"This property of an object resists any change in its motion.","answer":"Inertia","acceptable":[]},
+      {"difficulty":1,"prompt":"This invisible force makes opposite poles attract and like poles repel, pulling iron objects and aligning a compass needle north.","answer":"Magnetism","acceptable":["magnetic force","a magnetic force"]},
+      {"difficulty":1,"prompt":"A seesaw and a crowbar are both examples of this simple machine, which pivots around a fixed point called a fulcrum.","answer":"A lever","acceptable":["lever"]},
+      {"difficulty":2,"prompt":"Unlike plain speed, this vector quantity measures both how fast an object travels and the direction it is heading.","answer":"Velocity","acceptable":[]},
+      {"difficulty":2,"prompt":"Calculated by multiplying an object's mass by its velocity, this 'quantity of motion' makes a rolling bowling ball far harder to stop than a tennis ball.","answer":"Momentum","acceptable":[]},
+      {"difficulty":3,"prompt":"Swing a bucket of water in a circle and this center-seeking net force pulls the bucket inward, keeping it on a curved path instead of flying straight off.","answer":"Centripetal force","acceptable":["centripetal"]},
+      {"difficulty":3,"prompt":"When air resistance pushing up on a skydiver balances gravity pulling down, the diver stops speeding up and falls at this maximum constant speed.","answer":"Terminal velocity","acceptable":[]},
+      {"difficulty":4,"prompt":"Named for a 17th-century English polymath who sparred with Newton, this law states that within its elastic limit, the force needed to stretch or compress a spring is proportional to the distance.","answer":"Hooke's law","acceptable":["Hooke law"]},
+      {"difficulty":4,"prompt":"This 18th-century Swiss scientist's principle links faster-flowing fluids to lower pressure, helping explain atomizers, carburetors, and curving baseballs.","answer":"Bernoulli's principle","acceptable":["Bernoulli principle","Bernoulli's law"]},
+      {"difficulty":5,"prompt":"Because Earth spins faster at the equator than near the poles, this apparent deflection bends winds to the right in the Northern Hemisphere and sets hurricanes spinning.","answer":"The Coriolis effect","acceptable":["Coriolis effect","Coriolis force","the Coriolis force"]},
+      {"difficulty":5,"prompt":"Watch a spinning top wobble so its tilted axis slowly traces a circle; this gyroscopic motion also makes Earth's axis complete a loop roughly every 26,000 years.","answer":"Precession","acceptable":["axial precession"]}
     ]},
     { "title": "MYTHIC CREATURES", "tier": 2, "topic": "myth", "clues": [
       {"difficulty":1,"prompt":"This white horse with a single spiral horn appears across European legend.","answer":"A unicorn","acceptable":["Unicorn"]},
       {"difficulty":2,"prompt":"This bird bursts into flame and is reborn from its own ashes.","answer":"A phoenix","acceptable":["Phoenix"]},
       {"difficulty":3,"prompt":"Greek myth's snake-haired Medusa was one of these three sisters.","answer":"The Gorgons","acceptable":["Gorgons","Gorgon"]},
       {"difficulty":4,"prompt":"This creature has the head and wings of an eagle and the body of a lion.","answer":"A griffin","acceptable":["Griffin","Gryphon"]},
-      {"difficulty":5,"prompt":"Half horse and half human, these beings tutored Greek heroes.","answer":"Centaurs","acceptable":["Centaur"]}
+      {"difficulty":5,"prompt":"Half horse and half human, these beings tutored Greek heroes.","answer":"Centaurs","acceptable":["Centaur"]},
+      {"difficulty":1,"prompt":"In Greek myth, this snow-white winged horse struck his hoof on Mount Helicon to spark the spring Hippocrene and later carried Bellerophon through the skies.","answer":"Pegasus","acceptable":[]},
+      {"difficulty":2,"prompt":"Described in ancient Greek legend as breathing fire, this hybrid monster combined a lion's head, a goat's head rising from its back, and a serpent for a tail.","answer":"The Chimera","acceptable":["Chimera","A chimera"]},
+      {"difficulty":3,"prompt":"Medieval European bestiaries hailed this dreaded reptile as the 'king of serpents,' claiming it hatched from a rooster's egg and could slay with a single glance.","answer":"A basilisk","acceptable":["Basilisk","The basilisk"]},
+      {"difficulty":4,"prompt":"In Scottish, Irish, and Faroese folklore, these gentle shapeshifters swim the oceans as seals before shedding their glossy pelts to walk on land as humans.","answer":"Selkies","acceptable":["Selkie","A selkie","The selkies"]},
+      {"difficulty":5,"prompt":"In Persia's epic Shahnameh, this gigantic, wise bird had watched the world's destruction three times over and raised the abandoned baby Zal in her mountain nest.","answer":"The Simurgh","acceptable":["Simurgh","Simorgh"]}
     ]},
     { "title": "EUROPEAN CITIES", "tier": 2, "topic": "geography", "clues": [
       {"difficulty":1,"prompt":"This city's canals are crossed by more than 400 bridges and it has no roads.","answer":"Venice","acceptable":[]},
       {"difficulty":2,"prompt":"The Acropolis and the Parthenon stand above this Greek capital.","answer":"Athens","acceptable":[]},
       {"difficulty":3,"prompt":"This German capital was split by a wall until 1989.","answer":"Berlin","acceptable":[]},
       {"difficulty":4,"prompt":"Gaudi's unfinished Sagrada Familia rises over this Spanish city.","answer":"Barcelona","acceptable":[]},
-      {"difficulty":5,"prompt":"This Czech capital on the Vltava river is known as the city of a hundred spires.","answer":"Prague","acceptable":[]}
+      {"difficulty":5,"prompt":"This Czech capital on the Vltava river is known as the city of a hundred spires.","answer":"Prague","acceptable":[]},
+      {"difficulty":1,"prompt":"Big Ben chimes beside the River Thames in this British capital, also home to Buckingham Palace.","answer":"London","acceptable":[]},
+      {"difficulty":2,"prompt":"Known as the Eternal City, this Italian capital surrounds the independent nation of Vatican City.","answer":"Rome","acceptable":[]},
+      {"difficulty":3,"prompt":"Famous for its semicircular canal rings, countless bicycles, and the Rijksmuseum, this city is the capital of the Netherlands.","answer":"Amsterdam","acceptable":[]},
+      {"difficulty":4,"prompt":"Built across seven hills where the Tagus River meets the Atlantic, this Portuguese capital is famous for its rattling yellow trams.","answer":"Lisbon","acceptable":[]},
+      {"difficulty":5,"prompt":"Founded by the Knights of St. John in 1566, this fortified Mediterranean port is the capital of Malta and the smallest capital in the EU by area.","answer":"Valletta","acceptable":[]}
     ]},
     { "title": "HOMOPHONES", "tier": 2, "topic": "language", "clues": [
       {"difficulty":1,"prompt":"This word sounds like 'to' and 'too' but means the number after one.","answer":"Two","acceptable":[]},
       {"difficulty":2,"prompt":"Words that sound alike but have different meanings and spellings go by this term.","answer":"Homophones","acceptable":["Homophone"]},
       {"difficulty":3,"prompt":"You listen with this, while over there is spelled h-e-r-e.","answer":"Hear","acceptable":[]},
       {"difficulty":4,"prompt":"This word for writing paper sounds exactly like the word for standing still.","answer":"Stationery","acceptable":["Stationary"]},
-      {"difficulty":5,"prompt":"A group of musicians and a sports arena share this sound, spelled b-a-n-d and b-a-n-n-e-d.","answer":"Band","acceptable":["Banned"]}
+      {"difficulty":5,"prompt":"A group of musicians and a sports arena share this sound, spelled b-a-n-d and b-a-n-n-e-d.","answer":"Band","acceptable":["Banned"]},
+      {"difficulty":1,"prompt":"This present-tense verb for enjoying the words in a book sounds identical to 'reed,' a tall grass growing beside a pond.","answer":"Read","acceptable":[]},
+      {"difficulty":2,"prompt":"A monarch's time on the throne sounds just like rainy-day drops and a horse's strap—give this five-letter royal spelling.","answer":"Reign","acceptable":[]},
+      {"difficulty":3,"prompt":"The walkway separating rows of theater seats shares its exact sound with a small island and the contraction for 'I will.'","answer":"Aisle","acceptable":[]},
+      {"difficulty":4,"prompt":"It has no 'R' anywhere in its spelling, yet this U.S. Army rank directly below brigadier general sounds identical to a piece of popcorn.","answer":"Colonel","acceptable":[]},
+      {"difficulty":5,"prompt":"Often striped with alternating dark and light mineral bands, this metamorphic rock is pronounced just like a compliment for a kind person.","answer":"Gneiss","acceptable":[]}
     ]},
     { "title": "OLYMPIC MOMENTS", "tier": 2, "topic": "sports", "clues": [
       {"difficulty":1,"prompt":"The modern Olympic Games were revived in 1896 in this country.","answer":"Greece","acceptable":[]},
       {"difficulty":2,"prompt":"This American swimmer has won more Olympic gold medals than anyone.","answer":"Michael Phelps","acceptable":["Phelps"]},
       {"difficulty":3,"prompt":"The Olympic flame is carried to the host city in this event before the Games.","answer":"The torch relay","acceptable":["Torch relay","The relay"]},
       {"difficulty":4,"prompt":"In gymnastics a perfect routine was once scored as this number.","answer":"10","acceptable":["Ten","A perfect 10"]},
-      {"difficulty":5,"prompt":"This Romanian gymnast scored the first perfect 10 in Olympic history in 1976.","answer":"Nadia Comaneci","acceptable":["Comaneci"]}
+      {"difficulty":5,"prompt":"This Romanian gymnast scored the first perfect 10 in Olympic history in 1976.","answer":"Nadia Comaneci","acceptable":["Comaneci"]},
+      {"difficulty":1,"prompt":"Making its Olympic debut at Paris 2024, this acrobatic street dance style crowned B-boy and B-girl medalists at Place de la Concorde.","answer":"Breakdancing","acceptable":["Breaking","Break dancing"]},
+      {"difficulty":2,"prompt":"Featuring Hall of Famers like Magic Johnson, Larry Bird, and Michael Jordan, this U.S. basketball squad cruised through Barcelona 1992 by an average margin of 43.8 points.","answer":"Dream Team","acceptable":["The Dream Team"]},
+      {"difficulty":3,"prompt":"When it opened the 2022 Winter Games, this Asian capital became the first city in history to host both the Summer and Winter Olympics.","answer":"Beijing","acceptable":[]},
+      {"difficulty":4,"prompt":"This French educator and historian founded the International Olympic Committee in 1894 and championed the revival of the modern Games two years later.","answer":"Pierre de Coubertin","acceptable":["Baron Pierre de Coubertin","Coubertin"]},
+      {"difficulty":5,"prompt":"Sitting in the shadow of Mont Blanc, this French Alpine resort town hosted the very first Winter Olympic Games, opening in January 1924.","answer":"Chamonix","acceptable":[]}
     ]},
     { "title": "MONEY MATTERS", "tier": 2, "topic": "misc", "clues": [
       {"difficulty":1,"prompt":"This currency is used across most of the European Union.","answer":"The euro","acceptable":["Euro"]},
       {"difficulty":2,"prompt":"The Japanese currency goes by this three-letter name.","answer":"Yen","acceptable":["The yen"]},
       {"difficulty":3,"prompt":"Before money existed, people swapped goods directly in this kind of trade.","answer":"Barter","acceptable":["Bartering"]},
       {"difficulty":4,"prompt":"This digital currency was invented in 2009 by someone called Satoshi Nakamoto.","answer":"Bitcoin","acceptable":[]},
-      {"difficulty":5,"prompt":"This word describes prices rising over time so money buys less.","answer":"Inflation","acceptable":[]}
+      {"difficulty":5,"prompt":"This word describes prices rising over time so money buys less.","answer":"Inflation","acceptable":[]},
+      {"difficulty":1,"prompt":"Represented by a stylized letter L for the Latin word 'libra', this official British currency is the world's oldest still in continuous use.","answer":"Pound sterling","acceptable":["The pound","Pound","British pound","Sterling"]},
+      {"difficulty":2,"prompt":"Instead of growing only on your starting deposit, your savings snowball faster under this method that calculates returns on both principal and past returns.","answer":"Compound interest","acceptable":[]},
+      {"difficulty":3,"prompt":"Common during home purchases, this legal arrangement lets a neutral third party hold funds safely until both buyer and seller meet every agreed condition.","answer":"Escrow","acceptable":[]},
+      {"difficulty":4,"prompt":"Taking its name from the Latin for 'let it be done', this modern type of money holds value by government decree rather than being backed by gold or silver.","answer":"Fiat currency","acceptable":["Fiat money","Fiat"]},
+      {"difficulty":5,"prompt":"From the French for 'judgment', this finance strategy profits by simultaneously buying an asset cheaply in one market and selling it for more in another.","answer":"Arbitrage","acceptable":[]}
     ]},
     { "title": "SPACE EXPLORERS", "tier": 2, "topic": "space", "clues": [
       {"difficulty":1,"prompt":"This rover has been exploring Mars since landing in 2012.","answer":"Curiosity","acceptable":[]},
       {"difficulty":2,"prompt":"Astronauts live and work aboard this orbiting laboratory, abbreviated ISS.","answer":"The International Space Station","acceptable":["ISS","International Space Station"]},
       {"difficulty":3,"prompt":"This American became the first woman in space in 1983.","answer":"Sally Ride","acceptable":["Ride"]},
       {"difficulty":4,"prompt":"Launched in 1977, these twin probes have now left the solar system.","answer":"Voyager","acceptable":["The Voyagers","Voyager 1 and 2"]},
-      {"difficulty":5,"prompt":"This infrared observatory, launched in 2021, succeeded Hubble as NASA's flagship telescope.","answer":"The James Webb Space Telescope","acceptable":["James Webb","JWST","Webb"]}
+      {"difficulty":5,"prompt":"This infrared observatory, launched in 2021, succeeded Hubble as NASA's flagship telescope.","answer":"The James Webb Space Telescope","acceptable":["James Webb","JWST","Webb"]},
+      {"difficulty":1,"prompt":"Shortly after Neil Armstrong stepped onto the Moon in July 1969, this Apollo 11 Lunar Module pilot followed him down the ladder as the second person on the lunar surface.","answer":"Buzz Aldrin","acceptable":["Aldrin","Edwin Aldrin"]},
+      {"difficulty":2,"prompt":"Riding Friendship 7 in February 1962, this former Marine pilot became the first American to orbit Earth—and flew back into space at age 77 aboard the shuttle Discovery.","answer":"John Glenn","acceptable":["Glenn"]},
+      {"difficulty":3,"prompt":"Twenty years before Sally Ride flew for NASA, this Soviet cosmonaut spent nearly three days aboard Vostok 6 in June 1963 as the first woman in space.","answer":"Valentina Tereshkova","acceptable":["Tereshkova"]},
+      {"difficulty":4,"prompt":"Working as a 'human computer' at NASA, this mathematician—played by Taraji P. Henson in 'Hidden Figures'—calculated trajectories for America's earliest crewed flights and Apollo 11.","answer":"Katherine Johnson","acceptable":["Johnson"]},
+      {"difficulty":5,"prompt":"Comparing glass photo plates with a blink comparator at Arizona's Lowell Observatory in 1930, this 24-year-old astronomer discovered Pluto.","answer":"Clyde Tombaugh","acceptable":["Tombaugh"]}
     ]}
   ],
   "finals": [
