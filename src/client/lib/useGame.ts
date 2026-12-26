@@ -21,6 +21,7 @@ export function useGame<S extends GameState | PublicState>(
   } | null>(null)
   const [canUndo, setCanUndo] = useState(false)
   const [onlineIds, setOnlineIds] = useState<string[]>([])
+  const [onlineMembers, setOnlineMembers] = useState<Record<string, string[]>>({})
   const [status, setStatus] = useState<Status>('connecting')
   const [denyReason, setDenyReason] = useState('')
   const ws = useRef<WebSocket | null>(null)
@@ -49,6 +50,7 @@ export function useGame<S extends GameState | PublicState>(
           setState(msg.state as S)
           setCanUndo(msg.canUndo)
           setOnlineIds(msg.onlineIds ?? [])
+          setOnlineMembers(msg.onlineMembers ?? {})
         } else if (msg.t === 'catalog') {
           setCatalog({ categories: msg.categories, finals: msg.finals })
         } else if (msg.t === 'joined') {
@@ -78,5 +80,5 @@ export function useGame<S extends GameState | PublicState>(
     if (sock?.readyState === WebSocket.OPEN) sock.send(JSON.stringify(msg))
   }, [])
 
-  return { state, catalog, canUndo, onlineIds, status, denyReason, send }
+  return { state, catalog, canUndo, onlineIds, onlineMembers, status, denyReason, send }
 }

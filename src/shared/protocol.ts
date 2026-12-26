@@ -18,12 +18,14 @@ export type ClientMsg =
   | { t: 'buzz:clear' }
   /** Toggle whether buzzers open automatically when a clue is revealed. */
   | { t: 'buzzer:autoOpen'; enabled: boolean }
-  /** A player buzzes in from their phone. */
-  | { t: 'buzz'; playerId: string }
-  /** A player joins the roster directly from their phone. */
-  | { t: 'player:join'; name: string }
-  /** A player phone claims (or releases) a player identity so others see who's taken. */
-  | { t: 'player:claim'; playerId: string | null }
+  /** A player (or teammate in team mode) buzzes in from their phone. */
+  | { t: 'buzz'; playerId: string; by?: string; clientId?: string }
+  /** A player or team joins the roster directly from their phone. */
+  | { t: 'player:join'; name: string; memberName?: string }
+  /** A player phone claims (or releases) a player/team identity so others see who's connected. */
+  | { t: 'player:claim'; playerId: string | null; memberName?: string }
+  /** Toggle team mode (multiple player phones sharing a team slot & buzzer). */
+  | { t: 'game:teamMode'; enabled: boolean }
   /** Host assigns which player is answering the Daily Double. */
   | { t: 'dd:player'; playerId: string }
   /** Player or host locks in the Daily Double wager and reveals the clue. */
@@ -43,8 +45,8 @@ export type ClientMsg =
   /** Advance to the next round's board (Jeopardy -> Double Jeopardy). */
   | { t: 'round:next' }
   | { t: 'final:start' }
-  | { t: 'final:wager'; playerId: string; amount: number }
-  | { t: 'final:response'; playerId: string; text: string }
+  | { t: 'final:wager'; playerId: string; amount: number; by?: string }
+  | { t: 'final:response'; playerId: string; text: string; by?: string }
   | { t: 'final:mark'; playerId: string; correct: boolean }
   /** Move the final round to its next stage. */
   | { t: 'final:advance' }
@@ -66,8 +68,22 @@ export type ClientMsg =
   | { t: 'undo' }
 
 export type ServerMsg =
-  | { t: 'state'; role: 'board' | 'player'; state: PublicState; canUndo: boolean; onlineIds: string[] }
-  | { t: 'state'; role: 'host'; state: GameState; canUndo: boolean; onlineIds: string[] }
+  | {
+      t: 'state'
+      role: 'board' | 'player'
+      state: PublicState
+      canUndo: boolean
+      onlineIds: string[]
+      onlineMembers: Record<string, string[]>
+    }
+  | {
+      t: 'state'
+      role: 'host'
+      state: GameState
+      canUndo: boolean
+      onlineIds: string[]
+      onlineMembers: Record<string, string[]>
+    }
   | { t: 'joined'; playerId: string }
   | { t: 'catalog'; categories: CatalogEntry[]; finals: CatalogFinal[] }
   | { t: 'denied'; reason: string }

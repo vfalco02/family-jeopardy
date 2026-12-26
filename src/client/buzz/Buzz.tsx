@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
-import { money } from '../lib/format.js'
+import { formatMembers, money } from '../lib/format.js'
 import { useCountdown } from '../lib/useCountdown.js'
 import type { ClientMsg } from '../../shared/protocol.js'
 import {
@@ -16,7 +16,21 @@ import {
 import './buzz.css'
 
 const PLAYER_KEY = 'fj.playerId'
+const MEMBER_KEY = 'fj.memberName'
+const CLIENT_KEY = 'fj.clientId'
 const SOUND_KEY = 'fj.buzzSound'
+
+const getClientId = () => {
+  try {
+    const existing = sessionStorage.getItem(CLIENT_KEY)
+    if (existing) return existing
+    const id = `c_${Math.random().toString(36).slice(2, 10)}${Date.now().toString(36)}`
+    sessionStorage.setItem(CLIENT_KEY, id)
+    return id
+  } catch {
+    return `c_${Math.random().toString(36).slice(2, 10)}`
+  }
+}
 
 /** Tiny synthesized chime — works offline and needs no audio assets. */
 function playChime(ctx: AudioContext | null, kind: 'win' | 'tap') {
@@ -45,8 +59,10 @@ function playChime(ctx: AudioContext | null, kind: 'win' | 'tap') {
 
 export default function Buzz() {
   const [playerId, setPlayerId] = useState(() => localStorage.getItem(PLAYER_KEY) ?? '')
+  const [memberName, setMemberName] = useState(() => localStorage.getItem(MEMBER_KEY) ?? '')
   const [nameDraft, setNameDraft] = useState('')
   const [soundOn, setSoundOn] = useState(() => localStorage.getItem(SOUND_KEY) !== 'off')
+  const [clientId] = useState(getClientId)
   const audioRef = useRef<AudioContext | null>(null)
   const prevWinnerRef = useRef<string | null>(null)
 
@@ -56,14 +72,25 @@ export default function Buzz() {
     else localStorage.removeItem(PLAYER_KEY)
   }, [])
 
-  const { state, onlineIds, status, send } = useGame<PublicState>('player', '', selectPlayer)
-  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs)
+  const updateMemberName = useCallback((value: string) => {
+    setMemberName(value)
+    if (value.trim()) localStorage.setItem(MEMBER_KEY, value)
+    else localStorage.removeItem(MEMBER_KEY)
+  }, [])
 
-  // Keep the server aware of which player this phone is using (including on reconnect).
+  const { state, onlineIds, onlineMembers, status, send } = useGame<PublicState>('player', '', selectPlayer)
+  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs)
+  const isTeams = !!state?.teamMode
+
+  // Keep the server aware of which player/team this phone is using (including on reconnect).
   useEffect(() => {
     if (status !== 'open') return
-    send({ t: 'player:claim', playerId: playerId || null })
-  }, [status, playerId, send])
+    send({
+      t: 'player:claim',
+      playerId: playerId || null,
+      memberName: isTeams ? memberName.trim() : '',
+    })
+  }, [status, playerId, memberName, isTeams, send])
 
   // Keep the phone screen awake so nobody misses a buzz while reading the TV.
   useEffect(() => {
@@ -96,15 +123,21 @@ export default function Buzz() {
 
   const me = state?.players.find((p) => p.id === playerId) ?? null
   const winnerId = state?.buzzer?.winnerId ?? null
+  const winnerClientId = state?.buzzer?.winnerClientId ?? null
 
-  // Celebrate with a chime + vibration the moment the server confirms you won the buzz.
+  // Celebrate with a chime + vibration the moment the server confirms you (or your team) won the buzz.
   useEffect(() => {
     if (winnerId && winnerId === me?.id && prevWinnerRef.current !== me.id) {
-      if (soundOn) playChime(audioRef.current, 'win')
-      navigator.vibrate?.([40, 30, 60])
+      const iWon = !isTeams || !winnerClientId || winnerClientId === clientId
+      if (iWon) {
+        if (soundOn) playChime(audioRef.current, 'win')
+        navigator.vibrate?.([40, 30, 60])
+      } else {
+        navigator.vibrate?.(25)
+      }
     }
     prevWinnerRef.current = winnerId
-  }, [winnerId, me?.id, soundOn])
+  }, [winnerId, winnerClientId, me?.id, isTeams, clientId, soundOn])
 
   if (!state) {
     return (
@@ -121,12 +154,30 @@ export default function Buzz() {
     return (
       <div className="buzz-shell">
         <div className="join-screen">
-          <div className="kicker">Player Buzzer</div>
-          <h1>Who are you?</h1>
+          <div className="kicker">{isTeams ? 'Team Buzzer' : 'Player Buzzer'}</div>
+          <h1>{isTeams ? 'Join a team' : 'Who are you?'}</h1>
+
+          {isTeams && (
+            <div className="member-input-box">
+              <label className="join-label" htmlFor="member-name-input">
+                Your name (shown when you buzz in)
+              </label>
+              <input
+                id="member-name-input"
+                placeholder="Your name (e.g. Alex)"
+                maxLength={20}
+                value={memberName}
+                onChange={(e) => updateMemberName(e.target.value)}
+              />
+            </div>
+          )}
+
           {state.players.length > 0 && (
             <div className="pick-list">
               {state.players.map((p) => {
-                const taken = onlineIds.includes(p.id)
+                const taken = !isTeams && onlineIds.includes(p.id)
+                const members = onlineMembers[p.id] ?? []
+                const memberText = formatMembers(members)
                 return (
                   <button
                     key={p.id}
@@ -142,9 +193,16 @@ export default function Buzz() {
                       selectPlayer(p.id)
                     }}
                   >
-                    <span className="nm">
-                      {p.name}
-                      {taken && <span className="in-use">In use</span>}
+                    <span className="pick-left">
+                      <span className="nm">
+                        {p.name}
+                        {taken && <span className="in-use">In use</span>}
+                      </span>
+                      {isTeams && (
+                        <span className={`pick-members${memberText ? '' : ' empty'}`}>
+                          {memberText ? `👥 ${memberText}` : 'Tap to join team'}
+                        </span>
+                      )}
                     </span>
                     <span className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
                   </button>
@@ -161,16 +219,26 @@ export default function Buzz() {
                 const trimmed = nameDraft.trim()
                 if (!trimmed) return
                 ensureAudio()
-                send({ t: 'player:join', name: trimmed })
+                send({
+                  t: 'player:join',
+                  name: trimmed,
+                  memberName: isTeams ? memberName.trim() : undefined,
+                })
                 setNameDraft('')
               }}
             >
               <div className="join-label">
-                {state.players.length > 0 ? 'Or join as a new player' : 'Enter your name to join'}
+                {isTeams
+                  ? state.players.length > 0
+                    ? 'Or create a new team'
+                    : 'Create a team to start'
+                  : state.players.length > 0
+                    ? 'Or join as a new player'
+                    : 'Enter your name to join'}
               </div>
               <div className="join-row">
                 <input
-                  placeholder="Your name"
+                  placeholder={isTeams ? 'Team name (e.g. Team Red)' : 'Your name'}
                   maxLength={20}
                   value={nameDraft}
                   onChange={(e) => setNameDraft(e.target.value)}
@@ -196,14 +264,17 @@ export default function Buzz() {
   const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
   const isMyPick = !active && !state.final && state.phase === 'board' && state.pickerId === me.id
   const lockedOut = !!buzzer?.lockedOut.includes(me.id)
+  const myMembers = onlineMembers[me.id] ?? []
+  const myMembersText = formatMembers(myMembers)
 
-  type Mode = 'idle' | 'picking' | 'locked' | 'open' | 'winner' | 'other' | 'lockedOut' | 'revealed'
+  type Mode = 'idle' | 'picking' | 'locked' | 'open' | 'winner' | 'teammate' | 'other' | 'lockedOut' | 'revealed'
   let mode: Mode = isMyPick ? 'picking' : 'idle'
   if (active && state.revealedAnswer) {
     mode = 'revealed'
   } else if (active && buzzer) {
-    if (winnerId === me.id) mode = 'winner'
-    else if (winnerId) mode = 'other'
+    if (winnerId === me.id) {
+      mode = isTeams && winnerClientId && winnerClientId !== clientId ? 'teammate' : 'winner'
+    } else if (winnerId) mode = 'other'
     else if (lockedOut) mode = 'lockedOut'
     else if (buzzer.open) mode = 'open'
     else mode = 'locked'
@@ -216,7 +287,12 @@ export default function Buzz() {
     const ctx = ensureAudio()
     if (soundOn) playChime(ctx, 'tap')
     navigator.vibrate?.(35)
-    send({ t: 'buzz', playerId: me.id })
+    send({
+      t: 'buzz',
+      playerId: me.id,
+      by: isTeams ? memberName.trim() || undefined : undefined,
+      clientId,
+    })
   }
 
   const toggleSound = () => {
@@ -240,12 +316,27 @@ export default function Buzz() {
               ? `${picker.name} is picking next`
               : 'Waiting for the next clue',
     },
-    picking: { main: 'YOUR PICK!', sub: 'Choose the next category & value' },
+    picking: {
+      main: isTeams ? "TEAM'S PICK!" : 'YOUR PICK!',
+      sub: isTeams ? 'Your team chooses the next category & value' : 'Choose the next category & value',
+    },
     locked: { main: 'WAIT', sub: 'Host will open buzzers after reading' },
-    open: { main: 'BUZZ!', sub: 'Tap now to answer' },
-    winner: { main: "YOU'RE IN!", sub: 'Give your answer!' },
-    other: { main: winner?.name ?? 'BUZZED', sub: 'Buzzed in — stand by for a steal' },
-    lockedOut: { main: 'LOCKED', sub: 'Already answered this clue' },
+    open: { main: 'BUZZ!', sub: isTeams ? `Tap to buzz in for ${me.name}` : 'Tap now to answer' },
+    winner: { main: "YOU'RE IN!", sub: isTeams ? `Give the answer for ${me.name}!` : 'Give your answer!' },
+    teammate: {
+      main: "TEAM'S IN!",
+      sub: buzzer?.winnerBy ? `${buzzer.winnerBy} buzzed in for ${me.name}!` : `A teammate buzzed in for ${me.name}!`,
+    },
+    other: {
+      main: winner?.name ?? 'BUZZED',
+      sub: buzzer?.winnerBy
+        ? `${buzzer.winnerBy} buzzed in — stand by for a steal`
+        : 'Buzzed in — stand by for a steal',
+    },
+    lockedOut: {
+      main: 'LOCKED',
+      sub: isTeams ? 'Your team already tried this clue' : 'Already answered this clue',
+    },
     revealed: { main: 'ANSWER', sub: 'Host will return to the board' },
   }
 
@@ -255,7 +346,8 @@ export default function Buzz() {
         <div className="me">
           <div className="nm">
             <span className={`conn-dot${status === 'open' ? ' live' : ''}`} />
-            {me.name}
+            <span className="nm-text">{me.name}</span>
+            {isTeams && memberName.trim() && <span className="me-tag">{memberName.trim()}</span>}
           </div>
           <div className={`sc${me.score < 0 ? ' neg' : ''}`}>{money(me.score)}</div>
         </div>
@@ -273,6 +365,17 @@ export default function Buzz() {
         </div>
       </header>
 
+      {isTeams && (
+        <div className="teammates-bar">
+          <span>
+            👥 {myMembers.length > 0 ? myMembersText : '1 buzzer'}
+          </span>
+          <span className="teammates-count">
+            {myMembers.length} {myMembers.length === 1 ? 'phone' : 'phones'}
+          </span>
+        </div>
+      )}
+
       {status !== 'open' && <div className="banner-bad">Reconnecting…</div>}
 
       {state.final ? (
@@ -280,6 +383,8 @@ export default function Buzz() {
           final={state.final}
           players={state.players}
           me={me}
+          teamMode={isTeams}
+          memberName={memberName.trim()}
           countdown={countdown}
           send={send}
         />
@@ -288,6 +393,7 @@ export default function Buzz() {
           dd={dd}
           ddPlayer={ddPlayer}
           me={me}
+          teamMode={isTeams}
           round={state.round}
           category={activeCategory ?? ''}
           prompt={active.prompt}
@@ -348,6 +454,7 @@ function DailyDoubleCard({
   dd,
   ddPlayer,
   me,
+  teamMode,
   round,
   category,
   prompt,
@@ -357,6 +464,7 @@ function DailyDoubleCard({
   dd: DailyDoubleState
   ddPlayer: Player | null
   me: Player
+  teamMode: boolean
   round: number
   category: string
   prompt: string
@@ -390,7 +498,9 @@ function DailyDoubleCard({
               lock(Number(draft) || 0)
             }}
           >
-            <div className="final-cap">Your wager (max {money(cap)})</div>
+            <div className="final-cap">
+              {teamMode ? `Your team's wager` : 'Your wager'} (max {money(cap)})
+            </div>
             <div className="quick-bets">
               <button
                 type="button"
@@ -431,7 +541,9 @@ function DailyDoubleCard({
       ) : (
         <>
           <div className="final-cap">
-            {isMine ? `Your clue for ${money(dd.wager)}` : `${ddPlayer?.name ?? 'Player'} for ${money(dd.wager)}`}
+            {isMine
+              ? `${teamMode ? "Your team's clue" : 'Your clue'} for ${money(dd.wager)}`
+              : `${ddPlayer?.name ?? (teamMode ? 'Team' : 'Player')} for ${money(dd.wager)}`}
           </div>
           <div className="clue-box">
             <div className="clue-prompt">{prompt}</div>
@@ -454,12 +566,16 @@ function FinalCard({
   final,
   players,
   me,
+  teamMode,
+  memberName,
   countdown,
   send,
 }: {
   final: PublicFinal
   players: Player[]
   me: Player
+  teamMode: boolean
+  memberName: string
   countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
   send: (m: ClientMsg) => void
 }) {
@@ -512,19 +628,21 @@ function FinalCard({
 
   const wagerReady = final.wagerReady.includes(me.id)
   const responseReady = final.responseReady.includes(me.id)
+  const wagerBy = teamMode ? final.wagerBy?.[me.id] : undefined
+  const responseBy = teamMode ? final.responseBy?.[me.id] : undefined
 
   const submitWager = (raw: number) => {
     const clamped = Math.max(0, Math.min(cap, Math.round(Number.isFinite(raw) ? raw : 0)))
     setWagerDraft(String(clamped))
     setLockedWager(clamped)
-    send({ t: 'final:wager', playerId: me.id, amount: clamped })
+    send({ t: 'final:wager', playerId: me.id, amount: clamped, by: teamMode ? memberName || undefined : undefined })
   }
 
   const submitAnswer = () => {
     const trimmed = answerDraft.trim().slice(0, 120)
     if (!trimmed) return
     setSubmittedAnswer(trimmed)
-    send({ t: 'final:response', playerId: me.id, text: trimmed })
+    send({ t: 'final:response', playerId: me.id, text: trimmed, by: teamMode ? memberName || undefined : undefined })
   }
 
   if (final.stage === 'results') {
@@ -570,7 +688,9 @@ function FinalCard({
 
       {final.stage === 'category' && (
         <>
-          <div className="final-cap">You can wager up to {money(cap)}</div>
+          <div className="final-cap">
+            {teamMode ? 'Your team can wager' : 'You can wager'} up to {money(cap)}
+          </div>
           <div className="muted">Waiting for the host to open wagers…</div>
         </>
       )}
@@ -583,7 +703,9 @@ function FinalCard({
             submitWager(Number(wagerDraft) || 0)
           }}
         >
-          <div className="final-cap">Enter your wager (max {money(cap)})</div>
+          <div className="final-cap">
+            {teamMode ? "Enter your team's wager" : 'Enter your wager'} (max {money(cap)})
+          </div>
           <div className="quick-bets">
             <button type="button" className="quick-btn" onClick={() => setWagerDraft('0')}>
               $0
@@ -613,11 +735,13 @@ function FinalCard({
           </button>
           {wagerReady && (
             <div className="final-saved">
-              ✓ Wager locked in{lockedWager !== null ? ` (${money(lockedWager)})` : ''}
+              ✓ {teamMode ? 'Team wager' : 'Wager'} locked in
+              {wagerBy ? ` by ${wagerBy}` : ''}
+              {lockedWager !== null ? ` (${money(lockedWager)})` : ''}
             </div>
           )}
           <div className="muted">
-            {final.wagerReady.length} of {players.length} players ready
+            {final.wagerReady.length} of {players.length} {teamMode ? 'teams' : 'players'} ready
           </div>
         </form>
       )}
@@ -649,7 +773,7 @@ function FinalCard({
             type="text"
             maxLength={120}
             autoComplete="off"
-            placeholder="Type your answer…"
+            placeholder={teamMode ? "Type your team's answer…" : 'Type your answer…'}
             value={answerDraft}
             onChange={(e) => setAnswerDraft(e.target.value)}
           />
@@ -658,11 +782,13 @@ function FinalCard({
           </button>
           {responseReady && (
             <div className="final-saved">
-              ✓ Answer submitted{submittedAnswer ? `: “${submittedAnswer}”` : ''}
+              ✓ {teamMode ? 'Team answer' : 'Answer'} submitted
+              {responseBy ? ` by ${responseBy}` : ''}
+              {submittedAnswer ? `: “${submittedAnswer}”` : ''}
             </div>
           )}
           <div className="muted">
-            {final.responseReady.length} of {players.length} answers in
+            {final.responseReady.length} of {players.length} {teamMode ? 'team answers' : 'answers'} in
           </div>
         </form>
       )}

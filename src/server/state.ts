@@ -97,6 +97,7 @@ const blankGame = (): GameState => ({
   timerDurationMs: null,
   showQr: false,
   tvSoundOn: true,
+  teamMode: false,
   boardId: null,
   final: null,
   generating: null,
@@ -140,8 +141,10 @@ export const publicView = (s: GameState): PublicState => {
     answer: s.final.stage === 'results' ? s.final.answer : null,
     wagers: s.final.stage === 'results' ? s.final.wagers : {},
     wagerReady: s.final.wagerReady,
+    wagerBy: s.final.wagerBy ?? {},
     responses: s.final.stage === 'results' ? s.final.responses : {},
     responseReady: Object.keys(s.final.responses),
+    responseBy: s.final.responseBy ?? {},
     marks: s.final.stage === 'results' ? s.final.marks : {},
   },
   }
@@ -176,6 +179,7 @@ export class Game {
     const players = this.state.players.map((p) => ({ ...p, score: 0 }))
     const autoOpenBuzzers = this.state.autoOpenBuzzers
     const tvSoundOn = this.state.tvSoundOn
+    const teamMode = this.state.teamMode
     // blankGame, not newGame: newGame deals from the bank and marks those
     // categories played, which would burn a random 12 every time the host
     // installs a board they chose themselves.
@@ -185,6 +189,7 @@ export class Game {
       players,
       autoOpenBuzzers,
       tvSoundOn,
+      teamMode,
       rounds: placeDailyDoubles(board.rounds),
       boardId: board.id,
       bankFinal: board.final ?? null,
@@ -205,11 +210,14 @@ export class Game {
       timerDurationMs: state.timerDurationMs ?? null,
       showQr: state.showQr ?? false,
       tvSoundOn: state.tvSoundOn ?? true,
+      teamMode: state.teamMode ?? false,
       final: state.final
         ? {
             ...state.final,
             wagerReady: state.final.wagerReady ?? [],
+            wagerBy: state.final.wagerBy ?? {},
             responses: state.final.responses ?? {},
+            responseBy: state.final.responseBy ?? {},
           }
         : null,
     }
@@ -336,7 +344,7 @@ export class Game {
         const anyoneLeft =
           s.players.length === 0 || s.players.some((p) => !buzzer.lockedOut.includes(p.id))
         if (!anyoneLeft) return false
-        s.buzzer = { ...buzzer, open: true, winnerId: null }
+        s.buzzer = { ...buzzer, open: true, winnerId: null, winnerBy: null, winnerClientId: null }
         return true
       }
 
@@ -349,6 +357,8 @@ export class Game {
       case 'buzz:clear': {
         if (from !== 'host' || !s.active || !s.buzzer || !s.buzzer.winnerId) return false
         s.buzzer.winnerId = null
+        s.buzzer.winnerBy = null
+        s.buzzer.winnerClientId = null
         s.buzzer.open =
           s.players.length === 0 || s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
         s.timerEndsAt = null
@@ -360,6 +370,17 @@ export class Game {
         if (from !== 'host') return false
         if (s.autoOpenBuzzers === msg.enabled) return false
         s.autoOpenBuzzers = msg.enabled
+        return true
+      }
+
+      case 'game:teamMode': {
+        if (from !== 'host') return false
+        if (s.teamMode === msg.enabled) return false
+        this.snapshot()
+        s.teamMode = msg.enabled
+        if (!msg.enabled && s.buzzer) {
+          s.buzzer.winnerBy = null
+        }
         return true
       }
 
@@ -377,6 +398,8 @@ export class Game {
         if (!s.players.some((p) => p.id === msg.playerId)) return false
         if (s.buzzer.lockedOut.includes(msg.playerId)) return false
         s.buzzer.winnerId = msg.playerId
+        s.buzzer.winnerBy = s.teamMode ? msg.by?.trim().slice(0, 20) || null : null
+        s.buzzer.winnerClientId = msg.clientId?.trim().slice(0, 40) || null
         s.buzzer.open = false
         s.timerEndsAt = Date.now() + BUZZ_TIMER_MS
         s.timerDurationMs = BUZZ_TIMER_MS
@@ -420,6 +443,8 @@ export class Game {
             s.buzzer.lockedOut.push(msg.playerId)
           }
           s.buzzer.winnerId = null
+          s.buzzer.winnerBy = null
+          s.buzzer.winnerClientId = null
           s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
           s.timerEndsAt = null
           s.timerDurationMs = null
@@ -463,6 +488,8 @@ export class Game {
           s.buzzer.lockedOut = s.buzzer.lockedOut.filter((id) => id !== msg.id)
           if (s.buzzer.winnerId === msg.id) {
             s.buzzer.winnerId = null
+            s.buzzer.winnerBy = null
+            s.buzzer.winnerClientId = null
             s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
           }
         }
@@ -509,7 +536,9 @@ export class Game {
           stage: 'category',
           wagers: {},
           wagerReady: [],
+          wagerBy: {},
           responses: {},
+          responseBy: {},
           marks: {},
         }
         for (const p of s.players) s.final.wagers[p.id] = 0
@@ -528,11 +557,17 @@ export class Game {
         const player = s.players.find((p) => p.id === msg.playerId)
         if (!player || !Number.isFinite(msg.amount)) return false
         const amount = clamp(Math.round(msg.amount), 0, wagerCap(player.score))
+        const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
         const alreadyReady = s.final.wagerReady.includes(player.id)
-        if (alreadyReady && s.final.wagers[player.id] === amount) return false
+        if (alreadyReady && s.final.wagers[player.id] === amount && (!by || s.final.wagerBy?.[player.id] === by)) {
+          return false
+        }
         if (from === 'host') this.snapshot()
         s.final.wagers[player.id] = amount
         if (!alreadyReady) s.final.wagerReady.push(player.id)
+        s.final.wagerBy = s.final.wagerBy ?? {}
+        if (by) s.final.wagerBy[player.id] = by
+        else delete s.final.wagerBy[player.id]
         return true
       }
 
@@ -541,8 +576,14 @@ export class Game {
         if (!s.players.some((p) => p.id === msg.playerId)) return false
         const text = msg.text.trim().slice(0, 120)
         if (!text) return false
-        if (s.final.responses[msg.playerId] === text) return false
+        const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
+        if (s.final.responses[msg.playerId] === text && (!by || s.final.responseBy?.[msg.playerId] === by)) {
+          return false
+        }
         s.final.responses[msg.playerId] = text
+        s.final.responseBy = s.final.responseBy ?? {}
+        if (by) s.final.responseBy[msg.playerId] = by
+        else delete s.final.responseBy[msg.playerId]
         return true
       }
 
@@ -586,7 +627,8 @@ export class Game {
         const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
-        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn }
+        const teamMode = s.teamMode
+        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn, teamMode }
         return true
       }
 
@@ -596,7 +638,8 @@ export class Game {
         const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
-        this.state = { ...newGame(), players, autoOpenBuzzers, tvSoundOn }
+        const teamMode = s.teamMode
+        this.state = { ...newGame(), players, autoOpenBuzzers, tvSoundOn, teamMode }
         return true
       }
 

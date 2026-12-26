@@ -66,10 +66,19 @@ const server = createServer(app)
 const wss = new WebSocketServer({ server, path: '/ws' })
 
 type Role = 'board' | 'host' | 'player'
+type Claim = { playerId: string; memberName: string }
 const roles = new WeakMap<WebSocket, Role>()
-const claims = new Map<WebSocket, string>()
+const claims = new Map<WebSocket, Claim>()
 
-const onlineIds = () => [...new Set(claims.values())]
+const onlineIds = () => [...new Set([...claims.values()].map((c) => c.playerId))]
+
+const onlineMembers = (): Record<string, string[]> => {
+  const byId: Record<string, string[]> = {}
+  for (const { playerId, memberName } of claims.values()) {
+    ;(byId[playerId] ??= []).push(memberName)
+  }
+  return byId
+}
 
 const send = (ws: WebSocket, msg: ServerMsg) => {
   if (ws.readyState === ws.OPEN) ws.send(JSON.stringify(msg))
@@ -77,13 +86,21 @@ const send = (ws: WebSocket, msg: ServerMsg) => {
 
 const stateFor = (role: Role): ServerMsg =>
   role === 'host'
-    ? { t: 'state', role: 'host', state: game.state, canUndo: game.canUndo, onlineIds: onlineIds() }
+    ? {
+        t: 'state',
+        role: 'host',
+        state: game.state,
+        canUndo: game.canUndo,
+        onlineIds: onlineIds(),
+        onlineMembers: onlineMembers(),
+      }
     : {
         t: 'state',
         role,
         state: publicView(game.state),
         canUndo: game.canUndo,
         onlineIds: onlineIds(),
+        onlineMembers: onlineMembers(),
       }
 
 const broadcast = (persist = true) => {
@@ -208,7 +225,10 @@ wss.on('connection', (ws) => {
       if (role !== 'player' && role !== 'host') return
       const res = game.joinPlayer(msg.name)
       if (!res) return send(ws, { t: 'error', message: 'Could not join game (empty name or game is full).' })
-      if (role === 'player') claims.set(ws, res.id)
+      if (role === 'player') {
+        const memberName = msg.memberName?.trim().slice(0, 20) ?? ''
+        claims.set(ws, { playerId: res.id, memberName })
+      }
       send(ws, { t: 'joined', playerId: res.id })
       broadcast(res.added)
       return
@@ -216,9 +236,13 @@ wss.on('connection', (ws) => {
 
     if (msg.t === 'player:claim') {
       if (role !== 'player') return
+      const prev = claims.get(ws)
       if (msg.playerId && game.state.players.some((p) => p.id === msg.playerId)) {
-        claims.set(ws, msg.playerId)
+        const memberName = msg.memberName?.trim().slice(0, 20) ?? ''
+        if (prev?.playerId === msg.playerId && prev.memberName === memberName) return
+        claims.set(ws, { playerId: msg.playerId, memberName })
       } else {
+        if (!prev) return
         claims.delete(ws)
       }
       broadcast(false)
@@ -226,8 +250,14 @@ wss.on('connection', (ws) => {
     }
 
     const changed = msg.t === 'undo' ? role === 'host' && game.undo() : game.apply(msg, role)
-    if (changed) broadcast()
-    else send(ws, stateFor(role)) // keep a rejected client in sync
+    if (changed) {
+      if (msg.t === 'player:remove') {
+        for (const [sock, claim] of claims) {
+          if (claim.playerId === msg.id) claims.delete(sock)
+        }
+      }
+      broadcast()
+    } else send(ws, stateFor(role)) // keep a rejected client in sync
   })
 
   ws.on('close', () => {

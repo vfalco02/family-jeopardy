@@ -36,9 +36,13 @@ export type Cursor = { cat: number; clue: number }
 export type BuzzerState = {
   /** Whether players can currently buzz in. */
   open: boolean
-  /** Player who buzzed in first and holds the floor, or null. */
+  /** Player or team who buzzed in first and holds the floor, or null. */
   winnerId: string | null
-  /** Players who already missed this clue and cannot buzz again until the next clue. */
+  /** In team mode, the teammate name who pressed the buzzer, or null. */
+  winnerBy?: string | null
+  /** Opaque per-tab client ID that won the buzz, so teammates see "TEAM'S IN" vs "YOU'RE IN". */
+  winnerClientId?: string | null
+  /** Players or teams who already missed this clue and cannot buzz again until the next clue. */
   lockedOut: string[]
 }
 
@@ -63,8 +67,12 @@ export type FinalRound = {
   wagers: Record<string, number>
   /** Player IDs who have locked in a wager. */
   wagerReady: string[]
+  /** In team mode, playerId -> teammate name who last locked in the wager. */
+  wagerBy?: Record<string, string>
   /** playerId -> typed Final Jeopardy response. Secret until results. */
   responses: Record<string, string>
+  /** In team mode, playerId -> teammate name who last submitted the response. */
+  responseBy?: Record<string, string>
   /** playerId -> got it right. Absent means not adjudicated yet. */
   marks: Record<string, boolean>
 }
@@ -98,6 +106,8 @@ export type GameState = {
   showQr: boolean
   /** Whether TV board sound effects are enabled (controlled from /host or /board). */
   tvSoundOn: boolean
+  /** When true, contestants are teams and multiple player phones can share a team buzzer. */
+  teamMode: boolean
   /** Set when a board came from Claude; null for the built-in sample. */
   boardId: string | null
   final: FinalRound | null

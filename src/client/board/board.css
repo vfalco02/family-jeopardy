@@ -271,6 +271,12 @@ body {
 
 .pick-badge { color: var(--team-color, var(--yellow)); }
 
+.player-info {
+  min-width: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+
 .player .name {
   font-family: var(--font-display);
   font-size: 1.35rem;
@@ -280,6 +286,23 @@ body {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.player .team-roster {
+  font-family: var(--font-geo);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qr-pill-sub {
+  font-family: var(--font-geo);
+  font-weight: 700;
+  text-transform: none;
+  opacity: 0.8;
 }
 
 .player .score {

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
-import { money } from '../lib/format.js'
+import { formatMembers, money } from '../lib/format.js'
 import { qrSvgData } from '../lib/qr.js'
 import { playSound, unlockAudio } from '../lib/sound.js'
 import { useAppOrigin } from '../lib/useBuzzUrl.js'
@@ -12,7 +12,7 @@ const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8
 const PLAYER_COLORS = ['#2cf6ff', '#ff4d94', '#b8ff2c', '#ffe600', '#b983ff', '#ff8533', '#5ce1e6', '#ff99cc']
 
 export default function Board() {
-  const { state, status, send } = useGame<PublicState>('board', '')
+  const { state, onlineMembers, status, send } = useGame<PublicState>('board', '')
   const appOrigin = useAppOrigin()
   const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
   const soundOn = state?.tvSoundOn ?? true
@@ -172,6 +172,8 @@ export default function Board() {
         mode={qrMode}
         onMode={setQrMode}
         players={state.players}
+        teamMode={state.teamMode}
+        onlineMembers={onlineMembers}
         sub="Waiting on the host to pick categories · Press ◀ ▶ to switch Player / Host QR"
       />
     )
@@ -265,20 +267,28 @@ export default function Board() {
 
       <div className="scores">
         {state.players.length === 0 ? (
-          <div className="player empty">Add players on the host phone or scan QR to join</div>
+          <div className="player empty">
+            {state.teamMode
+              ? 'Add teams on the host phone or scan QR to join'
+              : 'Add players on the host phone or scan QR to join'}
+          </div>
         ) : (
           state.players.map((p, idx) => {
             const picking = state.pickerId === p.id
             const pColor = PLAYER_COLORS[idx % PLAYER_COLORS.length]!
+            const memberText = state.teamMode ? formatMembers(onlineMembers[p.id]) : ''
             return (
               <div
                 key={p.id}
                 className={`player${picking ? ' picking' : ''}`}
                 style={{ '--team-color': pColor } as React.CSSProperties}
               >
-                <div className="name">
-                  {picking && <span className="pick-badge">★ </span>}
-                  {p.name}
+                <div className="player-info">
+                  <div className="name">
+                    {picking && <span className="pick-badge">★ </span>}
+                    {p.name}
+                  </div>
+                  {memberText && <div className="team-roster">{memberText}</div>}
                 </div>
                 <div className={`score${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
               </div>
@@ -332,14 +342,21 @@ export default function Board() {
                 <div className="clue-buzz won">🔥 {ddPlayer?.name ?? 'Daily Double'} · {money(dd.wager)}</div>
               ) : buzzWinner ? (
                 <div className="clue-footer">
-                  <div className="clue-buzz won">⚡ {buzzWinner.name} buzzed in!</div>
+                  <div className="clue-buzz won">
+                    ⚡ {buzzWinner.name}
+                    {buzzer?.winnerBy ? ` · ${buzzer.winnerBy}` : ''} buzzed in!
+                  </div>
                   {countdown.active && <TimerBar countdown={countdown} />}
                 </div>
               ) : buzzer?.open ? (
                 <div className="clue-buzz open">🔔 Buzzers Open!</div>
               ) : (
                 <div className="clue-hint">
-                  {allTried ? 'Everyone tried' : 'Answer in the form of a question'}
+                  {allTried
+                    ? state.teamMode
+                      ? 'Every team tried'
+                      : 'Everyone tried'
+                    : 'Answer in the form of a question'}
                 </div>
               )}
             </div>
@@ -353,6 +370,8 @@ export default function Board() {
           mode={qrMode}
           onMode={setQrMode}
           players={state.players}
+          teamMode={state.teamMode}
+          onlineMembers={onlineMembers}
           sub="Pick a clue or hide QR on host · Press ◀ ▶ to switch Player / Host QR"
         />
       )}
@@ -532,12 +551,16 @@ function JoinQrScreen({
   mode,
   onMode,
   players,
+  teamMode,
+  onlineMembers,
   sub,
 }: {
   origin: string
   mode: 'buzz' | 'host'
   onMode: (m: 'buzz' | 'host') => void
   players: { id: string; name: string }[]
+  teamMode: boolean
+  onlineMembers: Record<string, string[]>
   sub: string
 }) {
   const url = `${origin}/${mode}`
@@ -555,7 +578,7 @@ function JoinQrScreen({
               className={`qr-tab${!isHost ? ' active' : ''}`}
               onClick={() => onMode('buzz')}
             >
-              🔔 Players
+              {teamMode ? '👥 Teams' : '🔔 Players'}
             </button>
             <button
               type="button"
@@ -580,7 +603,11 @@ function JoinQrScreen({
 
         <div className="qr-info">
           <div className="qr-heading">
-            {isHost ? 'Scan for host controls' : 'Scan to set up buzzers'}
+            {isHost
+              ? 'Scan for host controls'
+              : teamMode
+                ? 'Scan to join a team & buzz in'
+                : 'Scan to set up buzzers'}
           </div>
           <div className="qr-url">{url}</div>
           <div className="qr-roster">
@@ -591,15 +618,21 @@ function JoinQrScreen({
             ) : (
               <>
                 <div className="qr-roster-label">
-                  {players.length > 0 ? `Players joined (${players.length})` : 'Scan with your phone camera'}
+                  {players.length > 0
+                    ? `${teamMode ? 'Teams' : 'Players'} joined (${players.length})`
+                    : 'Scan with your phone camera'}
                 </div>
                 {players.length > 0 && (
                   <div className="qr-pills">
-                    {players.map((p) => (
-                      <span key={p.id} className="qr-pill">
-                        {p.name}
-                      </span>
-                    ))}
+                    {players.map((p) => {
+                      const memberText = teamMode ? formatMembers(onlineMembers[p.id]) : ''
+                      return (
+                        <span key={p.id} className="qr-pill">
+                          {p.name}
+                          {memberText && <span className="qr-pill-sub"> ({memberText})</span>}
+                        </span>
+                      )
+                    })}
                   </div>
                 )}
               </>

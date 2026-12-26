@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
-import { money } from '../lib/format.js'
+import { formatMembers, money } from '../lib/format.js'
 import { useBuzzUrl } from '../lib/useBuzzUrl.js'
 import type { CatalogEntry, CatalogFinal } from '../../server/bank.js'
 import type { ClientMsg } from '../../shared/protocol.js'
@@ -25,7 +25,7 @@ export default function Host() {
   const [name, setName] = useState('')
   const [topics, setTopics] = useState('')
   const [building, setBuilding] = useState(false)
-  const { state, catalog, canUndo, onlineIds, status, denyReason, send } = useGame<GameState>('host', pin)
+  const { state, catalog, canUndo, onlineIds, onlineMembers, status, denyReason, send } = useGame<GameState>('host', pin)
   const buzzUrl = useBuzzUrl()
 
   // Keep the screen awake — a host phone that sleeps mid-round is useless.
@@ -83,18 +83,26 @@ export default function Host() {
   const picker = state.pickerId
     ? state.players.find((p) => p.id === state.pickerId) ?? null
     : null
+  const isTeams = state.teamMode
 
   return (
     <>
       {status !== 'open' && <div className="status bad">Reconnecting…</div>}
 
       {state.final ? (
-        <FinalPanel final={state.final} players={state.players} send={send} canUndo={canUndo} />
+        <FinalPanel
+          final={state.final}
+          players={state.players}
+          teamMode={isTeams}
+          send={send}
+          canUndo={canUndo}
+        />
       ) : active && dd ? (
         <DailyDoubleHostPanel
           dd={dd}
           ddPlayer={ddPlayer}
           players={state.players}
+          teamMode={isTeams}
           round={state.round}
           category={activeCategory ?? ''}
           prompt={active.prompt}
@@ -136,7 +144,10 @@ export default function Host() {
                       </div>
                       <div className="award-row">
                         <div className="nm">
-                          {buzzWinner.name}{' '}
+                          {buzzWinner.name}
+                          {buzzer.winnerBy && (
+                            <span className="buzz-by"> · {buzzer.winnerBy}</span>
+                          )}{' '}
                           <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
                             {money(buzzWinner.score)}
                           </span>
@@ -174,9 +185,9 @@ export default function Host() {
                 </div>
               )}
 
-              <h2>Who answered?</h2>
+              <h2>{isTeams ? 'Which team answered?' : 'Who answered?'}</h2>
               {state.players.length === 0 ? (
-                <div className="status">Add players below first.</div>
+                <div className="status">Add {isTeams ? 'teams' : 'players'} below first.</div>
               ) : (
                 <div className="award">
                   {state.players.map((p) => {
@@ -262,22 +273,48 @@ export default function Host() {
         </>
       )}
 
-      <h2>Players</h2>
+      <h2>{isTeams ? 'Teams' : 'Players'}</h2>
       <div className="players">
-        {state.players.map((p) => (
-          <div className="player-row" key={p.id}>
-            <div className="who">
-              <div className="nm">
-                {onlineIds.includes(p.id) && <span className="online-dot" title="Phone connected" />}
-                {p.name}
+        <div className="mode-toggle" role="group" aria-label="Game mode">
+          <button
+            type="button"
+            className={`mode-opt${!isTeams ? ' active' : ''}`}
+            onClick={() => send({ t: 'game:teamMode', enabled: false })}
+          >
+            👤 Solo
+          </button>
+          <button
+            type="button"
+            className={`mode-opt${isTeams ? ' active' : ''}`}
+            onClick={() => send({ t: 'game:teamMode', enabled: true })}
+          >
+            👥 Teams
+          </button>
+        </div>
+
+        {state.players.map((p) => {
+          const members = onlineMembers[p.id] ?? []
+          const memberSummary = formatMembers(members)
+          return (
+            <div className="player-row" key={p.id}>
+              <div className="who">
+                <div className="nm">
+                  {onlineIds.includes(p.id) && <span className="online-dot" title="Phone connected" />}
+                  {p.name}
+                </div>
+                {isTeams && (
+                  <div className={`team-members${memberSummary ? '' : ' empty'}`}>
+                    {memberSummary ? `👥 ${memberSummary}` : 'No phones connected'}
+                  </div>
+                )}
+                <div className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
               </div>
-              <div className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
+              <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: -100 })}>−100</button>
+              <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: 100 })}>+100</button>
+              <button className="tiny ghost" onClick={() => send({ t: 'player:remove', id: p.id })}>✕</button>
             </div>
-            <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: -100 })}>−100</button>
-            <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: 100 })}>+100</button>
-            <button className="tiny ghost" onClick={() => send({ t: 'player:remove', id: p.id })}>✕</button>
-          </div>
-        ))}
+          )
+        })}
         <form
           className="add"
           onSubmit={(e) => {
@@ -287,11 +324,26 @@ export default function Host() {
             setName('')
           }}
         >
-          <input placeholder="Add player" value={name} onChange={(e) => setName(e.target.value)} />
+          <input
+            placeholder={isTeams ? 'Add team (e.g. Team Red)' : 'Add player'}
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+          />
           <button type="submit">Add</button>
         </form>
+        {isTeams && state.players.length === 0 && (
+          <button
+            className="ghost"
+            onClick={() => {
+              send({ t: 'player:add', name: 'Team 1' })
+              send({ t: 'player:add', name: 'Team 2' })
+            }}
+          >
+            + Quick add Team 1 &amp; Team 2
+          </button>
+        )}
         <div className="status" style={{ paddingTop: 2 }}>
-          Player buzzers: <strong>{buzzUrl}</strong>
+          {isTeams ? 'Team buzzers:' : 'Player buzzers:'} <strong>{buzzUrl}</strong>
         </div>
         <button
           className={state.autoOpenBuzzers ? 'toggle-on' : 'ghost'}
@@ -317,8 +369,9 @@ export default function Host() {
           <button
             className="ghost"
             onClick={() =>
-              confirm('Reset all player scores to $0? The current board stays intact.') &&
-              send({ t: 'scores:reset' })
+              confirm(
+                `Reset all ${isTeams ? 'team' : 'player'} scores to $0? The current board stays intact.`,
+              ) && send({ t: 'scores:reset' })
             }
           >
             Reset scores to $0
@@ -415,11 +468,13 @@ const ADVANCE_LABEL: Record<FinalRound['stage'], string | null> = {
 function FinalPanel({
   final,
   players,
+  teamMode,
   send,
   canUndo,
 }: {
   final: FinalRound
   players: Player[]
+  teamMode: boolean
   send: (m: ClientMsg) => void
   canUndo: boolean
 }) {
@@ -459,11 +514,16 @@ function FinalPanel({
                 player={p}
                 value={final.wagers[p.id] ?? 0}
                 ready={final.wagerReady.includes(p.id)}
+                by={teamMode ? final.wagerBy?.[p.id] : undefined}
                 send={send}
               />
             ))}
           </div>
-          <div className="status">Players can lock in wagers on their phones or you can type them here.</div>
+          <div className="status">
+            {teamMode
+              ? 'Anyone on a team can lock in their wager on their phone, or type them here.'
+              : 'Players can lock in wagers on their phones or you can type them here.'}
+          </div>
         </>
       )}
 
@@ -475,11 +535,12 @@ function FinalPanel({
           <div className="players">
             {players.map((p) => {
               const submitted = p.id in final.responses
+              const by = teamMode ? final.responseBy?.[p.id] : undefined
               return (
                 <div className="final-status-row" key={p.id}>
                   <span style={{ fontWeight: 700 }}>{p.name}</span>
                   <span className={`final-pill${submitted ? ' ready' : ''}`}>
-                    {submitted ? '✓ Answered' : 'Typing…'}
+                    {submitted ? (by ? `✓ ${by}` : '✓ Answered') : 'Typing…'}
                   </span>
                 </div>
               )
@@ -538,7 +599,9 @@ function FinalPanel({
               )
             })}
           </div>
-          <div className="status">Tap ✓ or ✕ for each player — you can still switch before Show results.</div>
+          <div className="status">
+            Tap ✓ or ✕ for each {teamMode ? 'team' : 'player'} — you can still switch before Show results.
+          </div>
         </>
       )}
 
@@ -595,11 +658,13 @@ function WagerInput({
   player,
   value,
   ready,
+  by,
   send,
 }: {
   player: Player
   value: number
   ready: boolean
+  by?: string
   send: (m: ClientMsg) => void
 }) {
   const [draft, setDraft] = useState(String(value))
@@ -611,7 +676,7 @@ function WagerInput({
       <div>
         <div className="nm" style={{ fontWeight: 700 }}>
           {player.name}{' '}
-          {ready && <span className="final-pill ready">✓ locked</span>}
+          {ready && <span className="final-pill ready">✓ {by ? by : 'locked'}</span>}
         </div>
         <div className="cap">{money(player.score)} · max {money(wagerCap(player.score))}</div>
       </div>
@@ -630,6 +695,7 @@ function DailyDoubleHostPanel({
   dd,
   ddPlayer,
   players,
+  teamMode,
   round,
   category,
   prompt,
@@ -641,6 +707,7 @@ function DailyDoubleHostPanel({
   dd: DailyDoubleState
   ddPlayer: Player | null
   players: Player[]
+  teamMode: boolean
   round: number
   category: string
   prompt: string
@@ -670,7 +737,9 @@ function DailyDoubleHostPanel({
       {dd.stage === 'wager' ? (
         <>
           <div className="buzz-panel won">
-            <div className="buzz-tag">Who picked this Daily Double?</div>
+            <div className="buzz-tag">
+              {teamMode ? 'Which team picked this Daily Double?' : 'Who picked this Daily Double?'}
+            </div>
             <div className="dd-players">
               {players.map((p) => (
                 <button
@@ -683,7 +752,9 @@ function DailyDoubleHostPanel({
               ))}
             </div>
             <div className="status" style={{ padding: 0, textAlign: 'left' }}>
-              {ddPlayer ? `${ddPlayer.name} can wager on their phone (max ${money(cap)}), or enter it here:` : ''}
+              {ddPlayer
+                ? `${ddPlayer.name} can wager on ${teamMode ? "any teammate's phone" : 'their phone'} (max ${money(cap)}), or enter it here:`
+                : ''}
             </div>
             <div className="add">
               <input
