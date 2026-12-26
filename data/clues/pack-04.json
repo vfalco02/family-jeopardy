@@ -47,7 +47,12 @@
       {"difficulty":2,"prompt":"The glowing blue cube fought over in 'Captain America' and 'The Avengers' hides the Space Stone and goes by this name.","answer":"The Tesseract","acceptable":["Tesseract"]},
       {"difficulty":3,"prompt":"Forged on Nidavellir with a handle made from Groot's arm, this battle-axe replaces Mjolnir in 'Avengers: Infinity War'.","answer":"Stormbreaker","acceptable":[]},
       {"difficulty":4,"prompt":"In 'Avengers: Age of Ultron', Ultron lifts the capital city of this fictional Eastern European country into the sky.","answer":"Sokovia","acceptable":[]},
-      {"difficulty":5,"prompt":"To claim the Soul Stone in 'Avengers: Infinity War', Thanos travels to this desolate planet guarded by the Red Skull.","answer":"Vormir","acceptable":[]}
+      {"difficulty":5,"prompt":"To claim the Soul Stone in 'Avengers: Infinity War', Thanos travels to this desolate planet guarded by the Red Skull.","answer":"Vormir","acceptable":[]},
+      {"difficulty":1,"prompt":"Deposited in Wakanda by an ancient meteor, this shock-absorbing metal powers Shuri's inventions and weaves right into Black Panther's suit.","answer":"Vibranium","acceptable":[]},
+      {"difficulty":2,"prompt":"In the iconic post-credits scene of 2012's 'The Avengers', the exhausted heroes sit in total silence eating this rotating-spit Middle Eastern meal.","answer":"Shawarma","acceptable":["Shawarma Palace"]},
+      {"difficulty":3,"prompt":"Surrounded by wormholes and ruled by the eccentric Grandmaster, this chaotic trash planet hosts the arena where Thor battles Hulk in 'Thor: Ragnarok'.","answer":"Sakaar","acceptable":[]},
+      {"difficulty":4,"prompt":"In the 'Guardians of the Galaxy' films, the Collector displays his vast museum inside this lawless mining outpost built within the disembodied head of a Celestial.","answer":"Knowhere","acceptable":[]},
+      {"difficulty":5,"prompt":"Played by Peter Dinklage in 'Avengers: Infinity War', this giant dwarf king forged both Thanos's Infinity Gauntlet and Thor's battle-axe Stormbreaker.","answer":"Eitri","acceptable":[]}
     ]},
     { "title": "STARS & GALAXIES", "tier": 2, "topic": "space", "clues": [
       {"difficulty":1,"prompt":"Earth and our entire solar system live inside this spiral galaxy.","answer":"The Milky Way","acceptable":["Milky Way","Milky Way galaxy"]},

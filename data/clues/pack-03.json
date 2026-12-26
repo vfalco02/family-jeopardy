@@ -54,14 +54,24 @@
       {"difficulty":2,"prompt":"A clownfish father searches the ocean for his son in this film.","answer":"Finding Nemo","acceptable":["Nemo"]},
       {"difficulty":3,"prompt":"In this film an old man flies his house away using thousands of balloons.","answer":"Up","acceptable":[]},
       {"difficulty":4,"prompt":"Joy, Sadness, Anger, Fear and Disgust run a girl's mind in this film.","answer":"Inside Out","acceptable":[]},
-      {"difficulty":5,"prompt":"A boy enters the Land of the Dead during Dia de los Muertos in this film.","answer":"Coco","acceptable":[]}
+      {"difficulty":5,"prompt":"A boy enters the Land of the Dead during Dia de los Muertos in this film.","answer":"Coco","acceptable":[]},
+      {"difficulty":1,"prompt":"Cocky rookie racer Lightning McQueen gets sidetracked in the sleepy Route 66 town of Radiator Springs—and meets rusty tow truck Mater—in this 2006 Pixar hit.","answer":"Cars","acceptable":[]},
+      {"difficulty":2,"prompt":"Fuzzy blue Sulley and one-eyed Mike Wazowski power the city of Monstropolis with kids' screams until a giggling toddler nicknamed Boo slips through a closet door.","answer":"Monsters, Inc.","acceptable":["Monsters Inc","Monsters Incorporated"]},
+      {"difficulty":3,"prompt":"Dreaming of French haute cuisine, a gifted rodent named Remy directs clumsy garbage boy Linguini around a Paris kitchen by tugging strands of his hair.","answer":"Ratatouille","acceptable":[]},
+      {"difficulty":4,"prompt":"Rebellious Scottish princess and archer Merida accidentally transforms her mother, Queen Elinor, into a bear with a witch's spell in this 2012 Pixar adventure.","answer":"Brave","acceptable":[]},
+      {"difficulty":5,"prompt":"After falling down a New York manhole right before his dream jazz gig, middle-school band teacher Joe Gardner fights to reunite his spirit with his body in this 2020 Oscar winner.","answer":"Soul","acceptable":[]}
     ]},
     { "title": "MARVEL DEEP CUTS", "tier": 2, "topic": "comics", "clues": [
       {"difficulty":1,"prompt":"Bruce Banner turns into this green giant when he gets angry.","answer":"The Hulk","acceptable":["Hulk"]},
       {"difficulty":2,"prompt":"This master archer never misses and goes by a bird's name.","answer":"Hawkeye","acceptable":["Clint Barton"]},
       {"difficulty":3,"prompt":"Doctor Strange guards the Time Stone inside this amulet.","answer":"The Eye of Agamotto","acceptable":["Eye of Agamotto"]},
       {"difficulty":4,"prompt":"This raccoon and a tree named Groot fly with the Guardians of the Galaxy.","answer":"Rocket","acceptable":["Rocket Raccoon"]},
-      {"difficulty":5,"prompt":"This shape-shifting alien race first appeared in Fantastic Four and later in Secret Invasion.","answer":"The Skrulls","acceptable":["Skrulls","Skrull"]}
+      {"difficulty":5,"prompt":"This shape-shifting alien race first appeared in Fantastic Four and later in Secret Invasion.","answer":"The Skrulls","acceptable":["Skrulls","Skrull"]},
+      {"difficulty":1,"prompt":"This gruff Canadian X-Men mutant heals at superhuman speed and pops retractable metal claws from between his knuckles.","answer":"Wolverine","acceptable":["Logan","James Howlett"]},
+      {"difficulty":2,"prompt":"Blinded as a boy in a toxic-waste accident, this Hell's Kitchen lawyer patrols the rooftops by night using heightened radar-like senses.","answer":"Daredevil","acceptable":["Matt Murdock"]},
+      {"difficulty":3,"prompt":"Often blue-skinned and locked in a centuries-long war with the Skrulls, this militaristic alien empire counts Ronan the Accuser and Yon-Rogg among its ranks.","answer":"The Kree","acceptable":["Kree"]},
+      {"difficulty":4,"prompt":"In Marvel Comics and the Disney+ series 'What If...?', this bald, ancient cosmic being observes alternate realities while sworn never to interfere.","answer":"The Watcher","acceptable":["Uatu","Uatu the Watcher"]},
+      {"difficulty":5,"prompt":"Introduced in 'Giant-Size X-Men' No. 1 in 1975 as a sentient island that traps the original team, this living landmass was reborn in 2019 as a sovereign mutant nation.","answer":"Krakoa","acceptable":[]}
     ]},
     { "title": "PRESIDENTS & LEADERS", "tier": 2, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"This civil rights leader gave the 'I Have a Dream' speech in 1963.","answer":"Martin Luther King Jr.","acceptable":["MLK","Martin Luther King"]},
@@ -103,7 +113,12 @@
       {"difficulty":2,"prompt":"This blue hedgehog runs at supersonic speed for Sega.","answer":"Sonic","acceptable":["Sonic the Hedgehog"]},
       {"difficulty":3,"prompt":"In this farming game you inherit your grandfather's run-down plot in Stardew Valley.","answer":"Stardew Valley","acceptable":["Stardew"]},
       {"difficulty":4,"prompt":"This Nintendo series has villagers, a raccoon landlord, and a mounting debt.","answer":"Animal Crossing","acceptable":[]},
-      {"difficulty":5,"prompt":"Released in 1985, this arcade puzzle of falling blocks came out of the Soviet Union.","answer":"Tetris","acceptable":[]}
+      {"difficulty":5,"prompt":"Released in 1985, this arcade puzzle of falling blocks came out of the Soviet Union.","answer":"Tetris","acceptable":[]},
+      {"difficulty":1,"prompt":"Floating brick blocks, green warp pipes, and polka-dot-capped Toad citizens fill this whimsical realm ruled by Princess Peach.","answer":"The Mushroom Kingdom","acceptable":["Mushroom Kingdom"]},
+      {"difficulty":2,"prompt":"Trainers leave Pallet Town to earn eight gym badges across this original Pokémon region modeled on the area around Tokyo.","answer":"Kanto","acceptable":["Kanto region","The Kanto region"]},
+      {"difficulty":3,"prompt":"Checkerboard dirt cliffs, swaying palm trees, and giant loop-de-loops define this tropical opening stage from the first Sega Sonic game.","answer":"Green Hill Zone","acceptable":["Green Hill"]},
+      {"difficulty":4,"prompt":"Containing provinces like Skyrim, Morrowind, and Cyrodiil, this sprawling continent is the main setting of Bethesda's 'Elder Scrolls' series.","answer":"Tamriel","acceptable":[]},
+      {"difficulty":5,"prompt":"Ringed by eight massive Mako reactors, this circular, two-tiered industrial metropolis is the iconic opening city of 'Final Fantasy VII'.","answer":"Midgar","acceptable":[]}
     ]},
     { "title": "THE SPORTING LIFE", "tier": 2, "topic": "sports", "clues": [
       {"difficulty":1,"prompt":"This sport is played on ice with sticks and a puck.","answer":"Hockey","acceptable":["Ice hockey"]},

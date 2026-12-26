@@ -26,7 +26,12 @@
       {"difficulty":2,"prompt":"This coyote never catches the Road Runner despite endless gadgets.","answer":"Wile E. Coyote","acceptable":["The coyote","Wile E"]},
       {"difficulty":3,"prompt":"In 'Kung Fu Panda' this clumsy panda becomes the Dragon Warrior.","answer":"Po","acceptable":[]},
       {"difficulty":4,"prompt":"In 'Avatar: The Last Airbender' this flying six-legged bison carries Aang.","answer":"Appa","acceptable":[]},
-      {"difficulty":5,"prompt":"In this Studio Ghibli film a girl named Chihiro works in a bathhouse for spirits.","answer":"Spirited Away","acceptable":[]}
+      {"difficulty":5,"prompt":"In this Studio Ghibli film a girl named Chihiro works in a bathhouse for spirits.","answer":"Spirited Away","acceptable":[]},
+      {"difficulty":1,"prompt":"Chomping on a carrot, this wisecracking Looney Tunes rabbit famously greets Elmer Fudd and Yosemite Sam by asking what's up, Doc.","answer":"Bugs Bunny","acceptable":[]},
+      {"difficulty":2,"prompt":"In exchange for namesake dog treats, this cowardly Great Dane teams up with Shaggy and Mystery Inc. to unmask spooky villains.","answer":"Scooby-Doo","acceptable":["Scooby"]},
+      {"difficulty":3,"prompt":"Known to his alien creator as Experiment 626, this mischievous blue troublemaker poses as a shelter dog adopted in Hawaii by a girl named Lilo.","answer":"Stitch","acceptable":["Experiment 626"]},
+      {"difficulty":4,"prompt":"In Aardman's Oscar-winning shorts 'The Wrong Trousers' and 'A Close Shave,' this silent, knitting beagle repeatedly rescues his cheese-loving inventor owner, Wallace.","answer":"Gromit","acceptable":[]},
+      {"difficulty":5,"prompt":"In Brad Bird's 1999 animated debut set in 1957 Maine, nine-year-old Hogarth Hughes befriends this towering, 50-foot metal robot who idolizes Superman.","answer":"The Iron Giant","acceptable":["Iron Giant"]}
     ]},
     { "title": "FLAGS OF THE WORLD", "tier": 1, "topic": "geography", "clues": [
       {"difficulty":1,"prompt":"This country's flag shows a red maple leaf between two red bands.","answer":"Canada","acceptable":[]},
@@ -54,7 +59,12 @@
       {"difficulty":2,"prompt":"You mine this black-speckled stone to get the fuel for torches.","answer":"Coal","acceptable":["Coal ore"]},
       {"difficulty":3,"prompt":"The strongest common tool material in the game, found deep underground.","answer":"Diamond","acceptable":[]},
       {"difficulty":4,"prompt":"This fiery red dimension is reached by building a portal of obsidian.","answer":"The Nether","acceptable":["Nether"]},
-      {"difficulty":5,"prompt":"This tall black mob teleports and hates being looked at.","answer":"An Enderman","acceptable":["Enderman"]}
+      {"difficulty":5,"prompt":"This tall black mob teleports and hates being looked at.","answer":"An Enderman","acceptable":["Enderman"]},
+      {"difficulty":1,"prompt":"Combine four wooden planks in a 2-by-2 square to build this essential 3-by-3 workstation used to forge tools and gear.","answer":"Crafting table","acceptable":["A crafting table","Workbench"]},
+      {"difficulty":2,"prompt":"Built from four pale metallic blocks topped with a carved pumpkin, this towering, poppy-offering guardian defends villages from hostile mobs.","answer":"Iron Golem","acceptable":["An Iron Golem"]},
+      {"difficulty":3,"prompt":"Mined underground as a glowing crimson dust, this power-carrying mineral acts like wiring for pistons, lamps, and secret doors.","answer":"Redstone","acceptable":["Redstone dust"]},
+      {"difficulty":4,"prompt":"Defeating this soaring boss in the End dimension leaves behind a one-of-a-kind egg atop the exit portal and triggers the scrolling End Poem.","answer":"The Ender Dragon","acceptable":["Ender Dragon"]},
+      {"difficulty":5,"prompt":"Found inside floating End Ships near End Cities, these rare beetle-inspired wings let players glide across the sky—and boost using fireworks.","answer":"Elytra","acceptable":["An elytra","Elytras"]}
     ]},
     { "title": "ANCIENT ROME", "tier": 2, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"Gladiators fought in this huge oval arena in Rome.","answer":"The Colosseum","acceptable":["Colosseum"]},

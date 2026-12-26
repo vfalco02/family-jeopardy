@@ -12,7 +12,12 @@
       {"difficulty":2,"prompt":"Phineas builds summer inventions with this stepbrother while their platypus fights evil.","answer":"Ferb","acceptable":[]},
       {"difficulty":3,"prompt":"A boy named Finn and a stretchy dog named Jake explore the Land of Ooo in this show.","answer":"Adventure Time","acceptable":[]},
       {"difficulty":4,"prompt":"Aang is the last Airbender in this Nickelodeon series.","answer":"Avatar: The Last Airbender","acceptable":["Avatar"]},
-      {"difficulty":5,"prompt":"In this Cartoon Network show, a boy inherits his mother's gem and her powers.","answer":"Steven Universe","acceptable":[]}
+      {"difficulty":5,"prompt":"In this Cartoon Network show, a boy inherits his mother's gem and her powers.","answer":"Steven Universe","acceptable":[]},
+      {"difficulty":1,"prompt":"Eccentric teacher Ms. Frizzle and her pet chameleon Liz whisk elementary students on wild science field trips aboard a shape-shifting yellow vehicle in this beloved series.","answer":"The Magic School Bus","acceptable":["Magic School Bus"]},
+      {"difficulty":2,"prompt":"Sugar, spice, and everything nice—plus an accidental dash of Chemical X—created crime-fighting kindergarteners Blossom, Bubbles, and Buttercup on this Cartoon Network hit.","answer":"The Powerpuff Girls","acceptable":["Powerpuff Girls"]},
+      {"difficulty":3,"prompt":"Named after four Renaissance artists, these pizza-loving reptilian heroes battle Shredder from the sewers of New York City.","answer":"Teenage Mutant Ninja Turtles","acceptable":["TMNT","Ninja Turtles"]},
+      {"difficulty":4,"prompt":"Slackers Mordecai, a blue jay, and Rigby, a raccoon, work as park groundskeepers whose lazy shortcuts spiral into absurd supernatural chaos in this 2010–2017 Cartoon Network series.","answer":"Regular Show","acceptable":[]},
+      {"difficulty":5,"prompt":"Created by Genndy Tartakovsky, this 2001 Cartoon Network series—revived in 2017—follows a Japanese prince flung into the distant future by the shape-shifting demon Aku.","answer":"Samurai Jack","acceptable":[]}
     ]},
     { "title": "THE SOLAR SYSTEM", "tier": 1, "topic": "space", "clues": [
       {"difficulty":1,"prompt":"It is Earth's only natural satellite.","answer":"The Moon","acceptable":["Moon"]},
@@ -47,7 +52,12 @@
       {"difficulty":2,"prompt":"Trapped in a cave, Tony Stark builds the first suit of armor and becomes this hero.","answer":"Iron Man","acceptable":[]},
       {"difficulty":3,"prompt":"This Asgardian swings the hammer Mjolnir and calls down lightning.","answer":"Thor","acceptable":[]},
       {"difficulty":4,"prompt":"T'Challa rules this hidden African nation, the world's only source of vibranium.","answer":"Wakanda","acceptable":[]},
-      {"difficulty":5,"prompt":"This purple titan gathers all six Infinity Stones and snaps his fingers.","answer":"Thanos","acceptable":[]}
+      {"difficulty":5,"prompt":"This purple titan gathers all six Infinity Stones and snaps his fingers.","answer":"Thanos","acceptable":[]},
+      {"difficulty":1,"prompt":"Enhanced by the Super Soldier Serum during World War II, this patriotic Avenger wields a nearly indestructible star-spangled circular shield.","answer":"Captain America","acceptable":["Steve Rogers","Cap"]},
+      {"difficulty":2,"prompt":"A former spy turned founding Avenger, this red-haired hero fights with electro-shock wrist gauntlets nicknamed her 'Bite'.","answer":"Black Widow","acceptable":["Natasha Romanoff"]},
+      {"difficulty":3,"prompt":"Led on screen for years by Nick Fury, this Marvel peacekeeping agency's acronym stands for Strategic Homeland Intervention, Enforcement and Logistics Division.","answer":"S.H.I.E.L.D.","acceptable":["SHIELD"]},
+      {"difficulty":4,"prompt":"Guarded by Doctor Strange at 177A Bleecker Street in Greenwich Village, this three-story mystical townhouse shields Earth from interdimensional threats.","answer":"The Sanctum Sanctorum","acceptable":["Sanctum Sanctorum","New York Sanctum"]},
+      {"difficulty":5,"prompt":"Nestled in the Carpathian Mountains near neighboring Symkaria, this isolated fictional European country is ruled by Doctor Doom.","answer":"Latveria","acceptable":[]}
     ]},
     { "title": "U.S. HISTORY", "tier": 2, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"He was the first president of the United States.","answer":"George Washington","acceptable":["Washington"]},
@@ -75,7 +85,12 @@
       {"difficulty":2,"prompt":"In this block-building game you mine, craft, and try not to meet a creeper.","answer":"Minecraft","acceptable":[]},
       {"difficulty":3,"prompt":"Pikachu and Charizard come from this Nintendo franchise about catching creatures.","answer":"Pokémon","acceptable":["Pokemon"]},
       {"difficulty":4,"prompt":"This green-clad hero of Hyrule carries the Master Sword against Ganon.","answer":"Link","acceptable":[]},
-      {"difficulty":5,"prompt":"A hundred players drop onto an island and build ramps in this battle royale.","answer":"Fortnite","acceptable":[]}
+      {"difficulty":5,"prompt":"A hundred players drop onto an island and build ramps in this battle royale.","answer":"Fortnite","acceptable":[]},
+      {"difficulty":1,"prompt":"In this pioneering 1972 table-tennis arcade hit, two simple paddles volley a square ball across a black screen.","answer":"Pong","acceptable":[]},
+      {"difficulty":2,"prompt":"Shopkeepers, quest-givers, and townsfolk controlled by the computer rather than a gamer are known by this three-letter acronym.","answer":"NPC","acceptable":["Non-player character","An NPC","Non-playable character"]},
+      {"difficulty":3,"prompt":"First released in February 2000, this life-simulation franchise lets players build homes, pick careers, and guide virtual people speaking Simlish.","answer":"The Sims","acceptable":["Sims"]},
+      {"difficulty":4,"prompt":"Blending the names of two classic exploration series, this genre locks interconnected maps behind abilities like double-jumps and grappling hooks.","answer":"Metroidvania","acceptable":["Metroidvanias"]},
+      {"difficulty":5,"prompt":"Named after a cartoon predator who hangs in midair before plummeting, this brief grace window lets platformer players still jump for a few frames after leaving a ledge.","answer":"Coyote time","acceptable":[]}
     ]},
     { "title": "BOOKS & AUTHORS", "tier": 2, "topic": "books", "clues": [
       {"difficulty":1,"prompt":"This bear from darkest Peru turns up at a London train station loving marmalade.","answer":"Paddington","acceptable":["Paddington Bear"]},

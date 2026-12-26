@@ -54,7 +54,12 @@
       {"difficulty":2,"prompt":"This hero fights crime in Gotham City and has no superpowers at all.","answer":"Batman","acceptable":["Bruce Wayne"]},
       {"difficulty":3,"prompt":"This Amazon princess carries a golden lasso that forces people to tell the truth.","answer":"Wonder Woman","acceptable":["Diana"]},
       {"difficulty":4,"prompt":"Batman's young partner goes by this bird's name.","answer":"Robin","acceptable":[]},
-      {"difficulty":5,"prompt":"This bald professor runs a school for mutants in the X-Men stories.","answer":"Professor X","acceptable":["Charles Xavier","Professor Xavier"]}
+      {"difficulty":5,"prompt":"This bald professor runs a school for mutants in the X-Men stories.","answer":"Professor X","acceptable":["Charles Xavier","Professor Xavier"]},
+      {"difficulty":1,"prompt":"A beloved member of the Guardians of the Galaxy, this tree-like alien hero speaks almost exclusively using the same three-word phrase.","answer":"Groot","acceptable":[]},
+      {"difficulty":2,"prompt":"Powered by Pym Particles in a specialized suit, this Marvel hero shrinks down to insect size—or grows toweringly tall—while keeping full strength.","answer":"Ant-Man","acceptable":["Scott Lang","Hank Pym"]},
+      {"difficulty":3,"prompt":"Robin leads this upbeat young DC superhero team alongside Starfire, Cyborg, Raven, and shape-shifting Beast Boy.","answer":"Teen Titans","acceptable":["The Teen Titans"]},
+      {"difficulty":4,"prompt":"Able to bend and control any metal with his mind, this helmet-wearing mutant is the longtime rival and frenemy of Professor X.","answer":"Magneto","acceptable":["Erik Lehnsherr","Max Eisenhardt"]},
+      {"difficulty":5,"prompt":"Hidden in the icy Arctic, this gleaming crystalline sanctuary serves as Superman's secret hideout and museum of Kryptonian history.","answer":"The Fortress of Solitude","acceptable":["Fortress of Solitude"]}
     ]},
     { "title": "ANCIENT EGYPT", "tier": 2, "topic": "history", "clues": [
       {"difficulty":1,"prompt":"Egyptian rulers went by this title.","answer":"Pharaoh","acceptable":[]},

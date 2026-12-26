@@ -26,7 +26,12 @@
       {"difficulty":2,"prompt":"Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.","answer":"The Minions","acceptable":["Minions","Minion"]},
       {"difficulty":3,"prompt":"A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.","answer":"How to Train Your Dragon","acceptable":[]},
       {"difficulty":4,"prompt":"Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.","answer":"Zootopia","acceptable":[]},
-      {"difficulty":5,"prompt":"In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.","answer":"Spider-Man: Into the Spider-Verse","acceptable":["Into the Spider-Verse","Spider-Verse"]}
+      {"difficulty":5,"prompt":"In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.","answer":"Spider-Man: Into the Spider-Verse","acceptable":["Into the Spider-Verse","Spider-Verse"]},
+      {"difficulty":1,"prompt":"Ariel trades her voice to sea witch Ursula for a pair of human legs—with help from crab Sebastian and fish Flounder—in this 1989 Disney Renaissance classic.","answer":"The Little Mermaid","acceptable":["Little Mermaid"]},
+      {"difficulty":2,"prompt":"Grumpy woolly mammoth Manny, clumsy sloth Sid, and saber-toothed tiger Diego team up to return a lost human baby in this 2002 Blue Sky Studios smash.","answer":"Ice Age","acceptable":[]},
+      {"difficulty":3,"prompt":"Robotics prodigy Hiro Hamada teams up with Baymax, a gentle inflatable healthcare companion built by his late brother, in the futuristic city of San Fransokyo.","answer":"Big Hero 6","acceptable":["Big Hero Six"]},
+      {"difficulty":4,"prompt":"Voiced by Will Ferrell, a giant blue-headed supervillain finally defeats his rival Metro Man—then grows bored and creates a new hero to fight—in this 2010 DreamWorks comedy.","answer":"Megamind","acceptable":[]},
+      {"difficulty":5,"prompt":"Still the highest-grossing stop-motion animated film ever made, this 2000 Aardman comedy follows spirited hen Ginger and fast-talking rooster Rocky hatching a daring escape from Mrs. Tweedy's farm.","answer":"Chicken Run","acceptable":[]}
     ]},
     { "title": "BODY SHOP", "tier": 1, "topic": "science", "clues": [
       {"difficulty":1,"prompt":"This fist-sized muscular organ pumps blood around your entire body day and night.","answer":"The heart","acceptable":["Heart"]},
@@ -47,7 +52,12 @@
       {"difficulty":2,"prompt":"With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.","answer":"The Joker","acceptable":["Joker"]},
       {"difficulty":3,"prompt":"This Atlantean hero commands sea creatures and wields a golden trident.","answer":"Aquaman","acceptable":["Arthur Curry"]},
       {"difficulty":4,"prompt":"Glowing green fragments of Superman's destroyed home planet drain his powers.","answer":"Kryptonite","acceptable":[]},
-      {"difficulty":5,"prompt":"Members of this intergalactic police force create solid emerald constructs using willpower rings.","answer":"The Green Lantern Corps","acceptable":["Green Lantern","Green Lanterns"]}
+      {"difficulty":5,"prompt":"Members of this intergalactic police force create solid emerald constructs using willpower rings.","answer":"The Green Lantern Corps","acceptable":["Green Lantern","Green Lanterns"]},
+      {"difficulty":1,"prompt":"Bald billionaire genius and head of LexCorp, this scheming industrialist has spent decades as Superman's greatest earthly rival.","answer":"Lex Luthor","acceptable":[]},
+      {"difficulty":2,"prompt":"Once a psychiatrist at Arkham Asylum, this mallet-swinging DC antihero fell for the Joker before striking out on her own.","answer":"Harley Quinn","acceptable":["Harleen Quinzel"]},
+      {"difficulty":3,"prompt":"Shrouded by magic and hidden from the modern world, this mythic island nation is home to the Amazons and Wonder Woman.","answer":"Themyscira","acceptable":["Paradise Island"]},
+      {"difficulty":4,"prompt":"Ruling the fiery industrial world of Apokolips, this stone-skinned DC tyrant hunts the Anti-Life Equation and fires zigzagging Omega Beams.","answer":"Darkseid","acceptable":["Uxas"]},
+      {"difficulty":5,"prompt":"Debuting in 1960's 'The Brave and the Bold' No. 28 against the original Justice League, this giant mind-controlling alien starfish spawns smaller copies that latch onto faces.","answer":"Starro","acceptable":["Starro the Conqueror"]}
     ]},
     { "title": "SOUTH AMERICA", "tier": 2, "topic": "geography", "clues": [
       {"difficulty":1,"prompt":"Famous for Carnival in Rio de Janeiro, this is the largest country in South America.","answer":"Brazil","acceptable":[]},
@@ -82,7 +92,12 @@
       {"difficulty":2,"prompt":"This round pink Nintendo hero inhales enemies to copy their powers.","answer":"Kirby","acceptable":[]},
       {"difficulty":3,"prompt":"This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.","answer":"Donkey Kong","acceptable":["DK"]},
       {"difficulty":4,"prompt":"Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.","answer":"Super Smash Bros.","acceptable":["Smash Bros","Super Smash Brothers","Smash"]},
-      {"difficulty":5,"prompt":"Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.","answer":"Metroid","acceptable":[]}
+      {"difficulty":5,"prompt":"Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.","answer":"Metroid","acceptable":[]},
+      {"difficulty":1,"prompt":"This cheerful green dinosaur uses a sticky tongue to gulp enemies, flutter-jumps in his own adventures, and debuted carrying Mario across Dinosaur Land.","answer":"Yoshi","acceptable":[]},
+      {"difficulty":2,"prompt":"Launched in March 2017, this hybrid console docks beside your TV or plays on the go with detachable Joy-Con controllers.","answer":"Nintendo Switch","acceptable":["The Nintendo Switch","Switch"]},
+      {"difficulty":3,"prompt":"Ace pilot Fox McCloud leads Falco, Peppy, and Slippy aboard Arwing jets across the Lylat System in this classic Nintendo rail-shooter series.","answer":"Star Fox","acceptable":["Starfox"]},
+      {"difficulty":4,"prompt":"Displaying stereoscopic 3D graphics solely in harsh red and black LEDs, this notorious 1995 tabletop system was discontinued in Japan after just five months.","answer":"Virtual Boy","acceptable":["The Virtual Boy"]},
+      {"difficulty":5,"prompt":"Founded in Kyoto in 1889, Nintendo spent its earliest decades crafting these traditional Japanese playing cards whose name translates to 'flower cards'.","answer":"Hanafuda","acceptable":["Hanafuda cards"]}
     ]}
   ],
   "finals": [

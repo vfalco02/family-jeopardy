@@ -19,7 +19,12 @@
       {"difficulty":2,"prompt":"Crewmates fix spaceship wiring and slam the Emergency Meeting button to vote out a sabotaging Impostor in this hit social-deduction game.","answer":"Among Us","acceptable":[]},
       {"difficulty":3,"prompt":"Psyonix's wildly popular 2015 esports staple mixes arcade soccer with boosted stunt driving using giant rocket-powered cars.","answer":"Rocket League","acceptable":[]},
       {"difficulty":4,"prompt":"In this colorful Nintendo shooter series, squid-like kids called Inklings race to cover more arena turf in neon paint than the other team.","answer":"Splatoon","acceptable":[]},
-      {"difficulty":5,"prompt":"Players solve mind-bending Aperture Science rooms with a wormhole-making gun—watched by witty AI GLaDOS—in this beloved 2007 Valve puzzle game.","answer":"Portal","acceptable":[]}
+      {"difficulty":5,"prompt":"Players solve mind-bending Aperture Science rooms with a wormhole-making gun—watched by witty AI GLaDOS—in this beloved 2007 Valve puzzle game.","answer":"Portal","acceptable":[]},
+      {"difficulty":1,"prompt":"Launched by King in 2012, this blockbuster match-three mobile game challenges players to clear boards with striped sweets and color bombs.","answer":"Candy Crush Saga","acceptable":["Candy Crush"]},
+      {"difficulty":2,"prompt":"Brightly colored, jelly-bean-shaped contestants tumble across giant obstacle courses chasing a golden crown in this bouncy 2020 battle royale.","answer":"Fall Guys","acceptable":["Fall Guys: Ultimate Knockout"]},
+      {"difficulty":3,"prompt":"Armed with glowing red and blue blades in virtual reality, players slice incoming colored blocks right on the rhythm in this hit VR music game.","answer":"Beat Saber","acceptable":[]},
+      {"difficulty":4,"prompt":"Hand-drawn to echo 1930s rubber-hose cartoons, this challenging 2017 run-and-gun game takes players across jazzy Inkwell Isle to face towering bosses.","answer":"Cuphead","acceptable":[]},
+      {"difficulty":5,"prompt":"Made by the tiny Adelaide studio Team Cherry, this atmospheric 2017 indie game sends a silent bug beneath Dirtmouth into the ruined kingdom of Hallownest.","answer":"Hollow Knight","acceptable":[]}
     ]},
     { "title": "AROUND THE TABLETOP", "tier": 1, "topic": "games", "clues": [
       {"difficulty":1,"prompt":"You have to shout the Spanish-inspired title of this colorful shedding card game when you play down to your very last card.","answer":"Uno","acceptable":[]},
@@ -61,7 +66,12 @@
       {"difficulty":2,"prompt":"Founded in 1972 by Nolan Bushnell and Ted Dabney, this pioneering California company launched 'Pong' and the wood-paneled 2600 home console.","answer":"Atari","acceptable":[]},
       {"difficulty":3,"prompt":"Popularized by 'Contra' to unlock 30 lives, this iconic 10-input cheat sequence begins with pressing Up twice and finishes with B, A.","answer":"Konami Code","acceptable":["The Konami Code"]},
       {"difficulty":4,"prompt":"This legendary Nintendo designer and producer created Mario, Zelda, Donkey Kong, and Pikmin—inspired largely by childhood explorations around Kyoto.","answer":"Shigeru Miyamoto","acceptable":["Miyamoto"]},
-      {"difficulty":5,"prompt":"Designed by Ralph Baer and released in 1972, this first commercial home video game console shipped with static-cling plastic TV overlays to simulate backgrounds.","answer":"Magnavox Odyssey","acceptable":["Odyssey"]}
+      {"difficulty":5,"prompt":"Designed by Ralph Baer and released in 1972, this first commercial home video game console shipped with static-cling plastic TV overlays to simulate backgrounds.","answer":"Magnavox Odyssey","acceptable":["Odyssey"]},
+      {"difficulty":1,"prompt":"After a CD-ROM add-on partnership with Nintendo fell apart in the early 1990s, Sony pivoted and launched this gray home console in 1994.","answer":"PlayStation","acceptable":["Sony PlayStation","The PlayStation","PS1","PSX"]},
+      {"difficulty":2,"prompt":"Launched by Valve in 2003, this dominant digital storefront and launcher hosts tens of thousands of PC games and famous seasonal sales.","answer":"Steam","acceptable":[]},
+      {"difficulty":3,"prompt":"Surfing along Cinnabar Island's eastern shore in 'Pokémon Red' and 'Blue' could summon this glitchy species notorious for adding 128 to the quantity of your sixth bag item.","answer":"MissingNo.","acceptable":["MissingNo","Missing Number"]},
+      {"difficulty":4,"prompt":"To slip his name into a game when Atari refused developer credits, Warren Robinett hid a secret room inside this 1980 Atari 2600 title—one of gaming's earliest Easter eggs.","answer":"Adventure","acceptable":[]},
+      {"difficulty":5,"prompt":"Built with an analog computer and a laboratory oscilloscope by physicist William Higinbotham, this 1958 Brookhaven exhibit is hailed as one of the earliest video games.","answer":"Tennis for Two","acceptable":[]}
     ]},
     { "title": "COIN-OP CLASSICS", "tier": 2, "topic": "games", "clues": [
       {"difficulty":1,"prompt":"Inspired by a pizza missing a slice, this 1980 Namco arcade star gobbled dots through a neon maze while evading Blinky, Pinky, Inky, and Clyde.","answer":"Pac-Man","acceptable":["Pacman"]},
