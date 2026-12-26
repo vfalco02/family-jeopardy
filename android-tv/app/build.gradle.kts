@@ -3,7 +3,9 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-val boardUrl: String = (project.findProperty("BOARD_URL") as String?) ?: "http://192.168.1.100:3000/board"
+val boardUrl: String =
+    (project.findProperty("BOARD_URL") as String?)
+        ?: "https://family-jeopardy-production-791423a3.up.railway.app/board"
 
 android {
     namespace = "com.familyjeopardy.tv"
