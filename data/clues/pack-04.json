@@ -1,0 +1,94 @@
+{
+  "categories": [
+    { "title": "FAIRY TALES", "tier": 1, "topic": "books", "clues": [
+      { "prompt": "Leaving a glass slipper behind at the royal ball leads a prince right to her.", "answer": "Cinderella", "acceptable": [] },
+      { "prompt": "Locked in a tall tower, she lets down her impossibly long hair so visitors can climb up.", "answer": "Rapunzel", "acceptable": [] },
+      { "prompt": "This wooden puppet's nose grows longer every time he tells a lie.", "answer": "Pinocchio", "acceptable": [] },
+      { "prompt": "This tiny trickster spins straw into gold in exchange for a miller's daughter's firstborn child.", "answer": "Rumpelstiltskin", "acceptable": [] },
+      { "prompt": "These two German brothers collected and published 'Hansel and Gretel' and 'Sleeping Beauty'.", "answer": "The Brothers Grimm", "acceptable": ["Brothers Grimm", "Grimm", "Grimm brothers"] }
+    ]},
+    { "title": "INSTRUMENT CHECK", "tier": 1, "topic": "music", "clues": [
+      { "prompt": "You strum or pluck the six strings of this popular instrument.", "answer": "A guitar", "acceptable": ["Guitar"] },
+      { "prompt": "You hit these round stretched skins with sticks to keep the beat in a band.", "answer": "Drums", "acceptable": ["A drum", "Drum", "Drum set"] },
+      { "prompt": "This small wooden string instrument is tucked under the chin and played with a bow.", "answer": "A violin", "acceptable": ["Violin", "Fiddle"] },
+      { "prompt": "This brass instrument with three valves is famous in jazz and marching bands.", "answer": "A trumpet", "acceptable": ["Trumpet"] },
+      { "prompt": "Hawaii is famous for this small, four-stringed instrument whose name means 'jumping flea'.", "answer": "A ukulele", "acceptable": ["Ukulele"] }
+    ]},
+    { "title": "OCEANS & ISLANDS", "tier": 1, "topic": "geography", "clues": [
+      { "prompt": "This ocean separates North America from Europe.", "answer": "The Atlantic Ocean", "acceptable": ["Atlantic", "Atlantic Ocean", "The Atlantic"] },
+      { "prompt": "Penguins and research stations occupy this frozen continent at the bottom of the globe.", "answer": "Antarctica", "acceptable": [] },
+      { "prompt": "Lemurs live in the wild only on this large island off the southeastern coast of Africa.", "answer": "Madagascar", "acceptable": [] },
+      { "prompt": "Charles Darwin studied giant tortoises and finches on this volcanic island chain off Ecuador.", "answer": "The Galápagos Islands", "acceptable": ["Galapagos", "Galapagos Islands", "The Galapagos"] },
+      { "prompt": "Located in the western Pacific, this trench is the deepest known spot in Earth's oceans.", "answer": "The Mariana Trench", "acceptable": ["Mariana Trench", "Marianas Trench"] }
+    ]},
+    { "title": "TAKING FLIGHT", "tier": 1, "topic": "animals", "clues": [
+      { "prompt": "This nocturnal bird can turn its head almost all the way around and says 'hoo'.", "answer": "An owl", "acceptable": ["Owl"] },
+      { "prompt": "This bright tropical bird is famous for mimicking human speech.", "answer": "A parrot", "acceptable": ["Parrot"] },
+      { "prompt": "The only mammal capable of true powered flight, it hangs upside down to sleep.", "answer": "A bat", "acceptable": ["Bat"] },
+      { "prompt": "This tiny bird flaps its wings so fast that it hovers in midair and can even fly backward.", "answer": "A hummingbird", "acceptable": ["Hummingbird"] },
+      { "prompt": "With a wingspan over ten feet, this huge seabird glides over the open ocean for hours without flapping.", "answer": "An albatross", "acceptable": ["Albatross"] }
+    ]},
+    { "title": "ROCKS & EARTH", "tier": 1, "topic": "science", "clues": [
+      { "prompt": "Molten rock that erupts out of a volcano and flows across the ground is called this.", "answer": "Lava", "acceptable": [] },
+      { "prompt": "Sudden shaking of the ground caused by shifting underground rock plates is called this.", "answer": "An earthquake", "acceptable": ["Earthquake"] },
+      { "prompt": "Preserved remains or prints of ancient plants and animals turned to stone are called these.", "answer": "Fossils", "acceptable": ["Fossil", "A fossil"] },
+      { "prompt": "Before it reaches the surface as lava, molten rock underground goes by this name.", "answer": "Magma", "acceptable": [] },
+      { "prompt": "Earth's rocky outer shell is broken into huge slowly moving slabs called these.", "answer": "Tectonic plates", "acceptable": ["Plates", "Plate tectonics"] }
+    ]},
+    { "title": "SNACK ATTACK", "tier": 1, "topic": "food", "clues": [
+      { "prompt": "Movie theaters smell like this puffed-up snack heated until the kernels burst.", "answer": "Popcorn", "acceptable": [] },
+      { "prompt": "Baked into a twisted knot and sprinkled with coarse salt, this snack comes both soft and crunchy.", "answer": "A pretzel", "acceptable": ["Pretzel"] },
+      { "prompt": "This green Mexican dip is mashed together from ripe avocados, lime, and salt.", "answer": "Guacamole", "acceptable": ["Guac"] },
+      { "prompt": "Campers sandwich a roasted marshmallow and chocolate between two graham crackers to make this treat.", "answer": "A s'more", "acceptable": ["S'more", "Smore", "S'mores", "Smores"] },
+      { "prompt": "This creamy Middle Eastern dip is blended from chickpeas, tahini, lemon juice, and olive oil.", "answer": "Hummus", "acceptable": [] }
+    ]},
+    { "title": "MARVEL AT THE MOVIES", "tier": 2, "topic": "screen", "clues": [
+      { "prompt": "Tony Stark's polite AI assistant in the early Iron Man and Avengers films goes by this name.", "answer": "J.A.R.V.I.S.", "acceptable": ["JARVIS", "Jarvis"] },
+      { "prompt": "The glowing blue cube fought over in 'Captain America' and 'The Avengers' hides the Space Stone and goes by this name.", "answer": "The Tesseract", "acceptable": ["Tesseract"] },
+      { "prompt": "Forged on Nidavellir with a handle made from Groot's arm, this battle-axe replaces Mjolnir in 'Avengers: Infinity War'.", "answer": "Stormbreaker", "acceptable": [] },
+      { "prompt": "In 'Avengers: Age of Ultron', Ultron lifts the capital city of this fictional Eastern European country into the sky.", "answer": "Sokovia", "acceptable": [] },
+      { "prompt": "To claim the Soul Stone in 'Avengers: Infinity War', Thanos travels to this desolate planet guarded by the Red Skull.", "answer": "Vormir", "acceptable": [] }
+    ]},
+    { "title": "STARS & GALAXIES", "tier": 2, "topic": "space", "clues": [
+      { "prompt": "Earth and our entire solar system live inside this spiral galaxy.", "answer": "The Milky Way", "acceptable": ["Milky Way", "Milky Way galaxy"] },
+      { "prompt": "This region of space has gravity so strong that not even light can escape it.", "answer": "A black hole", "acceptable": ["Black hole"] },
+      { "prompt": "Seen from Earth, this event happens when the Moon passes directly in front of the Sun.", "answer": "A solar eclipse", "acceptable": ["Solar eclipse", "Eclipse"] },
+      { "prompt": "Astronomers measure interstellar distances using this unit, the distance light travels in twelve months.", "answer": "A light-year", "acceptable": ["Light-year", "Light year"] },
+      { "prompt": "The bright, explosive death of a massive star is called this.", "answer": "A supernova", "acceptable": ["Supernova"] }
+    ]},
+    { "title": "ANCIENT WORLDS", "tier": 2, "topic": "history", "clues": [
+      { "prompt": "These seafaring warriors and explorers sailed longships out of Scandinavia over a thousand years ago.", "answer": "The Vikings", "acceptable": ["Vikings", "Viking"] },
+      { "prompt": "Ancient Greeks hid soldiers inside this giant hollow wooden gift to sneak into Troy.", "answer": "The Trojan Horse", "acceptable": ["Trojan Horse"] },
+      { "prompt": "The Inca built this famous stone mountain city high in the Andes of Peru.", "answer": "Machu Picchu", "acceptable": [] },
+      { "prompt": "This ancient network of overland trade routes linked China with the Mediterranean world.", "answer": "The Silk Road", "acceptable": ["Silk Road"] },
+      { "prompt": "Buried to guard China's first emperor, thousands of life-sized clay soldiers are known by this name.", "answer": "The Terracotta Army", "acceptable": ["Terracotta Army", "Terracotta Warriors", "Terra-cotta Army"] }
+    ]},
+    { "title": "PLAYING WITH WORDS", "tier": 2, "topic": "language", "clues": [
+      { "prompt": "Words like 'racecar' and 'kayak' that read the same forwards and backwards go by this name.", "answer": "Palindromes", "acceptable": ["A palindrome", "Palindrome"] },
+      { "prompt": "Words with opposite meanings, like 'hot' and 'cold', are called these.", "answer": "Antonyms", "acceptable": ["An antonym", "Antonym"] },
+      { "prompt": "Rearranging the letters of 'listen' to spell 'silent' creates one of these.", "answer": "An anagram", "acceptable": ["Anagram"] },
+      { "prompt": "Words like 'buzz', 'splash', and 'sizzle' that imitate the sound they describe are examples of this.", "answer": "Onomatopoeia", "acceptable": [] },
+      { "prompt": "Repeating the same starting consonant sound, as in 'Peter Piper picked', is this literary device.", "answer": "Alliteration", "acceptable": [] }
+    ]},
+    { "title": "BASEBALL DIAMOND", "tier": 2, "topic": "sports", "clues": [
+      { "prompt": "Hitting a fair ball over the outfield fence lets the batter jog around all the bases for one of these.", "answer": "A home run", "acceptable": ["Home run", "Homer"] },
+      { "prompt": "A standard major league baseball game lasts this many innings unless it is tied.", "answer": "Nine", "acceptable": ["9", "9 innings", "Nine innings"] },
+      { "prompt": "A home run hit when all three bases are loaded scores four runs and is called this.", "answer": "A grand slam", "acceptable": ["Grand slam"] },
+      { "prompt": "In 1947 he broke Major League Baseball's color barrier wearing number 42 for the Brooklyn Dodgers.", "answer": "Jackie Robinson", "acceptable": ["Robinson"] },
+      { "prompt": "Nicknamed 'The Bambino' and 'The Sultan of Swat', this slugger hit 714 career home runs.", "answer": "Babe Ruth", "acceptable": ["Ruth", "George Herman Ruth"] }
+    ]},
+    { "title": "ART & ARCHITECTURE", "tier": 2, "topic": "misc", "clues": [
+      { "prompt": "Built for the 1889 World's Fair, this iron lattice tower is the most famous landmark in Paris.", "answer": "The Eiffel Tower", "acceptable": ["Eiffel Tower"] },
+      { "prompt": "Dutch painter Vincent van Gogh painted this swirling night sky scene over a village.", "answer": "The Starry Night", "acceptable": ["Starry Night"] },
+      { "prompt": "This famous Italian bell tower tilts noticeably to one side because of soft ground underneath.", "answer": "The Leaning Tower of Pisa", "acceptable": ["Leaning Tower of Pisa", "Tower of Pisa"] },
+      { "prompt": "Michelangelo spent four years painting biblical scenes across the ceiling of this Vatican chapel.", "answer": "The Sistine Chapel", "acceptable": ["Sistine Chapel"] },
+      { "prompt": "This Spanish artist co-founded Cubism and painted the anti-war masterpiece 'Guernica'.", "answer": "Pablo Picasso", "acceptable": ["Picasso"] }
+    ]}
+  ],
+  "finals": [
+    { "category": "FAMOUS BRIDGES", "prompt": "Spanning the strait into San Francisco Bay, this suspension bridge is painted a bright orange-red called International Orange.", "answer": "The Golden Gate Bridge", "acceptable": ["Golden Gate Bridge", "Golden Gate"] },
+    { "category": "CHILDREN'S BOOKS", "prompt": "In this classic novel by Lewis Carroll, a curious girl falls down a rabbit hole into a world of talking cards and a grinning cat.", "answer": "Alice's Adventures in Wonderland", "acceptable": ["Alice in Wonderland"] },
+    { "category": "ANCIENT MONUMENTS", "prompt": "Built on Salisbury Plain in England over 4,000 years ago, this prehistoric ring of massive standing stones aligns with the summer solstice sunrise.", "answer": "Stonehenge", "acceptable": [] },
+    { "category": "AVIATION FIRSTS", "prompt": "In 1932 she became the first woman to fly solo nonstop across the Atlantic Ocean.", "answer": "Amelia Earhart", "acceptable": ["Earhart"] }
+  ]
+}

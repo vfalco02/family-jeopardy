@@ -1,0 +1,695 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { useGame } from '../lib/useGame.js'
+import { money } from '../lib/format.js'
+import { useCountdown } from '../lib/useCountdown.js'
+import type { ClientMsg } from '../../shared/protocol.js'
+import {
+  activeBoard,
+  dailyDoubleCap,
+  ROUND_NAMES,
+  wagerCap,
+  type DailyDoubleState,
+  type Player,
+  type PublicFinal,
+  type PublicState,
+} from '../../shared/types.js'
+import './buzz.css'
+
+const PLAYER_KEY = 'fj.playerId'
+const SOUND_KEY = 'fj.buzzSound'
+
+/** Tiny synthesized chime — works offline and needs no audio assets. */
+function playChime(ctx: AudioContext | null, kind: 'win' | 'tap') {
+  if (!ctx) return
+  try {
+    if (ctx.state === 'suspended') void ctx.resume()
+    const now = ctx.currentTime
+    const notes = kind === 'win' ? [880, 1174.66] : [660]
+    notes.forEach((freq, i) => {
+      const osc = ctx.createOscillator()
+      const gain = ctx.createGain()
+      osc.type = 'triangle'
+      osc.frequency.setValueAtTime(freq, now + i * 0.08)
+      gain.gain.setValueAtTime(0.001, now + i * 0.08)
+      gain.gain.exponentialRampToValueAtTime(0.22, now + i * 0.08 + 0.015)
+      gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.22)
+      osc.connect(gain)
+      gain.connect(ctx.destination)
+      osc.start(now + i * 0.08)
+      osc.stop(now + i * 0.08 + 0.24)
+    })
+  } catch {
+    // AudioContext may be unavailable or blocked.
+  }
+}
+
+export default function Buzz() {
+  const [playerId, setPlayerId] = useState(() => localStorage.getItem(PLAYER_KEY) ?? '')
+  const [nameDraft, setNameDraft] = useState('')
+  const [soundOn, setSoundOn] = useState(() => localStorage.getItem(SOUND_KEY) !== 'off')
+  const audioRef = useRef<AudioContext | null>(null)
+  const prevWinnerRef = useRef<string | null>(null)
+
+  const selectPlayer = useCallback((id: string) => {
+    setPlayerId(id)
+    if (id) localStorage.setItem(PLAYER_KEY, id)
+    else localStorage.removeItem(PLAYER_KEY)
+  }, [])
+
+  const { state, onlineIds, status, send } = useGame<PublicState>('player', '', selectPlayer)
+  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs)
+
+  // Keep the server aware of which player this phone is using (including on reconnect).
+  useEffect(() => {
+    if (status !== 'open') return
+    send({ t: 'player:claim', playerId: playerId || null })
+  }, [status, playerId, send])
+
+  // Keep the phone screen awake so nobody misses a buzz while reading the TV.
+  useEffect(() => {
+    let lock: WakeLockSentinel | null = null
+    const acquire = async () => {
+      try {
+        lock = await navigator.wakeLock?.request('screen')
+      } catch {
+        /* unsupported or denied */
+      }
+    }
+    void acquire()
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') void acquire()
+    }
+    document.addEventListener('visibilitychange', onVisible)
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible)
+      void lock?.release()
+    }
+  }, [])
+
+  const ensureAudio = useCallback(() => {
+    if (!soundOn) return null
+    if (!audioRef.current && typeof AudioContext !== 'undefined') {
+      audioRef.current = new AudioContext()
+    }
+    return audioRef.current
+  }, [soundOn])
+
+  const me = state?.players.find((p) => p.id === playerId) ?? null
+  const winnerId = state?.buzzer?.winnerId ?? null
+
+  // Celebrate with a chime + vibration the moment the server confirms you won the buzz.
+  useEffect(() => {
+    if (winnerId && winnerId === me?.id && prevWinnerRef.current !== me.id) {
+      if (soundOn) playChime(audioRef.current, 'win')
+      navigator.vibrate?.([40, 30, 60])
+    }
+    prevWinnerRef.current = winnerId
+  }, [winnerId, me?.id, soundOn])
+
+  if (!state) {
+    return (
+      <div className="buzz-shell">
+        <div className="join-screen">
+          <h1>Family Jeopardy</h1>
+          <p className="muted">{status === 'open' ? 'Loading game…' : 'Connecting to the game server…'}</p>
+        </div>
+      </div>
+    )
+  }
+
+  if (!me) {
+    return (
+      <div className="buzz-shell">
+        <div className="join-screen">
+          <div className="kicker">Player Buzzer</div>
+          <h1>Who are you?</h1>
+          {state.players.length > 0 && (
+            <div className="pick-list">
+              {state.players.map((p) => {
+                const taken = onlineIds.includes(p.id)
+                return (
+                  <button
+                    key={p.id}
+                    className={`pick-btn${taken ? ' taken' : ''}`}
+                    onClick={() => {
+                      if (
+                        taken &&
+                        !confirm(`${p.name} is already active on another phone. Take over this slot?`)
+                      ) {
+                        return
+                      }
+                      ensureAudio()
+                      selectPlayer(p.id)
+                    }}
+                  >
+                    <span className="nm">
+                      {p.name}
+                      {taken && <span className="in-use">In use</span>}
+                    </span>
+                    <span className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                  </button>
+                )
+              })}
+            </div>
+          )}
+
+          {state.players.length < 8 && (
+            <form
+              className="join-form"
+              onSubmit={(e) => {
+                e.preventDefault()
+                const trimmed = nameDraft.trim()
+                if (!trimmed) return
+                ensureAudio()
+                send({ t: 'player:join', name: trimmed })
+                setNameDraft('')
+              }}
+            >
+              <div className="join-label">
+                {state.players.length > 0 ? 'Or join as a new player' : 'Enter your name to join'}
+              </div>
+              <div className="join-row">
+                <input
+                  placeholder="Your name"
+                  maxLength={20}
+                  value={nameDraft}
+                  onChange={(e) => setNameDraft(e.target.value)}
+                />
+                <button type="submit" className="join-go">
+                  Join
+                </button>
+              </div>
+            </form>
+          )}
+        </div>
+      </div>
+    )
+  }
+
+  const board = activeBoard(state)
+  const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
+  const activeCategory = state.active ? board[state.active.cat]?.title : null
+  const buzzer = state.buzzer
+  const dd = state.dailyDouble
+  const ddPlayer = dd?.playerId ? state.players.find((p) => p.id === dd.playerId) ?? null : null
+  const winner = winnerId ? state.players.find((p) => p.id === winnerId) ?? null : null
+  const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
+  const isMyPick = !active && !state.final && state.phase === 'board' && state.pickerId === me.id
+  const lockedOut = !!buzzer?.lockedOut.includes(me.id)
+
+  type Mode = 'idle' | 'picking' | 'locked' | 'open' | 'winner' | 'other' | 'lockedOut' | 'revealed'
+  let mode: Mode = isMyPick ? 'picking' : 'idle'
+  if (active && state.revealedAnswer) {
+    mode = 'revealed'
+  } else if (active && buzzer) {
+    if (winnerId === me.id) mode = 'winner'
+    else if (winnerId) mode = 'other'
+    else if (lockedOut) mode = 'lockedOut'
+    else if (buzzer.open) mode = 'open'
+    else mode = 'locked'
+  }
+
+  const canBuzz = mode === 'open'
+
+  const handleBuzz = () => {
+    if (!canBuzz) return
+    const ctx = ensureAudio()
+    if (soundOn) playChime(ctx, 'tap')
+    navigator.vibrate?.(35)
+    send({ t: 'buzz', playerId: me.id })
+  }
+
+  const toggleSound = () => {
+    const next = !soundOn
+    setSoundOn(next)
+    localStorage.setItem(SOUND_KEY, next ? 'on' : 'off')
+    if (next && typeof AudioContext !== 'undefined' && !audioRef.current) {
+      audioRef.current = new AudioContext()
+    }
+  }
+
+  const buttonLabel: Record<Mode, { main: string; sub: string }> = {
+    idle: {
+      main: 'READY',
+      sub:
+        state.phase === 'lobby'
+          ? 'Waiting for the host to start'
+          : state.phase === 'roundEnd'
+            ? `Up next: ${ROUND_NAMES[state.round + 1] ?? 'Final Jeopardy'}`
+            : picker
+              ? `${picker.name} is picking next`
+              : 'Waiting for the next clue',
+    },
+    picking: { main: 'YOUR PICK!', sub: 'Choose the next category & value' },
+    locked: { main: 'WAIT', sub: 'Host will open buzzers after reading' },
+    open: { main: 'BUZZ!', sub: 'Tap now to answer' },
+    winner: { main: "YOU'RE IN!", sub: 'Give your answer!' },
+    other: { main: winner?.name ?? 'BUZZED', sub: 'Buzzed in — stand by for a steal' },
+    lockedOut: { main: 'LOCKED', sub: 'Already answered this clue' },
+    revealed: { main: 'ANSWER', sub: 'Host will return to the board' },
+  }
+
+  return (
+    <div className={`buzz-shell mode-${mode}`}>
+      <header className="top-bar">
+        <div className="me">
+          <div className="nm">
+            <span className={`conn-dot${status === 'open' ? ' live' : ''}`} />
+            {me.name}
+          </div>
+          <div className={`sc${me.score < 0 ? ' neg' : ''}`}>{money(me.score)}</div>
+        </div>
+        <div className="top-actions">
+          <button
+            className="icon-btn"
+            aria-label={soundOn ? 'Mute buzzer sound' : 'Unmute buzzer sound'}
+            onClick={toggleSound}
+          >
+            {soundOn ? '🔊' : '🔇'}
+          </button>
+          <button className="switch-btn" onClick={() => selectPlayer('')}>
+            Switch
+          </button>
+        </div>
+      </header>
+
+      {status !== 'open' && <div className="banner-bad">Reconnecting…</div>}
+
+      {state.final ? (
+        <FinalCard
+          final={state.final}
+          players={state.players}
+          me={me}
+          countdown={countdown}
+          send={send}
+        />
+      ) : active && dd ? (
+        <DailyDoubleCard
+          dd={dd}
+          ddPlayer={ddPlayer}
+          me={me}
+          round={state.round}
+          category={activeCategory ?? ''}
+          prompt={active.prompt}
+          revealedAnswer={state.revealedAnswer}
+          send={send}
+        />
+      ) : (
+        <main className="stage">
+          {active ? (
+            <div className="clue-box">
+              <div className="clue-meta">
+                {activeCategory} — ${active.value}
+              </div>
+              <div className="clue-prompt">{active.prompt}</div>
+              {state.revealedAnswer && (
+                <div className="clue-reveal">{state.revealedAnswer}</div>
+              )}
+              {countdown.active && (
+                <div className={`mini-timer${countdown.secondsLeft <= 3 ? ' urgent' : ''}`}>
+                  <div className="mini-timer-bar" style={{ width: `${countdown.ratio * 100}%` }} />
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="board-status">
+              {state.phase === 'done'
+                ? 'Boards complete — Final Jeopardy is next'
+                : state.round > 0
+                  ? ROUND_NAMES[state.round]
+                  : 'Family Jeopardy'}
+            </div>
+          )}
+
+          <div className="pad-wrap">
+            <div className="buzzer-bezel">
+              <button
+                type="button"
+                className={`buzz-pad ${mode}`}
+                disabled={!canBuzz}
+                onPointerDown={(e) => {
+                  if (!canBuzz) return
+                  e.preventDefault()
+                  handleBuzz()
+                }}
+              >
+                <span className="pad-main">{buttonLabel[mode].main}</span>
+                <span className="pad-sub">{buttonLabel[mode].sub}</span>
+              </button>
+            </div>
+          </div>
+        </main>
+      )}
+    </div>
+  )
+}
+
+function DailyDoubleCard({
+  dd,
+  ddPlayer,
+  me,
+  round,
+  category,
+  prompt,
+  revealedAnswer,
+  send,
+}: {
+  dd: DailyDoubleState
+  ddPlayer: Player | null
+  me: Player
+  round: number
+  category: string
+  prompt: string
+  revealedAnswer: string | null
+  send: (m: ClientMsg) => void
+}) {
+  const isMine = dd.playerId === me.id
+  const cap = dailyDoubleCap(me.score, round)
+  const [draft, setDraft] = useState('')
+
+  useEffect(() => {
+    setDraft('')
+  }, [category, dd.playerId])
+
+  const lock = (raw: number) => {
+    const clamped = Math.max(0, Math.min(cap, Math.round(Number.isFinite(raw) ? raw : 0)))
+    send({ t: 'dd:wager', amount: clamped })
+  }
+
+  return (
+    <main className="stage final-card">
+      <div className="kicker">★ Daily Double ★</div>
+      <div className="final-cat">{category}</div>
+
+      {dd.stage === 'wager' ? (
+        isMine ? (
+          <form
+            className="final-form"
+            onSubmit={(e) => {
+              e.preventDefault()
+              lock(Number(draft) || 0)
+            }}
+          >
+            <div className="final-cap">Your wager (max {money(cap)})</div>
+            <div className="quick-bets">
+              <button
+                type="button"
+                className="quick-btn"
+                onClick={() => setDraft(String(Math.min(200, cap)))}
+              >
+                $200
+              </button>
+              <button
+                type="button"
+                className="quick-btn"
+                onClick={() => setDraft(String(Math.floor(cap / 2)))}
+              >
+                Half ({money(Math.floor(cap / 2))})
+              </button>
+              <button type="button" className="quick-btn" onClick={() => setDraft(String(cap))}>
+                True DD ({money(cap)})
+              </button>
+            </div>
+            <input
+              type="number"
+              inputMode="numeric"
+              min={0}
+              max={cap}
+              placeholder="0"
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+            />
+            <button type="submit" className="final-submit">
+              Lock in wager &amp; reveal clue
+            </button>
+          </form>
+        ) : (
+          <div className="muted">
+            {ddPlayer ? `${ddPlayer.name} is making a Daily Double wager…` : 'Daily Double in progress…'}
+          </div>
+        )
+      ) : (
+        <>
+          <div className="final-cap">
+            {isMine ? `Your clue for ${money(dd.wager)}` : `${ddPlayer?.name ?? 'Player'} for ${money(dd.wager)}`}
+          </div>
+          <div className="clue-box">
+            <div className="clue-prompt">{prompt}</div>
+            {revealedAnswer && <div className="clue-reveal">{revealedAnswer}</div>}
+          </div>
+          <div className="muted">
+            {revealedAnswer
+              ? 'Host will return to the board'
+              : isMine
+                ? 'Give your answer aloud!'
+                : 'No steals on a Daily Double'}
+          </div>
+        </>
+      )}
+    </main>
+  )
+}
+
+function FinalCard({
+  final,
+  players,
+  me,
+  countdown,
+  send,
+}: {
+  final: PublicFinal
+  players: Player[]
+  me: Player
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
+  send: (m: ClientMsg) => void
+}) {
+  const cap = wagerCap(me.score)
+  const storageKey = `fj.final.${me.id}.${final.category}`
+
+  const readSaved = () => {
+    try {
+      const raw = sessionStorage.getItem(storageKey)
+      return raw
+        ? (JSON.parse(raw) as {
+            wagerDraft?: string
+            lockedWager?: number | null
+            answerDraft?: string
+            submittedAnswer?: string | null
+          })
+        : null
+    } catch {
+      return null
+    }
+  }
+
+  const [wagerDraft, setWagerDraft] = useState(() => readSaved()?.wagerDraft ?? '')
+  const [lockedWager, setLockedWager] = useState<number | null>(() => readSaved()?.lockedWager ?? null)
+  const [answerDraft, setAnswerDraft] = useState(() => readSaved()?.answerDraft ?? '')
+  const [submittedAnswer, setSubmittedAnswer] = useState<string | null>(
+    () => readSaved()?.submittedAnswer ?? null,
+  )
+
+  // Reload saved drafts if player or Final Jeopardy category changes.
+  useEffect(() => {
+    const saved = readSaved()
+    setWagerDraft(saved?.wagerDraft ?? '')
+    setLockedWager(saved?.lockedWager ?? null)
+    setAnswerDraft(saved?.answerDraft ?? '')
+    setSubmittedAnswer(saved?.submittedAnswer ?? null)
+  }, [storageKey])
+
+  // Persist locally so a Safari refresh mid-Final doesn't wipe what you typed.
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(
+        storageKey,
+        JSON.stringify({ wagerDraft, lockedWager, answerDraft, submittedAnswer }),
+      )
+    } catch {
+      /* ignore storage errors */
+    }
+  }, [storageKey, wagerDraft, lockedWager, answerDraft, submittedAnswer])
+
+  const wagerReady = final.wagerReady.includes(me.id)
+  const responseReady = final.responseReady.includes(me.id)
+
+  const submitWager = (raw: number) => {
+    const clamped = Math.max(0, Math.min(cap, Math.round(Number.isFinite(raw) ? raw : 0)))
+    setWagerDraft(String(clamped))
+    setLockedWager(clamped)
+    send({ t: 'final:wager', playerId: me.id, amount: clamped })
+  }
+
+  const submitAnswer = () => {
+    const trimmed = answerDraft.trim().slice(0, 120)
+    if (!trimmed) return
+    setSubmittedAnswer(trimmed)
+    send({ t: 'final:response', playerId: me.id, text: trimmed })
+  }
+
+  if (final.stage === 'results') {
+    const standings = [...players].sort((a, b) => b.score - a.score)
+    const top = standings[0]?.score
+    return (
+      <main className="stage final-card">
+        <div className="kicker">Final Jeopardy</div>
+        <div className="final-answer">{final.answer}</div>
+        <div className="final-list">
+          {standings.map((p) => {
+            const resp = final.responses[p.id]
+            const mark = final.marks[p.id]
+            const wager = final.wagers[p.id] ?? 0
+            return (
+              <div
+                key={p.id}
+                className={`final-row${p.score === top ? ' winner' : ''}${p.id === me.id ? ' is-me' : ''}`}
+              >
+                <div className="final-who">
+                  <div className="final-nm">{p.name}</div>
+                  {resp && <div className="final-resp">“{resp}”</div>}
+                </div>
+                <div className="final-right">
+                  <span className={`final-bet ${mark === true ? 'ok' : mark === false ? 'bad' : ''}`}>
+                    {mark === true ? '✓ +' : mark === false ? '✕ −' : ''}
+                    {money(wager).replace('-', '')}
+                  </span>
+                  <span className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      </main>
+    )
+  }
+
+  return (
+    <main className="stage final-card">
+      <div className="kicker">Final Jeopardy</div>
+      <div className="final-cat">{final.category}</div>
+
+      {final.stage === 'category' && (
+        <>
+          <div className="final-cap">You can wager up to {money(cap)}</div>
+          <div className="muted">Waiting for the host to open wagers…</div>
+        </>
+      )}
+
+      {final.stage === 'wagers' && (
+        <form
+          className="final-form"
+          onSubmit={(e) => {
+            e.preventDefault()
+            submitWager(Number(wagerDraft) || 0)
+          }}
+        >
+          <div className="final-cap">Enter your wager (max {money(cap)})</div>
+          <div className="quick-bets">
+            <button type="button" className="quick-btn" onClick={() => setWagerDraft('0')}>
+              $0
+            </button>
+            <button
+              type="button"
+              className="quick-btn"
+              onClick={() => setWagerDraft(String(Math.floor(cap / 2)))}
+            >
+              Half ({money(Math.floor(cap / 2))})
+            </button>
+            <button type="button" className="quick-btn" onClick={() => setWagerDraft(String(cap))}>
+              All in ({money(cap)})
+            </button>
+          </div>
+          <input
+            type="number"
+            inputMode="numeric"
+            min={0}
+            max={cap}
+            placeholder="0"
+            value={wagerDraft}
+            onChange={(e) => setWagerDraft(e.target.value)}
+          />
+          <button type="submit" className="final-submit">
+            {wagerReady ? 'Update wager' : 'Lock in wager'}
+          </button>
+          {wagerReady && (
+            <div className="final-saved">
+              ✓ Wager locked in{lockedWager !== null ? ` (${money(lockedWager)})` : ''}
+            </div>
+          )}
+          <div className="muted">
+            {final.wagerReady.length} of {players.length} players ready
+          </div>
+        </form>
+      )}
+
+      {final.stage === 'clue' && (
+        <form
+          className="final-form"
+          onSubmit={(e) => {
+            e.preventDefault()
+            submitAnswer()
+          }}
+        >
+          {final.prompt && (
+            <div className="clue-box">
+              <div className="clue-prompt">{final.prompt}</div>
+              {countdown.active && (
+                <div className={`mini-timer${countdown.secondsLeft <= 5 ? ' urgent' : ''}`}>
+                  <div className="mini-timer-bar" style={{ width: `${countdown.ratio * 100}%` }} />
+                </div>
+              )}
+            </div>
+          )}
+          {countdown.active && (
+            <div className="final-cap">
+              {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s remaining`}
+            </div>
+          )}
+          <input
+            type="text"
+            maxLength={120}
+            autoComplete="off"
+            placeholder="Type your answer…"
+            value={answerDraft}
+            onChange={(e) => setAnswerDraft(e.target.value)}
+          />
+          <button type="submit" className="final-submit" disabled={!answerDraft.trim()}>
+            {responseReady ? 'Update answer' : 'Submit answer'}
+          </button>
+          {responseReady && (
+            <div className="final-saved">
+              ✓ Answer submitted{submittedAnswer ? `: “${submittedAnswer}”` : ''}
+            </div>
+          )}
+          <div className="muted">
+            {final.responseReady.length} of {players.length} answers in
+          </div>
+        </form>
+      )}
+
+      {final.stage === 'adjudicate' && (
+        <>
+          {final.prompt && (
+            <div className="clue-box">
+              <div className="clue-prompt">{final.prompt}</div>
+              {countdown.active && (
+                <div className={`mini-timer${countdown.secondsLeft <= 5 ? ' urgent' : ''}`}>
+                  <div className="mini-timer-bar" style={{ width: `${countdown.ratio * 100}%` }} />
+                </div>
+              )}
+            </div>
+          )}
+          {countdown.active && (
+            <div className="final-cap">
+              {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s remaining`}
+            </div>
+          )}
+          {submittedAnswer && (
+            <div className="final-saved">Your answer: “{submittedAnswer}”</div>
+          )}
+          <div className="muted">Pencils down — host is scoring answers…</div>
+        </>
+      )}
+    </main>
+  )
+}

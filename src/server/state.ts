@@ -3,6 +3,7 @@ import type { ClientMsg } from '../shared/protocol.js'
 import type { Category } from '../shared/types.js'
 import {
   activeBoard,
+  dailyDoubleCap,
   isRoundComplete,
   wagerCap,
   type FinalStage,
@@ -13,17 +14,38 @@ import { assembleBoard } from './bank.js'
 import { sampleFinal, sampleRounds } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
+const BUZZ_TIMER_MS = 8_000
+const FINAL_TIMER_MS = 30_000
 
 /**
  * Boards come from the local clue bank — instant, offline and free. The
  * hard-coded sample is only a fallback for an empty or unreadable data/clues.
  */
+/** Hide 1 Daily Double in round 1 and 2 in Double Jeopardy (rows 2–5, distinct columns). */
+const placeDailyDoubles = (rounds: Category[][]): Category[][] =>
+  rounds.map((board, rIdx) => {
+    const copy = board.map((c) => ({
+      title: c.title,
+      clues: c.clues.map((q) => ({ ...q, dailyDouble: false })),
+    }))
+    const count = rIdx === 0 ? 1 : 2
+    const cols = copy.map((_, i) => i).sort(() => Math.random() - 0.5).slice(0, count)
+    for (const col of cols) {
+      const clues = copy[col]?.clues
+      if (!clues || clues.length < 2) continue
+      // Weighted away from row 0 ($200/$400) just like the real show.
+      const row = 1 + Math.floor(Math.random() * (clues.length - 1))
+      clues[row]!.dailyDouble = true
+    }
+    return copy
+  })
+
 export const newGame = (): GameState => {
   const dealt = assembleBoard()
   return {
     ...blankGame(),
     phase: 'board',
-    rounds: dealt?.rounds ?? sampleRounds(),
+    rounds: placeDailyDoubles(dealt?.rounds ?? sampleRounds()),
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
   }
@@ -40,6 +62,14 @@ const blankGame = (): GameState => ({
   round: 0,
   cursor: { cat: 0, clue: 0 },
   active: null,
+  answerRevealed: false,
+  buzzer: null,
+  dailyDouble: null,
+  autoOpenBuzzers: false,
+  pickerId: null,
+  timerEndsAt: null,
+  timerDurationMs: null,
+  showQr: false,
   boardId: null,
   final: null,
   generating: null,
@@ -53,22 +83,38 @@ const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 
 /** Board clients get everything except the answers. */
 export const publicView = (s: GameState): PublicState => {
   const { bankFinal: _withheld, ...rest } = s
+  const activeClue = s.active && s.answerRevealed ? clueAt(s, s.active) : null
+  const hidePrompt = s.dailyDouble?.stage === 'wager'
   return {
   ...rest,
-  rounds: s.rounds.map((board) =>
-    board.map((c) => ({
+  revealedAnswer: activeClue ? activeClue.answer : null,
+  rounds: s.rounds.map((board, rIdx) =>
+    board.map((c, cIdx) => ({
       title: c.title,
-      clues: c.clues.map(({ value, prompt, played }) => ({ value, prompt, played })),
+      clues: c.clues.map(({ value, prompt, played }, qIdx) => ({
+        value,
+        prompt:
+          hidePrompt &&
+          rIdx === s.round &&
+          s.active?.cat === cIdx &&
+          s.active?.clue === qIdx
+            ? ''
+            : prompt,
+        played,
+      })),
     })),
   ),
   final: s.final && {
     stage: s.final.stage,
     category: s.final.category,
-    // The clue appears when it is revealed; the answer and the wagers only at
-    // the very end, so nobody on the couch can read them off the TV early.
+    // The clue appears when it is revealed; the answer, wagers, and typed
+    // responses only at the very end, so nobody on the couch can peek early.
     prompt: revealedFrom(s.final.stage, 'clue') ? s.final.prompt : null,
     answer: s.final.stage === 'results' ? s.final.answer : null,
     wagers: s.final.stage === 'results' ? s.final.wagers : {},
+    wagerReady: s.final.wagerReady,
+    responses: s.final.stage === 'results' ? s.final.responses : {},
+    responseReady: Object.keys(s.final.responses),
     marks: s.final.stage === 'results' ? s.final.marks : {},
   },
   }
@@ -101,6 +147,7 @@ export class Game {
     final?: { category: string; prompt: string; answer: string; acceptable: string[] }
   }) {
     const players = this.state.players.map((p) => ({ ...p, score: 0 }))
+    const autoOpenBuzzers = this.state.autoOpenBuzzers
     // blankGame, not newGame: newGame deals from the bank and marks those
     // categories played, which would burn a random 12 every time the host
     // installs a board they chose themselves.
@@ -108,7 +155,8 @@ export class Game {
       ...blankGame(),
       phase: 'board',
       players,
-      rounds: board.rounds,
+      autoOpenBuzzers,
+      rounds: placeDailyDoubles(board.rounds),
       boardId: board.id,
       bankFinal: board.final ?? null,
     }
@@ -117,8 +165,38 @@ export class Game {
 
   /** Adopt a state loaded from disk. Undo history does not survive a restart. */
   restore(state: GameState) {
-    this.state = state
+    this.state = {
+      ...state,
+      answerRevealed: state.answerRevealed ?? false,
+      buzzer: state.buzzer ?? null,
+      dailyDouble: state.dailyDouble ?? null,
+      autoOpenBuzzers: state.autoOpenBuzzers ?? false,
+      pickerId: state.pickerId ?? null,
+      timerEndsAt: state.timerEndsAt ?? null,
+      timerDurationMs: state.timerDurationMs ?? null,
+      showQr: state.showQr ?? false,
+      final: state.final
+        ? {
+            ...state.final,
+            wagerReady: state.final.wagerReady ?? [],
+            responses: state.final.responses ?? {},
+          }
+        : null,
+    }
     this.history = []
+  }
+
+  /** Join as an existing player (case-insensitive match) or add a new one. */
+  joinPlayer(rawName: string): { id: string; added: boolean } | null {
+    const name = rawName.trim().slice(0, 20)
+    if (!name) return null
+    const existing = this.state.players.find((p) => p.name.toLowerCase() === name.toLowerCase())
+    if (existing) return { id: existing.id, added: false }
+    if (this.state.players.length >= 8) return null
+    this.snapshot()
+    const id = nanoid(8)
+    this.state.players.push({ id, name, score: 0 })
+    return { id, added: true }
   }
 
   undo(): boolean {
@@ -129,15 +207,17 @@ export class Game {
   }
 
   /**
-   * Applies a host/board intent. Returns true if the state changed and should
-   * be broadcast. Every branch that mutates snapshots first, except cursor
-   * movement — undoing a highlight move is noise, not a correction.
+   * Applies a host/board/player intent. Returns true if the state changed and
+   * should be broadcast. Every branch that mutates snapshots first, except
+   * cursor movement and live buzzer presses — undoing a highlight move or a
+   * buzz press is noise, not a scoring correction.
    */
-  apply(msg: ClientMsg, from: 'board' | 'host'): boolean {
+  apply(msg: ClientMsg, from: 'board' | 'host' | 'player'): boolean {
     const s = this.state
 
     switch (msg.t) {
       case 'cursor:move': {
+        if (from === 'player') return false
         const board = activeBoard(s)
         if (s.active || s.final || board.length === 0) return false
         const cols = board.length
@@ -150,6 +230,7 @@ export class Game {
       }
 
       case 'cursor:set': {
+        if (from === 'player') return false
         if (s.active || s.final) return false
         if (!clueAt(s, { cat: msg.cat, clue: msg.clue })) return false
         s.cursor = { cat: msg.cat, clue: msg.clue }
@@ -157,39 +238,170 @@ export class Game {
       }
 
       case 'cursor:select': {
+        if (from === 'player') return false
         if (s.active || s.final) return false
         const clue = clueAt(s, s.cursor)
         if (!clue || clue.played) return false
         this.snapshot()
         s.active = { ...s.cursor }
+        s.answerRevealed = false
+        s.showQr = false
         s.phase = 'clue'
+        if (clue.dailyDouble && s.players.length > 0) {
+          s.dailyDouble = {
+            stage: 'wager',
+            playerId: s.pickerId ?? s.players[0]!.id,
+            wager: 0,
+          }
+          s.buzzer = null
+        } else {
+          s.dailyDouble = null
+          s.buzzer = { open: s.autoOpenBuzzers, winnerId: null, lockedOut: [] }
+        }
         return true
       }
 
       case 'clue:close': {
+        if (from === 'player') return false
         if (!s.active) return false
         this.snapshot()
-        s.active = null
-        s.phase = 'board'
+        // If the answer was already revealed on the TV, closing finishes the clue
+        // instead of putting an already-spoiled clue back on the board.
+        if (s.answerRevealed) {
+          this.closeActive()
+        } else {
+          s.active = null
+          s.answerRevealed = false
+          s.buzzer = null
+          s.dailyDouble = null
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+          s.phase = 'board'
+        }
+        return true
+      }
+
+      case 'dd:player': {
+        if (from !== 'host' || !s.dailyDouble || s.dailyDouble.stage !== 'wager') return false
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        if (s.dailyDouble.playerId === msg.playerId) return false
+        s.dailyDouble.playerId = msg.playerId
+        return true
+      }
+
+      case 'dd:wager': {
+        if (from === 'board' || !s.dailyDouble || s.dailyDouble.stage !== 'wager') return false
+        const player = s.players.find((p) => p.id === s.dailyDouble!.playerId)
+        if (!player || !Number.isFinite(msg.amount)) return false
+        this.snapshot()
+        const cap = dailyDoubleCap(player.score, s.round)
+        s.dailyDouble.wager = clamp(Math.round(msg.amount), 0, cap)
+        s.dailyDouble.stage = 'clue'
+        return true
+      }
+
+      case 'buzz:open': {
+        if (from === 'player' || !s.active || s.answerRevealed || s.dailyDouble) return false
+        const buzzer = s.buzzer ?? { open: false, winnerId: null, lockedOut: [] }
+        const anyoneLeft =
+          s.players.length === 0 || s.players.some((p) => !buzzer.lockedOut.includes(p.id))
+        if (!anyoneLeft) return false
+        s.buzzer = { ...buzzer, open: true, winnerId: null }
+        return true
+      }
+
+      case 'buzz:lock': {
+        if (from !== 'host' || !s.active || !s.buzzer || !s.buzzer.open) return false
+        s.buzzer.open = false
+        return true
+      }
+
+      case 'buzz:clear': {
+        if (from !== 'host' || !s.active || !s.buzzer || !s.buzzer.winnerId) return false
+        s.buzzer.winnerId = null
+        s.buzzer.open =
+          s.players.length === 0 || s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
+        s.timerEndsAt = null
+        s.timerDurationMs = null
+        return true
+      }
+
+      case 'buzzer:autoOpen': {
+        if (from !== 'host') return false
+        if (s.autoOpenBuzzers === msg.enabled) return false
+        s.autoOpenBuzzers = msg.enabled
+        return true
+      }
+
+      case 'buzz': {
+        if (
+          from !== 'player' ||
+          !s.active ||
+          s.answerRevealed ||
+          !s.buzzer ||
+          !s.buzzer.open ||
+          s.buzzer.winnerId
+        ) {
+          return false
+        }
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        if (s.buzzer.lockedOut.includes(msg.playerId)) return false
+        s.buzzer.winnerId = msg.playerId
+        s.buzzer.open = false
+        s.timerEndsAt = Date.now() + BUZZ_TIMER_MS
+        s.timerDurationMs = BUZZ_TIMER_MS
+        return true
+      }
+
+      case 'qr:toggle': {
+        if (from === 'player') return false
+        s.showQr = !s.showQr
         return true
       }
 
       case 'award': {
-        if (from !== 'host' || !s.active) return false
+        if (from !== 'host' || !s.active || s.answerRevealed) return false
+        if (s.dailyDouble?.stage === 'wager') return false
         const player = s.players.find((p) => p.id === msg.playerId)
         const clue = clueAt(s, s.active)
         if (!player || !clue) return false
         this.snapshot()
-        player.score += msg.correct ? clue.value : -clue.value
-        // A wrong answer leaves the clue open so someone else can steal it.
-        if (msg.correct) this.closeActive()
+        const delta = s.dailyDouble ? s.dailyDouble.wager : clue.value
+        player.score += msg.correct ? delta : -delta
+        if (msg.correct) {
+          s.pickerId = msg.playerId
+          this.closeActive()
+        } else if (s.dailyDouble) {
+          // No steals on a Daily Double — reveal the answer on the TV.
+          s.answerRevealed = true
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+        } else if (s.buzzer) {
+          // A wrong answer leaves the clue open so someone else can steal it,
+          // locking out the player who missed and re-opening buzzers for others.
+          if (!s.buzzer.lockedOut.includes(msg.playerId)) {
+            s.buzzer.lockedOut.push(msg.playerId)
+          }
+          s.buzzer.winnerId = null
+          s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+        }
         return true
       }
 
       case 'pass': {
         if (from !== 'host' || !s.active) return false
         this.snapshot()
-        this.closeActive()
+        // First tap reveals the answer on the TV; second tap returns to the board.
+        if (!s.answerRevealed) {
+          s.answerRevealed = true
+          s.buzzer = null
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+        } else {
+          this.closeActive()
+        }
         return true
       }
 
@@ -208,6 +420,15 @@ export class Game {
         if (i < 0) return false
         this.snapshot()
         s.players.splice(i, 1)
+        if (s.pickerId === msg.id) s.pickerId = null
+        if (s.dailyDouble?.playerId === msg.id) s.dailyDouble.playerId = s.players[0]?.id ?? null
+        if (s.buzzer) {
+          s.buzzer.lockedOut = s.buzzer.lockedOut.filter((id) => id !== msg.id)
+          if (s.buzzer.winnerId === msg.id) {
+            s.buzzer.winnerId = null
+            s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
+          }
+        }
         return true
       }
 
@@ -220,12 +441,25 @@ export class Game {
         return true
       }
 
+      case 'scores:reset': {
+        if (from !== 'host' || s.players.length === 0) return false
+        if (s.players.every((p) => p.score === 0)) return false
+        this.snapshot()
+        for (const p of s.players) p.score = 0
+        return true
+      }
+
       case 'round:next': {
         if (from !== 'host' || s.final || s.round >= s.rounds.length - 1) return false
         this.snapshot()
         s.round += 1
         s.cursor = { cat: 0, clue: 0 }
         s.active = null
+        s.buzzer = null
+        s.dailyDouble = null
+        s.timerEndsAt = null
+        s.timerDurationMs = null
+        s.showQr = false
         s.phase = 'board'
         return true
       }
@@ -233,21 +467,45 @@ export class Game {
       case 'final:start': {
         if (from !== 'host' || s.final || s.players.length === 0) return false
         this.snapshot()
-        s.final = { ...(s.bankFinal ?? sampleFinal()), stage: 'category', wagers: {}, marks: {} }
+        s.final = {
+          ...(s.bankFinal ?? sampleFinal()),
+          stage: 'category',
+          wagers: {},
+          wagerReady: [],
+          responses: {},
+          marks: {},
+        }
         for (const p of s.players) s.final.wagers[p.id] = 0
         s.active = null
+        s.buzzer = null
+        s.dailyDouble = null
+        s.timerEndsAt = null
+        s.timerDurationMs = null
+        s.showQr = false
         s.phase = 'final'
         return true
       }
 
       case 'final:wager': {
-        if (from !== 'host' || !s.final || s.final.stage !== 'wagers') return false
+        if (from === 'board' || !s.final || s.final.stage !== 'wagers') return false
         const player = s.players.find((p) => p.id === msg.playerId)
         if (!player || !Number.isFinite(msg.amount)) return false
         const amount = clamp(Math.round(msg.amount), 0, wagerCap(player.score))
-        if (s.final.wagers[player.id] === amount) return false
-        this.snapshot()
+        const alreadyReady = s.final.wagerReady.includes(player.id)
+        if (alreadyReady && s.final.wagers[player.id] === amount) return false
+        if (from === 'host') this.snapshot()
         s.final.wagers[player.id] = amount
+        if (!alreadyReady) s.final.wagerReady.push(player.id)
+        return true
+      }
+
+      case 'final:response': {
+        if (from === 'board' || !s.final || s.final.stage !== 'clue') return false
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        const text = msg.text.trim().slice(0, 120)
+        if (!text) return false
+        if (s.final.responses[msg.playerId] === text) return false
+        s.final.responses[msg.playerId] = text
         return true
       }
 
@@ -266,6 +524,13 @@ export class Game {
         this.snapshot()
         // Scores move exactly once, on the way into results, so the host can
         // freely change their mind while adjudicating.
+        if (next === 'clue') {
+          s.timerEndsAt = Date.now() + FINAL_TIMER_MS
+          s.timerDurationMs = FINAL_TIMER_MS
+        } else {
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+        }
         if (next === 'results') {
           for (const p of s.players) {
             const mark = s.final.marks[p.id]
@@ -282,7 +547,8 @@ export class Game {
         if (from !== 'host') return false
         this.snapshot()
         const players = s.players.map((p) => ({ ...p, score: 0 }))
-        this.state = { ...newGame(), players }
+        const autoOpenBuzzers = s.autoOpenBuzzers
+        this.state = { ...newGame(), players, autoOpenBuzzers }
         return true
       }
 
@@ -304,6 +570,11 @@ export class Game {
     const clue = clueAt(s, s.active)
     if (clue) clue.played = true
     s.active = null
+    s.answerRevealed = false
+    s.buzzer = null
+    s.dailyDouble = null
+    s.timerEndsAt = null
+    s.timerDurationMs = null
     // A finished board pauses at roundEnd so the host can announce Double
     // Jeopardy; only the last round drops straight through to done.
     s.phase = !isRoundComplete(activeBoard(s))

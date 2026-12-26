@@ -16,6 +16,8 @@ export type Clue = {
   /** Alternate phrasings the host should accept. Never sent to board clients. */
   acceptable: string[]
   played: boolean
+  /** Hidden from publicView; revealed only when selected. */
+  dailyDouble?: boolean
 }
 
 export type Category = {
@@ -31,6 +33,21 @@ export type Player = {
 
 export type Cursor = { cat: number; clue: number }
 
+export type BuzzerState = {
+  /** Whether players can currently buzz in. */
+  open: boolean
+  /** Player who buzzed in first and holds the floor, or null. */
+  winnerId: string | null
+  /** Players who already missed this clue and cannot buzz again until the next clue. */
+  lockedOut: string[]
+}
+
+export type DailyDoubleState = {
+  stage: 'wager' | 'clue'
+  playerId: string | null
+  wager: number
+}
+
 export type Phase = 'lobby' | 'board' | 'clue' | 'roundEnd' | 'final' | 'done'
 
 export type FinalStage = 'category' | 'wagers' | 'clue' | 'adjudicate' | 'results'
@@ -44,6 +61,10 @@ export type FinalRound = {
   acceptable: string[]
   /** playerId -> wager. Secret until results. */
   wagers: Record<string, number>
+  /** Player IDs who have locked in a wager. */
+  wagerReady: string[]
+  /** playerId -> typed Final Jeopardy response. Secret until results. */
+  responses: Record<string, string>
   /** playerId -> got it right. Absent means not adjudicated yet. */
   marks: Record<string, boolean>
 }
@@ -59,6 +80,22 @@ export type GameState = {
   cursor: Cursor
   /** The revealed square, if any. */
   active: Cursor | null
+  /** True after "Nobody got it" reveals the answer on the TV, before returning to the board. */
+  answerRevealed: boolean
+  /** Live buzzer state while a clue is open; null otherwise. */
+  buzzer: BuzzerState | null
+  /** Active Daily Double state when a Daily Double square is open; null otherwise. */
+  dailyDouble: DailyDoubleState | null
+  /** When true, buzzers open immediately on clue reveal instead of waiting for the host. */
+  autoOpenBuzzers: boolean
+  /** Player who currently has board control (last correct answer), or null. */
+  pickerId: string | null
+  /** Epoch ms when the current countdown bar expires (buzz answer or Final Jeopardy), or null. */
+  timerEndsAt: number | null
+  /** Total duration in ms of the active countdown bar, for progress calculation. */
+  timerDurationMs: number | null
+  /** Whether the TV board is showing the player buzzer QR overlay. */
+  showQr: boolean
   /** Set when a board came from Claude; null for the built-in sample. */
   boardId: string | null
   final: FinalRound | null
@@ -75,8 +112,8 @@ export type GameState = {
 export const activeBoard = <T extends { rounds: unknown[][]; round: number }>(s: T) =>
   (s.rounds[s.round] ?? []) as T['rounds'][number]
 
-/** What board clients receive: identical, minus the answers. */
-export type PublicClue = Omit<Clue, 'answer' | 'acceptable'>
+/** What board clients receive: identical, minus the answers and hidden Daily Double flags. */
+export type PublicClue = Omit<Clue, 'answer' | 'acceptable' | 'dailyDouble'>
 
 /**
  * The final round leaks in stages: the category is public immediately, the
@@ -85,6 +122,8 @@ export type PublicClue = Omit<Clue, 'answer' | 'acceptable'>
 export type PublicFinal = Omit<FinalRound, 'prompt' | 'answer' | 'acceptable'> & {
   prompt: string | null
   answer: string | null
+  /** Player IDs who have submitted a response (without leaking what they wrote). */
+  responseReady: string[]
 }
 
 // bankFinal is omitted, not nulled: it holds the Final Jeopardy answer for the
@@ -92,11 +131,17 @@ export type PublicFinal = Omit<FinalRound, 'prompt' | 'answer' | 'acceptable'> &
 export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal'> & {
   rounds: { title: string; clues: PublicClue[] }[][]
   final: PublicFinal | null
+  /** Populated only when the host reveals the answer on TV after nobody got it. */
+  revealedAnswer: string | null
 }
 
 /** Cap on a Final Jeopardy wager. Anyone at or below zero can still bet $1000 —
  *  house rule, so nobody is locked out of the last question. */
 export const wagerCap = (score: number) => Math.max(score, 1000)
+
+/** Cap on a Daily Double wager: max of player's score or the round's top clue value. */
+export const dailyDoubleCap = (score: number, round: number) =>
+  Math.max(score, round === 0 ? 1000 : 2000)
 
 export const isRoundComplete = (board: { clues: { played: boolean }[] }[]): boolean =>
   board.length > 0 && board.every((c) => c.clues.every((q) => q.played))

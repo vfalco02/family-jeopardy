@@ -4,4 +4,8 @@ dist/
 data/boards/*.json
 data/session.json
 data/ledger.json
+data/bank-usage.json
+android-tv/.gradle/
+android-tv/**/build/
+android-tv/local.properties
 .DS_Store

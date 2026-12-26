@@ -4,6 +4,7 @@ import Anthropic from '@anthropic-ai/sdk'
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
 import { z } from 'zod'
 import { ROUND_VALUES, type Category } from '../shared/types.js'
+import { BANK_TOPICS, loadBank, saveBankPack, type BankCategory } from './bank.js'
 import { builtInContent } from './sampleBoard.js'
 
 const DATA = resolve(import.meta.dirname, '../../data')
@@ -19,7 +20,11 @@ const GenClue = z.object({
   answer: z.string(),
   acceptable: z.array(z.string()),
 })
-const GenCategory = z.object({ title: z.string(), clues: z.array(GenClue) })
+const GenCategory = z.object({
+  title: z.string(),
+  topic: z.enum(BANK_TOPICS),
+  clues: z.array(GenClue),
+})
 const GenGame = z.object({
   round1: z.array(GenCategory),
   round2: z.array(GenCategory),
@@ -85,13 +90,41 @@ const writeLedger = (l: Ledger) => {
   writeFileSync(LEDGER, JSON.stringify(l, null, 2))
 }
 
-/** The ledger plus the built-in board, which is always playable. */
-const avoidList = (): Ledger => {
+/**
+ * Unified avoid list: everything in the local clue bank (`data/clues/`), the
+ * built-in fallback board, and the recent generation ledger — deduplicated by
+ * normalized key so the prompt stays clean and generated boards never repeat
+ * bank clues.
+ */
+export const avoidList = (): Ledger => {
   const ledger = readLedger()
   const builtIn = builtInContent()
+  const bank = loadBank()
+
+  const bankCats = [
+    ...bank.categories.map((c) => c.title),
+    ...bank.finals.map((f) => f.category),
+  ]
+  const bankAnswers = [
+    ...bank.categories.flatMap((c) => c.clues.map((q) => q.answer)),
+    ...bank.finals.map((f) => f.answer),
+  ]
+
+  const dedupe = (items: string[], keyFn: (s: string) => string) => {
+    const seen = new Set<string>()
+    const out: string[] = []
+    for (const item of items) {
+      const k = keyFn(item)
+      if (!k || seen.has(k)) continue
+      seen.add(k)
+      out.push(item)
+    }
+    return out
+  }
+
   return {
-    categories: [...builtIn.categories, ...ledger.categories],
-    answers: [...builtIn.answers, ...ledger.answers],
+    categories: dedupe([...bankCats, ...builtIn.categories, ...ledger.categories], normalizeCategory),
+    answers: dedupe([...bankAnswers, ...builtIn.answers, ...ledger.answers], normalizeAnswer),
     usedBoards: ledger.usedBoards,
   }
 }
@@ -172,6 +205,8 @@ export const validate = (game: GenGame, ledger: Ledger): string[] => {
       for (const clue of cat.clues) {
         if (!clue.prompt.trim() || !clue.answer.trim())
           problems.push(`empty clue or answer in "${cat.title}"`)
+        if (clue.prompt.trim().endsWith('?'))
+          problems.push(`clue "${clue.prompt}" in "${cat.title}" is phrased as a question`)
         const key = normalizeAnswer(clue.answer)
         if (banned.has(key)) problems.push(`answer "${clue.answer}" was used in a recent game`)
         const dupe = seen.get(key)
@@ -181,6 +216,10 @@ export const validate = (game: GenGame, ledger: Ledger): string[] => {
     }
   }
 
+  if (!game.final.prompt.trim() || !game.final.answer.trim())
+    problems.push('empty Final Jeopardy prompt or answer')
+  if (game.final.prompt.trim().endsWith('?'))
+    problems.push(`final clue "${game.final.prompt}" is phrased as a question`)
   const finalCat = normalizeCategory(game.final.category)
   if (bannedCats.has(finalCat))
     problems.push(`final category "${game.final.category}" was used in a recent game`)
@@ -264,6 +303,26 @@ export async function generateGame(topics = '', onProgress?: (s: string) => void
     if (problems.length === 0) {
       const board = toBoard(game, topics)
       saveBoard(board)
+      // Also save into data/clues/ so generated categories and Final Jeopardy
+      // immediately join the local clue bank and category picker.
+      const toBankCats = (cats: GenGame['round1'], tier: 1 | 2): BankCategory[] =>
+        cats.map((c) => ({
+          title: c.title.toUpperCase(),
+          tier,
+          topic: c.topic,
+          clues: c.clues.map(({ prompt, answer, acceptable }) => ({ prompt, answer, acceptable })),
+        }))
+      saveBankPack(`gen-${board.id}.json`, {
+        categories: [...toBankCats(game.round1, 1), ...toBankCats(game.round2, 2)],
+        finals: [
+          {
+            category: game.final.category.toUpperCase(),
+            prompt: game.final.prompt,
+            answer: game.final.answer,
+            acceptable: game.final.acceptable,
+          },
+        ],
+      })
       // Recorded for de-duplication as soon as it exists, so pre-generating
       // three boards in a row doesn't produce three boards that repeat each
       // other. Being *played* is tracked separately, at install time.

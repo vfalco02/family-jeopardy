@@ -14,9 +14,10 @@ The server prints the LAN URLs on startup:
 ```
   TV     http://192.168.x.x:5173/board
   Host   http://192.168.x.x:5173/host
+  Buzzer http://192.168.x.x:5173/buzz
 ```
 
-Open the board on the TV (or a browser at 1920×1080), the host page on your phone.
+Open the board on the TV (or a browser at 1920×1080), the host page on your phone, and `/buzz` on each player's phone.
 
 For a real game night, build once and serve everything from a single port:
 
@@ -38,9 +39,11 @@ Copy `.env.example` to `.env`:
 **TV** — arrow keys move the highlight, Enter reveals, Escape backs out. The Google TV
 remote's D-pad arrives in a WebView as exactly these keys.
 
-**Host** — tap a square to reveal it, then ✓ or ✕ next to whoever answered.
-A wrong answer keeps the clue open so someone else can steal it; "Nobody got it"
+**Host** — tap a square to reveal it, read the clue, then tap **Open buzzers** to let players buzz in (or score anyone manually). Tap ✓ or ✕ next to whoever answered.
+A wrong answer locks that player out for the rest of the clue and re-opens the buzzers so someone else can steal it; "Nobody got it"
 closes it with no score change. `Undo` reverts the last scoring action.
+
+**Buzzer** — each player opens `/buzz` on their phone, picks their name (or joins directly), and taps the giant buzzer once the host opens it. First tap wins and lights up the TV and host screen; answers are never sent to player phones.
 
 **Rounds** — a game is Jeopardy ($200–$1000), then Double Jeopardy ($400–$2000),
 then Final Jeopardy. Clearing a board pauses at a round break; the host taps
@@ -56,7 +59,7 @@ mind while marking.
 ## Where questions come from
 
 Boards are dealt from a local **clue bank** in `data/clues/` — instant, offline,
-and free. 300 clues across 60 categories, plus 22 Final Jeopardy clues.
+and free. 420 clues across 84 categories, plus 30 Final Jeopardy clues.
 
 **The host picks the categories.** Tap "Pick categories" to open the builder:
 choose 6 for round 1, 6 for Double Jeopardy, and optionally a Final Jeopardy
@@ -71,7 +74,7 @@ worked through the bank.
 There is no board until the host picks one; the TV shows a waiting screen, and
 categories are only marked played when a game actually starts with them.
 
-At 60 categories that's **5 completely fresh games**; after that you're choosing
+At 84 categories that's **7 completely fresh games**; after that you're choosing
 which ones to bring back.
 
 Adding more is a drop-in: put another `pack-NN.json` in `data/clues/` with the
@@ -104,13 +107,15 @@ game night instead:
 COUNT=3 npm run generate -- "space, marvel, baseball"
 ```
 
-Those land in `data/boards/` and the host page offers "Use a saved board", which
-loads instantly. Topics are optional — with none, Claude picks the mix itself.
+Those land in `data/boards/` (for "Use a saved board") **and** as drop-in clue
+packs (`data/clues/gen-*.json`), so every generated category and Final Jeopardy
+clue automatically joins **Pick categories** in the clue bank. Topics are
+optional — with none, Claude picks the mix itself.
 
-**Repeats** are tracked in `data/ledger.json`: every category and answer from
-generated boards, plus everything on the built-in board. New boards are checked
-against it and regenerated once if they collide, so the family shouldn't see the
-same question twice. Delete the ledger to forget everything.
+**Repeats** are checked against the entire clue bank (`data/clues/`), the
+built-in board, and `data/ledger.json`: every category and answer across all
+packs and recent generated boards is passed to Claude and validated on return,
+so generated games never repeat clues you already have in the bank.
 
 ## Session persistence
 

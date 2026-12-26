@@ -1,0 +1,16 @@
+{
+  "name": "Family Jeopardy Buzzer",
+  "short_name": "Jeopardy Buzz",
+  "start_url": "/buzz",
+  "display": "standalone",
+  "background_color": "#050a24",
+  "theme_color": "#050a24",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

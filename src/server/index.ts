@@ -6,7 +6,7 @@ import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
 import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
 import type { GameState } from '../shared/types.js'
-import { buildBoard, catalog, resetUsage } from './bank.js'
+import { buildBoard, catalog, recordUse, resetUsage } from './bank.js'
 import { generateGame, GenerationError, markBoardUsed, unplayedBoards } from './generate.js'
 import { Game, publicView } from './state.js'
 
@@ -61,8 +61,11 @@ const app = express()
 const server = createServer(app)
 const wss = new WebSocketServer({ server, path: '/ws' })
 
-type Role = 'board' | 'host'
+type Role = 'board' | 'host' | 'player'
 const roles = new WeakMap<WebSocket, Role>()
+const claims = new Map<WebSocket, string>()
+
+const onlineIds = () => [...new Set(claims.values())]
 
 const send = (ws: WebSocket, msg: ServerMsg) => {
   if (ws.readyState === ws.OPEN) ws.send(JSON.stringify(msg))
@@ -70,19 +73,32 @@ const send = (ws: WebSocket, msg: ServerMsg) => {
 
 const stateFor = (role: Role): ServerMsg =>
   role === 'host'
-    ? { t: 'state', role: 'host', state: game.state, canUndo: game.canUndo }
-    : { t: 'state', role: 'board', state: publicView(game.state), canUndo: game.canUndo }
+    ? { t: 'state', role: 'host', state: game.state, canUndo: game.canUndo, onlineIds: onlineIds() }
+    : {
+        t: 'state',
+        role,
+        state: publicView(game.state),
+        canUndo: game.canUndo,
+        onlineIds: onlineIds(),
+      }
 
-const broadcast = () => {
+const broadcast = (persist = true) => {
   for (const ws of wss.clients) {
     const role = roles.get(ws)
     if (role) send(ws, stateFor(role))
   }
-  saveSession()
+  if (persist) saveSession()
 }
 
 const refreshSavedCount = () => {
   game.state.savedBoards = unplayedBoards().length
+}
+
+const broadcastCatalog = () => {
+  const msg: ServerMsg = { t: 'catalog', ...catalog() }
+  for (const ws of wss.clients) {
+    if (roles.get(ws) === 'host') send(ws, msg)
+  }
 }
 
 /**
@@ -101,8 +117,10 @@ const runGeneration = async (topics: string) => {
       broadcast()
     })
     markBoardUsed(board.id)
+    recordUse(board.rounds.flat().map((c) => c.title), board.final.answer)
     game.installBoard(board)
     game.state.final = null
+    broadcastCatalog()
     console.log(`generated board ${board.id}`)
   } catch (err) {
     game.state.genError =
@@ -174,20 +192,52 @@ wss.on('connection', (ws) => {
         game.state.genError = 'No saved boards. Run `npm run generate` first.'
       } else {
         markBoardUsed(board.id)
+        recordUse(board.rounds.flat().map((c) => c.title), board.final.answer)
         game.installBoard(board)
+        broadcastCatalog()
       }
       refreshSavedCount()
       return broadcast()
+    }
+
+    if (msg.t === 'player:join') {
+      if (role !== 'player' && role !== 'host') return
+      const res = game.joinPlayer(msg.name)
+      if (!res) return send(ws, { t: 'error', message: 'Could not join game (empty name or game is full).' })
+      if (role === 'player') claims.set(ws, res.id)
+      send(ws, { t: 'joined', playerId: res.id })
+      broadcast(res.added)
+      return
+    }
+
+    if (msg.t === 'player:claim') {
+      if (role !== 'player') return
+      if (msg.playerId && game.state.players.some((p) => p.id === msg.playerId)) {
+        claims.set(ws, msg.playerId)
+      } else {
+        claims.delete(ws)
+      }
+      broadcast(false)
+      return
     }
 
     const changed = msg.t === 'undo' ? role === 'host' && game.undo() : game.apply(msg, role)
     if (changed) broadcast()
     else send(ws, stateFor(role)) // keep a rejected client in sync
   })
+
+  ws.on('close', () => {
+    if (claims.delete(ws)) broadcast(false)
+  })
 })
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, pinRequired: HOST_PIN !== '', players: game.state.players.length })
+  res.json({
+    ok: true,
+    pinRequired: HOST_PIN !== '',
+    players: game.state.players.length,
+    lanIp: lanAddress(),
+  })
 })
 
 if (PROD) {
@@ -195,6 +245,7 @@ if (PROD) {
   app.use(express.static(dist))
   app.get('/board', (_req, res) => res.sendFile(resolve(dist, 'board.html')))
   app.get('/host', (_req, res) => res.sendFile(resolve(dist, 'host.html')))
+  app.get('/buzz', (_req, res) => res.sendFile(resolve(dist, 'buzz.html')))
   app.get('/', (_req, res) => res.sendFile(resolve(dist, 'index.html')))
 }
 
@@ -213,5 +264,6 @@ server.listen(PORT, () => {
   const ip = lanAddress()
   console.log(`\n  Family Jeopardy — server on :${PORT}${PROD ? '' : '  (vite on :5173)'}`)
   console.log(`  TV     http://${ip}:${web}/board`)
-  console.log(`  Host   http://${ip}:${web}/host${HOST_PIN ? '   (PIN required)' : '   (no PIN set)'}\n`)
+  console.log(`  Host   http://${ip}:${web}/host${HOST_PIN ? '   (PIN required)' : '   (no PIN set)'}`)
+  console.log(`  Buzzer http://${ip}:${web}/buzz\n`)
 })

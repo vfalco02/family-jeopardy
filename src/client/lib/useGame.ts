@@ -9,16 +9,23 @@ type Status = 'connecting' | 'open' | 'denied' | 'closed'
  * One socket per screen, with reconnect — the TV will suspend the page and we
  * want it to come back on its own rather than needing the remote.
  */
-export function useGame<S extends GameState | PublicState>(role: 'board' | 'host', pin: string) {
+export function useGame<S extends GameState | PublicState>(
+  role: 'board' | 'host' | 'player',
+  pin: string,
+  onJoined?: (playerId: string) => void,
+) {
   const [state, setState] = useState<S | null>(null)
   const [catalog, setCatalog] = useState<{
     categories: CatalogEntry[]
     finals: CatalogFinal[]
   } | null>(null)
   const [canUndo, setCanUndo] = useState(false)
+  const [onlineIds, setOnlineIds] = useState<string[]>([])
   const [status, setStatus] = useState<Status>('connecting')
   const [denyReason, setDenyReason] = useState('')
   const ws = useRef<WebSocket | null>(null)
+  const onJoinedRef = useRef(onJoined)
+  onJoinedRef.current = onJoined
 
   useEffect(() => {
     let closed = false
@@ -41,8 +48,11 @@ export function useGame<S extends GameState | PublicState>(role: 'board' | 'host
         if (msg.t === 'state') {
           setState(msg.state as S)
           setCanUndo(msg.canUndo)
+          setOnlineIds(msg.onlineIds ?? [])
         } else if (msg.t === 'catalog') {
           setCatalog({ categories: msg.categories, finals: msg.finals })
+        } else if (msg.t === 'joined') {
+          onJoinedRef.current?.(msg.playerId)
         } else if (msg.t === 'denied') {
           setStatus('denied')
           setDenyReason(msg.reason)
@@ -68,5 +78,5 @@ export function useGame<S extends GameState | PublicState>(role: 'board' | 'host
     if (sock?.readyState === WebSocket.OPEN) sock.send(JSON.stringify(msg))
   }, [])
 
-  return { state, catalog, canUndo, status, denyReason, send }
+  return { state, catalog, canUndo, onlineIds, status, denyReason, send }
 }

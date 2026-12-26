@@ -1,12 +1,15 @@
 import { useEffect, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
+import { useBuzzUrl } from '../lib/useBuzzUrl.js'
 import type { CatalogEntry, CatalogFinal } from '../../server/bank.js'
 import type { ClientMsg } from '../../shared/protocol.js'
 import {
   activeBoard,
+  dailyDoubleCap,
   ROUND_NAMES,
   wagerCap,
+  type DailyDoubleState,
   type FinalRound,
   type GameState,
   type Player,
@@ -21,7 +24,8 @@ export default function Host() {
   const [name, setName] = useState('')
   const [topics, setTopics] = useState('')
   const [building, setBuilding] = useState(false)
-  const { state, catalog, canUndo, status, denyReason, send } = useGame<GameState>('host', pin)
+  const { state, catalog, canUndo, onlineIds, status, denyReason, send } = useGame<GameState>('host', pin)
+  const buzzUrl = useBuzzUrl()
 
   // Keep the screen awake — a host phone that sleeps mid-round is useless.
   useEffect(() => {
@@ -65,6 +69,19 @@ export default function Host() {
   const board = activeBoard(state)
   const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
   const activeCategory = state.active ? board[state.active.cat]?.title : null
+  const buzzer = state.buzzer
+  const dd = state.dailyDouble
+  const ddPlayer = dd?.playerId ? state.players.find((p) => p.id === dd.playerId) ?? null : null
+  const buzzWinner = buzzer?.winnerId
+    ? state.players.find((p) => p.id === buzzer.winnerId) ?? null
+    : null
+  const allTried =
+    !!buzzer &&
+    state.players.length > 0 &&
+    state.players.every((p) => buzzer.lockedOut.includes(p.id))
+  const picker = state.pickerId
+    ? state.players.find((p) => p.id === state.pickerId) ?? null
+    : null
 
   return (
     <>
@@ -72,6 +89,19 @@ export default function Host() {
 
       {state.final ? (
         <FinalPanel final={state.final} players={state.players} send={send} canUndo={canUndo} />
+      ) : active && dd ? (
+        <DailyDoubleHostPanel
+          dd={dd}
+          ddPlayer={ddPlayer}
+          players={state.players}
+          round={state.round}
+          category={activeCategory ?? ''}
+          prompt={active.prompt}
+          answer={active.answer}
+          acceptable={active.acceptable}
+          answerRevealed={state.answerRevealed}
+          send={send}
+        />
       ) : active ? (
         <div className="clue-card">
           <div className="meta">{activeCategory} — ${active.value}</div>
@@ -84,50 +114,128 @@ export default function Host() {
             )}
           </div>
 
-          <h2>Who answered?</h2>
-          {state.players.length === 0 ? (
-            <div className="status">Add players below first.</div>
+          {state.answerRevealed ? (
+            <>
+              <div className="status">Answer is revealed on the TV.</div>
+              <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'pass' })}>
+                Continue to board
+              </button>
+            </>
           ) : (
-            <div className="award">
-              {state.players.map((p) => (
-                <div className="award-row" key={p.id}>
-                  <div className="nm">{p.name} <span style={{ color: 'var(--muted)', fontWeight: 400 }}>{money(p.score)}</span></div>
-                  <button className="yes" onClick={() => send({ t: 'award', playerId: p.id, correct: true })}>✓</button>
-                  <button className="no" onClick={() => send({ t: 'award', playerId: p.id, correct: false })}>✕</button>
+            <>
+              {buzzer && (
+                <div className={`buzz-panel${buzzWinner ? ' won' : buzzer.open ? ' open' : ''}`}>
+                  {buzzWinner ? (
+                    <>
+                      <div className="buzz-head">
+                        <span className="buzz-tag">⚡ Buzzed in</span>
+                        <button className="tiny ghost" onClick={() => send({ t: 'buzz:clear' })}>
+                          Clear buzz
+                        </button>
+                      </div>
+                      <div className="award-row">
+                        <div className="nm">
+                          {buzzWinner.name}{' '}
+                          <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                            {money(buzzWinner.score)}
+                          </span>
+                        </div>
+                        <button
+                          className="yes"
+                          onClick={() => send({ t: 'award', playerId: buzzWinner.id, correct: true })}
+                        >
+                          ✓
+                        </button>
+                        <button
+                          className="no"
+                          onClick={() => send({ t: 'award', playerId: buzzWinner.id, correct: false })}
+                        >
+                          ✕
+                        </button>
+                      </div>
+                    </>
+                  ) : buzzer.open ? (
+                    <div className="buzz-live">
+                      <span>🔔 Buzzers open — waiting for a buzz…</span>
+                      <button className="tiny ghost" onClick={() => send({ t: 'buzz:lock' })}>
+                        Lock
+                      </button>
+                    </div>
+                  ) : allTried ? (
+                    <div className="status" style={{ padding: 0 }}>
+                      Everyone already tried this clue.
+                    </div>
+                  ) : (
+                    <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
+                      🔔 Open buzzers
+                    </button>
+                  )}
                 </div>
-              ))}
-            </div>
-          )}
+              )}
 
-          <div className="row2">
-            <button onClick={() => send({ t: 'pass' })}>Nobody got it</button>
-            <button className="ghost" onClick={() => send({ t: 'clue:close' })}>Back to board</button>
-          </div>
-          <div className="status">A wrong answer keeps the clue open so someone else can steal it.</div>
+              <h2>Who answered?</h2>
+              {state.players.length === 0 ? (
+                <div className="status">Add players below first.</div>
+              ) : (
+                <div className="award">
+                  {state.players.map((p) => {
+                    const tried = !!buzzer?.lockedOut.includes(p.id)
+                    return (
+                      <div className={`award-row${tried ? ' tried' : ''}`} key={p.id}>
+                        <div className="nm">
+                          {p.name}{' '}
+                          <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                            {money(p.score)}{tried ? ' · tried' : ''}
+                          </span>
+                        </div>
+                        <button className="yes" onClick={() => send({ t: 'award', playerId: p.id, correct: true })}>✓</button>
+                        <button className="no" onClick={() => send({ t: 'award', playerId: p.id, correct: false })}>✕</button>
+                      </div>
+                    )
+                  })}
+                </div>
+              )}
+
+              <div className="row2">
+                <button onClick={() => send({ t: 'pass' })}>Nobody got it</button>
+                <button className="ghost" onClick={() => send({ t: 'clue:close' })}>Back to board</button>
+              </div>
+              <div className="status">A wrong answer keeps the clue open so someone else can steal it.</div>
+            </>
+          )}
         </div>
       ) : (
         <>
-          <h2>{board.length === 0 ? 'No board yet' : `${ROUND_NAMES[state.round]} — pick a clue`}</h2>
+          <h2>
+            {board.length === 0 ? (
+              'No board yet'
+            ) : (
+              <>
+                {ROUND_NAMES[state.round]} — pick a clue
+                {picker && <span className="picker-turn"> · ★ {picker.name}&apos;s pick</span>}
+              </>
+            )}
+          </h2>
           {board.length === 0 && (
             <div className="status">Tap “Pick categories” below to build a board.</div>
           )}
           <div className="picker">
             {board.map((c, col) => (
               <div className="col" key={c.title}>
-                <div className="head">{c.title}</div>
+                <div className="head" title={c.title}>{c.title}</div>
                 {c.clues.map((q, row) => {
                   const isCursor = state.cursor.cat === col && state.cursor.clue === row
                   return (
                     <button
                       key={row}
-                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}`}
+                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}${q.dailyDouble && !q.played ? ' dd-mark' : ''}`}
                       disabled={q.played}
                       onClick={() => {
                         send({ t: 'cursor:set', cat: col, clue: row })
                         send({ t: 'cursor:select' })
                       }}
                     >
-                      {q.played ? '—' : `$${q.value}`}
+                      {q.played ? '—' : `$${q.value}${q.dailyDouble ? '★' : ''}`}
                     </button>
                   )
                 })}
@@ -154,7 +262,10 @@ export default function Host() {
         {state.players.map((p) => (
           <div className="player-row" key={p.id}>
             <div className="who">
-              <div className="nm">{p.name}</div>
+              <div className="nm">
+                {onlineIds.includes(p.id) && <span className="online-dot" title="Phone connected" />}
+                {p.name}
+              </div>
               <div className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
             </div>
             <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: -100 })}>−100</button>
@@ -174,6 +285,34 @@ export default function Host() {
           <input placeholder="Add player" value={name} onChange={(e) => setName(e.target.value)} />
           <button type="submit">Add</button>
         </form>
+        <div className="status" style={{ paddingTop: 2 }}>
+          Player buzzers: <strong>{buzzUrl}</strong>
+        </div>
+        <button
+          className={state.autoOpenBuzzers ? 'toggle-on' : 'ghost'}
+          onClick={() => send({ t: 'buzzer:autoOpen', enabled: !state.autoOpenBuzzers })}
+        >
+          Auto-open buzzers: {state.autoOpenBuzzers ? 'ON' : 'OFF'}
+        </button>
+        {state.phase === 'board' && (
+          <button
+            className={state.showQr ? 'advance' : 'ghost'}
+            onClick={() => send({ t: 'qr:toggle' })}
+          >
+            {state.showQr ? 'Hide buzzer QR on TV' : 'Show buzzer QR on TV'}
+          </button>
+        )}
+        {state.players.some((p) => p.score !== 0) && (
+          <button
+            className="ghost"
+            onClick={() =>
+              confirm('Reset all player scores to $0? The current board stays intact.') &&
+              send({ t: 'scores:reset' })
+            }
+          >
+            Reset scores to $0
+          </button>
+        )}
       </div>
 
       {state.players.length > 0 && (
@@ -282,17 +421,44 @@ function FinalPanel({
 
       {final.stage === 'wagers' && (
         <>
-          <h2>Wagers</h2>
+          <h2>
+            Wagers ({final.wagerReady.length}/{players.length} locked in)
+          </h2>
           <div className="players">
             {players.map((p) => (
-              <WagerInput key={p.id} player={p} value={final.wagers[p.id] ?? 0} send={send} />
+              <WagerInput
+                key={p.id}
+                player={p}
+                value={final.wagers[p.id] ?? 0}
+                ready={final.wagerReady.includes(p.id)}
+                send={send}
+              />
             ))}
           </div>
+          <div className="status">Players can lock in wagers on their phones or you can type them here.</div>
         </>
       )}
 
       {final.stage === 'clue' && (
-        <div className="status">Clue is on the TV. Give them time to write.</div>
+        <>
+          <h2>
+            Answers ({Object.keys(final.responses).length}/{players.length} in)
+          </h2>
+          <div className="players">
+            {players.map((p) => {
+              const submitted = p.id in final.responses
+              return (
+                <div className="final-status-row" key={p.id}>
+                  <span style={{ fontWeight: 700 }}>{p.name}</span>
+                  <span className={`final-pill${submitted ? ' ready' : ''}`}>
+                    {submitted ? '✓ Answered' : 'Typing…'}
+                  </span>
+                </div>
+              )
+            })}
+          </div>
+          <div className="status">Clue is on the TV and player phones. Tap “Pencils down” when ready.</div>
+        </>
       )}
 
       {final.stage === 'adjudicate' && (
@@ -301,13 +467,19 @@ function FinalPanel({
           <div className="award">
             {players.map((p) => {
               const mark = final.marks[p.id]
+              const resp = final.responses[p.id]
               return (
-                <div className="award-row" key={p.id}>
+                <div className="award-row final-judge-row" key={p.id}>
                   <div className="nm">
-                    {p.name}{' '}
-                    <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
-                      bet {money(final.wagers[p.id] ?? 0)}
-                    </span>
+                    <div>
+                      {p.name}{' '}
+                      <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                        bet {money(final.wagers[p.id] ?? 0)}
+                      </span>
+                    </div>
+                    <div className={`final-reply${resp ? '' : ' empty'}`}>
+                      {resp ? `“${resp}”` : 'No phone answer'}
+                    </div>
                   </div>
                   <button
                     className={`yes${mark === true ? ' marked-yes' : ''}`}
@@ -333,16 +505,22 @@ function FinalPanel({
         <>
           <h2>Final standings</h2>
           <div className="stand">
-            {standings.map((p) => (
-              <div className={`row${p.score === top ? ' winner' : ''}`} key={p.id}>
-                <span style={{ fontWeight: 700 }}>{p.name}</span>
-                <span style={{ color: 'var(--muted)', fontSize: 13 }}>
-                  {final.marks[p.id] === true ? '+' : final.marks[p.id] === false ? '−' : '±'}
-                  {money(final.wagers[p.id] ?? 0).replace('-', '')}
-                </span>
-                <span className={`tot${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
-              </div>
-            ))}
+            {standings.map((p) => {
+              const resp = final.responses[p.id]
+              return (
+                <div className={`row${p.score === top ? ' winner' : ''}`} key={p.id}>
+                  <div style={{ minWidth: 0 }}>
+                    <div style={{ fontWeight: 700 }}>{p.name}</div>
+                    {resp && <div className="final-reply">“{resp}”</div>}
+                  </div>
+                  <span style={{ color: 'var(--muted)', fontSize: 13 }}>
+                    {final.marks[p.id] === true ? '+' : final.marks[p.id] === false ? '−' : '±'}
+                    {money(final.wagers[p.id] ?? 0).replace('-', '')}
+                  </span>
+                  <span className={`tot${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                </div>
+              )
+            })}
           </div>
         </>
       )}
@@ -372,10 +550,12 @@ function FinalPanel({
 function WagerInput({
   player,
   value,
+  ready,
   send,
 }: {
   player: Player
   value: number
+  ready: boolean
   send: (m: ClientMsg) => void
 }) {
   const [draft, setDraft] = useState(String(value))
@@ -385,7 +565,10 @@ function WagerInput({
   return (
     <div className="wager-row">
       <div>
-        <div className="nm" style={{ fontWeight: 700 }}>{player.name}</div>
+        <div className="nm" style={{ fontWeight: 700 }}>
+          {player.name}{' '}
+          {ready && <span className="final-pill ready">✓ locked</span>}
+        </div>
         <div className="cap">{money(player.score)} · max {money(wagerCap(player.score))}</div>
       </div>
       <input
@@ -395,6 +578,136 @@ function WagerInput({
         onBlur={commit}
         onKeyDown={(e) => e.key === 'Enter' && (e.currentTarget.blur(), commit())}
       />
+    </div>
+  )
+}
+
+function DailyDoubleHostPanel({
+  dd,
+  ddPlayer,
+  players,
+  round,
+  category,
+  prompt,
+  answer,
+  acceptable,
+  answerRevealed,
+  send,
+}: {
+  dd: DailyDoubleState
+  ddPlayer: Player | null
+  players: Player[]
+  round: number
+  category: string
+  prompt: string
+  answer: string
+  acceptable: string[]
+  answerRevealed: boolean
+  send: (m: ClientMsg) => void
+}) {
+  const cap = dailyDoubleCap(ddPlayer?.score ?? 0, round)
+  const [draft, setDraft] = useState('')
+
+  useEffect(() => {
+    setDraft('')
+  }, [category, dd.playerId])
+
+  const lock = () => {
+    const amount = Math.max(0, Math.min(cap, Math.round(Number(draft) || 0)))
+    send({ t: 'dd:wager', amount })
+  }
+
+  return (
+    <div className="clue-card">
+      <div className="meta" style={{ color: 'var(--gold)' }}>
+        ★ Daily Double — {category}
+      </div>
+
+      {dd.stage === 'wager' ? (
+        <>
+          <div className="buzz-panel won">
+            <div className="buzz-tag">Who picked this Daily Double?</div>
+            <div className="dd-players">
+              {players.map((p) => (
+                <button
+                  key={p.id}
+                  className={`tiny${p.id === dd.playerId ? ' advance' : ' ghost'}`}
+                  onClick={() => send({ t: 'dd:player', playerId: p.id })}
+                >
+                  {p.name}
+                </button>
+              ))}
+            </div>
+            <div className="status" style={{ padding: 0, textAlign: 'left' }}>
+              {ddPlayer ? `${ddPlayer.name} can wager on their phone (max ${money(cap)}), or enter it here:` : ''}
+            </div>
+            <div className="add">
+              <input
+                type="number"
+                inputMode="numeric"
+                min={0}
+                max={cap}
+                placeholder={`Wager (0–${cap})`}
+                value={draft}
+                onChange={(e) => setDraft(e.target.value)}
+                onKeyDown={(e) => e.key === 'Enter' && lock()}
+              />
+              <button className="advance" onClick={lock}>
+                Reveal
+              </button>
+            </div>
+          </div>
+          <button className="ghost" onClick={() => send({ t: 'clue:close' })}>
+            Back to board
+          </button>
+        </>
+      ) : (
+        <>
+          <div className="prompt">{prompt}</div>
+          <div className="answer">
+            <div className="label">Answer</div>
+            <div className="text">{answer}</div>
+            {acceptable.length > 0 && (
+              <div className="alts">also accept: {acceptable.join(' · ')}</div>
+            )}
+          </div>
+
+          {answerRevealed ? (
+            <>
+              <div className="status">Answer is revealed on the TV.</div>
+              <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'pass' })}>
+                Continue to board
+              </button>
+            </>
+          ) : (
+            ddPlayer && (
+              <div className="buzz-panel won">
+                <div className="buzz-tag">★ Daily Double for {money(dd.wager)}</div>
+                <div className="award-row">
+                  <div className="nm">
+                    {ddPlayer.name}{' '}
+                    <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                      {money(ddPlayer.score)}
+                    </span>
+                  </div>
+                  <button
+                    className="yes"
+                    onClick={() => send({ t: 'award', playerId: ddPlayer.id, correct: true })}
+                  >
+                    ✓
+                  </button>
+                  <button
+                    className="no"
+                    onClick={() => send({ t: 'award', playerId: ddPlayer.id, correct: false })}
+                  >
+                    ✕
+                  </button>
+                </div>
+              </div>
+            )
+          )}
+        </>
+      )}
     </div>
   )
 }
@@ -416,13 +729,48 @@ function BoardBuilder({
   const [r1, setR1] = useState<string[]>([])
   const [r2, setR2] = useState<string[]>([])
   const [finalAnswer, setFinalAnswer] = useState<string | null>(null)
+  const [topicFilter, setTopicFilter] = useState<string>('all')
 
   if (!catalog) return <div className="status">Loading the clue bank…</div>
 
   const toggle = (list: string[], set: (v: string[]) => void, title: string) =>
     set(list.includes(title) ? list.filter((t) => t !== title) : list.length < 6 ? [...list, title] : list)
 
-  const tier = (n: 1 | 2) => catalog.categories.filter((c) => c.tier === n)
+  const fillTier = (n: 1 | 2, current: string[]): string[] => {
+    const need = 6 - current.length
+    if (need <= 0) return current
+    const pool = catalog.categories
+      .filter((c) => c.tier === n && !current.includes(c.title))
+      .sort(() => Math.random() - 0.5)
+    const levels = [...new Set(pool.map((c) => c.plays))].sort((a, b) => a - b)
+    const chosenTopics = new Set(
+      catalog.categories.filter((c) => current.includes(c.title)).map((c) => c.topic),
+    )
+    const added: string[] = []
+    for (const lvl of levels) {
+      const atLevel = pool.filter((c) => c.plays === lvl)
+      for (const c of atLevel) {
+        if (added.length === need) return [...current, ...added]
+        if (chosenTopics.has(c.topic)) continue
+        added.push(c.title)
+        chosenTopics.add(c.topic)
+      }
+      for (const c of atLevel) {
+        if (added.length === need) return [...current, ...added]
+        if (!added.includes(c.title)) added.push(c.title)
+      }
+    }
+    return [...current, ...added]
+  }
+
+  const topics = ['all', ...new Set(catalog.categories.map((c) => c.topic))].sort((a, b) =>
+    a === 'all' ? -1 : b === 'all' ? 1 : a.localeCompare(b),
+  )
+
+  const tier = (n: 1 | 2) =>
+    catalog.categories.filter(
+      (c) => c.tier === n && (topicFilter === 'all' || c.topic === topicFilter),
+    )
   const ready = r1.length === 6 && r2.length === 6
 
   const section = (label: string, n: 1 | 2, list: string[], set: (v: string[]) => void) => (
@@ -466,6 +814,18 @@ function BoardBuilder({
         <button className="tiny ghost" onClick={onClose}>Cancel</button>
       </div>
 
+      <div className="topic-bar">
+        {topics.map((t) => (
+          <button
+            key={t}
+            className={`topic-pill${topicFilter === t ? ' active' : ''}`}
+            onClick={() => setTopicFilter(t)}
+          >
+            {t}
+          </button>
+        ))}
+      </div>
+
       {section('Round 1', 1, r1, setR1)}
       {section('Double Jeopardy', 2, r2, setR2)}
 
@@ -496,6 +856,16 @@ function BoardBuilder({
       </div>
 
       <div className="build-actions">
+        {!ready && (
+          <button
+            onClick={() => {
+              setR1((prev) => fillTier(1, prev))
+              setR2((prev) => fillTier(2, prev))
+            }}
+          >
+            Fill remaining randomly ({12 - r1.length - r2.length} left)
+          </button>
+        )}
         <button
           className="advance"
           disabled={!ready}

@@ -1,9 +1,31 @@
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { ROUND_VALUES, type Category } from '../shared/types.js'
 
 const CLUES = resolve(import.meta.dirname, '../../data/clues')
 const USAGE = resolve(import.meta.dirname, '../../data/bank-usage.json')
+
+export const BANK_TOPICS = [
+  'science',
+  'geography',
+  'history',
+  'nature',
+  'screen',
+  'food',
+  'sports',
+  'myth',
+  'games',
+  'language',
+  'tech',
+  'space',
+  'books',
+  'animals',
+  'comics',
+  'music',
+  'misc',
+] as const
+
+export type BankTopic = (typeof BANK_TOPICS)[number]
 
 /** Tier 1 plays in round 1, tier 2 in Double Jeopardy. */
 export type BankCategory = {
@@ -108,8 +130,16 @@ const writeUsage = (usage: Usage) => {
 
 const boardId = () => `bank-${Date.now().toString(36)}`
 
+/** Save a newly generated board as a drop-in clue pack so it joins the bank. */
+export const saveBankPack = (filename: string, pack: Bank): string => {
+  mkdirSync(CLUES, { recursive: true })
+  const dest = resolve(CLUES, filename)
+  writeFileSync(dest, JSON.stringify(pack, null, 2))
+  return dest
+}
+
 /** Mark a set of categories and a final as played once more. */
-const recordUse = (titles: string[], finalAnswer: string) => {
+export const recordUse = (titles: string[], finalAnswer: string) => {
   const usage = readUsage()
   for (const t of titles) usage.categories[t] = (usage.categories[t] ?? 0) + 1
   usage.finals[finalAnswer] = (usage.finals[finalAnswer] ?? 0) + 1
@@ -155,6 +185,7 @@ export const buildBoard = (
   const byTitle = new Map(bank.categories.map((c) => [c.title, c]))
 
   const pick = (titles: string[], tier: 1 | 2) => {
+    if (new Set(titles).size !== 6) return null
     const cats = titles.map((t) => byTitle.get(t)).filter((c): c is BankCategory => !!c)
     return cats.length === 6 && cats.every((c) => c.tier === tier) ? cats : null
   }

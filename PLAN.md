@@ -55,11 +55,15 @@ can't read the board.
       `data/ledger.json`, and the built-in board seeds the avoid list permanently
       since it's always one tap away. Roughly **2–5 minutes and ~$0.15 per board**; streamed, because a
       generation this size is the documented way to hit an HTTP timeout.
-- [ ] **3 — TV visual pass.** Proper board typography, reveal animation, category
-      intro, better cursor motion, 4K check.
-- [ ] **4 — Host polish.** PIN gate flow, add-to-home-screen PWA, undo affordance,
-      roster persistence.
-- [ ] **5 — Android TV WebView APK.** ~100 lines of Kotlin, sideloaded.
+- [x] **3 — TV visual pass.** Classic Broadcast studio restyle (radial spotlight,
+      beveled tiles, metallic gold typography, illuminated podiums, stage rim lights),
+      TV soundboard, visual countdown bars, QR code lobby, and Final Jeopardy confetti.
+- [x] **4 — Host polish.** Full-fit 6-column mini-grid, Daily Double & buzzer controls,
+      auto-open buzzers toggle, BoardBuilder quick-fill + topic filters, score reset,
+      and PWA manifests/icons for `/host` and `/buzz`.
+- [x] **5 — Android TV WebView APK.** Kotlin + Gradle project scaffolded in
+      `android-tv/` (ready to compile & sideload once JDK 21 + Android CLI tools
+      are installed).
 - [ ] **6 — Playtest and fix.**
 
 ## Phase 2 prompt requirements
@@ -90,8 +94,9 @@ can't read the board.
 ## Clue bank
 
 Boards deal from `data/clues/` rather than the API, because $0.15 was never the
-real cost — the 2–5 minute wait with everyone on the couch was. 300 clues / 60
-categories / 22 finals.
+real cost — the 2–5 minute wait with everyone on the couch was. 420 clues / 84
+categories / 30 finals (7 fresh games). Generated boards also save drop-in packs
+into `data/clues/gen-*.json` and deduplicate against the entire bank.
 
 The host chooses the categories from a picker that marks what's been played;
 auto-deal (least-played first, topic spread as a tiebreak) is the shortcut.
@@ -116,6 +121,4 @@ unplayed category to reuse a played one whose topic isn't on the board yet.
 
 ## Deferred
 
-- Countdown timer, Daily Double / wagering.
-- Buzzers (would need a third screen per player).
 - Cloud deploy — everything is env-var driven, so it stays possible.

@@ -1,11 +1,95 @@
-import { useEffect } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
+import { qrSvgData } from '../lib/qr.js'
+import { playSound, unlockAudio } from '../lib/sound.js'
+import { useBuzzUrl } from '../lib/useBuzzUrl.js'
+import { useCountdown } from '../lib/useCountdown.js'
 import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
 import './board.css'
 
+const TV_SOUND_KEY = 'fj.tvSound'
+
 export default function Board() {
   const { state, status, send } = useGame<PublicState>('board', '')
+  const buzzUrl = useBuzzUrl()
+  const [soundOn, setSoundOn] = useState(() => localStorage.getItem(TV_SOUND_KEY) !== 'off')
+  const prevRef = useRef<{
+    ddKey: string | null
+    winnerId: string | null
+    answerRevealed: boolean
+    finalStage: string | null
+    scores: Record<string, number>
+  }>({ ddKey: null, winnerId: null, answerRevealed: false, finalStage: null, scores: {} })
+
+  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, () => {
+    if (soundOn) playSound('timeUp')
+  })
+
+  // Unlock Web Audio on first user interaction (remote press or click).
+  useEffect(() => {
+    const unlock = () => { if (soundOn) unlockAudio() }
+    window.addEventListener('pointerdown', unlock, { passive: true })
+    window.addEventListener('keydown', unlock, { passive: true })
+    return () => {
+      window.removeEventListener('pointerdown', unlock)
+      window.removeEventListener('keydown', unlock)
+    }
+  }, [soundOn])
+
+  // Play studio sound effects on live game state transitions.
+  useEffect(() => {
+    if (!state) return
+    const prev = prevRef.current
+    const ddKey =
+      state.dailyDouble && state.active
+        ? `${state.round}-${state.active.cat}-${state.active.clue}`
+        : null
+    const winnerId = state.buzzer?.winnerId ?? null
+    const finalStage = state.final?.stage ?? null
+    const scores: Record<string, number> = {}
+    for (const p of state.players) scores[p.id] = p.score
+
+    if (soundOn) {
+      if (ddKey && ddKey !== prev.ddKey) {
+        playSound('dailyDouble')
+      } else if (winnerId && winnerId !== prev.winnerId) {
+        playSound('buzz')
+      } else if (finalStage === 'results' && prev.finalStage && prev.finalStage !== 'results') {
+        playSound('victory')
+      } else if (state.answerRevealed && !prev.answerRevealed) {
+        playSound('reveal')
+      } else if (Object.keys(prev.scores).length > 0 && !state.final) {
+        let up = false
+        let down = false
+        for (const p of state.players) {
+          const old = prev.scores[p.id]
+          if (old !== undefined && p.score > old) up = true
+          if (old !== undefined && p.score < old) down = true
+        }
+        if (up) playSound('correct')
+        else if (down) playSound('wrong')
+      }
+    }
+
+    prevRef.current = {
+      ddKey,
+      winnerId,
+      answerRevealed: state.answerRevealed,
+      finalStage,
+      scores,
+    }
+  }, [state, soundOn])
+
+  const toggleSound = () => {
+    const next = !soundOn
+    setSoundOn(next)
+    localStorage.setItem(TV_SOUND_KEY, next ? 'on' : 'off')
+    if (next) {
+      unlockAudio()
+      playSound('reveal')
+    }
+  }
 
   // The Google TV remote arrives as plain arrow keys in a WebView, so we drive
   // our own highlight instead of fighting DOM focus. Same code works on a keyboard.
@@ -17,15 +101,29 @@ export default function Board() {
         case 'ArrowRight': move(1, 0); break
         case 'ArrowUp': move(0, -1); break
         case 'ArrowDown': move(0, 1); break
-        case 'Enter': case ' ': send({ t: 'cursor:select' }); break
-        case 'Escape': case 'Backspace': send({ t: 'clue:close' }); break
+        case 'Enter':
+          send(state?.answerRevealed ? { t: 'clue:close' } : { t: 'cursor:select' })
+          break
+        case ' ':
+          send(
+            state?.answerRevealed
+              ? { t: 'clue:close' }
+              : state?.active
+                ? { t: 'buzz:open' }
+                : { t: 'cursor:select' },
+          )
+          break
+        case 'Escape': case 'Backspace':
+          send(state?.showQr && !state.active ? { t: 'qr:toggle' } : { t: 'clue:close' })
+          break
+        case 'q': case 'Q': send({ t: 'qr:toggle' }); break
         default: return
       }
       e.preventDefault()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [send])
+  }, [send, state?.active, state?.answerRevealed, state?.showQr])
 
   if (!state) {
     return (
@@ -49,16 +147,14 @@ export default function Board() {
 
   if (state.phase === 'lobby' || state.rounds[state.round]?.length === 0)
     return (
-      <div className="final-screen">
-        <div className="kicker">Family Jeopardy</div>
-        <div className="body">
-          <div className="category">Pick the categories</div>
-        </div>
-        <div className="sub">Waiting on the host</div>
-      </div>
+      <JoinQrScreen
+        url={buzzUrl}
+        players={state.players}
+        sub="Waiting on the host to pick categories"
+      />
     )
 
-  if (state.final) return <FinalScreen final={state.final} players={state.players} />
+  if (state.final) return <FinalScreen final={state.final} players={state.players} countdown={countdown} />
   if (state.phase === 'roundEnd') return <RoundBreak state={state} />
 
   const board = activeBoard(state)
@@ -66,10 +162,34 @@ export default function Board() {
   const rows = board[0]?.clues.length ?? 0
   const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
   const activeCategory = state.active ? board[state.active.cat]?.title : null
+  const buzzer = state.buzzer
+  const dd = state.dailyDouble
+  const ddPlayer = dd?.playerId ? state.players.find((p) => p.id === dd.playerId) ?? null : null
+  const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
+  const buzzWinner = buzzer?.winnerId
+    ? state.players.find((p) => p.id === buzzer.winnerId) ?? null
+    : null
+  const allTried =
+    !!buzzer &&
+    state.players.length > 0 &&
+    state.players.every((p) => buzzer.lockedOut.includes(p.id))
 
   return (
     <div className="screen">
-      {state.round > 0 && <div className="round-banner">{ROUND_NAMES[state.round]}</div>}
+      <div className="top-strip">
+        <div className="round-banner">
+          <span className="round-dot" />
+          {ROUND_NAMES[state.round]}
+        </div>
+        {picker && <div className="picker-banner">★ {picker.name}&apos;s pick</div>}
+        <button
+          className={`sound-pill${soundOn ? '' : ' muted'}`}
+          onClick={toggleSound}
+          title={soundOn ? 'Mute TV sound effects' : 'Enable TV sound effects'}
+        >
+          {soundOn ? '🔊 Sound' : '🔇 Muted'}
+        </button>
+      </div>
       <div className="grid" style={{ '--cols': cols, '--rows': rows } as React.CSSProperties}>
         {board.map((c) => (
           <div key={c.title} className="cell category">{c.title}</div>
@@ -84,7 +204,7 @@ export default function Board() {
                 className={`cell value${clue.played ? ' played' : ''}${isCursor ? ' cursor' : ''}`}
                 style={{ gridColumn: col + 1, gridRow: row + 2 }}
               >
-                {clue.played ? '' : `$${clue.value}`}
+                {clue.played ? '' : <span className="val-num">${clue.value}</span>}
               </div>
             )
           }),
@@ -95,21 +215,71 @@ export default function Board() {
         {state.players.length === 0 ? (
           <div className="player empty">Add players on the host phone to start</div>
         ) : (
-          state.players.map((p) => (
-            <div key={p.id} className="player">
-              <div className="name">{p.name}</div>
-              <div className={`score${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
-            </div>
-          ))
+          state.players.map((p) => {
+            const picking = state.pickerId === p.id
+            return (
+              <div key={p.id} className={`player${picking ? ' picking' : ''}`}>
+                <div className="name">
+                  {picking && <span className="pick-badge">★ </span>}
+                  {p.name}
+                </div>
+                <div className={`score${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
+              </div>
+            )
+          })
         )}
       </div>
 
-      {active && (
-        <div className="clue">
-          <div className="clue-meta">{activeCategory} — ${active.value}</div>
-          <div className="clue-text">{active.prompt}</div>
-          <div className="clue-hint">Answer in the form of a question</div>
+      {active && dd?.stage === 'wager' && (
+        <div className="final-screen dd-splash">
+          <div className="kicker">★ Daily Double ★</div>
+          <div className="body">
+            <div className="dd-title">Daily Double!</div>
+            <div className="dd-cat">{activeCategory}</div>
+            {ddPlayer && <div className="dd-who">{ddPlayer.name} — make your wager</div>}
+          </div>
+          <div className="sub">Waiting for wager…</div>
         </div>
+      )}
+
+      {active && dd?.stage !== 'wager' && (
+        <div className={`clue${buzzer?.open ? ' buzz-open' : ''}${buzzWinner ? ' buzz-won' : ''}${dd ? ' dd-clue' : ''}`}>
+          <div className="clue-meta">
+            {dd
+              ? `★ Daily Double · ${activeCategory} — ${ddPlayer?.name ?? ''} for ${money(dd.wager)}`
+              : `${activeCategory} — $${active.value}`}
+          </div>
+          <div className="clue-body">
+            <div className="clue-text">{active.prompt}</div>
+            {state.revealedAnswer && (
+              <div className="clue-answer">{state.revealedAnswer}</div>
+            )}
+          </div>
+          {state.revealedAnswer ? (
+            <div className="clue-hint">Answer revealed</div>
+          ) : dd ? (
+            <div className="clue-buzz won">★ {ddPlayer?.name ?? 'Daily Double'} · {money(dd.wager)}</div>
+          ) : buzzWinner ? (
+            <div className="clue-footer">
+              <div className="clue-buzz won">⚡ {buzzWinner.name} buzzed in!</div>
+              {countdown.active && <TimerBar countdown={countdown} />}
+            </div>
+          ) : buzzer?.open ? (
+            <div className="clue-buzz open">🔔 Buzzers open</div>
+          ) : (
+            <div className="clue-hint">
+              {allTried ? 'Everyone tried' : 'Answer in the form of a question'}
+            </div>
+          )}
+        </div>
+      )}
+
+      {state.showQr && !active && (
+        <JoinQrScreen
+          url={buzzUrl}
+          players={state.players}
+          sub="Ready to play — pick a clue or hide QR on the host phone"
+        />
       )}
 
       {state.phase === 'done' && !active && (
@@ -152,9 +322,11 @@ function RoundBreak({ state }: { state: PublicState }) {
 function FinalScreen({
   final,
   players,
+  countdown,
 }: {
   final: PublicFinal
   players: { id: string; name: string; score: number }[]
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
 }) {
   const sub = {
     category: 'Make your wagers',
@@ -168,17 +340,23 @@ function FinalScreen({
     // Scores are already settled by the time this renders, so the top row wins.
     const standings = [...players].sort((a, b) => b.score - a.score)
     const top = standings[0]?.score
+    const winners = standings.filter((p) => p.score === top).map((p) => p.name)
     return (
-      <div className="final-screen">
-        <div className="kicker">Final Jeopardy</div>
+      <div className="final-screen results-screen">
+        <ConfettiBurst />
+        <div className="kicker">🏆 Final Jeopardy · Champion{winners.length > 1 ? 's' : ''}: {winners.join(' & ')}</div>
         <div className="body">
           <div className="solution">{final.answer}</div>
           <div className="results">
             {standings.map((p) => {
               const mark = final.marks[p.id]
+              const resp = final.responses[p.id]
               return (
                 <div key={p.id} className={`row${p.score === top ? ' winner' : ''}`}>
-                  <span>{p.name}</span>
+                  <div className="who">
+                    <div>{p.score === top ? '🏆 ' : ''}{p.name}</div>
+                    {resp && <div className="reply">“{resp}”</div>}
+                  </div>
                   <span className="wager">{money(final.wagers[p.id] ?? 0)}</span>
                   <span className={`mark ${mark === true ? 'ok' : mark === false ? 'bad' : ''}`}>
                     {mark === true ? '✓' : mark === false ? '✕' : '—'}
@@ -189,10 +367,17 @@ function FinalScreen({
             })}
           </div>
         </div>
-        <div className="sub">Game over</div>
+        <div className="sub">Congratulations!</div>
       </div>
     )
   }
+
+  const readySet =
+    final.stage === 'wagers'
+      ? new Set(final.wagerReady)
+      : final.stage === 'clue'
+        ? new Set(final.responseReady)
+        : null
 
   return (
     <div className="final-screen">
@@ -203,6 +388,115 @@ function FinalScreen({
         ) : (
           <div className="category">{final.category}</div>
         )}
+        {final.stage === 'clue' && countdown.active && <TimerBar countdown={countdown} />}
+        {readySet && players.length > 0 && (
+          <div className="ready-pills">
+            {players.map((p) => {
+              const done = readySet.has(p.id)
+              return (
+                <span key={p.id} className={`ready-pill${done ? ' done' : ''}`}>
+                  {p.name} {done ? '✓' : '…'}
+                </span>
+              )
+            })}
+          </div>
+        )}
+      </div>
+      <div className="sub">{sub}</div>
+    </div>
+  )
+}
+
+function TimerBar({
+  countdown,
+}: {
+  countdown: { secondsLeft: number; ratio: number; expired: boolean }
+}) {
+  const urgent = countdown.secondsLeft <= 5
+  return (
+    <div className={`timer-wrap${urgent ? ' urgent' : ''}${countdown.expired ? ' expired' : ''}`}>
+      <div className="timer-track">
+        <div className="timer-fill" style={{ width: `${countdown.ratio * 100}%` }} />
+      </div>
+      <div className="timer-num">
+        {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s`}
+      </div>
+    </div>
+  )
+}
+
+const CONFETTI_PIECES = Array.from({ length: 36 }, (_, i) => ({
+  id: i,
+  left: `${(i * 2.8 + (i % 5) * 1.1) % 98}%`,
+  delay: `${(i % 9) * 0.22}s`,
+  duration: `${3.2 + (i % 5) * 0.55}s`,
+  color: ['#ffe58f', '#38e892', '#6ea8ff', '#ff7096', '#ffffff'][i % 5]!,
+}))
+
+function ConfettiBurst() {
+  return (
+    <div className="confetti" aria-hidden="true">
+      {CONFETTI_PIECES.map((c) => (
+        <span
+          key={c.id}
+          className="confetti-bit"
+          style={{
+            left: c.left,
+            background: c.color,
+            animationDelay: c.delay,
+            animationDuration: c.duration,
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
+function JoinQrScreen({
+  url,
+  players,
+  sub,
+}: {
+  url: string
+  players: { id: string; name: string }[]
+  sub: string
+}) {
+  const qr = useMemo(() => qrSvgData(url), [url])
+
+  return (
+    <div className="final-screen qr-screen">
+      <div className="kicker">Family Jeopardy</div>
+      <div className="qr-layout">
+        <div className="qr-card" aria-label={`QR code for ${url}`}>
+          <svg
+            viewBox={`-4 -4 ${qr.size + 8} ${qr.size + 8}`}
+            shapeRendering="crispEdges"
+            role="img"
+            aria-label={url}
+          >
+            <rect x={-4} y={-4} width={qr.size + 8} height={qr.size + 8} fill="#ffffff" />
+            <path d={qr.path} fill="#000000" />
+          </svg>
+        </div>
+
+        <div className="qr-info">
+          <div className="qr-heading">Scan to set up buzzers</div>
+          <div className="qr-url">{url}</div>
+          <div className="qr-roster">
+            <div className="qr-roster-label">
+              {players.length > 0 ? `Players joined (${players.length})` : 'Scan with your phone camera'}
+            </div>
+            {players.length > 0 && (
+              <div className="qr-pills">
+                {players.map((p) => (
+                  <span key={p.id} className="qr-pill">
+                    {p.name}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
       </div>
       <div className="sub">{sub}</div>
     </div>

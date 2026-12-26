@@ -14,6 +14,7 @@ export default defineConfig({
         server.middlewares.use((req, _res, next) => {
           if (req.url === '/board') req.url = '/board.html'
           else if (req.url === '/host') req.url = '/host.html'
+          else if (req.url === '/buzz') req.url = '/buzz.html'
           next()
         })
       },
@@ -37,6 +38,7 @@ export default defineConfig({
         index: resolve(root, 'index.html'),
         board: resolve(root, 'board.html'),
         host: resolve(root, 'host.html'),
+        buzz: resolve(root, 'buzz.html'),
       },
     },
   },
