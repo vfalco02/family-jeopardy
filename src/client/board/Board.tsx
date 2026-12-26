@@ -21,8 +21,20 @@ export default function Board() {
     winnerId: string | null
     answerRevealed: boolean
     finalStage: string | null
+    finalAnswerRevealed: boolean
+    finalSpotlightId: string | null
+    finalMarks: Record<string, boolean>
     scores: Record<string, number>
-  }>({ ddKey: null, winnerId: null, answerRevealed: false, finalStage: null, scores: {} })
+  }>({
+    ddKey: null,
+    winnerId: null,
+    answerRevealed: false,
+    finalStage: null,
+    finalAnswerRevealed: false,
+    finalSpotlightId: null,
+    finalMarks: {},
+    scores: {},
+  })
 
   const countdown = useCountdown(
     state?.timerEndsAt,
@@ -34,10 +46,10 @@ export default function Board() {
     serverOffset,
   )
 
-  // Run the Final Jeopardy think-music loop during the 30s Final clue countdown.
+  // Run the Final Jeopardy think-music loop ONLY once the host starts the writing timer.
   const thinkShouldPlay =
     soundOn &&
-    state?.final?.stage === 'clue' &&
+    state?.final?.stage === 'writing' &&
     countdown.active &&
     !countdown.expired
   useEffect(() => {
@@ -75,6 +87,9 @@ export default function Board() {
         : null
     const winnerId = state.buzzer?.winnerId ?? null
     const finalStage = state.final?.stage ?? null
+    const finalAnswerRevealed = !!state.final?.answerRevealed
+    const finalSpotlightId = state.final?.spotlightId ?? null
+    const finalMarks: Record<string, boolean> = { ...(state.final?.marks ?? {}) }
     const scores: Record<string, number> = {}
     for (const p of state.players) scores[p.id] = p.score
 
@@ -85,6 +100,20 @@ export default function Board() {
         playSound('buzz')
       } else if (finalStage === 'results' && prev.finalStage && prev.finalStage !== 'results') {
         playSound('victory')
+      } else if (finalStage === 'adjudicate') {
+        // Check if a newly marked revealed player flipped to true/false on TV.
+        let judgedMark: boolean | null = null
+        for (const [id, m] of Object.entries(finalMarks)) {
+          if (prev.finalMarks[id] !== m) judgedMark = m
+        }
+        if (judgedMark === true) playSound('correct')
+        else if (judgedMark === false) playSound('wrong')
+        else if (
+          (finalAnswerRevealed && !prev.finalAnswerRevealed) ||
+          (finalSpotlightId && finalSpotlightId !== prev.finalSpotlightId)
+        ) {
+          playSound('reveal')
+        }
       } else if (state.answerRevealed && !prev.answerRevealed) {
         playSound('reveal')
       } else if (Object.keys(prev.scores).length > 0 && !state.final) {
@@ -105,6 +134,9 @@ export default function Board() {
       winnerId,
       answerRevealed: state.answerRevealed,
       finalStage,
+      finalAnswerRevealed,
+      finalSpotlightId,
+      finalMarks,
       scores,
     }
   }, [state, soundOn])
@@ -461,8 +493,9 @@ function FinalScreen({
   const sub = {
     category: 'Make your wagers',
     wagers: 'Locking in wagers…',
-    clue: 'Write down your response',
-    adjudicate: 'Pencils down',
+    clue: 'Listen to the host…',
+    writing: 'Write down your response',
+    adjudicate: final.spotlightId ? 'Final Jeopardy reveal' : 'Pencils down',
     results: '',
   }[final.stage]
 
@@ -502,10 +535,84 @@ function FinalScreen({
     )
   }
 
+  if (final.stage === 'adjudicate' && (final.spotlightId || final.answer)) {
+    const spotlight = final.spotlightId
+      ? players.find((p) => p.id === final.spotlightId) ?? null
+      : null
+    const revealedList = (final.revealedIds ?? [])
+      .map((id) => players.find((p) => p.id === id))
+      .filter((p): p is { id: string; name: string; score: number } => !!p)
+    const spotResp = spotlight ? final.responses[spotlight.id] : undefined
+    const spotMark = spotlight ? final.marks[spotlight.id] : undefined
+    const spotWager = spotlight ? final.wagers[spotlight.id] : undefined
+    const spotNewTotal =
+      spotlight && spotMark !== undefined && spotWager !== undefined
+        ? spotlight.score + (spotMark ? spotWager : -spotWager)
+        : null
+
+    return (
+      <div className="final-screen">
+        <div className="kicker">Final Jeopardy · {final.category}</div>
+        <div className="body">
+          {final.answer && <div className="solution">{final.answer}</div>}
+
+          {spotlight ? (
+            <div
+              key={spotlight.id}
+              className={`fj-spotlight${spotMark === true ? ' ok' : spotMark === false ? ' bad' : ''}`}
+            >
+              <div className="fj-spot-head">
+                <span className="fj-spot-name">{spotlight.name}</span>
+                <span className="fj-spot-start">Entered with {money(spotlight.score)}</span>
+              </div>
+              <div className={`fj-spot-resp${spotResp ? '' : ' empty'}`}>
+                {spotResp ? `“${spotResp}”` : 'No response submitted'}
+              </div>
+              {spotMark !== undefined && spotWager !== undefined && spotNewTotal !== null ? (
+                <div className="fj-spot-verdict">
+                  <span className={`fj-spot-badge ${spotMark ? 'ok' : 'bad'}`}>
+                    {spotMark ? '✓ CORRECT' : '✕ WRONG'} · {spotMark ? '+' : '−'}
+                    {money(spotWager).replace('-', '')}
+                  </span>
+                  <span className={`fj-spot-total${spotNewTotal < 0 ? ' neg' : ''}`}>
+                    {money(spotNewTotal)}
+                  </span>
+                </div>
+              ) : (
+                <div className="fj-spot-wait">Waiting on host verdict…</div>
+              )}
+            </div>
+          ) : (
+            final.prompt && <div className="prompt">{final.prompt}</div>
+          )}
+
+          {revealedList.length > 1 && (
+            <div className="fj-revealed-strip">
+              {revealedList.map((p) => {
+                const m = final.marks[p.id]
+                const w = final.wagers[p.id]
+                const tot = m !== undefined && w !== undefined ? p.score + (m ? w : -w) : p.score
+                return (
+                  <span
+                    key={p.id}
+                    className={`fj-rev-pill${p.id === spotlight?.id ? ' active' : ''}${m === true ? ' ok' : m === false ? ' bad' : ''}`}
+                  >
+                    {p.name} · {money(tot)} {m === true ? '✓' : m === false ? '✕' : ''}
+                  </span>
+                )
+              })}
+            </div>
+          )}
+        </div>
+        <div className="sub">{sub}</div>
+      </div>
+    )
+  }
+
   const readySet =
     final.stage === 'wagers'
       ? new Set(final.wagerReady)
-      : final.stage === 'clue'
+      : final.stage === 'writing'
         ? new Set(final.responseReady)
         : null
 
@@ -518,7 +625,7 @@ function FinalScreen({
         ) : (
           <div className="category">{final.category}</div>
         )}
-        {final.stage === 'clue' && countdown.active && <TimerBar countdown={countdown} />}
+        {final.stage === 'writing' && countdown.active && <TimerBar countdown={countdown} />}
         {readySet && players.length > 0 && (
           <div className="ready-pills">
             {players.map((p) => {

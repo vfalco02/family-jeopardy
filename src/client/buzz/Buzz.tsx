@@ -850,10 +850,32 @@ function FinalCard({
       )}
 
       {final.stage === 'clue' && (
+        <div className="final-form">
+          {final.prompt && (
+            <div className="clue-box">
+              <div className="clue-prompt">{final.prompt}</div>
+            </div>
+          )}
+          <input
+            type="text"
+            disabled
+            placeholder="Waiting for host to finish reading…"
+            value=""
+            readOnly
+          />
+          <button type="button" className="final-submit" disabled>
+            Answer entry locked
+          </button>
+          <div className="muted">Listen while the host reads the clue — timer starts soon!</div>
+        </div>
+      )}
+
+      {final.stage === 'writing' && (
         <form
           className="final-form"
           onSubmit={(e) => {
             e.preventDefault()
+            if (countdown.active && countdown.expired) return
             submitAnswer()
           }}
         >
@@ -876,11 +898,16 @@ function FinalCard({
             type="text"
             maxLength={120}
             autoComplete="off"
+            disabled={countdown.active && countdown.expired}
             placeholder={teamMode ? "Type your team's answer…" : 'Type your answer…'}
             value={answerDraft}
             onChange={(e) => setAnswerDraft(e.target.value)}
           />
-          <button type="submit" className="final-submit" disabled={!answerDraft.trim()}>
+          <button
+            type="submit"
+            className="final-submit"
+            disabled={!answerDraft.trim() || (countdown.active && countdown.expired)}
+          >
             {responseReady ? 'Update answer' : 'Submit answer'}
           </button>
           {responseReady && (
@@ -898,25 +925,21 @@ function FinalCard({
 
       {final.stage === 'adjudicate' && (
         <>
+          {final.answer && <div className="final-answer">{final.answer}</div>}
           {final.prompt && (
             <div className="clue-box">
               <div className="clue-prompt">{final.prompt}</div>
-              {countdown.active && (
-                <div className={`mini-timer${countdown.secondsLeft <= 5 ? ' urgent' : ''}`}>
-                  <div className="mini-timer-bar" style={{ width: `${countdown.ratio * 100}%` }} />
-                </div>
-              )}
             </div>
           )}
-          {countdown.active && (
+          {final.spotlightId && (
             <div className="final-cap">
-              {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s remaining`}
+              📺 Now revealing: {players.find((p) => p.id === final.spotlightId)?.name ?? ''}
             </div>
           )}
           {submittedAnswer && (
             <div className="final-saved">Your answer: “{submittedAnswer}”</div>
           )}
-          <div className="muted">Pencils down — host is scoring answers…</div>
+          <div className="muted">Pencils down — watch the TV for reveals!</div>
         </>
       )}
     </main>

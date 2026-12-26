@@ -92,7 +92,7 @@ export type DailyDoubleState = {
 
 export type Phase = 'lobby' | 'board' | 'clue' | 'roundEnd' | 'final' | 'done'
 
-export type FinalStage = 'category' | 'wagers' | 'clue' | 'adjudicate' | 'results'
+export type FinalStage = 'category' | 'wagers' | 'clue' | 'writing' | 'adjudicate' | 'results'
 
 /** Final Jeopardy runs as its own little state machine on top of the game. */
 export type FinalRound = {
@@ -101,18 +101,24 @@ export type FinalRound = {
   prompt: string
   answer: string
   acceptable: string[]
-  /** playerId -> wager. Secret until results. */
+  /** playerId -> wager. Secret until revealed or results. */
   wagers: Record<string, number>
   /** Player IDs who have locked in a wager. */
   wagerReady: string[]
   /** In team mode, playerId -> teammate name who last locked in the wager. */
   wagerBy?: Record<string, string>
-  /** playerId -> typed Final Jeopardy response. Secret until results. */
+  /** playerId -> typed Final Jeopardy response. Secret until revealed or results. */
   responses: Record<string, string>
   /** In team mode, playerId -> teammate name who last submitted the response. */
   responseBy?: Record<string, string>
   /** playerId -> got it right. Absent means not adjudicated yet. */
   marks: Record<string, boolean>
+  /** True once the host reveals the official correct answer on TV before final results. */
+  answerRevealed?: boolean
+  /** Player/team IDs whose responses have been revealed on TV during adjudicate, in order. */
+  revealedIds?: string[]
+  /** Currently spotlighted player/team ID on TV during one-by-one reveal. */
+  spotlightId?: string | null
 }
 
 export type GameState = {

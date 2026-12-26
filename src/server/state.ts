@@ -130,13 +130,57 @@ const blankGame = (): GameState => ({
   bankFinal: null,
 })
 
-const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'adjudicate', 'results']
+const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'writing', 'adjudicate', 'results']
 
 /** Board clients get everything except the answers. */
 export const publicView = (s: GameState): PublicState => {
   const { bankFinal: _withheld, ...rest } = s
   const activeClue = s.active && s.answerRevealed ? clueAt(s, s.active) : null
   const hidePrompt = s.dailyDouble?.stage === 'wager'
+  const fin = s.final
+  const revealedIds = fin?.revealedIds ?? []
+  const revealedSet = new Set(revealedIds)
+
+  const publicFinal = fin && (() => {
+    const isResults = fin.stage === 'results'
+    const isAdjudicate = fin.stage === 'adjudicate'
+    const responses: Record<string, string> = {}
+    const marks: Record<string, boolean> = {}
+    const wagers: Record<string, number> = {}
+
+    if (isResults) {
+      Object.assign(responses, fin.responses)
+      Object.assign(marks, fin.marks)
+      Object.assign(wagers, fin.wagers)
+    } else if (isAdjudicate) {
+      for (const id of revealedSet) {
+        if (id in fin.responses) responses[id] = fin.responses[id]!
+        if (id in fin.marks) {
+          marks[id] = fin.marks[id]!
+          // Only reveal a spotlighted player's wager once the host has marked them ✓ or ✕.
+          if (id in fin.wagers) wagers[id] = fin.wagers[id]!
+        }
+      }
+    }
+
+    return {
+      stage: fin.stage,
+      category: fin.category,
+      prompt: revealedFrom(fin.stage, 'clue') ? fin.prompt : null,
+      answer: isResults || (isAdjudicate && fin.answerRevealed) ? fin.answer : null,
+      wagers,
+      wagerReady: fin.wagerReady,
+      wagerBy: fin.wagerBy ?? {},
+      responses,
+      responseReady: Object.keys(fin.responses),
+      responseBy: fin.responseBy ?? {},
+      marks,
+      answerRevealed: !!fin.answerRevealed,
+      revealedIds: isAdjudicate || isResults ? revealedIds : [],
+      spotlightId: isAdjudicate ? (fin.spotlightId ?? null) : null,
+    }
+  })()
+
   return {
   ...rest,
   revealedAnswer: activeClue ? activeClue.answer : null,
@@ -156,21 +200,7 @@ export const publicView = (s: GameState): PublicState => {
       })),
     })),
   ),
-  final: s.final && {
-    stage: s.final.stage,
-    category: s.final.category,
-    // The clue appears when it is revealed; the answer, wagers, and typed
-    // responses only at the very end, so nobody on the couch can peek early.
-    prompt: revealedFrom(s.final.stage, 'clue') ? s.final.prompt : null,
-    answer: s.final.stage === 'results' ? s.final.answer : null,
-    wagers: s.final.stage === 'results' ? s.final.wagers : {},
-    wagerReady: s.final.wagerReady,
-    wagerBy: s.final.wagerBy ?? {},
-    responses: s.final.stage === 'results' ? s.final.responses : {},
-    responseReady: Object.keys(s.final.responses),
-    responseBy: s.final.responseBy ?? {},
-    marks: s.final.stage === 'results' ? s.final.marks : {},
-  },
+  final: publicFinal,
   }
 }
 
@@ -245,6 +275,9 @@ export class Game {
             wagerBy: state.final.wagerBy ?? {},
             responses: state.final.responses ?? {},
             responseBy: state.final.responseBy ?? {},
+            answerRevealed: state.final.answerRevealed ?? false,
+            revealedIds: state.final.revealedIds ?? [],
+            spotlightId: state.final.spotlightId ?? null,
           }
         : null,
     }
@@ -666,6 +699,9 @@ export class Game {
           responses: {},
           responseBy: {},
           marks: {},
+          answerRevealed: false,
+          revealedIds: [],
+          spotlightId: null,
         }
         for (const p of s.players) s.final.wagers[p.id] = 0
         s.active = null
@@ -698,7 +734,10 @@ export class Game {
       }
 
       case 'final:response': {
-        if (from === 'board' || !s.final || s.final.stage !== 'clue') return false
+        if (from === 'board' || !s.final || s.final.stage !== 'writing') return false
+        if (from === 'player' && s.timerEndsAt !== null && Date.now() > s.timerEndsAt + 1500) {
+          return false
+        }
         if (!s.players.some((p) => p.id === msg.playerId)) return false
         const text = msg.text.trim().slice(0, 120)
         if (!text) return false
@@ -721,14 +760,34 @@ export class Game {
         return true
       }
 
+      case 'final:revealAnswer': {
+        if (from !== 'host' || !s.final || s.final.stage !== 'adjudicate') return false
+        if (s.final.answerRevealed) return false
+        this.snapshot()
+        s.final.answerRevealed = true
+        return true
+      }
+
+      case 'final:revealPlayer': {
+        if (from !== 'host' || !s.final || s.final.stage !== 'adjudicate') return false
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        const revealed = s.final.revealedIds ?? []
+        if (revealed.includes(msg.playerId) && s.final.spotlightId === msg.playerId) return false
+        this.snapshot()
+        if (!revealed.includes(msg.playerId)) {
+          s.final.revealedIds = [...revealed, msg.playerId]
+        }
+        s.final.spotlightId = msg.playerId
+        return true
+      }
+
       case 'final:advance': {
         if (from !== 'host' || !s.final) return false
         const next = FINAL_STAGES[FINAL_STAGES.indexOf(s.final.stage) + 1]
         if (!next) return false
         this.snapshot()
-        // Scores move exactly once, on the way into results, so the host can
-        // freely change their mind while adjudicating.
-        if (next === 'clue') {
+        // Timer only starts once the host finishes reading the clue and opens answer entry.
+        if (next === 'writing') {
           this.setTimer(s.settings.finalSec * 1000)
         } else {
           this.clearTimer()
@@ -739,6 +798,8 @@ export class Game {
             if (mark === undefined) continue
             p.score += mark ? (s.final.wagers[p.id] ?? 0) : -(s.final.wagers[p.id] ?? 0)
           }
+          s.final.answerRevealed = true
+          s.final.spotlightId = null
           s.phase = 'done'
         }
         s.final.stage = next

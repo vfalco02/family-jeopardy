@@ -150,6 +150,7 @@ export default function Host() {
           final={state.final}
           players={state.players}
           teamMode={isTeams}
+          countdown={countdown}
           send={send}
           canUndo={canUndo}
         />
@@ -534,8 +535,9 @@ export default function Host() {
 const ADVANCE_LABEL: Record<FinalRound['stage'], string | null> = {
   category: 'Take wagers',
   wagers: 'Reveal the clue',
-  clue: 'Pencils down',
-  adjudicate: 'Show results',
+  clue: '⏱️ Start timer & allow answers',
+  writing: 'Pencils down',
+  adjudicate: 'Show final results',
   results: null,
 }
 
@@ -543,17 +545,22 @@ function FinalPanel({
   final,
   players,
   teamMode,
+  countdown,
   send,
   canUndo,
 }: {
   final: FinalRound
   players: Player[]
   teamMode: boolean
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
   send: (m: ClientMsg) => void
   canUndo: boolean
 }) {
   const label = ADVANCE_LABEL[final.stage]
   const standings = [...players].sort((a, b) => b.score - a.score)
+  // Real Jeopardy reveals Final Jeopardy answers lowest-score-first to build suspense!
+  const revealOrder = [...players].sort((a, b) => a.score - b.score)
+  const revealedIds = final.revealedIds ?? []
   const top = standings[0]?.score
 
   return (
@@ -602,9 +609,21 @@ function FinalPanel({
       )}
 
       {final.stage === 'clue' && (
+        <div className="status">
+          The clue is on the TV and player phones are locked while you read it aloud. Tap “Start
+          timer &amp; allow answers” when you finish reading.
+        </div>
+      )}
+
+      {final.stage === 'writing' && (
         <>
           <h2>
             Answers ({Object.keys(final.responses).length}/{players.length} in)
+            {countdown.active && (
+              <span className="picker-turn">
+                {' '}· {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s`}
+              </span>
+            )}
           </h2>
           <div className="players">
             {players.map((p) => {
@@ -620,39 +639,73 @@ function FinalPanel({
               )
             })}
           </div>
-          <div className="status">Clue is on the TV and player phones. Tap “Pencils down” when ready.</div>
+          <div className="status">Phones are unlocked and the timer is running. Tap “Pencils down” when ready.</div>
         </>
       )}
 
       {final.stage === 'adjudicate' && (
         <>
+          <div className="players" style={{ marginTop: 12 }}>
+            <button
+              type="button"
+              className={final.answerRevealed ? 'toggle-on' : 'advance'}
+              disabled={!!final.answerRevealed}
+              onClick={() => send({ t: 'final:revealAnswer' })}
+            >
+              {final.answerRevealed
+                ? '✓ Correct answer shown on TV'
+                : '📺 Show correct answer on TV'}
+            </button>
+          </div>
+
           <h2>
-            Who got it? ({Object.keys(final.marks).length}/{players.length} marked)
+            Reveal &amp; judge ({Object.keys(final.marks).length}/{players.length} marked)
           </h2>
           <div className="award">
-            {players.map((p) => {
+            {revealOrder.map((p) => {
               const mark = final.marks[p.id]
               const resp = final.responses[p.id]
               const wager = final.wagers[p.id] ?? 0
+              const isSpotlight = final.spotlightId === p.id
+              const wasRevealed = revealedIds.includes(p.id)
               const rowClass =
                 mark === true ? ' is-yes' : mark === false ? ' is-no' : ''
               return (
-                <div className={`award-row final-judge-row${rowClass}`} key={p.id}>
+                <div
+                  className={`award-row final-judge-row${rowClass}${isSpotlight ? ' is-spotlight' : ''}`}
+                  key={p.id}
+                >
                   <div className="nm">
                     <div className="judge-head">
                       <span>{p.name}</span>
+                      <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: 13 }}>
+                        {money(p.score)}
+                      </span>
                       {mark === true ? (
                         <span className="final-pill ready">✓ +{money(wager).replace('-', '')}</span>
                       ) : mark === false ? (
                         <span className="final-pill wrong">✕ −{money(wager).replace('-', '')}</span>
                       ) : (
-                        <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                        <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: 13 }}>
                           bet {money(wager)}
                         </span>
                       )}
                     </div>
                     <div className={`final-reply${resp ? '' : ' empty'}`}>
                       {resp ? `“${resp}”` : 'No phone answer'}
+                    </div>
+                    <div className="reveal-row">
+                      <button
+                        type="button"
+                        className={`tiny reveal-btn${isSpotlight ? ' on-tv' : wasRevealed ? ' ghost' : ''}`}
+                        onClick={() => send({ t: 'final:revealPlayer', playerId: p.id })}
+                      >
+                        {isSpotlight
+                          ? '👁️ On TV now'
+                          : wasRevealed
+                            ? '↺ Show on TV again'
+                            : '📺 Reveal on TV'}
+                      </button>
                     </div>
                   </div>
                   <button
@@ -674,7 +727,7 @@ function FinalPanel({
             })}
           </div>
           <div className="status">
-            Tap ✓ or ✕ for each {teamMode ? 'team' : 'player'} — you can still switch before Show results.
+            Ordered lowest score to highest. Reveal each {teamMode ? 'team' : 'player'} on TV and tap ✓ or ✕ to reveal their wager &amp; new total live.
           </div>
         </>
       )}

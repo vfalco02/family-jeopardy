@@ -458,6 +458,29 @@ input {
   box-shadow: 5px 5px 0 var(--pink);
 }
 
+.final-judge-row.is-spotlight {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 2px var(--cyan), 5px 5px 0 #000;
+}
+
+.reveal-row {
+  margin-top: 6px;
+}
+
+.reveal-btn {
+  min-height: 34px;
+  padding: 5px 11px;
+  font-size: 12px;
+}
+
+.reveal-btn.on-tv {
+  background: var(--cyan);
+  border-color: var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+
 .final-judge-row .nm {
   white-space: normal;
   gap: 4px;

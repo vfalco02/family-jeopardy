@@ -877,3 +877,128 @@ body {
   85% { opacity: 0.92; }
   100% { transform: translateY(108vh) rotate(540deg); opacity: 0; }
 }
+
+/* --- Final Jeopardy one-by-one spotlight reveal --- */
+.fj-spotlight {
+  width: min(70rem, 90vw);
+  background: var(--surface);
+  border: 0.28rem solid var(--white);
+  border-radius: 1.8rem;
+  box-shadow: 0.7rem 0.7rem 0 var(--cyan);
+  padding: 2.2rem 3rem;
+  display: grid;
+  gap: 1.4rem;
+  text-align: center;
+  animation: bouncyPop 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.fj-spotlight.ok {
+  border-color: var(--lime);
+  box-shadow: 0.7rem 0.7rem 0 var(--lime);
+}
+
+.fj-spotlight.bad {
+  border-color: var(--pink);
+  box-shadow: 0.7rem 0.7rem 0 var(--pink);
+}
+
+.fj-spot-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 0.16rem dashed #3a3a4e;
+  padding-bottom: 0.9rem;
+}
+
+.fj-spot-name {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.fj-spot-start {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.fj-spot-resp {
+  font-family: var(--font-playful);
+  font-size: 3.1rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  padding: 0.6rem 0;
+  word-break: break-word;
+}
+
+.fj-spot-resp.empty {
+  color: var(--muted);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 2.2rem;
+}
+
+.fj-spot-verdict {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 0.6rem;
+}
+
+.fj-spot-badge {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  text-transform: uppercase;
+  padding: 0.5rem 1.6rem;
+  border-radius: 999px;
+  border: 0.18rem solid var(--ink);
+  box-shadow: 0.28rem 0.28rem 0 #000;
+  color: var(--ink);
+}
+
+.fj-spot-badge.ok { background: var(--lime); }
+.fj-spot-badge.bad { background: var(--pink); }
+
+.fj-spot-total {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--cyan);
+}
+
+.fj-spot-total.neg { color: var(--pink); }
+
+.fj-spot-wait {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fj-revealed-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 0.5rem;
+}
+
+.fj-rev-pill {
+  background: var(--surface-2);
+  border: 0.14rem solid #525266;
+  border-radius: 999px;
+  padding: 0.4rem 1.2rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  color: var(--white);
+  box-shadow: 0.22rem 0.22rem 0 #000;
+}
+
+.fj-rev-pill.active { border-color: var(--cyan); color: var(--cyan); }
+.fj-rev-pill.ok { border-color: var(--lime); }
+.fj-rev-pill.bad { border-color: var(--pink); }

@@ -50,6 +50,10 @@ export type ClientMsg =
   | { t: 'final:wager'; playerId: string; amount: number; by?: string }
   | { t: 'final:response'; playerId: string; text: string; by?: string }
   | { t: 'final:mark'; playerId: string; correct: boolean }
+  /** Reveal the official Final Jeopardy correct answer on TV before results. */
+  | { t: 'final:revealAnswer' }
+  /** Reveal/spotlight one player or team's Final Jeopardy response on TV. */
+  | { t: 'final:revealPlayer'; playerId: string }
   /** Move the final round to its next stage. */
   | { t: 'final:advance' }
   /** Reset to the pre-game lobby (waiting for host to pick categories & contestants). */
