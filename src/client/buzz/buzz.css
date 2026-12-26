@@ -471,6 +471,12 @@ input {
   color: var(--muted);
 }
 
+.buzz-pad.timeUp {
+  background: #24151c;
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
 /* your pick (board control) */
 .buzz-pad.picking {
   background: var(--cyan);

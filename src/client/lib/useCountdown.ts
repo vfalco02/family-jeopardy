@@ -12,6 +12,7 @@ export function useCountdown(
   endsAt: number | null | undefined,
   durationMs: number | null | undefined,
   onExpire?: () => void,
+  serverOffset = 0,
 ): Countdown {
   const [now, setNow] = useState(() => Date.now())
   const firedForRef = useRef<number | null>(null)
@@ -29,7 +30,7 @@ export function useCountdown(
     return { active: false, secondsLeft: 0, ratio: 0, expired: false }
   }
 
-  const remainingMs = Math.max(0, endsAt - now)
+  const remainingMs = Math.max(0, endsAt - (now + serverOffset))
   const expired = remainingMs === 0
   const secondsLeft = Math.ceil(remainingMs / 1000)
   const ratio = Math.max(0, Math.min(1, remainingMs / durationMs))

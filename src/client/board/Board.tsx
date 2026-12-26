@@ -12,7 +12,7 @@ const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8
 const PLAYER_COLORS = ['#2cf6ff', '#ff4d94', '#b8ff2c', '#ffe600', '#b983ff', '#ff8533', '#5ce1e6', '#ff99cc']
 
 export default function Board() {
-  const { state, onlineMembers, status, send } = useGame<PublicState>('board', '')
+  const { state, onlineMembers, serverOffset, status, send } = useGame<PublicState>('board', '')
   const appOrigin = useAppOrigin()
   const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
   const soundOn = state?.tvSoundOn ?? true
@@ -24,10 +24,15 @@ export default function Board() {
     scores: Record<string, number>
   }>({ ddKey: null, winnerId: null, answerRevealed: false, finalStage: null, scores: {} })
 
-  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, () => {
-    stopThinkMusic()
-    if (soundOn) playSound('timeUp')
-  })
+  const countdown = useCountdown(
+    state?.timerEndsAt,
+    state?.timerDurationMs,
+    () => {
+      stopThinkMusic()
+      if (soundOn) playSound('timeUp')
+    },
+    serverOffset,
+  )
 
   // Run the Final Jeopardy think-music loop during the 30s Final clue countdown.
   const thinkShouldPlay =
@@ -370,7 +375,17 @@ export default function Board() {
                   {countdown.active && <TimerBar countdown={countdown} />}
                 </div>
               ) : buzzer?.open ? (
-                <div className="clue-buzz open">🔔 Buzzers Open!</div>
+                <div className="clue-footer">
+                  <div className="clue-buzz open">
+                    {buzzer.lockedOut.length > 0 ? '🔔 Steal — Buzzers Open!' : '🔔 Buzzers Open!'}
+                  </div>
+                  {countdown.active && <TimerBar countdown={countdown} />}
+                </div>
+              ) : countdown.active && countdown.expired ? (
+                <div className="clue-footer">
+                  <div className="clue-hint">⏰ Time&apos;s up!</div>
+                  <TimerBar countdown={countdown} />
+                </div>
               ) : (
                 <div className="clue-hint">
                   {allTried

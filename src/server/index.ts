@@ -110,7 +110,24 @@ const stateFor = (role: Role): ServerMsg =>
         serverNow: Date.now(),
       }
 
+let buzzExpiryTimer: ReturnType<typeof setTimeout> | null = null
+const syncBuzzExpiryTimer = () => {
+  if (buzzExpiryTimer) {
+    clearTimeout(buzzExpiryTimer)
+    buzzExpiryTimer = null
+  }
+  const s = game.state
+  if (!s.active || !s.buzzer?.open || s.buzzer.winnerId || !s.timerEndsAt) return
+  const delay = Math.max(0, s.timerEndsAt - Date.now())
+  buzzExpiryTimer = setTimeout(() => {
+    buzzExpiryTimer = null
+    if (game.expireBuzzWindow()) broadcast()
+  }, delay + 25)
+  buzzExpiryTimer.unref()
+}
+
 const broadcast = (persist = true) => {
+  syncBuzzExpiryTimer()
   for (const ws of wss.clients) {
     const role = roles.get(ws)
     if (role) send(ws, stateFor(role))
@@ -307,6 +324,7 @@ const lanAddress = () =>
 loadSession()
 ensureUsageMigrated()
 refreshSavedCount()
+syncBuzzExpiryTimer()
 
 server.listen(PORT, () => {
   const web = PROD ? PORT : 5173

@@ -99,7 +99,7 @@ export default function Buzz() {
   }, [])
 
   const { state, onlineIds, onlineMembers, serverOffset, status, send } = useGame<PublicState>('player', '', selectPlayer)
-  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs)
+  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, undefined, serverOffset)
   const isTeams = !!state?.teamMode
 
   // Keep the server aware of which player/team this phone is using (including on reconnect).
@@ -327,6 +327,7 @@ export default function Buzz() {
     | 'teammate'
     | 'other'
     | 'lockedOut'
+    | 'timeUp'
     | 'revealed'
   let mode: Mode = isMyPick ? 'picking' : 'idle'
   if (active && state.revealedAnswer) {
@@ -336,6 +337,7 @@ export default function Buzz() {
       mode = isTeams && winnerClientId && winnerClientId !== clientId ? 'teammate' : 'winner'
     } else if (winnerId) mode = 'other'
     else if (lockedOut) mode = 'lockedOut'
+    else if (!buzzer.open && countdown.active && countdown.expired) mode = 'timeUp'
     else if (isFrozen) mode = 'frozen'
     else if (buzzer.open) mode = 'open'
     else mode = 'locked'
@@ -402,7 +404,10 @@ export default function Buzz() {
         ? `${frozenBy} buzzed early · ${freezeSecs}s`
         : `Too early! Wait ${freezeSecs}s`,
     },
-    open: { main: 'BUZZ!', sub: isTeams ? `Tap to buzz in for ${me.name}` : 'Tap now to answer' },
+    open: {
+      main: 'BUZZ!',
+      sub: `${isTeams ? `Tap to buzz for ${me.name}` : 'Tap now to answer'}${countdown.active ? ` · ${countdown.secondsLeft}s` : ''}`,
+    },
     winner: { main: "YOU'RE IN!", sub: isTeams ? `Give the answer for ${me.name}!` : 'Give your answer!' },
     teammate: {
       main: "TEAM'S IN!",
@@ -417,6 +422,10 @@ export default function Buzz() {
     lockedOut: {
       main: 'LOCKED',
       sub: isTeams ? 'Your team already tried this clue' : 'Already answered this clue',
+    },
+    timeUp: {
+      main: "TIME'S UP",
+      sub: 'Host will reveal the answer',
     },
     revealed: { main: 'ANSWER', sub: 'Host will return to the board' },
   }

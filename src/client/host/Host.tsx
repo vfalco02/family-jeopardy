@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { formatMembers, money } from '../lib/format.js'
 import { useBuzzUrl } from '../lib/useBuzzUrl.js'
+import { useCountdown } from '../lib/useCountdown.js'
 import type { CatalogEntry, CatalogFinal } from '../../server/bank.js'
 import type { ClientMsg } from '../../shared/protocol.js'
 import {
@@ -28,6 +29,7 @@ export default function Host() {
   const [freezeNow, setFreezeNow] = useState(() => Date.now())
   const { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send } =
     useGame<GameState>('host', pin)
+  const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, undefined, serverOffset)
   const buzzUrl = useBuzzUrl()
 
   const maxFrozenUntil = Math.max(0, ...Object.values(state?.buzzer?.frozenUntil ?? {}))
@@ -156,7 +158,14 @@ export default function Host() {
                   {buzzWinner ? (
                     <>
                       <div className="buzz-head">
-                        <span className="buzz-tag">⚡ Buzzed in</span>
+                        <span className="buzz-tag">
+                          ⚡ Buzzed in
+                          {countdown.active
+                            ? countdown.expired
+                              ? " · Time's up!"
+                              : ` · ${countdown.secondsLeft}s`
+                            : ''}
+                        </span>
                         <button className="tiny ghost" onClick={() => send({ t: 'buzz:clear' })}>
                           Clear buzz
                         </button>
@@ -187,7 +196,10 @@ export default function Host() {
                     </>
                   ) : buzzer.open ? (
                     <div className="buzz-live">
-                      <span>🔔 Buzzers open — waiting for a buzz…</span>
+                      <span>
+                        {buzzer.lockedOut.length > 0 ? '🔔 Steal window' : '🔔 Buzzers open'}
+                        {countdown.active ? ` · ${countdown.secondsLeft}s` : ' — waiting…'}
+                      </span>
                       <button className="tiny ghost" onClick={() => send({ t: 'buzz:lock' })}>
                         Lock
                       </button>
@@ -197,9 +209,16 @@ export default function Host() {
                       Everyone already tried this clue.
                     </div>
                   ) : (
-                    <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
-                      🔔 Open buzzers
-                    </button>
+                    <>
+                      {countdown.active && countdown.expired && (
+                        <div className="status bad" style={{ padding: 0 }}>
+                          ⏰ Buzz-in time&apos;s up — tap “Nobody got it” or re-open buzzers
+                        </div>
+                      )}
+                      <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
+                        🔔 Open buzzers
+                      </button>
+                    </>
                   )}
                   {!buzzWinner && frozenNowList.length > 0 && (
                     <div className="frozen-note">

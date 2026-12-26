@@ -17,6 +17,8 @@ import { sampleFinal, sampleRounds } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
 const BUZZ_TIMER_MS = 8_000
+const BUZZ_OPEN_TIMER_MS = 30_000
+const BUZZ_STEAL_TIMER_MS = 10_000
 const FINAL_TIMER_MS = 30_000
 
 /**
@@ -293,6 +295,8 @@ export class Game {
             wager: 0,
           }
           s.buzzer = null
+          s.timerEndsAt = null
+          s.timerDurationMs = null
         } else {
           s.dailyDouble = null
           s.buzzer = {
@@ -301,6 +305,13 @@ export class Game {
             lockedOut: [],
             frozenUntil: {},
             frozenBy: {},
+          }
+          if (s.autoOpenBuzzers) {
+            s.timerEndsAt = Date.now() + BUZZ_OPEN_TIMER_MS
+            s.timerDurationMs = BUZZ_OPEN_TIMER_MS
+          } else {
+            s.timerEndsAt = null
+            s.timerDurationMs = null
           }
         }
         return true
@@ -376,12 +387,17 @@ export class Game {
           frozenUntil,
           frozenBy,
         }
+        const dur = buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
+        s.timerEndsAt = now + dur
+        s.timerDurationMs = dur
         return true
       }
 
       case 'buzz:lock': {
         if (from !== 'host' || !s.active || !s.buzzer || !s.buzzer.open) return false
         s.buzzer.open = false
+        s.timerEndsAt = null
+        s.timerDurationMs = null
         return true
       }
 
@@ -394,8 +410,14 @@ export class Game {
         s.buzzer.frozenBy = {}
         s.buzzer.open =
           s.players.length === 0 || s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
-        s.timerEndsAt = null
-        s.timerDurationMs = null
+        if (s.buzzer.open) {
+          const dur = s.buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
+          s.timerEndsAt = Date.now() + dur
+          s.timerDurationMs = dur
+        } else {
+          s.timerEndsAt = null
+          s.timerDurationMs = null
+        }
         return true
       }
 
@@ -428,6 +450,15 @@ export class Game {
         if (s.buzzer.lockedOut.includes(msg.playerId)) return false
 
         const now = Date.now()
+        // If the buzz-in window timer already expired, lock buzzers and ignore late taps.
+        if (s.timerEndsAt !== null && now >= s.timerEndsAt) {
+          if (s.buzzer.open) {
+            s.buzzer.open = false
+            return true
+          }
+          return false
+        }
+
         const frozenUntil = s.buzzer.frozenUntil?.[msg.playerId] ?? 0
         // Buzzing before the host opens buzzers — or mashing while frozen — applies/resets
         // a 1-second freeze penalty (applies to the whole team in Team Mode).
@@ -496,8 +527,13 @@ export class Game {
           s.buzzer.frozenUntil = {}
           s.buzzer.frozenBy = {}
           s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
-          s.timerEndsAt = null
-          s.timerDurationMs = null
+          if (s.buzzer.open) {
+            s.timerEndsAt = Date.now() + BUZZ_STEAL_TIMER_MS
+            s.timerDurationMs = BUZZ_STEAL_TIMER_MS
+          } else {
+            s.timerEndsAt = null
+            s.timerDurationMs = null
+          }
         }
         return true
       }
@@ -543,6 +579,14 @@ export class Game {
             s.buzzer.winnerBy = null
             s.buzzer.winnerClientId = null
             s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
+            if (s.buzzer.open) {
+              const dur = s.buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
+              s.timerEndsAt = Date.now() + dur
+              s.timerDurationMs = dur
+            } else {
+              s.timerEndsAt = null
+              s.timerDurationMs = null
+            }
           }
         }
         return true
@@ -711,6 +755,15 @@ export class Game {
       default:
         return false
     }
+  }
+
+  /** Lock buzzers if an open buzz-in/steal countdown has elapsed. */
+  expireBuzzWindow(now = Date.now()): boolean {
+    const s = this.state
+    if (!s.active || !s.buzzer?.open || s.buzzer.winnerId || !s.timerEndsAt) return false
+    if (now < s.timerEndsAt) return false
+    s.buzzer.open = false
+    return true
   }
 
   private closeActive() {
