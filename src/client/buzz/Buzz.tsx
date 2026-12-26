@@ -312,7 +312,9 @@ export default function Buzz() {
   const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
   const isMyPick = !active && !state.final && state.phase === 'board' && state.pickerId === me.id
   const lockedOut = !!buzzer?.lockedOut.includes(me.id)
-  const freezeRemainingMs = Math.max(0, frozenUntil - (freezeNow + serverOffset))
+  const freezeEnabled = state.settings?.earlyBuzzFreeze ?? true
+  const freezeMs = state.settings?.freezeMs ?? EARLY_BUZZ_FREEZE_MS
+  const freezeRemainingMs = freezeEnabled ? Math.max(0, frozenUntil - (freezeNow + serverOffset)) : 0
   const isFrozen = freezeRemainingMs > 0
   const myMembers = onlineMembers[me.id] ?? []
   const myMembersText = formatMembers(myMembers)
@@ -343,7 +345,7 @@ export default function Buzz() {
     else mode = 'locked'
   }
 
-  const canTap = mode === 'open' || mode === 'locked' || mode === 'frozen'
+  const canTap = mode === 'open' || (freezeEnabled && (mode === 'locked' || mode === 'frozen'))
 
   const handleBuzz = () => {
     if (!canTap) return
@@ -376,7 +378,8 @@ export default function Buzz() {
   }
 
   const freezeSecs = (freezeRemainingMs / 1000).toFixed(1)
-  const freezeRatio = Math.max(0, Math.min(1, freezeRemainingMs / EARLY_BUZZ_FREEZE_MS))
+  const freezeRatio = Math.max(0, Math.min(1, freezeRemainingMs / freezeMs))
+  const freezeCfgLabel = `${(freezeMs / 1000).toFixed(freezeMs % 1000 === 0 ? 0 : 1)}s`
 
   const buttonLabel: Record<Mode, { main: string; sub: string }> = {
     idle: {
@@ -396,7 +399,11 @@ export default function Buzz() {
     },
     locked: {
       main: 'WAIT',
-      sub: isTeams ? 'Early tap freezes your team (1s)' : 'Early tap freezes you (1s)',
+      sub: freezeEnabled
+        ? isTeams
+          ? `Early tap freezes your team (${freezeCfgLabel})`
+          : `Early tap freezes you (${freezeCfgLabel})`
+        : 'Host will open buzzers after reading',
     },
     frozen: {
       main: 'FROZEN!',

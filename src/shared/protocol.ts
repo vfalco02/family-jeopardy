@@ -1,5 +1,5 @@
 import type { CatalogEntry, CatalogFinal } from '../server/bank.js'
-import type { GameState, PublicState } from './types.js'
+import type { GameSettings, GameState, PublicState } from './types.js'
 
 export type ClientMsg =
   | { t: 'hello'; role: 'board' }
@@ -34,6 +34,8 @@ export type ClientMsg =
   | { t: 'qr:toggle' }
   /** Toggle TV board sound effects from the host phone or board. */
   | { t: 'tv:sound'; enabled: boolean }
+  /** Update configurable timer, buzzer, or gameplay settings from the host phone. */
+  | { t: 'settings:update'; patch: Partial<GameSettings> }
   | { t: 'award'; playerId: string; correct: boolean }
   /** Nobody got it — close the clue, no score change. */
   | { t: 'pass' }

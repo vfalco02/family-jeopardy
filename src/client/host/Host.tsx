@@ -8,10 +8,12 @@ import type { ClientMsg } from '../../shared/protocol.js'
 import {
   activeBoard,
   dailyDoubleCap,
+  DEFAULT_SETTINGS,
   ROUND_NAMES,
   wagerCap,
   type DailyDoubleState,
   type FinalRound,
+  type GameSettings,
   type GameState,
   type Player,
 } from '../../shared/types.js'
@@ -26,6 +28,7 @@ export default function Host() {
   const [name, setName] = useState('')
   const [topics, setTopics] = useState('')
   const [building, setBuilding] = useState(false)
+  const [settingsOpen, setSettingsOpen] = useState(false)
   const [freezeNow, setFreezeNow] = useState(() => Date.now())
   const { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send } =
     useGame<GameState>('host', pin)
@@ -85,6 +88,15 @@ export default function Host() {
       />
     )
 
+  if (settingsOpen)
+    return (
+      <SettingsPanel
+        state={state}
+        send={send}
+        onClose={() => setSettingsOpen(false)}
+      />
+    )
+
   const board = activeBoard(state)
   const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
   const activeCategory = state.active ? board[state.active.cat]?.title : null
@@ -108,6 +120,29 @@ export default function Host() {
 
   return (
     <>
+      <div className="host-topbar">
+        <span className="host-badge">
+          ⚡ Host{isTeams ? ' · Teams' : ''}
+        </span>
+        <div className="host-topbar-actions">
+          <button
+            type="button"
+            className={`tiny ${state.tvSoundOn ? 'toggle-on' : 'ghost'}`}
+            aria-label={state.tvSoundOn ? 'Mute TV sound' : 'Unmute TV sound'}
+            onClick={() => send({ t: 'tv:sound', enabled: !state.tvSoundOn })}
+          >
+            {state.tvSoundOn ? '🔊' : '🔇'}
+          </button>
+          <button
+            type="button"
+            className="tiny ghost"
+            onClick={() => setSettingsOpen(true)}
+          >
+            ⚙️ Settings
+          </button>
+        </div>
+      </div>
+
       {status !== 'open' && <div className="status bad">Reconnecting…</div>}
 
       {state.final ? (
@@ -222,7 +257,7 @@ export default function Host() {
                   )}
                   {!buzzWinner && frozenNowList.length > 0 && (
                     <div className="frozen-note">
-                      ❄️ Frozen (1s):{' '}
+                      ❄️ Frozen:{' '}
                       {frozenNowList
                         .map((p) => {
                           const by = isTeams ? buzzer.frozenBy?.[p.id] : undefined
@@ -396,18 +431,6 @@ export default function Host() {
         <div className="status" style={{ paddingTop: 2 }}>
           {isTeams ? 'Team buzzers:' : 'Player buzzers:'} <strong>{buzzUrl}</strong>
         </div>
-        <button
-          className={state.autoOpenBuzzers ? 'toggle-on' : 'ghost'}
-          onClick={() => send({ t: 'buzzer:autoOpen', enabled: !state.autoOpenBuzzers })}
-        >
-          Auto-open buzzers: {state.autoOpenBuzzers ? 'ON' : 'OFF'}
-        </button>
-        <button
-          className={state.tvSoundOn ? 'toggle-on' : 'ghost'}
-          onClick={() => send({ t: 'tv:sound', enabled: !state.tvSoundOn })}
-        >
-          {state.tvSoundOn ? '🔊 TV sound: ON' : '🔇 TV sound: OFF'}
-        </button>
         {state.phase === 'board' && (
           <button
             className={state.showQr ? 'advance' : 'ghost'}
@@ -1068,5 +1091,208 @@ function BoardBuilder({
         </button>
       </div>
     </>
+  )
+}
+
+function SettingsPanel({
+  state,
+  send,
+  onClose,
+}: {
+  state: GameState
+  send: (m: ClientMsg) => void
+  onClose: () => void
+}) {
+  const s = state.settings ?? DEFAULT_SETTINGS
+  const update = (patch: Partial<GameSettings>) => send({ t: 'settings:update', patch })
+
+  const stepNum = (
+    key: 'buzzOpenSec' | 'buzzStealSec' | 'buzzAnswerSec' | 'finalSec' | 'freezeMs',
+    delta: number,
+    min: number,
+    max: number,
+  ) => {
+    const next = Math.max(min, Math.min(max, s[key] + delta))
+    update({ [key]: next })
+  }
+
+  return (
+    <>
+      <div className="build-head">
+        <h2 style={{ margin: '12px 0 0' }}>⚙️ Game Settings</h2>
+        <button type="button" className="tiny advance" onClick={onClose}>
+          Done
+        </button>
+      </div>
+
+      <h2>Timers</h2>
+      <div className="players">
+        <button
+          type="button"
+          className={s.timersEnabled ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ timersEnabled: !s.timersEnabled })}
+        >
+          Countdown timers: {s.timersEnabled ? 'ON' : 'OFF'}
+        </button>
+
+        {s.timersEnabled && (
+          <>
+            <StepperRow
+              label="Buzz-in window"
+              sub="Time to buzz after opening"
+              display={`${s.buzzOpenSec}s`}
+              onMinus={() => stepNum('buzzOpenSec', -5, 5, 120)}
+              onPlus={() => stepNum('buzzOpenSec', 5, 5, 120)}
+              minusLabel="−5s"
+              plusLabel="+5s"
+              disableMinus={s.buzzOpenSec <= 5}
+              disablePlus={s.buzzOpenSec >= 120}
+            />
+            <StepperRow
+              label="Steal window"
+              sub="Time to steal after a miss"
+              display={`${s.buzzStealSec}s`}
+              onMinus={() => stepNum('buzzStealSec', -2, 3, 60)}
+              onPlus={() => stepNum('buzzStealSec', 2, 3, 60)}
+              minusLabel="−2s"
+              plusLabel="+2s"
+              disableMinus={s.buzzStealSec <= 3}
+              disablePlus={s.buzzStealSec >= 60}
+            />
+            <StepperRow
+              label="Answer timer"
+              sub="Time to answer after buzzing"
+              display={`${s.buzzAnswerSec}s`}
+              onMinus={() => stepNum('buzzAnswerSec', -1, 3, 30)}
+              onPlus={() => stepNum('buzzAnswerSec', 1, 3, 30)}
+              minusLabel="−1s"
+              plusLabel="+1s"
+              disableMinus={s.buzzAnswerSec <= 3}
+              disablePlus={s.buzzAnswerSec >= 30}
+            />
+            <StepperRow
+              label="Final Jeopardy timer"
+              sub="Time to submit final response"
+              display={`${s.finalSec}s`}
+              onMinus={() => stepNum('finalSec', -5, 10, 120)}
+              onPlus={() => stepNum('finalSec', 5, 10, 120)}
+              minusLabel="−5s"
+              plusLabel="+5s"
+              disableMinus={s.finalSec <= 10}
+              disablePlus={s.finalSec >= 120}
+            />
+          </>
+        )}
+      </div>
+
+      <h2>Buzzers</h2>
+      <div className="players">
+        <button
+          type="button"
+          className={state.autoOpenBuzzers ? 'toggle-on' : 'ghost'}
+          onClick={() => send({ t: 'buzzer:autoOpen', enabled: !state.autoOpenBuzzers })}
+        >
+          Auto-open buzzers: {state.autoOpenBuzzers ? 'ON' : 'OFF'}
+        </button>
+        <button
+          type="button"
+          className={s.earlyBuzzFreeze ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ earlyBuzzFreeze: !s.earlyBuzzFreeze })}
+        >
+          Early-buzz freeze: {s.earlyBuzzFreeze ? 'ON' : 'OFF'}
+        </button>
+        {s.earlyBuzzFreeze && (
+          <StepperRow
+            label="Freeze penalty"
+            sub={state.teamMode ? 'Freezes whole team on early tap' : 'Freezes player on early tap'}
+            display={`${(s.freezeMs / 1000).toFixed(s.freezeMs % 1000 === 0 ? 0 : 1)}s`}
+            onMinus={() => stepNum('freezeMs', -250, 250, 5000)}
+            onPlus={() => stepNum('freezeMs', 250, 250, 5000)}
+            minusLabel="−0.25s"
+            plusLabel="+0.25s"
+            disableMinus={s.freezeMs <= 250}
+            disablePlus={s.freezeMs >= 5000}
+          />
+        )}
+      </div>
+
+      <h2>Gameplay &amp; TV</h2>
+      <div className="players">
+        <button
+          type="button"
+          className={state.tvSoundOn ? 'toggle-on' : 'ghost'}
+          onClick={() => send({ t: 'tv:sound', enabled: !state.tvSoundOn })}
+        >
+          {state.tvSoundOn ? '🔊 TV sound: ON' : '🔇 TV sound: OFF'}
+        </button>
+        <button
+          type="button"
+          className={s.dailyDoubles ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ dailyDoubles: !s.dailyDoubles })}
+        >
+          Daily Doubles: {s.dailyDoubles ? 'ON' : 'OFF'}
+        </button>
+        <div className="status" style={{ padding: '2px 0' }}>
+          Daily Doubles toggle takes effect on the next board.
+        </div>
+      </div>
+
+      <div className="footer">
+        <button
+          type="button"
+          className="ghost"
+          onClick={() => {
+            send({ t: 'settings:update', patch: { ...DEFAULT_SETTINGS } })
+            send({ t: 'buzzer:autoOpen', enabled: false })
+            send({ t: 'tv:sound', enabled: true })
+          }}
+        >
+          Reset defaults
+        </button>
+        <button type="button" className="advance" onClick={onClose}>
+          Done
+        </button>
+      </div>
+    </>
+  )
+}
+
+function StepperRow({
+  label,
+  sub,
+  display,
+  onMinus,
+  onPlus,
+  minusLabel,
+  plusLabel,
+  disableMinus,
+  disablePlus,
+}: {
+  label: string
+  sub: string
+  display: string
+  onMinus: () => void
+  onPlus: () => void
+  minusLabel: string
+  plusLabel: string
+  disableMinus: boolean
+  disablePlus: boolean
+}) {
+  return (
+    <div className="setting-row">
+      <div className="setting-meta">
+        <div className="setting-label">{label}</div>
+        <div className="setting-sub">{sub}</div>
+      </div>
+      <div className="stepper">
+        <button type="button" className="tiny" disabled={disableMinus} onClick={onMinus}>
+          {minusLabel}
+        </button>
+        <span className="stepper-val">{display}</span>
+        <button type="button" className="tiny" disabled={disablePlus} onClick={onPlus}>
+          {plusLabel}
+        </button>
+      </div>
+    </div>
   )
 }

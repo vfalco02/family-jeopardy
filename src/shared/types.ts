@@ -33,8 +33,39 @@ export type Player = {
 
 export type Cursor = { cat: number; clue: number }
 
-/** Duration (ms) a player or team is frozen when buzzing before buzzers open (or while frozen). */
+/** Duration (ms) a player or team is frozen by default when buzzing before buzzers open. */
 export const EARLY_BUZZ_FREEZE_MS = 1000
+
+/** Configurable game settings (persisted in session, editable from /host). */
+export type GameSettings = {
+  /** Master switch for all countdown timers (buzz-in, steal, answer, Final Jeopardy). */
+  timersEnabled: boolean
+  /** Seconds to buzz in after buzzers open. */
+  buzzOpenSec: number
+  /** Seconds to steal after a wrong answer. */
+  buzzStealSec: number
+  /** Seconds to answer after buzzing in. */
+  buzzAnswerSec: number
+  /** Seconds to write a Final Jeopardy response. */
+  finalSec: number
+  /** Whether buzzing before buzzers open triggers a freeze penalty. */
+  earlyBuzzFreeze: boolean
+  /** Early-buzz freeze penalty duration in milliseconds. */
+  freezeMs: number
+  /** Whether Daily Doubles are placed on newly built/dealt boards. */
+  dailyDoubles: boolean
+}
+
+export const DEFAULT_SETTINGS: GameSettings = {
+  timersEnabled: true,
+  buzzOpenSec: 30,
+  buzzStealSec: 10,
+  buzzAnswerSec: 8,
+  finalSec: 30,
+  earlyBuzzFreeze: true,
+  freezeMs: EARLY_BUZZ_FREEZE_MS,
+  dailyDoubles: true,
+}
 
 export type BuzzerState = {
   /** Whether players can currently buzz in. */
@@ -115,6 +146,8 @@ export type GameState = {
   tvSoundOn: boolean
   /** When true, contestants are teams and multiple player phones can share a team buzzer. */
   teamMode: boolean
+  /** Configurable timer, buzzer, and gameplay rules. */
+  settings: GameSettings
   /** Set when a board came from Claude; null for the built-in sample. */
   boardId: string | null
   final: FinalRound | null

@@ -615,3 +615,67 @@ input {
   border-color: var(--ink);
   color: var(--ink);
 }
+
+/* --- host top bar & settings panel --- */
+.host-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+  border-bottom: 2px dashed #323244;
+}
+
+.host-badge {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.host-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--surface);
+  border: 2.5px solid var(--white);
+  border-radius: 15px;
+  box-shadow: 4px 4px 0 #000;
+  padding: 10px 12px;
+}
+
+.setting-meta { min-width: 0; }
+.setting-label {
+  font-family: var(--font-display);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+.setting-sub {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.stepper-val {
+  min-width: 44px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: var(--cyan);
+}

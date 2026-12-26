@@ -4,11 +4,12 @@ import type { Category } from '../shared/types.js'
 import {
   activeBoard,
   dailyDoubleCap,
-  EARLY_BUZZ_FREEZE_MS,
+  DEFAULT_SETTINGS,
   isRoundComplete,
   ROUND_VALUES,
   wagerCap,
   type FinalStage,
+  type GameSettings,
   type GameState,
   type PublicState,
 } from '../shared/types.js'
@@ -16,10 +17,28 @@ import { assembleBoard } from './bank.js'
 import { sampleFinal, sampleRounds } from './sampleBoard.js'
 
 const UNDO_DEPTH = 20
-const BUZZ_TIMER_MS = 8_000
-const BUZZ_OPEN_TIMER_MS = 30_000
-const BUZZ_STEAL_TIMER_MS = 10_000
-const FINAL_TIMER_MS = 30_000
+
+const sanitizeSettings = (input?: Partial<GameSettings>): GameSettings => ({
+  timersEnabled: typeof input?.timersEnabled === 'boolean' ? input.timersEnabled : DEFAULT_SETTINGS.timersEnabled,
+  buzzOpenSec: Number.isFinite(input?.buzzOpenSec)
+    ? clamp(Math.round(input!.buzzOpenSec!), 5, 120)
+    : DEFAULT_SETTINGS.buzzOpenSec,
+  buzzStealSec: Number.isFinite(input?.buzzStealSec)
+    ? clamp(Math.round(input!.buzzStealSec!), 3, 60)
+    : DEFAULT_SETTINGS.buzzStealSec,
+  buzzAnswerSec: Number.isFinite(input?.buzzAnswerSec)
+    ? clamp(Math.round(input!.buzzAnswerSec!), 3, 30)
+    : DEFAULT_SETTINGS.buzzAnswerSec,
+  finalSec: Number.isFinite(input?.finalSec)
+    ? clamp(Math.round(input!.finalSec!), 10, 120)
+    : DEFAULT_SETTINGS.finalSec,
+  earlyBuzzFreeze:
+    typeof input?.earlyBuzzFreeze === 'boolean' ? input.earlyBuzzFreeze : DEFAULT_SETTINGS.earlyBuzzFreeze,
+  freezeMs: Number.isFinite(input?.freezeMs)
+    ? clamp(Math.round(input!.freezeMs!), 250, 5000)
+    : DEFAULT_SETTINGS.freezeMs,
+  dailyDoubles: typeof input?.dailyDoubles === 'boolean' ? input.dailyDoubles : DEFAULT_SETTINGS.dailyDoubles,
+})
 
 /**
  * Boards come from the local clue bank — instant, offline and free. The
@@ -69,12 +88,13 @@ const testBoard = () => {
   }
 }
 
-export const newGame = (): GameState => {
+export const newGame = (dailyDoubles = true): GameState => {
   const dealt = assembleBoard()
+  const rounds = dealt?.rounds ?? sampleRounds()
   return {
     ...blankGame(),
     phase: 'board',
-    rounds: placeDailyDoubles(dealt?.rounds ?? sampleRounds()),
+    rounds: dailyDoubles ? placeDailyDoubles(rounds) : rounds,
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
   }
@@ -101,6 +121,7 @@ const blankGame = (): GameState => ({
   showQr: false,
   tvSoundOn: true,
   teamMode: false,
+  settings: { ...DEFAULT_SETTINGS },
   boardId: null,
   final: null,
   generating: null,
@@ -183,6 +204,7 @@ export class Game {
     const autoOpenBuzzers = this.state.autoOpenBuzzers
     const tvSoundOn = this.state.tvSoundOn
     const teamMode = this.state.teamMode
+    const settings = { ...this.state.settings }
     // blankGame, not newGame: newGame deals from the bank and marks those
     // categories played, which would burn a random 12 every time the host
     // installs a board they chose themselves.
@@ -193,7 +215,8 @@ export class Game {
       autoOpenBuzzers,
       tvSoundOn,
       teamMode,
-      rounds: placeDailyDoubles(board.rounds),
+      settings,
+      rounds: settings.dailyDoubles ? placeDailyDoubles(board.rounds) : board.rounds,
       boardId: board.id,
       bankFinal: board.final ?? null,
     }
@@ -214,6 +237,7 @@ export class Game {
       showQr: state.showQr ?? false,
       tvSoundOn: state.tvSoundOn ?? true,
       teamMode: state.teamMode ?? false,
+      settings: sanitizeSettings(state.settings),
       final: state.final
         ? {
             ...state.final,
@@ -307,11 +331,9 @@ export class Game {
             frozenBy: {},
           }
           if (s.autoOpenBuzzers) {
-            s.timerEndsAt = Date.now() + BUZZ_OPEN_TIMER_MS
-            s.timerDurationMs = BUZZ_OPEN_TIMER_MS
+            this.setTimer(s.settings.buzzOpenSec * 1000)
           } else {
-            s.timerEndsAt = null
-            s.timerDurationMs = null
+            this.clearTimer()
           }
         }
         return true
@@ -387,17 +409,16 @@ export class Game {
           frozenUntil,
           frozenBy,
         }
-        const dur = buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
-        s.timerEndsAt = now + dur
-        s.timerDurationMs = dur
+        const dur =
+          (buzzer.lockedOut.length > 0 ? s.settings.buzzStealSec : s.settings.buzzOpenSec) * 1000
+        this.setTimer(dur, now)
         return true
       }
 
       case 'buzz:lock': {
         if (from !== 'host' || !s.active || !s.buzzer || !s.buzzer.open) return false
         s.buzzer.open = false
-        s.timerEndsAt = null
-        s.timerDurationMs = null
+        this.clearTimer()
         return true
       }
 
@@ -411,12 +432,11 @@ export class Game {
         s.buzzer.open =
           s.players.length === 0 || s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
         if (s.buzzer.open) {
-          const dur = s.buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
-          s.timerEndsAt = Date.now() + dur
-          s.timerDurationMs = dur
+          const dur =
+            (s.buzzer.lockedOut.length > 0 ? s.settings.buzzStealSec : s.settings.buzzOpenSec) * 1000
+          this.setTimer(dur)
         } else {
-          s.timerEndsAt = null
-          s.timerDurationMs = null
+          this.clearTimer()
         }
         return true
       }
@@ -461,11 +481,12 @@ export class Game {
 
         const frozenUntil = s.buzzer.frozenUntil?.[msg.playerId] ?? 0
         // Buzzing before the host opens buzzers — or mashing while frozen — applies/resets
-        // a 1-second freeze penalty (applies to the whole team in Team Mode).
-        if (!s.buzzer.open || now < frozenUntil) {
+        // the configured freeze penalty (whole team in Team Mode) when enabled.
+        if (!s.buzzer.open || (s.settings.earlyBuzzFreeze && now < frozenUntil)) {
+          if (!s.settings.earlyBuzzFreeze) return false
           s.buzzer.frozenUntil = {
             ...(s.buzzer.frozenUntil ?? {}),
-            [msg.playerId]: now + EARLY_BUZZ_FREEZE_MS,
+            [msg.playerId]: now + s.settings.freezeMs,
           }
           if (s.teamMode) {
             const by = msg.by?.trim().slice(0, 20)
@@ -480,8 +501,7 @@ export class Game {
         s.buzzer.winnerBy = s.teamMode ? msg.by?.trim().slice(0, 20) || null : null
         s.buzzer.winnerClientId = msg.clientId?.trim().slice(0, 40) || null
         s.buzzer.open = false
-        s.timerEndsAt = now + BUZZ_TIMER_MS
-        s.timerDurationMs = BUZZ_TIMER_MS
+        this.setTimer(s.settings.buzzAnswerSec * 1000, now)
         return true
       }
 
@@ -495,6 +515,19 @@ export class Game {
         if (from === 'player') return false
         if (s.tvSoundOn === msg.enabled) return false
         s.tvSoundOn = msg.enabled
+        return true
+      }
+
+      case 'settings:update': {
+        if (from !== 'host') return false
+        const next = sanitizeSettings({ ...s.settings, ...msg.patch })
+        if (JSON.stringify(next) === JSON.stringify(s.settings)) return false
+        s.settings = next
+        if (!next.timersEnabled) this.clearTimer()
+        if (!next.earlyBuzzFreeze && s.buzzer) {
+          s.buzzer.frozenUntil = {}
+          s.buzzer.frozenBy = {}
+        }
         return true
       }
 
@@ -528,11 +561,9 @@ export class Game {
           s.buzzer.frozenBy = {}
           s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
           if (s.buzzer.open) {
-            s.timerEndsAt = Date.now() + BUZZ_STEAL_TIMER_MS
-            s.timerDurationMs = BUZZ_STEAL_TIMER_MS
+            this.setTimer(s.settings.buzzStealSec * 1000)
           } else {
-            s.timerEndsAt = null
-            s.timerDurationMs = null
+            this.clearTimer()
           }
         }
         return true
@@ -580,12 +611,11 @@ export class Game {
             s.buzzer.winnerClientId = null
             s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
             if (s.buzzer.open) {
-              const dur = s.buzzer.lockedOut.length > 0 ? BUZZ_STEAL_TIMER_MS : BUZZ_OPEN_TIMER_MS
-              s.timerEndsAt = Date.now() + dur
-              s.timerDurationMs = dur
+              const dur =
+                (s.buzzer.lockedOut.length > 0 ? s.settings.buzzStealSec : s.settings.buzzOpenSec) * 1000
+              this.setTimer(dur)
             } else {
-              s.timerEndsAt = null
-              s.timerDurationMs = null
+              this.clearTimer()
             }
           }
         }
@@ -699,11 +729,9 @@ export class Game {
         // Scores move exactly once, on the way into results, so the host can
         // freely change their mind while adjudicating.
         if (next === 'clue') {
-          s.timerEndsAt = Date.now() + FINAL_TIMER_MS
-          s.timerDurationMs = FINAL_TIMER_MS
+          this.setTimer(s.settings.finalSec * 1000)
         } else {
-          s.timerEndsAt = null
-          s.timerDurationMs = null
+          this.clearTimer()
         }
         if (next === 'results') {
           for (const p of s.players) {
@@ -724,7 +752,8 @@ export class Game {
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
         const teamMode = s.teamMode
-        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn, teamMode }
+        const settings = { ...s.settings }
+        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn, teamMode, settings }
         return true
       }
 
@@ -735,7 +764,15 @@ export class Game {
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
         const teamMode = s.teamMode
-        this.state = { ...newGame(), players, autoOpenBuzzers, tvSoundOn, teamMode }
+        const settings = { ...s.settings }
+        this.state = {
+          ...newGame(settings.dailyDoubles),
+          players,
+          autoOpenBuzzers,
+          tvSoundOn,
+          teamMode,
+          settings,
+        }
         return true
       }
 
@@ -755,6 +792,20 @@ export class Game {
       default:
         return false
     }
+  }
+
+  private setTimer(durationMs: number, now = Date.now()) {
+    if (!this.state.settings.timersEnabled) {
+      this.clearTimer()
+      return
+    }
+    this.state.timerEndsAt = now + durationMs
+    this.state.timerDurationMs = durationMs
+  }
+
+  private clearTimer() {
+    this.state.timerEndsAt = null
+    this.state.timerDurationMs = null
   }
 
   /** Lock buzzers if an open buzz-in/steal countdown has elapsed. */
