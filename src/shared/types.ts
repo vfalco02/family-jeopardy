@@ -96,6 +96,8 @@ export type GameState = {
   timerDurationMs: number | null
   /** Whether the TV board is showing the player buzzer QR overlay. */
   showQr: boolean
+  /** Whether TV board sound effects are enabled (controlled from /host or /board). */
+  tvSoundOn: boolean
   /** Set when a board came from Claude; null for the built-in sample. */
   boardId: string | null
   final: FinalRound | null

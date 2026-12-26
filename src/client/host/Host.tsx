@@ -299,6 +299,12 @@ export default function Host() {
         >
           Auto-open buzzers: {state.autoOpenBuzzers ? 'ON' : 'OFF'}
         </button>
+        <button
+          className={state.tvSoundOn ? 'toggle-on' : 'ghost'}
+          onClick={() => send({ t: 'tv:sound', enabled: !state.tvSoundOn })}
+        >
+          {state.tvSoundOn ? '🔊 TV sound: ON' : '🔇 TV sound: OFF'}
+        </button>
         {state.phase === 'board' && (
           <button
             className={state.showQr ? 'advance' : 'ghost'}

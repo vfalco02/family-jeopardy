@@ -30,6 +30,8 @@ export type ClientMsg =
   | { t: 'dd:wager'; amount: number }
   /** Toggle the buzzer join QR overlay on the TV board. */
   | { t: 'qr:toggle' }
+  /** Toggle TV board sound effects from the host phone or board. */
+  | { t: 'tv:sound'; enabled: boolean }
   | { t: 'award'; playerId: string; correct: boolean }
   /** Nobody got it — close the clue, no score change. */
   | { t: 'pass' }

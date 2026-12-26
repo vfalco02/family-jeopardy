@@ -8,7 +8,6 @@ import { useCountdown } from '../lib/useCountdown.js'
 import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
 import './board.css'
 
-const TV_SOUND_KEY = 'fj.tvSound'
 const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533']
 const PLAYER_COLORS = ['#2cf6ff', '#ff4d94', '#b8ff2c', '#ffe600', '#b983ff', '#ff8533', '#5ce1e6', '#ff99cc']
 
@@ -16,7 +15,7 @@ export default function Board() {
   const { state, status, send } = useGame<PublicState>('board', '')
   const appOrigin = useAppOrigin()
   const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
-  const [soundOn, setSoundOn] = useState(() => localStorage.getItem(TV_SOUND_KEY) !== 'off')
+  const soundOn = state?.tvSoundOn ?? true
   const prevRef = useRef<{
     ddKey: string | null
     winnerId: string | null
@@ -84,14 +83,19 @@ export default function Board() {
     }
   }, [state, soundOn])
 
-  const toggleSound = () => {
-    const next = !soundOn
-    setSoundOn(next)
-    localStorage.setItem(TV_SOUND_KEY, next ? 'on' : 'off')
-    if (next) {
+  const prevSoundRef = useRef<boolean | null>(null)
+  useEffect(() => {
+    if (prevSoundRef.current === false && soundOn) {
       unlockAudio()
       playSound('reveal')
     }
+    if (state) prevSoundRef.current = soundOn
+  }, [soundOn, state])
+
+  const toggleSound = () => {
+    const next = !soundOn
+    if (next) unlockAudio()
+    send({ t: 'tv:sound', enabled: next })
   }
 
   const isQrVisible =
@@ -132,13 +136,14 @@ export default function Board() {
           send(state?.showQr && !state.active ? { t: 'qr:toggle' } : { t: 'clue:close' })
           break
         case 'q': case 'Q': send({ t: 'qr:toggle' }); break
+        case 'm': case 'M': send({ t: 'tv:sound', enabled: !soundOn }); break
         default: return
       }
       e.preventDefault()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [send, isQrVisible, state?.active, state?.answerRevealed, state?.showQr])
+  }, [send, isQrVisible, soundOn, state?.active, state?.answerRevealed, state?.showQr])
 
   if (!state) {
     return (

@@ -96,6 +96,7 @@ const blankGame = (): GameState => ({
   timerEndsAt: null,
   timerDurationMs: null,
   showQr: false,
+  tvSoundOn: true,
   boardId: null,
   final: null,
   generating: null,
@@ -174,6 +175,7 @@ export class Game {
   }) {
     const players = this.state.players.map((p) => ({ ...p, score: 0 }))
     const autoOpenBuzzers = this.state.autoOpenBuzzers
+    const tvSoundOn = this.state.tvSoundOn
     // blankGame, not newGame: newGame deals from the bank and marks those
     // categories played, which would burn a random 12 every time the host
     // installs a board they chose themselves.
@@ -182,6 +184,7 @@ export class Game {
       phase: 'board',
       players,
       autoOpenBuzzers,
+      tvSoundOn,
       rounds: placeDailyDoubles(board.rounds),
       boardId: board.id,
       bankFinal: board.final ?? null,
@@ -201,6 +204,7 @@ export class Game {
       timerEndsAt: state.timerEndsAt ?? null,
       timerDurationMs: state.timerDurationMs ?? null,
       showQr: state.showQr ?? false,
+      tvSoundOn: state.tvSoundOn ?? true,
       final: state.final
         ? {
             ...state.final,
@@ -382,6 +386,13 @@ export class Game {
       case 'qr:toggle': {
         if (from === 'player') return false
         s.showQr = !s.showQr
+        return true
+      }
+
+      case 'tv:sound': {
+        if (from === 'player') return false
+        if (s.tvSoundOn === msg.enabled) return false
+        s.tvSoundOn = msg.enabled
         return true
       }
 
@@ -574,7 +585,8 @@ export class Game {
         this.snapshot()
         const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
-        this.state = { ...blankGame(), players, autoOpenBuzzers }
+        const tvSoundOn = s.tvSoundOn
+        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn }
         return true
       }
 
@@ -583,7 +595,8 @@ export class Game {
         this.snapshot()
         const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
-        this.state = { ...newGame(), players, autoOpenBuzzers }
+        const tvSoundOn = s.tvSoundOn
+        this.state = { ...newGame(), players, autoOpenBuzzers, tvSoundOn }
         return true
       }
 
