@@ -35,7 +35,7 @@ class MainActivity : Activity() {
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         webView = WebView(this).apply {
-            setBackgroundColor(Color.parseColor("#020414"))
+            setBackgroundColor(Color.parseColor("#0f0f13"))
             isFocusable = true
             isFocusableInTouchMode = true
             settings.apply {
