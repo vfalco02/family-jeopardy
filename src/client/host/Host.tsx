@@ -315,7 +315,7 @@ export default function Host() {
         )}
       </div>
 
-      {state.players.length > 0 && (
+      {state.players.length > 0 && state.phase !== 'lobby' && (
         // Loud once the boards are done, quiet while a round is still running —
         // it's reachable early on purpose, but shouldn't invite a stray thumb.
         <button
@@ -333,58 +333,55 @@ export default function Host() {
       <h2>New board</h2>
       {state.genError && <div className="status bad">{state.genError}</div>}
       <div className="players">
-        <button className="advance" onClick={() => { send({ t: 'catalog:get' }); setBuilding(true) }}>
-          Pick categories
-        </button>
-        <button
-          onClick={() => confirm('Deal a board automatically? This replaces the current game.') && send({ t: 'game:new' })}
-        >
-          Auto-pick for me
-        </button>
-        <input
-          placeholder="Optional: topics, e.g. space, marvel, baseball"
-          value={topics}
-          onChange={(e) => setTopics(e.target.value)}
-        />
-        <button
-          className="ghost"
-          disabled={!!state.generating}
-          onClick={() =>
-            confirm('Have Claude write a new board? This replaces the current game and takes a minute or two.') &&
-            send({ t: 'game:generate', topics })
-          }
-        >
-          {state.generating ?? 'Generate with Claude'}
-        </button>
-        {state.savedBoards > 0 && (
-          <button
-            disabled={!!state.generating}
-            onClick={() =>
-              confirm('Load a pre-generated board? This replaces the current game.') &&
-              send({ t: 'game:useSaved' })
-            }
-          >
-            Use a saved board ({state.savedBoards})
-          </button>
-        )}
-        <button
-          className="ghost"
-          onClick={() =>
-            confirm('Load Test Mode? All clues and answers will be set to "Test" (does not mark bank categories played).') &&
-            send({ t: 'game:test' })
-          }
-        >
-          🧪 Test mode
-        </button>
-        {state.phase !== 'lobby' && (
+        {state.phase === 'lobby' ? (
+          <>
+            <button className="advance" onClick={() => { send({ t: 'catalog:get' }); setBuilding(true) }}>
+              Pick categories
+            </button>
+            <button
+              onClick={() => send({ t: 'game:new' })}
+            >
+              Auto-pick for me
+            </button>
+            <input
+              placeholder="Optional: topics, e.g. space, marvel, baseball"
+              value={topics}
+              onChange={(e) => setTopics(e.target.value)}
+            />
+            <button
+              className="ghost"
+              disabled={!!state.generating}
+              onClick={() =>
+                confirm('Have Claude write a new board? This takes a minute or two.') &&
+                send({ t: 'game:generate', topics })
+              }
+            >
+              {state.generating ?? 'Generate with Claude'}
+            </button>
+            {state.savedBoards > 0 && (
+              <button
+                disabled={!!state.generating}
+                onClick={() => send({ t: 'game:useSaved' })}
+              >
+                Use a saved board ({state.savedBoards})
+              </button>
+            )}
+            <button
+              className="ghost"
+              onClick={() => send({ t: 'game:test' })}
+            >
+              🧪 Test mode
+            </button>
+          </>
+        ) : (
           <button
             className="ghost"
             onClick={() =>
-              confirm('Return to the waiting lobby? Scores reset to $0 and the current board is cleared.') &&
+              confirm('Start a new game? Scores reset to $0 and the TV returns to the lobby.') &&
               send({ t: 'game:lobby' })
             }
           >
-            Back to lobby
+            New game
           </button>
         )}
       </div>
