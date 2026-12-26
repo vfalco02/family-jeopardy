@@ -12,20 +12,18 @@ const seenAnswer = new Map<string, string>()
 const seenTitle = new Set<string>()
 
 for (const cat of bank.categories) {
-  if (cat.clues.length !== 5) problems.push(`${cat.title}: ${cat.clues.length} clues, needs 5`)
+  if (cat.clues.length < 5) problems.push(`${cat.title}: ${cat.clues.length} clues, needs at least 5`)
   if (cat.title.length > 22) problems.push(`${cat.title}: title too long for the TV grid`)
   if (cat.tier !== 1 && cat.tier !== 2) problems.push(`${cat.title}: tier must be 1 or 2`)
   if (seenTitle.has(cat.title)) problems.push(`${cat.title}: duplicate category title`)
   seenTitle.add(cat.title)
 
-  const seenDiff = new Set<number>()
+  const diffCounts = new Map<number, number>()
   for (const clue of cat.clues) {
     if (!Number.isInteger(clue.difficulty) || clue.difficulty < 1 || clue.difficulty > 5) {
       problems.push(`${cat.title}: clue "${clue.answer}" has invalid difficulty ${String(clue.difficulty)} (needs 1–5)`)
-    } else if (seenDiff.has(clue.difficulty)) {
-      problems.push(`${cat.title}: duplicate difficulty ${clue.difficulty} ("${clue.answer}")`)
     } else {
-      seenDiff.add(clue.difficulty)
+      diffCounts.set(clue.difficulty, (diffCounts.get(clue.difficulty) ?? 0) + 1)
     }
     if (!clue.prompt.trim() || !clue.answer.trim()) problems.push(`${cat.title}: empty prompt or answer`)
     if (clue.prompt.trim().endsWith('?')) problems.push(`${cat.title}: "${clue.prompt}" is phrased as a question`)
@@ -34,10 +32,8 @@ for (const cat of bank.categories) {
     if (prev) problems.push(`duplicate answer: "${clue.answer}" (${cat.title}) vs "${prev}"`)
     else seenAnswer.set(key, `${clue.answer} (${cat.title})`)
   }
-  if (cat.clues.length === 5 && seenDiff.size === 5) {
-    for (let d = 1; d <= 5; d++) {
-      if (!seenDiff.has(d)) problems.push(`${cat.title}: missing difficulty ${d}`)
-    }
+  for (let d = 1; d <= 5; d++) {
+    if (!diffCounts.get(d)) problems.push(`${cat.title}: missing difficulty ${d} clue`)
   }
 }
 

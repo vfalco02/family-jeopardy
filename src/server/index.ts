@@ -6,7 +6,7 @@ import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
 import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
 import type { GameState } from '../shared/types.js'
-import { buildBoard, catalog, recordUse, resetUsage } from './bank.js'
+import { buildBoard, catalog, ensureUsageMigrated, recordUse, resetUsage } from './bank.js'
 import { generateGame, GenerationError, markBoardUsed, unplayedBoards } from './generate.js'
 import { Game, publicView } from './state.js'
 
@@ -140,7 +140,7 @@ const runGeneration = async (topics: string) => {
       broadcast()
     })
     markBoardUsed(board.id)
-    recordUse(board.rounds.flat().map((c) => c.title), board.final.answer)
+    recordUse(board.rounds.flat(), board.final.answer)
     game.installBoard(board)
     game.state.final = null
     broadcastCatalog()
@@ -215,7 +215,7 @@ wss.on('connection', (ws) => {
         game.state.genError = 'No saved boards. Run `npm run generate` first.'
       } else {
         markBoardUsed(board.id)
-        recordUse(board.rounds.flat().map((c) => c.title), board.final.answer)
+        recordUse(board.rounds.flat(), board.final.answer)
         game.installBoard(board)
         broadcastCatalog()
       }
@@ -300,6 +300,7 @@ const lanAddress = () =>
 // No board until the host picks one — a boot-time deal would mark twelve
 // categories played that nobody ever saw.
 loadSession()
+ensureUsageMigrated()
 refreshSavedCount()
 
 server.listen(PORT, () => {

@@ -59,16 +59,73 @@ export type BankFinal = {
 
 export type Bank = { categories: BankCategory[]; finals: BankFinal[] }
 
-/** Play counts, so the bank rotates instead of favouring whatever sorts first. */
-type Usage = { categories: Record<string, number>; finals: Record<string, number> }
+/**
+ * Play counts, so the bank rotates instead of favouring whatever sorts first.
+ * `clues` tracks per-question usage inside each category (`title -> answer -> count`)
+ * so adding 5 new clues (difficulties 1–5) to a previously played category unlocks
+ * a fresh game set without repeating old questions.
+ */
+type Usage = {
+  categories: Record<string, number>
+  clues: Record<string, Record<string, number>>
+  finals: Record<string, number>
+}
 
-const readUsage = (): Usage => {
+const readRawUsage = (): Usage => {
   try {
     const u = JSON.parse(readFileSync(usageFile(), 'utf8'))
-    return { categories: u.categories ?? {}, finals: u.finals ?? {} }
+    return {
+      categories: u.categories ?? {},
+      clues: u.clues ?? {},
+      finals: u.finals ?? {},
+    }
   } catch {
-    return { categories: {}, finals: {} }
+    return { categories: {}, clues: {}, finals: {} }
   }
+}
+
+/**
+ * Backfill per-clue usage for any category that was played before per-clue
+ * tracking existed, so existing played categories immediately show their
+ * questions as played (and any newly added questions show as fresh).
+ */
+const readUsage = (bank?: Bank): Usage => {
+  const usage = readRawUsage()
+  if (!bank) return usage
+  let migrated = false
+  for (const cat of bank.categories) {
+    const plays = usage.categories[cat.title] ?? 0
+    if (plays > 0 && !usage.clues[cat.title]) {
+      const map: Record<string, number> = {}
+      for (const q of cat.clues) map[q.answer] = plays
+      usage.clues[cat.title] = map
+      migrated = true
+    }
+  }
+  if (migrated) writeUsage(usage)
+  return usage
+}
+
+/** Run on server startup so persisted usage files migrate immediately. */
+export const ensureUsageMigrated = () => {
+  readUsage(loadBank())
+}
+
+const cluePlays = (usage: Usage, title: string, answer: string): number =>
+  usage.clues[title]?.[answer] ?? 0
+
+const categoryFreshness = (cat: BankCategory, usage: Usage) => {
+  const freshBySlot = [0, 0, 0, 0, 0]
+  let freshClues = 0
+  cat.clues.forEach((q, idx) => {
+    const slot = (q.difficulty ?? idx + 1) - 1
+    if (cluePlays(usage, cat.title, q.answer) === 0) {
+      freshClues += 1
+      if (slot >= 0 && slot < 5) freshBySlot[slot] = (freshBySlot[slot] ?? 0) + 1
+    }
+  })
+  const freshSets = Math.min(...freshBySlot)
+  return { freshSets, freshClues, totalClues: cat.clues.length }
 }
 
 export const loadBank = (): Bank => {
@@ -92,24 +149,26 @@ export const loadBank = (): Bank => {
 }
 
 /**
- * Draw `count` categories from a tier, least-played first, spreading across
+ * Draw `count` categories from a tier, prioritizing categories that still have
+ * at least one fresh 5-clue game set, least-played first, spreading across
  * topics so a board doesn't come out as three animal categories in a row.
- *
- * Freshness wins over spread: topics are only a tiebreak *within* a usage
- * level. Sorting globally by usage and then filtering for new topics looks
- * equivalent but isn't — it will reach past an unplayed category to reuse a
- * played one just because the played one has a topic not yet on the board.
  */
 const draw = (pool: BankCategory[], count: number, usage: Usage): BankCategory[] => {
-  const uses = (c: BankCategory) => usage.categories[c.title] ?? 0
+  const rank = (c: BankCategory) => {
+    const { freshSets } = categoryFreshness(c, usage)
+    const plays = usage.categories[c.title] ?? 0
+    // Bucket 0: never played with fresh set; Bucket 1: played before with fresh set;
+    // Bucket 2+: exhausted categories ordered by play count.
+    return freshSets > 0 ? (plays === 0 ? 0 : 1) : 2 + plays
+  }
   const shuffled = [...pool].sort(() => Math.random() - 0.5)
-  const levels = [...new Set(shuffled.map(uses))].sort((a, b) => a - b)
+  const levels = [...new Set(shuffled.map(rank))].sort((a, b) => a - b)
 
   const picked: BankCategory[] = []
   const topics = new Set<string>()
 
   for (const level of levels) {
-    const atLevel = shuffled.filter((c) => uses(c) === level)
+    const atLevel = shuffled.filter((c) => rank(c) === level)
     for (const cat of atLevel) {
       if (picked.length === count) return picked
       if (topics.has(cat.topic)) continue
@@ -125,14 +184,41 @@ const draw = (pool: BankCategory[], count: number, usage: Usage): BankCategory[]
   return picked
 }
 
-const toRound = (cats: BankCategory[], round: number): Category[] =>
+/**
+ * Pick one clue per difficulty slot (1–5) for a category, always preferring
+ * unplayed / least-played clues so adding extra clues to a category yields a
+ * fresh game set without repeating previously played questions.
+ */
+const toRound = (cats: BankCategory[], round: number, usage: Usage): Category[] =>
   cats.map((c) => {
-    const ordered = c.clues
-      .map((q, idx) => ({ q, slot: q.difficulty ?? idx + 1, idx }))
-      .sort((a, b) => a.slot - b.slot || a.idx - b.idx)
+    const chosen: BankClue[] = []
+    const bySlot = new Map<number, BankClue[]>()
+    c.clues.forEach((q, idx) => {
+      const slot = q.difficulty ?? idx + 1
+      ;(bySlot.get(slot) ?? (bySlot.set(slot, []), bySlot.get(slot)!)).push(q)
+    })
+
+    for (let slot = 1; slot <= 5; slot++) {
+      const candidates = bySlot.get(slot)
+      if (!candidates || candidates.length === 0) continue
+      const minPlays = Math.min(...candidates.map((q) => cluePlays(usage, c.title, q.answer)))
+      const freshest = candidates.filter((q) => cluePlays(usage, c.title, q.answer) === minPlays)
+      chosen.push(freshest[Math.floor(Math.random() * freshest.length)]!)
+    }
+
+    // Fallback if a legacy pack has non-standard difficulties.
+    const finalClues =
+      chosen.length === 5
+        ? chosen
+        : c.clues
+            .map((q, idx) => ({ q, slot: q.difficulty ?? idx + 1, idx }))
+            .sort((a, b) => a.slot - b.slot || a.idx - b.idx)
+            .slice(0, 5)
+            .map(({ q }) => q)
+
     return {
       title: c.title,
-      clues: ordered.map(({ q }, i) => ({
+      clues: finalClues.map((q, i) => ({
         value: ROUND_VALUES[round]![i]!,
         prompt: q.prompt,
         answer: q.answer,
@@ -164,37 +250,69 @@ export const saveBankPack = (filename: string, pack: Bank): string => {
   return dest
 }
 
-/** Mark a set of categories and a final as played once more. */
-export const recordUse = (titles: string[], finalAnswer: string) => {
-  const usage = readUsage()
-  for (const t of titles) usage.categories[t] = (usage.categories[t] ?? 0) + 1
+/** Mark a dealt set of categories (and their exact dealt clues) and a final as played. */
+export const recordUse = (
+  categories: { title: string; clues: { answer: string }[] }[],
+  finalAnswer: string,
+) => {
+  const bank = loadBank()
+  const usage = readUsage(bank)
+  for (const cat of categories) {
+    usage.categories[cat.title] = (usage.categories[cat.title] ?? 0) + 1
+    const clueMap = (usage.clues[cat.title] ??= {})
+    for (const q of cat.clues) {
+      clueMap[q.answer] = (clueMap[q.answer] ?? 0) + 1
+    }
+  }
   usage.finals[finalAnswer] = (usage.finals[finalAnswer] ?? 0) + 1
   writeUsage(usage)
 }
 
-export const resetUsage = () => writeUsage({ categories: {}, finals: {} })
+export const resetUsage = () => writeUsage({ categories: {}, clues: {}, finals: {} })
 
 /**
  * What the host page shows in the picker: enough to choose from, without
- * shipping 300 clues to the phone on every refresh.
+ * shipping hundreds of clues to the phone on every refresh.
  */
-export type CatalogEntry = { title: string; tier: 1 | 2; topic: string; plays: number }
+export type CatalogEntry = {
+  title: string
+  tier: 1 | 2
+  topic: string
+  plays: number
+  /** Complete unplayed 5-clue game sets (difficulties 1–5) left in this category. */
+  freshSets: number
+  /** Unplayed clues left in this category. */
+  freshClues: number
+  /** Total clues in this category. */
+  totalClues: number
+}
 export type CatalogFinal = { answer: string; category: string; plays: number }
 
 export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] } => {
   const bank = loadBank()
-  const usage = readUsage()
+  const usage = readUsage(bank)
   return {
     categories: bank.categories
-      .map((c) => ({
-        title: c.title,
-        tier: c.tier,
-        topic: c.topic,
-        plays: usage.categories[c.title] ?? 0,
-      }))
-      // Unplayed first, then alphabetical — the host is usually looking for
-      // something they haven't used yet.
-      .sort((a, b) => a.plays - b.plays || a.title.localeCompare(b.title)),
+      .map((c) => {
+        const { freshSets, freshClues, totalClues } = categoryFreshness(c, usage)
+        return {
+          title: c.title,
+          tier: c.tier,
+          topic: c.topic,
+          plays: usage.categories[c.title] ?? 0,
+          freshSets,
+          freshClues,
+          totalClues,
+        }
+      })
+      // Categories with a fresh game set first (never played, then played with new clues),
+      // then exhausted categories ordered by play count, then alphabetical.
+      .sort(
+        (a, b) =>
+          Number(b.freshSets > 0) - Number(a.freshSets > 0) ||
+          a.plays - b.plays ||
+          a.title.localeCompare(b.title),
+      ),
     finals: bank.finals
       .map((f) => ({ answer: f.answer, category: f.category, plays: usage.finals[f.answer] ?? 0 }))
       .sort((a, b) => a.plays - b.plays || a.category.localeCompare(b.category)),
@@ -220,7 +338,7 @@ export const buildBoard = (
   const r2 = pick(round2, 2)
   if (!r1 || !r2) return null
 
-  const usage = readUsage()
+  const usage = readUsage(bank)
   const final =
     bank.finals.find((f) => f.answer === finalAnswer) ??
     // No explicit choice: take the least-played final.
@@ -229,17 +347,18 @@ export const buildBoard = (
     )[0]
   if (!final) return null
 
-  recordUse([...round1, ...round2], final.answer)
-  return { id: boardId(), rounds: [toRound(r1, 0), toRound(r2, 1)], final }
+  const rounds = [toRound(r1, 0, usage), toRound(r2, 1, usage)]
+  recordUse(rounds.flat(), final.answer)
+  return { id: boardId(), rounds, final }
 }
 
 /**
  * Auto-deal, kept as a shortcut for when the host doesn't want to choose.
- * Least-played first, spreading across topics.
+ * Categories with fresh game sets first, least-played first, spreading across topics.
  */
 export const assembleBoard = (): AssembledBoard | null => {
   const bank = loadBank()
-  const usage = readUsage()
+  const usage = readUsage(bank)
   const tier1 = bank.categories.filter((c) => c.tier === 1)
   const tier2 = bank.categories.filter((c) => c.tier === 2)
   if (tier1.length < 6 || tier2.length < 6 || bank.finals.length === 0) return null
@@ -250,19 +369,29 @@ export const assembleBoard = (): AssembledBoard | null => {
     .sort(() => Math.random() - 0.5)
     .sort((a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0))[0]!
 
-  recordUse([...r1, ...r2].map((c) => c.title), final.answer)
-  return { id: boardId(), rounds: [toRound(r1, 0), toRound(r2, 1)], final }
+  const rounds = [toRound(r1, 0, usage), toRound(r2, 1, usage)]
+  recordUse(rounds.flat(), final.answer)
+  return { id: boardId(), rounds, final }
 }
 
-/** How many full games the bank can deal before any category comes back. */
+/** How many full games the bank can deal before any question repeats. */
 export const bankStats = () => {
   const bank = loadBank()
-  const t1 = bank.categories.filter((c) => c.tier === 1).length
-  const t2 = bank.categories.filter((c) => c.tier === 2).length
+  const sets = (tier: 1 | 2) =>
+    bank.categories
+      .filter((c) => c.tier === tier)
+      .reduce((sum, c) => {
+        const counts = [0, 0, 0, 0, 0]
+        c.clues.forEach((q, idx) => {
+          const slot = (q.difficulty ?? idx + 1) - 1
+          if (slot >= 0 && slot < 5) counts[slot] = (counts[slot] ?? 0) + 1
+        })
+        return sum + Math.min(...counts)
+      }, 0)
   return {
     categories: bank.categories.length,
     clues: bank.categories.reduce((n, c) => n + c.clues.length, 0),
     finals: bank.finals.length,
-    freshGames: Math.min(Math.floor(t1 / 6), Math.floor(t2 / 6), bank.finals.length),
+    freshGames: Math.min(Math.floor(sets(1) / 6), Math.floor(sets(2) / 6), bank.finals.length),
   }
 }

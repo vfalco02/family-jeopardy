@@ -886,16 +886,17 @@ function BoardBuilder({
   const fillTier = (n: 1 | 2, current: string[]): string[] => {
     const need = 6 - current.length
     if (need <= 0) return current
+    const rank = (c: CatalogEntry) => (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays)
     const pool = catalog.categories
       .filter((c) => c.tier === n && !current.includes(c.title))
       .sort(() => Math.random() - 0.5)
-    const levels = [...new Set(pool.map((c) => c.plays))].sort((a, b) => a - b)
+    const levels = [...new Set(pool.map(rank))].sort((a, b) => a - b)
     const chosenTopics = new Set(
       catalog.categories.filter((c) => current.includes(c.title)).map((c) => c.topic),
     )
     const added: string[] = []
     for (const lvl of levels) {
-      const atLevel = pool.filter((c) => c.plays === lvl)
+      const atLevel = pool.filter((c) => rank(c) === lvl)
       for (const c of atLevel) {
         if (added.length === need) return [...current, ...added]
         if (chosenTopics.has(c.topic)) continue
@@ -929,19 +930,33 @@ function BoardBuilder({
       <div className="chips">
         {tier(n).map((c) => {
           const on = list.includes(c.title)
+          const exhausted = c.freshSets === 0
+          const hasReusableSet = c.plays > 0 && c.freshSets > 0
+          const metaParts = [c.topic]
+          if (hasReusableSet) {
+            metaParts.push(`played ${c.plays}×`, `${c.freshClues}/${c.totalClues} new`)
+          } else if (c.freshSets > 1) {
+            metaParts.push(`${c.freshSets} sets`)
+          } else if (exhausted && c.freshClues > 0) {
+            metaParts.push(`${c.freshClues}/${c.totalClues} new`)
+          }
           return (
             <button
               key={c.title}
-              className={`chip${on ? ' on' : ''}${c.plays > 0 && !on ? ' used' : ''}`}
+              className={`chip${on ? ' on' : ''}${exhausted && !on ? ' used' : ''}`}
               onClick={() => toggle(list, set, c.title)}
             >
               <span>
                 <span className="t">{c.title}</span>
                 <br />
-                <span className="m">{c.topic}</span>
+                <span className="m">{metaParts.join(' · ')}</span>
               </span>
               {on ? (
                 <span className="tick">✓</span>
+              ) : hasReusableSet ? (
+                <span className="badge reusable">
+                  {c.freshSets === 1 ? 'new set' : `${c.freshSets} new sets`}
+                </span>
               ) : (
                 <span className={`badge ${c.plays > 0 ? 'played' : 'fresh'}`}>
                   {c.plays > 0 ? `played ${c.plays}×` : 'new'}
