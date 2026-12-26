@@ -46,19 +46,24 @@ const loadSession = () => {
 }
 
 let saveTimer: ReturnType<typeof setTimeout> | null = null
+const writeSessionNow = () => {
+  if (saveTimer) {
+    clearTimeout(saveTimer)
+    saveTimer = null
+  }
+  try {
+    mkdirSync(DATA_DIR, { recursive: true })
+    const tmp = `${SESSION_FILE}.tmp`
+    writeFileSync(tmp, JSON.stringify({ version: SESSION_VERSION, state: game.state }))
+    renameSync(tmp, SESSION_FILE) // atomic, so a crash mid-write can't corrupt it
+  } catch (err) {
+    console.error('could not save session', err)
+  }
+}
+
 const saveSession = () => {
   if (saveTimer) return
-  saveTimer = setTimeout(() => {
-    saveTimer = null
-    try {
-      mkdirSync(DATA_DIR, { recursive: true })
-      const tmp = `${SESSION_FILE}.tmp`
-      writeFileSync(tmp, JSON.stringify({ version: SESSION_VERSION, state: game.state }))
-      renameSync(tmp, SESSION_FILE) // atomic, so a crash mid-write can't corrupt it
-    } catch (err) {
-      console.error('could not save session', err)
-    }
-  }, 150)
+  saveTimer = setTimeout(writeSessionNow, 150)
 }
 
 const app = express()
@@ -311,3 +316,19 @@ server.listen(PORT, () => {
   console.log(`  Host   http://${ip}:${web}/host${HOST_PIN ? '   (PIN required)' : '   (no PIN set)'}`)
   console.log(`  Buzzer http://${ip}:${web}/buzz\n`)
 })
+
+// Graceful shutdown on SIGTERM/SIGINT (e.g. Railway redeploying a volume-backed
+// container) so we flush session state and exit 0 instead of triggering false
+// "deployment crashed" alerts.
+let shuttingDown = false
+const shutdown = () => {
+  if (shuttingDown) return
+  shuttingDown = true
+  writeSessionNow()
+  for (const ws of wss.clients) ws.close(1001, 'Server restarting')
+  wss.close()
+  server.close(() => process.exit(0))
+  setTimeout(() => process.exit(0), 2500).unref()
+}
+process.on('SIGTERM', shutdown)
+process.on('SIGINT', shutdown)
