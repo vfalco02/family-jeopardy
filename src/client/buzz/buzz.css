@@ -486,6 +486,39 @@ input {
   color: var(--yellow);
 }
 
+/* early-buzz 1s freeze penalty */
+.buzz-pad.frozen {
+  background: #10263a;
+  border-color: var(--cyan);
+  color: var(--cyan);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 8px var(--pink);
+  animation: freezeShake 260ms ease-in-out;
+}
+
+@keyframes freezeShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px) rotate(-2deg); }
+  45% { transform: translateX(8px) rotate(2deg); }
+  70% { transform: translateX(-5px) rotate(-1deg); }
+}
+
+.freeze-track {
+  width: 78%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(5, 5, 7, 0.75);
+  border: 1.5px solid var(--cyan);
+  overflow: hidden;
+  margin-top: 2px;
+}
+
+.freeze-fill {
+  display: block;
+  height: 100%;
+  background: var(--pink);
+  transition: width 55ms linear;
+}
+
 /* open (TAP NOW!) */
 .buzz-pad.open {
   background: var(--lime);

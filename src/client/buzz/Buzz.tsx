@@ -6,6 +6,7 @@ import type { ClientMsg } from '../../shared/protocol.js'
 import {
   activeBoard,
   dailyDoubleCap,
+  EARLY_BUZZ_FREEZE_MS,
   ROUND_NAMES,
   wagerCap,
   type DailyDoubleState,
@@ -33,11 +34,26 @@ const getClientId = () => {
 }
 
 /** Tiny synthesized chime — works offline and needs no audio assets. */
-function playChime(ctx: AudioContext | null, kind: 'win' | 'tap') {
+function playChime(ctx: AudioContext | null, kind: 'win' | 'tap' | 'freeze') {
   if (!ctx) return
   try {
     if (ctx.state === 'suspended') void ctx.resume()
     const now = ctx.currentTime
+    if (kind === 'freeze') {
+      const osc = ctx.createOscillator()
+      const gain = ctx.createGain()
+      osc.type = 'sawtooth'
+      osc.frequency.setValueAtTime(195, now)
+      osc.frequency.exponentialRampToValueAtTime(120, now + 0.16)
+      gain.gain.setValueAtTime(0.001, now)
+      gain.gain.exponentialRampToValueAtTime(0.18, now + 0.015)
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.17)
+      osc.connect(gain)
+      gain.connect(ctx.destination)
+      osc.start(now)
+      osc.stop(now + 0.19)
+      return
+    }
     const notes = kind === 'win' ? [880, 1174.66] : [660]
     notes.forEach((freq, i) => {
       const osc = ctx.createOscillator()
@@ -63,8 +79,12 @@ export default function Buzz() {
   const [nameDraft, setNameDraft] = useState('')
   const [soundOn, setSoundOn] = useState(() => localStorage.getItem(SOUND_KEY) !== 'off')
   const [clientId] = useState(getClientId)
+  const [freezeNow, setFreezeNow] = useState(() => Date.now())
+  const [shakeTick, setShakeTick] = useState(0)
   const audioRef = useRef<AudioContext | null>(null)
   const prevWinnerRef = useRef<string | null>(null)
+  const prevFreezeRef = useRef<number>(0)
+  const lastLocalFreezeRef = useRef<number>(0)
 
   const selectPlayer = useCallback((id: string) => {
     setPlayerId(id)
@@ -78,7 +98,7 @@ export default function Buzz() {
     else localStorage.removeItem(MEMBER_KEY)
   }, [])
 
-  const { state, onlineIds, onlineMembers, status, send } = useGame<PublicState>('player', '', selectPlayer)
+  const { state, onlineIds, onlineMembers, serverOffset, status, send } = useGame<PublicState>('player', '', selectPlayer)
   const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs)
   const isTeams = !!state?.teamMode
 
@@ -124,6 +144,34 @@ export default function Buzz() {
   const me = state?.players.find((p) => p.id === playerId) ?? null
   const winnerId = state?.buzzer?.winnerId ?? null
   const winnerClientId = state?.buzzer?.winnerClientId ?? null
+  const frozenUntil = me ? (state?.buzzer?.frozenUntil?.[me.id] ?? 0) : 0
+  const frozenBy = me && isTeams ? (state?.buzzer?.frozenBy?.[me.id] ?? null) : null
+
+  // Tick smoothly while frozen so the button unlocks the instant the 1s penalty expires.
+  useEffect(() => {
+    if (!frozenUntil) return
+    const tick = () => setFreezeNow(Date.now())
+    tick()
+    if (frozenUntil <= Date.now() + serverOffset) return
+    const id = setInterval(() => {
+      const now = Date.now()
+      setFreezeNow(now)
+      if (now + serverOffset >= frozenUntil) clearInterval(id)
+    }, 50)
+    return () => clearInterval(id)
+  }, [frozenUntil, serverOffset])
+
+  // Notify teammates with a shake/haptic when anyone on the team triggers a freeze.
+  useEffect(() => {
+    if (frozenUntil > prevFreezeRef.current && frozenUntil > Date.now() + serverOffset) {
+      if (Date.now() - lastLocalFreezeRef.current > 400) {
+        setShakeTick((t) => t + 1)
+        if (soundOn) playChime(audioRef.current, 'freeze')
+        navigator.vibrate?.([25, 35, 25])
+      }
+    }
+    prevFreezeRef.current = frozenUntil
+  }, [frozenUntil, serverOffset, soundOn])
 
   // Celebrate with a chime + vibration the moment the server confirms you (or your team) won the buzz.
   useEffect(() => {
@@ -264,10 +312,22 @@ export default function Buzz() {
   const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
   const isMyPick = !active && !state.final && state.phase === 'board' && state.pickerId === me.id
   const lockedOut = !!buzzer?.lockedOut.includes(me.id)
+  const freezeRemainingMs = Math.max(0, frozenUntil - (freezeNow + serverOffset))
+  const isFrozen = freezeRemainingMs > 0
   const myMembers = onlineMembers[me.id] ?? []
   const myMembersText = formatMembers(myMembers)
 
-  type Mode = 'idle' | 'picking' | 'locked' | 'open' | 'winner' | 'teammate' | 'other' | 'lockedOut' | 'revealed'
+  type Mode =
+    | 'idle'
+    | 'picking'
+    | 'locked'
+    | 'frozen'
+    | 'open'
+    | 'winner'
+    | 'teammate'
+    | 'other'
+    | 'lockedOut'
+    | 'revealed'
   let mode: Mode = isMyPick ? 'picking' : 'idle'
   if (active && state.revealedAnswer) {
     mode = 'revealed'
@@ -276,17 +336,26 @@ export default function Buzz() {
       mode = isTeams && winnerClientId && winnerClientId !== clientId ? 'teammate' : 'winner'
     } else if (winnerId) mode = 'other'
     else if (lockedOut) mode = 'lockedOut'
+    else if (isFrozen) mode = 'frozen'
     else if (buzzer.open) mode = 'open'
     else mode = 'locked'
   }
 
-  const canBuzz = mode === 'open'
+  const canTap = mode === 'open' || mode === 'locked' || mode === 'frozen'
 
   const handleBuzz = () => {
-    if (!canBuzz) return
+    if (!canTap) return
     const ctx = ensureAudio()
-    if (soundOn) playChime(ctx, 'tap')
-    navigator.vibrate?.(35)
+    if (mode === 'open') {
+      if (soundOn) playChime(ctx, 'tap')
+      navigator.vibrate?.(35)
+    } else {
+      // Early tap (or mashing while frozen) triggers/resets the 1s freeze penalty.
+      lastLocalFreezeRef.current = Date.now()
+      setShakeTick((t) => t + 1)
+      if (soundOn) playChime(ctx, 'freeze')
+      navigator.vibrate?.([25, 35, 25])
+    }
     send({
       t: 'buzz',
       playerId: me.id,
@@ -304,6 +373,9 @@ export default function Buzz() {
     }
   }
 
+  const freezeSecs = (freezeRemainingMs / 1000).toFixed(1)
+  const freezeRatio = Math.max(0, Math.min(1, freezeRemainingMs / EARLY_BUZZ_FREEZE_MS))
+
   const buttonLabel: Record<Mode, { main: string; sub: string }> = {
     idle: {
       main: 'READY',
@@ -320,7 +392,16 @@ export default function Buzz() {
       main: isTeams ? "TEAM'S PICK!" : 'YOUR PICK!',
       sub: isTeams ? 'Your team chooses the next category & value' : 'Choose the next category & value',
     },
-    locked: { main: 'WAIT', sub: 'Host will open buzzers after reading' },
+    locked: {
+      main: 'WAIT',
+      sub: isTeams ? 'Early tap freezes your team (1s)' : 'Early tap freezes you (1s)',
+    },
+    frozen: {
+      main: 'FROZEN!',
+      sub: frozenBy
+        ? `${frozenBy} buzzed early · ${freezeSecs}s`
+        : `Too early! Wait ${freezeSecs}s`,
+    },
     open: { main: 'BUZZ!', sub: isTeams ? `Tap to buzz in for ${me.name}` : 'Tap now to answer' },
     winner: { main: "YOU'RE IN!", sub: isTeams ? `Give the answer for ${me.name}!` : 'Give your answer!' },
     teammate: {
@@ -430,17 +511,23 @@ export default function Buzz() {
           <div className="pad-wrap">
             <div className="buzzer-bezel">
               <button
+                key={mode === 'frozen' ? `frozen-${shakeTick}` : 'pad'}
                 type="button"
                 className={`buzz-pad ${mode}`}
-                disabled={!canBuzz}
+                disabled={!canTap}
                 onPointerDown={(e) => {
-                  if (!canBuzz) return
+                  if (!canTap) return
                   e.preventDefault()
                   handleBuzz()
                 }}
               >
-                <span className="pad-main">{buttonLabel[mode].main}</span>
+                <span className="pad-main">{mode === 'frozen' ? '❄️ FROZEN' : buttonLabel[mode].main}</span>
                 <span className="pad-sub">{buttonLabel[mode].sub}</span>
+                {mode === 'frozen' && (
+                  <span className="freeze-track" aria-hidden="true">
+                    <span className="freeze-fill" style={{ width: `${freezeRatio * 100}%` }} />
+                  </span>
+                )}
               </button>
             </div>
           </div>

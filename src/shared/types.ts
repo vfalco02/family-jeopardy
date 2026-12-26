@@ -33,6 +33,9 @@ export type Player = {
 
 export type Cursor = { cat: number; clue: number }
 
+/** Duration (ms) a player or team is frozen when buzzing before buzzers open (or while frozen). */
+export const EARLY_BUZZ_FREEZE_MS = 1000
+
 export type BuzzerState = {
   /** Whether players can currently buzz in. */
   open: boolean
@@ -44,6 +47,10 @@ export type BuzzerState = {
   winnerClientId?: string | null
   /** Players or teams who already missed this clue and cannot buzz again until the next clue. */
   lockedOut: string[]
+  /** Player/team ID -> server epoch ms until which they are frozen for buzzing early. */
+  frozenUntil?: Record<string, number>
+  /** In team mode, player/team ID -> teammate name who triggered the freeze. */
+  frozenBy?: Record<string, string>
 }
 
 export type DailyDoubleState = {

@@ -93,6 +93,7 @@ const stateFor = (role: Role): ServerMsg =>
         canUndo: game.canUndo,
         onlineIds: onlineIds(),
         onlineMembers: onlineMembers(),
+        serverNow: Date.now(),
       }
     : {
         t: 'state',
@@ -101,6 +102,7 @@ const stateFor = (role: Role): ServerMsg =>
         canUndo: game.canUndo,
         onlineIds: onlineIds(),
         onlineMembers: onlineMembers(),
+        serverNow: Date.now(),
       }
 
 const broadcast = (persist = true) => {

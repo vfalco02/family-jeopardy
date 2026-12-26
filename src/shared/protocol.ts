@@ -75,6 +75,7 @@ export type ServerMsg =
       canUndo: boolean
       onlineIds: string[]
       onlineMembers: Record<string, string[]>
+      serverNow: number
     }
   | {
       t: 'state'
@@ -83,6 +84,7 @@ export type ServerMsg =
       canUndo: boolean
       onlineIds: string[]
       onlineMembers: Record<string, string[]>
+      serverNow: number
     }
   | { t: 'joined'; playerId: string }
   | { t: 'catalog'; categories: CatalogEntry[]; finals: CatalogFinal[] }

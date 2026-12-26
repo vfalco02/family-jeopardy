@@ -313,6 +313,12 @@ input {
   text-transform: uppercase;
   color: var(--lime);
 }
+.frozen-note {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cyan);
+  text-align: center;
+}
 
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .footer {

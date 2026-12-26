@@ -25,8 +25,24 @@ export default function Host() {
   const [name, setName] = useState('')
   const [topics, setTopics] = useState('')
   const [building, setBuilding] = useState(false)
-  const { state, catalog, canUndo, onlineIds, onlineMembers, status, denyReason, send } = useGame<GameState>('host', pin)
+  const [freezeNow, setFreezeNow] = useState(() => Date.now())
+  const { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send } =
+    useGame<GameState>('host', pin)
   const buzzUrl = useBuzzUrl()
+
+  const maxFrozenUntil = Math.max(0, ...Object.values(state?.buzzer?.frozenUntil ?? {}))
+  useEffect(() => {
+    if (!maxFrozenUntil) return
+    const tick = () => setFreezeNow(Date.now())
+    tick()
+    if (maxFrozenUntil <= Date.now() + serverOffset) return
+    const id = setInterval(() => {
+      const now = Date.now()
+      setFreezeNow(now)
+      if (now + serverOffset >= maxFrozenUntil) clearInterval(id)
+    }, 100)
+    return () => clearInterval(id)
+  }, [maxFrozenUntil, serverOffset])
 
   // Keep the screen awake — a host phone that sleeps mid-round is useless.
   useEffect(() => {
@@ -84,6 +100,9 @@ export default function Host() {
     ? state.players.find((p) => p.id === state.pickerId) ?? null
     : null
   const isTeams = state.teamMode
+  const frozenNowList = buzzer
+    ? state.players.filter((p) => (buzzer.frozenUntil?.[p.id] ?? 0) > freezeNow + serverOffset)
+    : []
 
   return (
     <>
@@ -181,6 +200,17 @@ export default function Host() {
                     <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
                       🔔 Open buzzers
                     </button>
+                  )}
+                  {!buzzWinner && frozenNowList.length > 0 && (
+                    <div className="frozen-note">
+                      ❄️ Frozen (1s):{' '}
+                      {frozenNowList
+                        .map((p) => {
+                          const by = isTeams ? buzzer.frozenBy?.[p.id] : undefined
+                          return by ? `${p.name} (${by})` : p.name
+                        })
+                        .join(', ')}
+                    </div>
                   )}
                 </div>
               )}

@@ -4,6 +4,7 @@ import type { Category } from '../shared/types.js'
 import {
   activeBoard,
   dailyDoubleCap,
+  EARLY_BUZZ_FREEZE_MS,
   isRoundComplete,
   ROUND_VALUES,
   wagerCap,
@@ -294,7 +295,13 @@ export class Game {
           s.buzzer = null
         } else {
           s.dailyDouble = null
-          s.buzzer = { open: s.autoOpenBuzzers, winnerId: null, lockedOut: [] }
+          s.buzzer = {
+            open: s.autoOpenBuzzers,
+            winnerId: null,
+            lockedOut: [],
+            frozenUntil: {},
+            frozenBy: {},
+          }
         }
         return true
       }
@@ -340,11 +347,35 @@ export class Game {
 
       case 'buzz:open': {
         if (from === 'player' || !s.active || s.answerRevealed || s.dailyDouble) return false
-        const buzzer = s.buzzer ?? { open: false, winnerId: null, lockedOut: [] }
+        const buzzer = s.buzzer ?? {
+          open: false,
+          winnerId: null,
+          lockedOut: [],
+          frozenUntil: {},
+          frozenBy: {},
+        }
         const anyoneLeft =
           s.players.length === 0 || s.players.some((p) => !buzzer.lockedOut.includes(p.id))
         if (!anyoneLeft) return false
-        s.buzzer = { ...buzzer, open: true, winnerId: null, winnerBy: null, winnerClientId: null }
+        // Prune already-expired freezes while keeping active early-buzz penalties intact.
+        const now = Date.now()
+        const frozenUntil: Record<string, number> = {}
+        const frozenBy: Record<string, string> = {}
+        for (const [id, until] of Object.entries(buzzer.frozenUntil ?? {})) {
+          if (until > now) {
+            frozenUntil[id] = until
+            if (buzzer.frozenBy?.[id]) frozenBy[id] = buzzer.frozenBy[id]!
+          }
+        }
+        s.buzzer = {
+          ...buzzer,
+          open: true,
+          winnerId: null,
+          winnerBy: null,
+          winnerClientId: null,
+          frozenUntil,
+          frozenBy,
+        }
         return true
       }
 
@@ -359,6 +390,8 @@ export class Game {
         s.buzzer.winnerId = null
         s.buzzer.winnerBy = null
         s.buzzer.winnerClientId = null
+        s.buzzer.frozenUntil = {}
+        s.buzzer.frozenBy = {}
         s.buzzer.open =
           s.players.length === 0 || s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
         s.timerEndsAt = null
@@ -387,18 +420,36 @@ export class Game {
           !s.active ||
           s.answerRevealed ||
           !s.buzzer ||
-          !s.buzzer.open ||
           s.buzzer.winnerId
         ) {
           return false
         }
         if (!s.players.some((p) => p.id === msg.playerId)) return false
         if (s.buzzer.lockedOut.includes(msg.playerId)) return false
+
+        const now = Date.now()
+        const frozenUntil = s.buzzer.frozenUntil?.[msg.playerId] ?? 0
+        // Buzzing before the host opens buzzers — or mashing while frozen — applies/resets
+        // a 1-second freeze penalty (applies to the whole team in Team Mode).
+        if (!s.buzzer.open || now < frozenUntil) {
+          s.buzzer.frozenUntil = {
+            ...(s.buzzer.frozenUntil ?? {}),
+            [msg.playerId]: now + EARLY_BUZZ_FREEZE_MS,
+          }
+          if (s.teamMode) {
+            const by = msg.by?.trim().slice(0, 20)
+            s.buzzer.frozenBy = { ...(s.buzzer.frozenBy ?? {}) }
+            if (by) s.buzzer.frozenBy[msg.playerId] = by
+            else delete s.buzzer.frozenBy[msg.playerId]
+          }
+          return true
+        }
+
         s.buzzer.winnerId = msg.playerId
         s.buzzer.winnerBy = s.teamMode ? msg.by?.trim().slice(0, 20) || null : null
         s.buzzer.winnerClientId = msg.clientId?.trim().slice(0, 40) || null
         s.buzzer.open = false
-        s.timerEndsAt = Date.now() + BUZZ_TIMER_MS
+        s.timerEndsAt = now + BUZZ_TIMER_MS
         s.timerDurationMs = BUZZ_TIMER_MS
         return true
       }
@@ -442,6 +493,8 @@ export class Game {
           s.buzzer.winnerId = null
           s.buzzer.winnerBy = null
           s.buzzer.winnerClientId = null
+          s.buzzer.frozenUntil = {}
+          s.buzzer.frozenBy = {}
           s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
           s.timerEndsAt = null
           s.timerDurationMs = null
@@ -483,6 +536,8 @@ export class Game {
         if (s.dailyDouble?.playerId === msg.id) s.dailyDouble.playerId = s.players[0]?.id ?? null
         if (s.buzzer) {
           s.buzzer.lockedOut = s.buzzer.lockedOut.filter((id) => id !== msg.id)
+          if (s.buzzer.frozenUntil) delete s.buzzer.frozenUntil[msg.id]
+          if (s.buzzer.frozenBy) delete s.buzzer.frozenBy[msg.id]
           if (s.buzzer.winnerId === msg.id) {
             s.buzzer.winnerId = null
             s.buzzer.winnerBy = null
