@@ -1,122 +1,122 @@
 {
   "categories": [
     { "title": "80S & 90S BLOCKBUSTERS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "Eight-year-old Kevin McCallister defends his Chicago house from two clumsy burglars with paint cans and booby traps.", "answer": "Home Alone", "acceptable": [] },
-      { "prompt": "Marty McFly accidentally drives Doc Brown's DeLorean to 1955 and has to make sure his parents fall in love.", "answer": "Back to the Future", "acceptable": [] },
-      { "prompt": "A billionaire's island theme park goes haywire when cloned dinosaurs break out of their paddocks during a tropical storm.", "answer": "Jurassic Park", "acceptable": [] },
-      { "prompt": "Three parapsychology professors strap on proton packs to catch slimy spirits and a giant marshmallow man in New York City.", "answer": "Ghostbusters", "acceptable": [] },
-      { "prompt": "Tom Hanks sits on a park bench with a box of chocolates and recounts running across America and playing ping-pong for the U.S.", "answer": "Forrest Gump", "acceptable": [] }
+      {"difficulty":1,"prompt":"Eight-year-old Kevin McCallister defends his Chicago house from two clumsy burglars with paint cans and booby traps.","answer":"Home Alone","acceptable":[]},
+      {"difficulty":2,"prompt":"Marty McFly accidentally drives Doc Brown's DeLorean to 1955 and has to make sure his parents fall in love.","answer":"Back to the Future","acceptable":[]},
+      {"difficulty":3,"prompt":"A billionaire's island theme park goes haywire when cloned dinosaurs break out of their paddocks during a tropical storm.","answer":"Jurassic Park","acceptable":[]},
+      {"difficulty":4,"prompt":"Three parapsychology professors strap on proton packs to catch slimy spirits and a giant marshmallow man in New York City.","answer":"Ghostbusters","acceptable":[]},
+      {"difficulty":5,"prompt":"Tom Hanks sits on a park bench with a box of chocolates and recounts running across America and playing ping-pong for the U.S.","answer":"Forrest Gump","acceptable":[]}
     ]},
     { "title": "2000S MOVIE FAVORITES", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "Raised at the North Pole by Santa's helpers, Will Ferrell travels to New York City wearing green tights to find his real dad.", "answer": "Elf", "acceptable": [] },
-      { "prompt": "Johnny Depp swaggers onto the big screen as eccentric Captain Jack Sparrow in this Disney swashbuckling adventure.", "answer": "Pirates of the Caribbean", "acceptable": ["Pirates of the Caribbean: The Curse of the Black Pearl"] },
-      { "prompt": "After moving from Africa to suburban Illinois, Cady Heron navigates a high school clique called the Plastics.", "answer": "Mean Girls", "acceptable": [] },
-      { "prompt": "Ben Stiller takes a job as a security guard only to discover the T. rex skeleton and Teddy Roosevelt statue come alive after sunset.", "answer": "Night at the Museum", "acceptable": [] },
-      { "prompt": "Broke guitarist Dewey Finn poses as a substitute teacher and turns his fifth-grade class into a Battle of the Bands entry.", "answer": "School of Rock", "acceptable": ["The School of Rock"] }
+      {"difficulty":1,"prompt":"Raised at the North Pole by Santa's helpers, Will Ferrell travels to New York City wearing green tights to find his real dad.","answer":"Elf","acceptable":[]},
+      {"difficulty":2,"prompt":"Johnny Depp swaggers onto the big screen as eccentric Captain Jack Sparrow in this Disney swashbuckling adventure.","answer":"Pirates of the Caribbean","acceptable":["Pirates of the Caribbean: The Curse of the Black Pearl"]},
+      {"difficulty":3,"prompt":"After moving from Africa to suburban Illinois, Cady Heron navigates a high school clique called the Plastics.","answer":"Mean Girls","acceptable":[]},
+      {"difficulty":4,"prompt":"Ben Stiller takes a job as a security guard only to discover the T. rex skeleton and Teddy Roosevelt statue come alive after sunset.","answer":"Night at the Museum","acceptable":[]},
+      {"difficulty":5,"prompt":"Broke guitarist Dewey Finn poses as a substitute teacher and turns his fifth-grade class into a Battle of the Bands entry.","answer":"School of Rock","acceptable":["The School of Rock"]}
     ]},
     { "title": "MODERN ANIMATION", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "A spirited Polynesian teen sails across the ocean with demigod Maui to restore the stolen heart of Te Fiti.", "answer": "Moana", "acceptable": [] },
-      { "prompt": "Mirabel is the only member of the magical Madrigal family without a gift in this vibrant Colombian Disney musical.", "answer": "Encanto", "acceptable": [] },
-      { "prompt": "An ordinary construction worker named Emmet discovers he is the Special in a plastic brick world where everything is awesome.", "answer": "The Lego Movie", "acceptable": ["Lego Movie"] },
-      { "prompt": "Bob and Helen Parr try to raise their super-powered kids quietly in the suburbs before being pulled back into hero work.", "answer": "The Incredibles", "acceptable": ["Incredibles"] },
-      { "prompt": "The last trash-compacting robot left on an abandoned Earth falls for a sleek probe named EVE and follows her into space.", "answer": "WALL-E", "acceptable": ["Wall E"] }
+      {"difficulty":1,"prompt":"A spirited Polynesian teen sails across the ocean with demigod Maui to restore the stolen heart of Te Fiti.","answer":"Moana","acceptable":[]},
+      {"difficulty":2,"prompt":"Mirabel is the only member of the magical Madrigal family without a gift in this vibrant Colombian Disney musical.","answer":"Encanto","acceptable":[]},
+      {"difficulty":3,"prompt":"An ordinary construction worker named Emmet discovers he is the Special in a plastic brick world where everything is awesome.","answer":"The Lego Movie","acceptable":["Lego Movie"]},
+      {"difficulty":4,"prompt":"Bob and Helen Parr try to raise their super-powered kids quietly in the suburbs before being pulled back into hero work.","answer":"The Incredibles","acceptable":["Incredibles"]},
+      {"difficulty":5,"prompt":"The last trash-compacting robot left on an abandoned Earth falls for a sleek probe named EVE and follows her into space.","answer":"WALL-E","acceptable":["Wall E"]}
     ]},
     { "title": "DISNEY & NICK SHOWS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "This joyful Australian cartoon follows a young Blue Heeler pup, her little sister Bingo, and their imaginative parents.", "answer": "Bluey", "acceptable": [] },
-      { "prompt": "By day she is ordinary teen Miley Stewart, and by night she puts on a blonde wig to perform as a pop superstar.", "answer": "Hannah Montana", "acceptable": [] },
-      { "prompt": "Carly Shay, Sam Puckett, and Freddie Benson host a wildly popular comedy webcast from a Seattle apartment in this Nickelodeon hit.", "answer": "iCarly", "acceptable": [] },
-      { "prompt": "Twins Dipper and Mabel Pines spend their summer solving weird supernatural mysteries at their Grunkle Stan's Mystery Shack.", "answer": "Gravity Falls", "acceptable": [] },
-      { "prompt": "Tommy Pickles, Chuckie Finster, and bossy cousin Angelica go on big backyard adventures in this classic 1990s Nicktoon.", "answer": "Rugrats", "acceptable": ["The Rugrats"] }
+      {"difficulty":1,"prompt":"This joyful Australian cartoon follows a young Blue Heeler pup, her little sister Bingo, and their imaginative parents.","answer":"Bluey","acceptable":[]},
+      {"difficulty":2,"prompt":"By day she is ordinary teen Miley Stewart, and by night she puts on a blonde wig to perform as a pop superstar.","answer":"Hannah Montana","acceptable":[]},
+      {"difficulty":3,"prompt":"Carly Shay, Sam Puckett, and Freddie Benson host a wildly popular comedy webcast from a Seattle apartment in this Nickelodeon hit.","answer":"iCarly","acceptable":[]},
+      {"difficulty":4,"prompt":"Twins Dipper and Mabel Pines spend their summer solving weird supernatural mysteries at their Grunkle Stan's Mystery Shack.","answer":"Gravity Falls","acceptable":[]},
+      {"difficulty":5,"prompt":"Tommy Pickles, Chuckie Finster, and bossy cousin Angelica go on big backyard adventures in this classic 1990s Nicktoon.","answer":"Rugrats","acceptable":["The Rugrats"]}
     ]},
     { "title": "90S & 2000S SITCOMS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "Six Manhattan twenty-somethings spend most of their free time on an orange couch inside a coffeehouse called Central Perk.", "answer": "Friends", "acceptable": [] },
-      { "prompt": "After one little fight in West Philadelphia, a street-smart teenager moves in with his wealthy Uncle Phil and Aunt Viv in California.", "answer": "The Fresh Prince of Bel-Air", "acceptable": ["Fresh Prince of Bel-Air", "Fresh Prince"] },
-      { "prompt": "Widowed dad Danny Tanner enlists his brother-in-law Jesse and best friend Joey to help raise his three daughters in San Francisco.", "answer": "Full House", "acceptable": [] },
-      { "prompt": "Famously pitched as a show about nothing, it followed Jerry, George, Elaine, and Kramer around New York City.", "answer": "Seinfeld", "acceptable": [] },
-      { "prompt": "Cory Matthews grows up alongside best friend Shawn, girlfriend Topanga, and wise next-door teacher Mr. Feeny.", "answer": "Boy Meets World", "acceptable": [] }
+      {"difficulty":1,"prompt":"Six Manhattan twenty-somethings spend most of their free time on an orange couch inside a coffeehouse called Central Perk.","answer":"Friends","acceptable":[]},
+      {"difficulty":2,"prompt":"After one little fight in West Philadelphia, a street-smart teenager moves in with his wealthy Uncle Phil and Aunt Viv in California.","answer":"The Fresh Prince of Bel-Air","acceptable":["Fresh Prince of Bel-Air","Fresh Prince"]},
+      {"difficulty":3,"prompt":"Widowed dad Danny Tanner enlists his brother-in-law Jesse and best friend Joey to help raise his three daughters in San Francisco.","answer":"Full House","acceptable":[]},
+      {"difficulty":4,"prompt":"Famously pitched as a show about nothing, it followed Jerry, George, Elaine, and Kramer around New York City.","answer":"Seinfeld","acceptable":[]},
+      {"difficulty":5,"prompt":"Cory Matthews grows up alongside best friend Shawn, girlfriend Topanga, and wise next-door teacher Mr. Feeny.","answer":"Boy Meets World","acceptable":[]}
     ]},
     { "title": "STREAMING HITS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "A group of kids in 1980s Hawkins, Indiana team up with a psychokinetic girl named Eleven to battle monsters from the Upside Down.", "answer": "Stranger Things", "acceptable": [] },
-      { "prompt": "Jenna Ortega stars as a deadpan psychic sleuth solving a monster mystery at Nevermore Academy in this Netflix hit.", "answer": "Wednesday", "acceptable": [] },
-      { "prompt": "A helmeted bounty hunter named Din Djarin travels the Star Wars galaxy protecting a tiny green Force-sensitive child called Grogu.", "answer": "The Mandalorian", "acceptable": ["Mandalorian"] },
-      { "prompt": "Decades after their 1984 tournament showdown, Johnny Lawrence reopens his old dojo and reignites his rivalry with Daniel LaRusso.", "answer": "Cobra Kai", "acceptable": [] },
-      { "prompt": "In this South Korean Netflix thriller, debt-ridden contestants play giant deadly versions of childhood games like Red Light, Green Light.", "answer": "Squid Game", "acceptable": [] }
+      {"difficulty":1,"prompt":"A group of kids in 1980s Hawkins, Indiana team up with a psychokinetic girl named Eleven to battle monsters from the Upside Down.","answer":"Stranger Things","acceptable":[]},
+      {"difficulty":2,"prompt":"Jenna Ortega stars as a deadpan psychic sleuth solving a monster mystery at Nevermore Academy in this Netflix hit.","answer":"Wednesday","acceptable":[]},
+      {"difficulty":3,"prompt":"A helmeted bounty hunter named Din Djarin travels the Star Wars galaxy protecting a tiny green Force-sensitive child called Grogu.","answer":"The Mandalorian","acceptable":["Mandalorian"]},
+      {"difficulty":4,"prompt":"Decades after their 1984 tournament showdown, Johnny Lawrence reopens his old dojo and reignites his rivalry with Daniel LaRusso.","answer":"Cobra Kai","acceptable":[]},
+      {"difficulty":5,"prompt":"In this South Korean Netflix thriller, debt-ridden contestants play giant deadly versions of childhood games like Red Light, Green Light.","answer":"Squid Game","acceptable":[]}
     ]},
     { "title": "ICONIC TV FAMILIES", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "Homer, Marge, Bart, Lisa, and baby Maggie live at 742 Evergreen Terrace in the animated town of Springfield.", "answer": "The Simpsons", "acceptable": ["Simpsons"] },
-      { "prompt": "Three connected California households led by patriarch Jay Pritchett share mockumentary confessionals in this Emmy-winning sitcom.", "answer": "Modern Family", "acceptable": [] },
-      { "prompt": "Bob and Linda Belcher run a quirky seaside restaurant with their kids Tina, Gene, and Louise—complete with punny daily specials.", "answer": "Bob's Burgers", "acceptable": [] },
-      { "prompt": "Gomez, Morticia, Uncle Fester, and disembodied hand Thing delight in all things spooky and macabre.", "answer": "The Addams Family", "acceptable": ["Addams Family"] },
-      { "prompt": "A gifted middle child breaks the fourth wall to complain about his chaotic brothers Reese and Dewey and his loud parents Hal and Lois.", "answer": "Malcolm in the Middle", "acceptable": [] }
+      {"difficulty":1,"prompt":"Homer, Marge, Bart, Lisa, and baby Maggie live at 742 Evergreen Terrace in the animated town of Springfield.","answer":"The Simpsons","acceptable":["Simpsons"]},
+      {"difficulty":2,"prompt":"Three connected California households led by patriarch Jay Pritchett share mockumentary confessionals in this Emmy-winning sitcom.","answer":"Modern Family","acceptable":[]},
+      {"difficulty":3,"prompt":"Bob and Linda Belcher run a quirky seaside restaurant with their kids Tina, Gene, and Louise—complete with punny daily specials.","answer":"Bob's Burgers","acceptable":[]},
+      {"difficulty":4,"prompt":"Gomez, Morticia, Uncle Fester, and disembodied hand Thing delight in all things spooky and macabre.","answer":"The Addams Family","acceptable":["Addams Family"]},
+      {"difficulty":5,"prompt":"A gifted middle child breaks the fourth wall to complain about his chaotic brothers Reese and Dewey and his loud parents Hal and Lois.","answer":"Malcolm in the Middle","acceptable":[]}
     ]},
     { "title": "MOVIE SIDEKICKS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "This cheerful snowman from 'Frozen' loves warm hugs and somehow dreams of relaxing on a sunny beach in summer.", "answer": "Olaf", "acceptable": [] },
-      { "prompt": "Voiced by Eddie Murphy, this nonstop-talking equine tags along on Shrek's quest and promises to make waffles in the morning.", "answer": "Donkey", "acceptable": [] },
-      { "prompt": "Standing over seven feet tall, this loyal Wookiee co-pilots the Millennium Falcon alongside Han Solo.", "answer": "Chewbacca", "acceptable": ["Chewie"] },
-      { "prompt": "This upbeat blue tang fish suffers from short-term memory loss yet helps Marlin swim all the way to Sydney to find his son.", "answer": "Dory", "acceptable": [] },
-      { "prompt": "Voiced by Eddie Murphy, this tiny red guardian dragon tries to help Mulan pass as a soldier in the Imperial Army.", "answer": "Mushu", "acceptable": [] }
+      {"difficulty":1,"prompt":"This cheerful snowman from 'Frozen' loves warm hugs and somehow dreams of relaxing on a sunny beach in summer.","answer":"Olaf","acceptable":[]},
+      {"difficulty":2,"prompt":"Voiced by Eddie Murphy, this nonstop-talking equine tags along on Shrek's quest and promises to make waffles in the morning.","answer":"Donkey","acceptable":[]},
+      {"difficulty":3,"prompt":"Standing over seven feet tall, this loyal Wookiee co-pilots the Millennium Falcon alongside Han Solo.","answer":"Chewbacca","acceptable":["Chewie"]},
+      {"difficulty":4,"prompt":"This upbeat blue tang fish suffers from short-term memory loss yet helps Marlin swim all the way to Sydney to find his son.","answer":"Dory","acceptable":[]},
+      {"difficulty":5,"prompt":"Voiced by Eddie Murphy, this tiny red guardian dragon tries to help Mulan pass as a soldier in the Imperial Army.","answer":"Mushu","acceptable":[]}
     ]},
     { "title": "WORKPLACE COMEDIES", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "A documentary crew films the everyday chaos of Dunder Mifflin's Scranton paper branch under regional manager Michael Scott.", "answer": "The Office", "acceptable": ["Office"] },
-      { "prompt": "Over-caffeinated optimist Leslie Knope tries to turn a giant pit into a public square in Pawnee, Indiana alongside gruff boss Ron Swanson.", "answer": "Parks and Recreation", "acceptable": ["Parks and Rec", "Parks & Rec"] },
-      { "prompt": "Goofy NYPD detective Jake Peralta solves crimes with Amy Santiago and deadpan Captain Raymond Holt in the 99th Precinct.", "answer": "Brooklyn Nine-Nine", "acceptable": ["Brooklyn 99"] },
-      { "prompt": "An upbeat American college football coach who knows nothing about soccer is hired to manage AFC Richmond in London.", "answer": "Ted Lasso", "acceptable": [] },
-      { "prompt": "Created by and starring Quinta Brunson, this mockumentary follows dedicated teachers at an underfunded Philadelphia public school.", "answer": "Abbott Elementary", "acceptable": [] }
+      {"difficulty":1,"prompt":"A documentary crew films the everyday chaos of Dunder Mifflin's Scranton paper branch under regional manager Michael Scott.","answer":"The Office","acceptable":["Office"]},
+      {"difficulty":2,"prompt":"Over-caffeinated optimist Leslie Knope tries to turn a giant pit into a public square in Pawnee, Indiana alongside gruff boss Ron Swanson.","answer":"Parks and Recreation","acceptable":["Parks and Rec","Parks & Rec"]},
+      {"difficulty":3,"prompt":"Goofy NYPD detective Jake Peralta solves crimes with Amy Santiago and deadpan Captain Raymond Holt in the 99th Precinct.","answer":"Brooklyn Nine-Nine","acceptable":["Brooklyn 99"]},
+      {"difficulty":4,"prompt":"An upbeat American college football coach who knows nothing about soccer is hired to manage AFC Richmond in London.","answer":"Ted Lasso","acceptable":[]},
+      {"difficulty":5,"prompt":"Created by and starring Quinta Brunson, this mockumentary follows dedicated teachers at an underfunded Philadelphia public school.","answer":"Abbott Elementary","acceptable":[]}
     ]},
     { "title": "SCI-FI & ACTION FLICKS", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Tom Cruise plays hotshot Navy fighter pilot Pete 'Maverick' Mitchell in this 1986 blockbuster and its 2022 sequel.", "answer": "Top Gun", "acceptable": ["Top Gun: Maverick"] },
-      { "prompt": "James Cameron transports audiences to the lush alien moon of Pandora, where Jake Sully joins the tall blue Na'vi people.", "answer": "Avatar", "acceptable": [] },
-      { "prompt": "Hacker Thomas Anderson takes the red pill, dodges bullets in slow motion, and learns reality is a machine-run simulation.", "answer": "The Matrix", "acceptable": ["Matrix"] },
-      { "prompt": "Ethan Hunt hangs from wires, scales the Burj Khalifa, and accepts self-destructing briefings in this spy franchise.", "answer": "Mission: Impossible", "acceptable": ["Mission Impossible"] },
-      { "prompt": "Leonardo DiCaprio leads a heist crew that sneaks into targets' layered dreams and uses a spinning top to tell what is real.", "answer": "Inception", "acceptable": [] }
+      {"difficulty":1,"prompt":"Tom Cruise plays hotshot Navy fighter pilot Pete 'Maverick' Mitchell in this 1986 blockbuster and its 2022 sequel.","answer":"Top Gun","acceptable":["Top Gun: Maverick"]},
+      {"difficulty":2,"prompt":"James Cameron transports audiences to the lush alien moon of Pandora, where Jake Sully joins the tall blue Na'vi people.","answer":"Avatar","acceptable":[]},
+      {"difficulty":3,"prompt":"Hacker Thomas Anderson takes the red pill, dodges bullets in slow motion, and learns reality is a machine-run simulation.","answer":"The Matrix","acceptable":["Matrix"]},
+      {"difficulty":4,"prompt":"Ethan Hunt hangs from wires, scales the Burj Khalifa, and accepts self-destructing briefings in this spy franchise.","answer":"Mission: Impossible","acceptable":["Mission Impossible"]},
+      {"difficulty":5,"prompt":"Leonardo DiCaprio leads a heist crew that sneaks into targets' layered dreams and uses a spinning top to tell what is real.","answer":"Inception","acceptable":[]}
     ]},
     { "title": "MOVIE VILLAINS", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Breathing heavily through a black mask, this Sith Lord delivers one of cinema's biggest twists on Cloud City.", "answer": "Darth Vader", "acceptable": ["Vader", "Anakin Skywalker"] },
-      { "prompt": "This scheming black-maned lion teams up with hyenas to steal Pride Rock from his brother Mufasa.", "answer": "Scar", "acceptable": [] },
-      { "prompt": "Born Tom Riddle, this dark wizard is so feared across the wizarding world that most people refuse to speak his name.", "answer": "Lord Voldemort", "acceptable": ["Voldemort", "He-Who-Must-Not-Be-Named"] },
-      { "prompt": "With towering black horns and a pet raven, this dark fairy curses Princess Aurora to prick her finger on a spinning wheel.", "answer": "Maleficent", "acceptable": [] },
-      { "prompt": "Appearing as a giant flaming eye atop Barad-dûr, this Dark Lord of Mordor forged the One Ring to rule Middle-earth.", "answer": "Sauron", "acceptable": [] }
+      {"difficulty":1,"prompt":"Breathing heavily through a black mask, this Sith Lord delivers one of cinema's biggest twists on Cloud City.","answer":"Darth Vader","acceptable":["Vader","Anakin Skywalker"]},
+      {"difficulty":2,"prompt":"This scheming black-maned lion teams up with hyenas to steal Pride Rock from his brother Mufasa.","answer":"Scar","acceptable":[]},
+      {"difficulty":3,"prompt":"Born Tom Riddle, this dark wizard is so feared across the wizarding world that most people refuse to speak his name.","answer":"Lord Voldemort","acceptable":["Voldemort","He-Who-Must-Not-Be-Named"]},
+      {"difficulty":4,"prompt":"With towering black horns and a pet raven, this dark fairy curses Princess Aurora to prick her finger on a spinning wheel.","answer":"Maleficent","acceptable":[]},
+      {"difficulty":5,"prompt":"Appearing as a giant flaming eye atop Barad-dûr, this Dark Lord of Mordor forged the One Ring to rule Middle-earth.","answer":"Sauron","acceptable":[]}
     ]},
     { "title": "MOVIE SOUNDTRACKS", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Idina Menzel belts out this Oscar-winning power ballad while Queen Elsa builds an ice palace on a mountainside.", "answer": "Let It Go", "acceptable": [] },
-      { "prompt": "Aladdin and Jasmine sing this soaring duet while riding a magic carpet past the pyramids and over the clouds.", "answer": "A Whole New World", "acceptable": [] },
-      { "prompt": "Celine Dion's soaring 1997 ballad became forever linked with Jack and Rose standing at the bow of a doomed ship.", "answer": "My Heart Will Go On", "acceptable": [] },
-      { "prompt": "Survivor recorded this driving 1982 rock anthem for 'Rocky III', turning it into the ultimate workout montage song.", "answer": "Eye of the Tiger", "acceptable": [] },
-      { "prompt": "Lady Gaga and Bradley Cooper won an Oscar for this emotional duet from 2018's 'A Star Is Born'.", "answer": "Shallow", "acceptable": [] }
+      {"difficulty":1,"prompt":"Idina Menzel belts out this Oscar-winning power ballad while Queen Elsa builds an ice palace on a mountainside.","answer":"Let It Go","acceptable":[]},
+      {"difficulty":2,"prompt":"Aladdin and Jasmine sing this soaring duet while riding a magic carpet past the pyramids and over the clouds.","answer":"A Whole New World","acceptable":[]},
+      {"difficulty":3,"prompt":"Celine Dion's soaring 1997 ballad became forever linked with Jack and Rose standing at the bow of a doomed ship.","answer":"My Heart Will Go On","acceptable":[]},
+      {"difficulty":4,"prompt":"Survivor recorded this driving 1982 rock anthem for 'Rocky III', turning it into the ultimate workout montage song.","answer":"Eye of the Tiger","acceptable":[]},
+      {"difficulty":5,"prompt":"Lady Gaga and Bradley Cooper won an Oscar for this emotional duet from 2018's 'A Star Is Born'.","answer":"Shallow","acceptable":[]}
     ]},
     { "title": "REALITY & GAME SHOWS", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Contestants spin a giant colorful dial, buy vowels, and solve hangman-style word puzzles while Vanna White flips the letters.", "answer": "Wheel of Fortune", "acceptable": [] },
-      { "prompt": "Jeff Probst hosts this island competition where castaways outwit, outplay, and outlast each other at Tribal Council.", "answer": "Survivor", "acceptable": [] },
-      { "prompt": "Celebrity vocalists perform disguised in elaborate head-to-toe costumes like a Peacock or Fox while judges guess who they are.", "answer": "The Masked Singer", "acceptable": ["Masked Singer"] },
-      { "prompt": "Athletes race across giant floating obstacles and try to scale the steep Warped Wall on this high-energy sports competition.", "answer": "American Ninja Warrior", "acceptable": ["Ninja Warrior"] },
-      { "prompt": "Amateur pastry makers compete inside a sunny English tent to earn a Star Baker apron and a coveted Paul Hollywood handshake.", "answer": "The Great British Bake Off", "acceptable": ["Great British Baking Show", "The Great British Baking Show", "Bake Off"] }
+      {"difficulty":1,"prompt":"Contestants spin a giant colorful dial, buy vowels, and solve hangman-style word puzzles while Vanna White flips the letters.","answer":"Wheel of Fortune","acceptable":[]},
+      {"difficulty":2,"prompt":"Jeff Probst hosts this island competition where castaways outwit, outplay, and outlast each other at Tribal Council.","answer":"Survivor","acceptable":[]},
+      {"difficulty":3,"prompt":"Celebrity vocalists perform disguised in elaborate head-to-toe costumes like a Peacock or Fox while judges guess who they are.","answer":"The Masked Singer","acceptable":["Masked Singer"]},
+      {"difficulty":4,"prompt":"Athletes race across giant floating obstacles and try to scale the steep Warped Wall on this high-energy sports competition.","answer":"American Ninja Warrior","acceptable":["Ninja Warrior"]},
+      {"difficulty":5,"prompt":"Amateur pastry makers compete inside a sunny English tent to earn a Star Baker apron and a coveted Paul Hollywood handshake.","answer":"The Great British Bake Off","acceptable":["Great British Baking Show","The Great British Baking Show","Bake Off"]}
     ]},
     { "title": "TV CATCHPHRASES", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Physicist Sheldon Cooper pops out of ball pits and punctuates his rare pranks with this one-word exclamation on 'The Big Bang Theory'.", "answer": "Bazinga!", "acceptable": ["Bazinga"] },
-      { "prompt": "Suspender-wearing neighbor Steve Urkel asks this four-word question every time he accidentally wrecks the Winslow house on 'Family Matters'.", "answer": "Did I do that?", "acceptable": ["Did I do that"] },
-      { "prompt": "House Stark repeats this ominous three-word motto throughout 'Game of Thrones' to warn of harsh times ahead.", "answer": "Winter is coming", "acceptable": [] },
-      { "prompt": "Alexis Rose groans this disgusted two-word phrase at her brother whenever he annoys her on 'Schitt's Creek'.", "answer": "Ew, David!", "acceptable": ["Ew David"] },
-      { "prompt": "Suit-loving Barney Stinson stretches out this hype-building word with a dramatic pause on 'How I Met Your Mother'.", "answer": "Legen—wait for it—dary!", "acceptable": ["Legendary", "Legen wait for it dary"] }
+      {"difficulty":1,"prompt":"Physicist Sheldon Cooper pops out of ball pits and punctuates his rare pranks with this one-word exclamation on 'The Big Bang Theory'.","answer":"Bazinga!","acceptable":["Bazinga"]},
+      {"difficulty":2,"prompt":"Suspender-wearing neighbor Steve Urkel asks this four-word question every time he accidentally wrecks the Winslow house on 'Family Matters'.","answer":"Did I do that?","acceptable":["Did I do that"]},
+      {"difficulty":3,"prompt":"House Stark repeats this ominous three-word motto throughout 'Game of Thrones' to warn of harsh times ahead.","answer":"Winter is coming","acceptable":[]},
+      {"difficulty":4,"prompt":"Alexis Rose groans this disgusted two-word phrase at her brother whenever he annoys her on 'Schitt's Creek'.","answer":"Ew, David!","acceptable":["Ew David"]},
+      {"difficulty":5,"prompt":"Suit-loving Barney Stinson stretches out this hype-building word with a dramatic pause on 'How I Met Your Mother'.","answer":"Legen—wait for it—dary!","acceptable":["Legendary","Legen wait for it dary"]}
     ]},
     { "title": "HOLLYWOOD DIRECTORS", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "He directed 'Jaws', 'E.T.', 'Indiana Jones', and 'Jurassic Park', inventing the modern summer blockbuster along the way.", "answer": "Steven Spielberg", "acceptable": ["Spielberg"] },
-      { "prompt": "Known for striped gothic visuals and quirky outsiders, he directed 'Beetlejuice', 'Edward Scissorhands', and 'Charlie and the Chocolate Factory'.", "answer": "Tim Burton", "acceptable": ["Burton"] },
-      { "prompt": "This mind-bending British-American filmmaker directed 'The Dark Knight', 'Interstellar', and Best Picture winner 'Oppenheimer'.", "answer": "Christopher Nolan", "acceptable": ["Nolan"] },
-      { "prompt": "After directing 'Lady Bird' and 'Little Women', she shattered box-office records in 2023 by directing 'Barbie'.", "answer": "Greta Gerwig", "acceptable": ["Gerwig"] },
-      { "prompt": "Before winning a screenwriting Oscar for 'Get Out' and directing 'Nope', he starred in the sketch show 'Key & Peele'.", "answer": "Jordan Peele", "acceptable": ["Peele"] }
+      {"difficulty":1,"prompt":"He directed 'Jaws', 'E.T.', 'Indiana Jones', and 'Jurassic Park', inventing the modern summer blockbuster along the way.","answer":"Steven Spielberg","acceptable":["Spielberg"]},
+      {"difficulty":2,"prompt":"Known for striped gothic visuals and quirky outsiders, he directed 'Beetlejuice', 'Edward Scissorhands', and 'Charlie and the Chocolate Factory'.","answer":"Tim Burton","acceptable":["Burton"]},
+      {"difficulty":3,"prompt":"This mind-bending British-American filmmaker directed 'The Dark Knight', 'Interstellar', and Best Picture winner 'Oppenheimer'.","answer":"Christopher Nolan","acceptable":["Nolan"]},
+      {"difficulty":4,"prompt":"After directing 'Lady Bird' and 'Little Women', she shattered box-office records in 2023 by directing 'Barbie'.","answer":"Greta Gerwig","acceptable":["Gerwig"]},
+      {"difficulty":5,"prompt":"Before winning a screenwriting Oscar for 'Get Out' and directing 'Nope', he starred in the sketch show 'Key & Peele'.","answer":"Jordan Peele","acceptable":["Peele"]}
     ]},
     { "title": "VIDEO GAME MOVIES", "tier": 2, "topic": "screen", "clues": [
-      { "prompt": "Chris Pratt voices a Brooklyn plumber sucked down a green warp pipe into the Mushroom Kingdom in this 2023 animated smash.", "answer": "The Super Mario Bros. Movie", "acceptable": ["Super Mario Bros Movie", "Super Mario Bros.", "Super Mario"] },
-      { "prompt": "Jim Carrey plays mustachioed villain Dr. Robotnik chasing a super-fast blue hedgehog across small-town Montana.", "answer": "Sonic the Hedgehog", "acceptable": ["Sonic"] },
-      { "prompt": "Ryan Reynolds voices a coffee-loving, deerstalker-wearing yellow creature who teams up with a boy to find his missing dad.", "answer": "Detective Pikachu", "acceptable": ["Pokemon Detective Pikachu", "Pokémon Detective Pikachu"] },
-      { "prompt": "A tired arcade villain jumps between games like Sugar Rush trying to win a hero's medal so he won't be hated anymore.", "answer": "Wreck-It Ralph", "acceptable": ["Wreck It Ralph"] },
-      { "prompt": "A night security guard at an abandoned pizza restaurant discovers its haunted animatronic mascots come alive after midnight.", "answer": "Five Nights at Freddy's", "acceptable": ["FNAF", "Five Nights at Freddys"] }
+      {"difficulty":1,"prompt":"Chris Pratt voices a Brooklyn plumber sucked down a green warp pipe into the Mushroom Kingdom in this 2023 animated smash.","answer":"The Super Mario Bros. Movie","acceptable":["Super Mario Bros Movie","Super Mario Bros.","Super Mario"]},
+      {"difficulty":2,"prompt":"Jim Carrey plays mustachioed villain Dr. Robotnik chasing a super-fast blue hedgehog across small-town Montana.","answer":"Sonic the Hedgehog","acceptable":["Sonic"]},
+      {"difficulty":3,"prompt":"Ryan Reynolds voices a coffee-loving, deerstalker-wearing yellow creature who teams up with a boy to find his missing dad.","answer":"Detective Pikachu","acceptable":["Pokemon Detective Pikachu","Pokémon Detective Pikachu"]},
+      {"difficulty":4,"prompt":"A tired arcade villain jumps between games like Sugar Rush trying to win a hero's medal so he won't be hated anymore.","answer":"Wreck-It Ralph","acceptable":["Wreck It Ralph"]},
+      {"difficulty":5,"prompt":"A night security guard at an abandoned pizza restaurant discovers its haunted animatronic mascots come alive after midnight.","answer":"Five Nights at Freddy's","acceptable":["FNAF","Five Nights at Freddys"]}
     ]}
   ],
   "finals": [
-    { "category": "BOX OFFICE RECORDS", "prompt": "Painted pink from head to toe, this 2023 summer phenomenon starring Margot Robbie and Ryan Gosling earned over $1.4 billion to become the highest-grossing movie ever directed solely by a woman.", "answer": "Barbie", "acceptable": [] },
-    { "category": "COMEDY INSTITUTIONS", "prompt": "Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.", "answer": "Saturday Night Live", "acceptable": ["SNL"] },
-    { "category": "ANIMATED CLASSICS", "prompt": "Featuring songs like 'Be Our Guest' and a live-action remake starring Emma Watson, this 1991 Disney film became the first animated movie ever nominated for Best Picture at the Oscars.", "answer": "Beauty and the Beast", "acceptable": [] },
-    { "category": "STREAMING PHENOMENA", "prompt": "Starring Anya Taylor-Joy as 1960s prodigy Beth Harmon, this 2020 Netflix miniseries sparked a massive real-world surge in chess set sales.", "answer": "The Queen's Gambit", "acceptable": ["Queen's Gambit", "Queens Gambit"] }
+    {"category":"BOX OFFICE RECORDS","prompt":"Painted pink from head to toe, this 2023 summer phenomenon starring Margot Robbie and Ryan Gosling earned over $1.4 billion to become the highest-grossing movie ever directed solely by a woman.","answer":"Barbie","acceptable":[]},
+    {"category":"COMEDY INSTITUTIONS","prompt":"Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.","answer":"Saturday Night Live","acceptable":["SNL"]},
+    {"category":"ANIMATED CLASSICS","prompt":"Featuring songs like 'Be Our Guest' and a live-action remake starring Emma Watson, this 1991 Disney film became the first animated movie ever nominated for Best Picture at the Oscars.","answer":"Beauty and the Beast","acceptable":[]},
+    {"category":"STREAMING PHENOMENA","prompt":"Starring Anya Taylor-Joy as 1960s prodigy Beth Harmon, this 2020 Netflix miniseries sparked a massive real-world surge in chess set sales.","answer":"The Queen's Gambit","acceptable":["Queen's Gambit","Queens Gambit"]}
   ]
 }

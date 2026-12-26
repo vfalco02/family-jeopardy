@@ -1,124 +1,124 @@
 {
   "categories": [
     { "title": "BUGS & CRAWLIES", "tier": 1, "topic": "nature", "clues": [
-      { "prompt": "These insects live in colonies with a queen and make honey.", "answer": "Bees", "acceptable": ["Bee", "Honeybees"] },
-      { "prompt": "This red beetle with black spots is considered good luck.", "answer": "A ladybug", "acceptable": ["Ladybug", "Ladybird"] },
-      { "prompt": "Spiders have this many legs.", "answer": "Eight", "acceptable": ["8"] },
-      { "prompt": "This insect's back legs let it jump and it is famous for chirping at night.", "answer": "A cricket", "acceptable": ["Cricket"] },
-      { "prompt": "The hard outer shell that protects an insect's body is called this.", "answer": "An exoskeleton", "acceptable": ["Exoskeleton"] }
+      {"difficulty":1,"prompt":"These insects live in colonies with a queen and make honey.","answer":"Bees","acceptable":["Bee","Honeybees"]},
+      {"difficulty":2,"prompt":"This red beetle with black spots is considered good luck.","answer":"A ladybug","acceptable":["Ladybug","Ladybird"]},
+      {"difficulty":3,"prompt":"Spiders have this many legs.","answer":"Eight","acceptable":["8"]},
+      {"difficulty":4,"prompt":"This insect's back legs let it jump and it is famous for chirping at night.","answer":"A cricket","acceptable":["Cricket"]},
+      {"difficulty":5,"prompt":"The hard outer shell that protects an insect's body is called this.","answer":"An exoskeleton","acceptable":["Exoskeleton"]}
     ]},
     { "title": "PIRATE SEAS", "tier": 1, "topic": "history", "clues": [
-      { "prompt": "Pirates flew this black flag with a skull and crossbones.", "answer": "The Jolly Roger", "acceptable": ["Jolly Roger"] },
-      { "prompt": "An X on this kind of document marks buried treasure.", "answer": "A map", "acceptable": ["Map", "Treasure map"] },
-      { "prompt": "This pirate captain with a famously dark beard terrorized the Caribbean.", "answer": "Blackbeard", "acceptable": ["Edward Teach"] },
-      { "prompt": "The lookout on a ship watched from this basket high on the mast.", "answer": "The crow's nest", "acceptable": ["Crow's nest"] },
-      { "prompt": "Robert Louis Stevenson's pirate novel about Jim Hawkins goes by this name.", "answer": "Treasure Island", "acceptable": [] }
+      {"difficulty":1,"prompt":"Pirates flew this black flag with a skull and crossbones.","answer":"The Jolly Roger","acceptable":["Jolly Roger"]},
+      {"difficulty":2,"prompt":"An X on this kind of document marks buried treasure.","answer":"A map","acceptable":["Map","Treasure map"]},
+      {"difficulty":3,"prompt":"This pirate captain with a famously dark beard terrorized the Caribbean.","answer":"Blackbeard","acceptable":["Edward Teach"]},
+      {"difficulty":4,"prompt":"The lookout on a ship watched from this basket high on the mast.","answer":"The crow's nest","acceptable":["Crow's nest"]},
+      {"difficulty":5,"prompt":"Robert Louis Stevenson's pirate novel about Jim Hawkins goes by this name.","answer":"Treasure Island","acceptable":[]}
     ]},
     { "title": "AT THE ZOO", "tier": 1, "topic": "animals", "clues": [
-      { "prompt": "This grey animal has the largest ears and the longest nose at the zoo.", "answer": "An elephant", "acceptable": ["Elephant"] },
-      { "prompt": "These pink birds stand on one leg and get their color from what they eat.", "answer": "Flamingos", "acceptable": ["Flamingo"] },
-      { "prompt": "This great ape from Borneo has long orange hair.", "answer": "An orangutan", "acceptable": ["Orangutan"] },
-      { "prompt": "This reptile has a hard shell it can pull its head into.", "answer": "A tortoise", "acceptable": ["Tortoise", "Turtle"] },
-      { "prompt": "This African animal is the heaviest land animal after the elephant, with one or two horns.", "answer": "A rhinoceros", "acceptable": ["Rhinoceros", "Rhino"] }
+      {"difficulty":1,"prompt":"This grey animal has the largest ears and the longest nose at the zoo.","answer":"An elephant","acceptable":["Elephant"]},
+      {"difficulty":2,"prompt":"These pink birds stand on one leg and get their color from what they eat.","answer":"Flamingos","acceptable":["Flamingo"]},
+      {"difficulty":3,"prompt":"This great ape from Borneo has long orange hair.","answer":"An orangutan","acceptable":["Orangutan"]},
+      {"difficulty":4,"prompt":"This reptile has a hard shell it can pull its head into.","answer":"A tortoise","acceptable":["Tortoise","Turtle"]},
+      {"difficulty":5,"prompt":"This African animal is the heaviest land animal after the elephant, with one or two horns.","answer":"A rhinoceros","acceptable":["Rhinoceros","Rhino"]}
     ]},
     { "title": "SWEET TREATS", "tier": 1, "topic": "food", "clues": [
-      { "prompt": "This frozen dessert comes in cones, cups and sundaes.", "answer": "Ice cream", "acceptable": [] },
-      { "prompt": "You blow out these on top of a birthday cake.", "answer": "Candles", "acceptable": ["Candle"] },
-      { "prompt": "These small cakes in paper cups wear a swirl of frosting.", "answer": "Cupcakes", "acceptable": ["Cupcake"] },
-      { "prompt": "This sticky sweet is pulled and twisted, and 'taffy' is one kind.", "answer": "Candy", "acceptable": ["Taffy"] },
-      { "prompt": "This French pastry is folded and rolled many times to make it flaky and crescent-shaped.", "answer": "A croissant", "acceptable": ["Croissant"] }
+      {"difficulty":1,"prompt":"This frozen dessert comes in cones, cups and sundaes.","answer":"Ice cream","acceptable":[]},
+      {"difficulty":2,"prompt":"You blow out these on top of a birthday cake.","answer":"Candles","acceptable":["Candle"]},
+      {"difficulty":3,"prompt":"These small cakes in paper cups wear a swirl of frosting.","answer":"Cupcakes","acceptable":["Cupcake"]},
+      {"difficulty":4,"prompt":"This sticky sweet is pulled and twisted, and 'taffy' is one kind.","answer":"Candy","acceptable":["Taffy"]},
+      {"difficulty":5,"prompt":"This French pastry is folded and rolled many times to make it flaky and crescent-shaped.","answer":"A croissant","acceptable":["Croissant"]}
     ]},
     { "title": "HOGWARTS 101", "tier": 1, "topic": "books", "clues": [
-      { "prompt": "This hat sorts new students into their houses.", "answer": "The Sorting Hat", "acceptable": ["Sorting Hat"] },
-      { "prompt": "Harry's two best friends are Ron Weasley and this clever witch.", "answer": "Hermione Granger", "acceptable": ["Hermione"] },
-      { "prompt": "Players chase the golden snitch in this airborne sport.", "answer": "Quidditch", "acceptable": [] },
-      { "prompt": "This kindly bearded wizard is headmaster for most of the series.", "answer": "Albus Dumbledore", "acceptable": ["Dumbledore"] },
-      { "prompt": "A witch or wizard's shape-shifting protector against Dementors is called this.", "answer": "A Patronus", "acceptable": ["Patronus"] }
+      {"difficulty":1,"prompt":"This hat sorts new students into their houses.","answer":"The Sorting Hat","acceptable":["Sorting Hat"]},
+      {"difficulty":2,"prompt":"Harry's two best friends are Ron Weasley and this clever witch.","answer":"Hermione Granger","acceptable":["Hermione"]},
+      {"difficulty":3,"prompt":"Players chase the golden snitch in this airborne sport.","answer":"Quidditch","acceptable":[]},
+      {"difficulty":4,"prompt":"This kindly bearded wizard is headmaster for most of the series.","answer":"Albus Dumbledore","acceptable":["Dumbledore"]},
+      {"difficulty":5,"prompt":"A witch or wizard's shape-shifting protector against Dementors is called this.","answer":"A Patronus","acceptable":["Patronus"]}
     ]},
     { "title": "TRANSPORTATION", "tier": 1, "topic": "tech", "clues": [
-      { "prompt": "This two-wheeled vehicle is powered by pedaling.", "answer": "A bicycle", "acceptable": ["Bicycle", "Bike"] },
-      { "prompt": "Trains run along these parallel metal lines.", "answer": "Tracks", "acceptable": ["Rails", "Train tracks"] },
-      { "prompt": "This vehicle takes off straight up using spinning blades on top.", "answer": "A helicopter", "acceptable": ["Helicopter"] },
-      { "prompt": "This underground railway is called the Tube in London.", "answer": "The subway", "acceptable": ["Subway", "Metro", "Underground"] },
-      { "prompt": "Boats are lifted between water levels of different heights by these.", "answer": "Locks", "acceptable": ["A lock", "Lock"] }
+      {"difficulty":1,"prompt":"This two-wheeled vehicle is powered by pedaling.","answer":"A bicycle","acceptable":["Bicycle","Bike"]},
+      {"difficulty":2,"prompt":"Trains run along these parallel metal lines.","answer":"Tracks","acceptable":["Rails","Train tracks"]},
+      {"difficulty":3,"prompt":"This vehicle takes off straight up using spinning blades on top.","answer":"A helicopter","acceptable":["Helicopter"]},
+      {"difficulty":4,"prompt":"This underground railway is called the Tube in London.","answer":"The subway","acceptable":["Subway","Metro","Underground"]},
+      {"difficulty":5,"prompt":"Boats are lifted between water levels of different heights by these.","answer":"Locks","acceptable":["A lock","Lock"]}
     ]},
     { "title": "PLANT LIFE", "tier": 1, "topic": "science", "clues": [
-      { "prompt": "This part of a plant grows underground and drinks up water.", "answer": "The roots", "acceptable": ["Roots", "Root"] },
-      { "prompt": "Rings inside a tree trunk tell you this about the tree.", "answer": "Its age", "acceptable": ["Age", "How old it is"] },
-      { "prompt": "Bees move this yellow powder between flowers so plants can make seeds.", "answer": "Pollen", "acceptable": [] },
-      { "prompt": "This desert plant stores water in a thick stem and wears spines.", "answer": "A cactus", "acceptable": ["Cactus"] },
-      { "prompt": "The fastest-growing plant on Earth, some kinds shoot up nearly a meter a day.", "answer": "Bamboo", "acceptable": [] }
+      {"difficulty":1,"prompt":"This part of a plant grows underground and drinks up water.","answer":"The roots","acceptable":["Roots","Root"]},
+      {"difficulty":2,"prompt":"Rings inside a tree trunk tell you this about the tree.","answer":"Its age","acceptable":["Age","How old it is"]},
+      {"difficulty":3,"prompt":"Bees move this yellow powder between flowers so plants can make seeds.","answer":"Pollen","acceptable":[]},
+      {"difficulty":4,"prompt":"This desert plant stores water in a thick stem and wears spines.","answer":"A cactus","acceptable":["Cactus"]},
+      {"difficulty":5,"prompt":"The fastest-growing plant on Earth, some kinds shoot up nearly a meter a day.","answer":"Bamboo","acceptable":[]}
     ]},
     { "title": "PIXAR PICTURES", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "Woody and Buzz Lightyear star in this Pixar series.", "answer": "Toy Story", "acceptable": [] },
-      { "prompt": "A clownfish father searches the ocean for his son in this film.", "answer": "Finding Nemo", "acceptable": ["Nemo"] },
-      { "prompt": "In this film an old man flies his house away using thousands of balloons.", "answer": "Up", "acceptable": [] },
-      { "prompt": "Joy, Sadness, Anger, Fear and Disgust run a girl's mind in this film.", "answer": "Inside Out", "acceptable": [] },
-      { "prompt": "A boy enters the Land of the Dead during Dia de los Muertos in this film.", "answer": "Coco", "acceptable": [] }
+      {"difficulty":1,"prompt":"Woody and Buzz Lightyear star in this Pixar series.","answer":"Toy Story","acceptable":[]},
+      {"difficulty":2,"prompt":"A clownfish father searches the ocean for his son in this film.","answer":"Finding Nemo","acceptable":["Nemo"]},
+      {"difficulty":3,"prompt":"In this film an old man flies his house away using thousands of balloons.","answer":"Up","acceptable":[]},
+      {"difficulty":4,"prompt":"Joy, Sadness, Anger, Fear and Disgust run a girl's mind in this film.","answer":"Inside Out","acceptable":[]},
+      {"difficulty":5,"prompt":"A boy enters the Land of the Dead during Dia de los Muertos in this film.","answer":"Coco","acceptable":[]}
     ]},
     { "title": "MARVEL DEEP CUTS", "tier": 2, "topic": "comics", "clues": [
-      { "prompt": "Bruce Banner turns into this green giant when he gets angry.", "answer": "The Hulk", "acceptable": ["Hulk"] },
-      { "prompt": "This master archer never misses and goes by a bird's name.", "answer": "Hawkeye", "acceptable": ["Clint Barton"] },
-      { "prompt": "Doctor Strange guards the Time Stone inside this amulet.", "answer": "The Eye of Agamotto", "acceptable": ["Eye of Agamotto"] },
-      { "prompt": "This raccoon and a tree named Groot fly with the Guardians of the Galaxy.", "answer": "Rocket", "acceptable": ["Rocket Raccoon"] },
-      { "prompt": "This shape-shifting alien race first appeared in Fantastic Four and later in Secret Invasion.", "answer": "The Skrulls", "acceptable": ["Skrulls", "Skrull"] }
+      {"difficulty":1,"prompt":"Bruce Banner turns into this green giant when he gets angry.","answer":"The Hulk","acceptable":["Hulk"]},
+      {"difficulty":2,"prompt":"This master archer never misses and goes by a bird's name.","answer":"Hawkeye","acceptable":["Clint Barton"]},
+      {"difficulty":3,"prompt":"Doctor Strange guards the Time Stone inside this amulet.","answer":"The Eye of Agamotto","acceptable":["Eye of Agamotto"]},
+      {"difficulty":4,"prompt":"This raccoon and a tree named Groot fly with the Guardians of the Galaxy.","answer":"Rocket","acceptable":["Rocket Raccoon"]},
+      {"difficulty":5,"prompt":"This shape-shifting alien race first appeared in Fantastic Four and later in Secret Invasion.","answer":"The Skrulls","acceptable":["Skrulls","Skrull"]}
     ]},
     { "title": "PRESIDENTS & LEADERS", "tier": 2, "topic": "history", "clues": [
-      { "prompt": "This civil rights leader gave the 'I Have a Dream' speech in 1963.", "answer": "Martin Luther King Jr.", "acceptable": ["MLK", "Martin Luther King"] },
-      { "prompt": "This South African leader spent 27 years in prison and then became president.", "answer": "Nelson Mandela", "acceptable": ["Mandela"] },
-      { "prompt": "This British prime minister led the country through the Second World War.", "answer": "Winston Churchill", "acceptable": ["Churchill"] },
-      { "prompt": "This leader's nonviolent campaign helped India win independence in 1947.", "answer": "Mahatma Gandhi", "acceptable": ["Gandhi"] },
-      { "prompt": "Elected four times, he led the U.S. through the Depression and most of World War II.", "answer": "Franklin D. Roosevelt", "acceptable": ["FDR", "Roosevelt", "Franklin Roosevelt"] }
+      {"difficulty":1,"prompt":"This civil rights leader gave the 'I Have a Dream' speech in 1963.","answer":"Martin Luther King Jr.","acceptable":["MLK","Martin Luther King"]},
+      {"difficulty":2,"prompt":"This South African leader spent 27 years in prison and then became president.","answer":"Nelson Mandela","acceptable":["Mandela"]},
+      {"difficulty":3,"prompt":"This British prime minister led the country through the Second World War.","answer":"Winston Churchill","acceptable":["Churchill"]},
+      {"difficulty":4,"prompt":"This leader's nonviolent campaign helped India win independence in 1947.","answer":"Mahatma Gandhi","acceptable":["Gandhi"]},
+      {"difficulty":5,"prompt":"Elected four times, he led the U.S. through the Depression and most of World War II.","answer":"Franklin D. Roosevelt","acceptable":["FDR","Roosevelt","Franklin Roosevelt"]}
     ]},
     { "title": "CHEMISTRY SET", "tier": 2, "topic": "science", "clues": [
-      { "prompt": "Two hydrogen atoms and one oxygen atom make this everyday molecule.", "answer": "Water", "acceptable": ["H2O"] },
-      { "prompt": "This chart arranges all the known elements by atomic number.", "answer": "The periodic table", "acceptable": ["Periodic table"] },
-      { "prompt": "Vinegar and lemon juice are examples of these sour substances.", "answer": "Acids", "acceptable": ["Acid"] },
-      { "prompt": "This Polish-French scientist won Nobel Prizes in both physics and chemistry.", "answer": "Marie Curie", "acceptable": ["Curie"] },
-      { "prompt": "The symbol Au on the periodic table stands for this precious metal.", "answer": "Gold", "acceptable": [] }
+      {"difficulty":1,"prompt":"Two hydrogen atoms and one oxygen atom make this everyday molecule.","answer":"Water","acceptable":["H2O"]},
+      {"difficulty":2,"prompt":"This chart arranges all the known elements by atomic number.","answer":"The periodic table","acceptable":["Periodic table"]},
+      {"difficulty":3,"prompt":"Vinegar and lemon juice are examples of these sour substances.","answer":"Acids","acceptable":["Acid"]},
+      {"difficulty":4,"prompt":"This Polish-French scientist won Nobel Prizes in both physics and chemistry.","answer":"Marie Curie","acceptable":["Curie"]},
+      {"difficulty":5,"prompt":"The symbol Au on the periodic table stands for this precious metal.","answer":"Gold","acceptable":[]}
     ]},
     { "title": "GREEK MYTHOLOGY", "tier": 2, "topic": "myth", "clues": [
-      { "prompt": "This god of the sea carries a three-pronged trident.", "answer": "Poseidon", "acceptable": [] },
-      { "prompt": "He flew too close to the Sun on wings of wax and feathers.", "answer": "Icarus", "acceptable": [] },
-      { "prompt": "This goddess of wisdom sprang fully armored from the head of Zeus.", "answer": "Athena", "acceptable": [] },
-      { "prompt": "Opening this woman's jar released every trouble into the world.", "answer": "Pandora", "acceptable": ["Pandora's box"] },
-      { "prompt": "This messenger god wore winged sandals and a winged helmet.", "answer": "Hermes", "acceptable": [] }
+      {"difficulty":1,"prompt":"This god of the sea carries a three-pronged trident.","answer":"Poseidon","acceptable":[]},
+      {"difficulty":2,"prompt":"He flew too close to the Sun on wings of wax and feathers.","answer":"Icarus","acceptable":[]},
+      {"difficulty":3,"prompt":"This goddess of wisdom sprang fully armored from the head of Zeus.","answer":"Athena","acceptable":[]},
+      {"difficulty":4,"prompt":"Opening this woman's jar released every trouble into the world.","answer":"Pandora","acceptable":["Pandora's box"]},
+      {"difficulty":5,"prompt":"This messenger god wore winged sandals and a winged helmet.","answer":"Hermes","acceptable":[]}
     ]},
     { "title": "ASIA ON THE MAP", "tier": 2, "topic": "geography", "clues": [
-      { "prompt": "This is the most populous country in the world and its capital is Beijing.", "answer": "China", "acceptable": [] },
-      { "prompt": "This Southeast Asian country is home to Angkor Wat.", "answer": "Cambodia", "acceptable": [] },
-      { "prompt": "The Gobi Desert stretches across northern China and this landlocked country.", "answer": "Mongolia", "acceptable": [] },
-      { "prompt": "This tiny island nation at the tip of the Malay Peninsula is both a city and a country.", "answer": "Singapore", "acceptable": [] },
-      { "prompt": "This inland sea between Europe and Asia is the largest lake on Earth.", "answer": "The Caspian Sea", "acceptable": ["Caspian Sea", "Caspian"] }
+      {"difficulty":1,"prompt":"This is the most populous country in the world and its capital is Beijing.","answer":"China","acceptable":[]},
+      {"difficulty":2,"prompt":"This Southeast Asian country is home to Angkor Wat.","answer":"Cambodia","acceptable":[]},
+      {"difficulty":3,"prompt":"The Gobi Desert stretches across northern China and this landlocked country.","answer":"Mongolia","acceptable":[]},
+      {"difficulty":4,"prompt":"This tiny island nation at the tip of the Malay Peninsula is both a city and a country.","answer":"Singapore","acceptable":[]},
+      {"difficulty":5,"prompt":"This inland sea between Europe and Asia is the largest lake on Earth.","answer":"The Caspian Sea","acceptable":["Caspian Sea","Caspian"]}
     ]},
     { "title": "WORD ORIGINS", "tier": 2, "topic": "language", "clues": [
-      { "prompt": "This word for a big lizard comes from Greek words meaning 'terrible lizard'.", "answer": "Dinosaur", "acceptable": [] },
-      { "prompt": "'Sandwich' is named after an English earl who held this title and wanted to eat while playing cards.", "answer": "The Earl of Sandwich", "acceptable": ["Earl of Sandwich", "An earl"] },
-      { "prompt": "The word 'robot' entered English from a 1920s play written in this language.", "answer": "Czech", "acceptable": [] },
-      { "prompt": "'Muscle' comes from a Latin word meaning this small animal, because a flexed arm looks like one moving under the skin.", "answer": "Mouse", "acceptable": ["A mouse", "Little mouse"] },
-      { "prompt": "This word for a huge success comes from an old term for a smash hit at the box office.", "answer": "Blockbuster", "acceptable": [] }
+      {"difficulty":1,"prompt":"This word for a big lizard comes from Greek words meaning 'terrible lizard'.","answer":"Dinosaur","acceptable":[]},
+      {"difficulty":2,"prompt":"'Sandwich' is named after an English earl who held this title and wanted to eat while playing cards.","answer":"The Earl of Sandwich","acceptable":["Earl of Sandwich","An earl"]},
+      {"difficulty":3,"prompt":"The word 'robot' entered English from a 1920s play written in this language.","answer":"Czech","acceptable":[]},
+      {"difficulty":4,"prompt":"'Muscle' comes from a Latin word meaning this small animal, because a flexed arm looks like one moving under the skin.","answer":"Mouse","acceptable":["A mouse","Little mouse"]},
+      {"difficulty":5,"prompt":"This word for a huge success comes from an old term for a smash hit at the box office.","answer":"Blockbuster","acceptable":[]}
     ]},
     { "title": "GAME WORLDS", "tier": 2, "topic": "games", "clues": [
-      { "prompt": "Players race karts and throw shells in this Nintendo series.", "answer": "Mario Kart", "acceptable": [] },
-      { "prompt": "This blue hedgehog runs at supersonic speed for Sega.", "answer": "Sonic", "acceptable": ["Sonic the Hedgehog"] },
-      { "prompt": "In this farming game you inherit your grandfather's run-down plot in Stardew Valley.", "answer": "Stardew Valley", "acceptable": ["Stardew"] },
-      { "prompt": "This Nintendo series has villagers, a raccoon landlord, and a mounting debt.", "answer": "Animal Crossing", "acceptable": [] },
-      { "prompt": "Released in 1985, this arcade puzzle of falling blocks came out of the Soviet Union.", "answer": "Tetris", "acceptable": [] }
+      {"difficulty":1,"prompt":"Players race karts and throw shells in this Nintendo series.","answer":"Mario Kart","acceptable":[]},
+      {"difficulty":2,"prompt":"This blue hedgehog runs at supersonic speed for Sega.","answer":"Sonic","acceptable":["Sonic the Hedgehog"]},
+      {"difficulty":3,"prompt":"In this farming game you inherit your grandfather's run-down plot in Stardew Valley.","answer":"Stardew Valley","acceptable":["Stardew"]},
+      {"difficulty":4,"prompt":"This Nintendo series has villagers, a raccoon landlord, and a mounting debt.","answer":"Animal Crossing","acceptable":[]},
+      {"difficulty":5,"prompt":"Released in 1985, this arcade puzzle of falling blocks came out of the Soviet Union.","answer":"Tetris","acceptable":[]}
     ]},
     { "title": "THE SPORTING LIFE", "tier": 2, "topic": "sports", "clues": [
-      { "prompt": "This sport is played on ice with sticks and a puck.", "answer": "Hockey", "acceptable": ["Ice hockey"] },
-      { "prompt": "A score of zero in tennis goes by this word.", "answer": "Love", "acceptable": [] },
-      { "prompt": "In American football, crossing into the end zone is worth this many points.", "answer": "Six", "acceptable": ["6"] },
-      { "prompt": "This basketball player wore number 23 and won six championships in Chicago.", "answer": "Michael Jordan", "acceptable": ["Jordan"] },
-      { "prompt": "This term for one under par in golf is named after a bird.", "answer": "Birdie", "acceptable": ["A birdie"] }
+      {"difficulty":1,"prompt":"This sport is played on ice with sticks and a puck.","answer":"Hockey","acceptable":["Ice hockey"]},
+      {"difficulty":2,"prompt":"A score of zero in tennis goes by this word.","answer":"Love","acceptable":[]},
+      {"difficulty":3,"prompt":"In American football, crossing into the end zone is worth this many points.","answer":"Six","acceptable":["6"]},
+      {"difficulty":4,"prompt":"This basketball player wore number 23 and won six championships in Chicago.","answer":"Michael Jordan","acceptable":["Jordan"]},
+      {"difficulty":5,"prompt":"This term for one under par in golf is named after a bird.","answer":"Birdie","acceptable":["A birdie"]}
     ]}
   ],
   "finals": [
-    { "category": "TALL BUILDINGS", "prompt": "Rising over half a mile in Dubai, it has been the tallest building in the world since 2010.", "answer": "The Burj Khalifa", "acceptable": ["Burj Khalifa"] },
-    { "category": "THE ANIMAL WORLD", "prompt": "This African animal is the tallest in the world and has the same number of neck bones as a human.", "answer": "The giraffe", "acceptable": ["Giraffe"] },
-    { "category": "EXPLORERS", "prompt": "Sponsored by Spain in 1492, he reached the Caribbean while looking for a westward route to Asia.", "answer": "Christopher Columbus", "acceptable": ["Columbus"] },
-    { "category": "ISLANDS", "prompt": "The largest island on Earth, it is mostly covered in ice and is governed by Denmark.", "answer": "Greenland", "acceptable": [] },
-    { "category": "MUSIC HISTORY", "prompt": "This Austrian child prodigy wrote his first symphony at eight and 'The Magic Flute' before dying at 35.", "answer": "Mozart", "acceptable": ["Wolfgang Amadeus Mozart"] },
-    { "category": "INVENTIVE MINDS", "prompt": "This American founding father flew a kite in a thunderstorm and invented the lightning rod.", "answer": "Benjamin Franklin", "acceptable": ["Ben Franklin", "Franklin"] }
+    {"category":"TALL BUILDINGS","prompt":"Rising over half a mile in Dubai, it has been the tallest building in the world since 2010.","answer":"The Burj Khalifa","acceptable":["Burj Khalifa"]},
+    {"category":"THE ANIMAL WORLD","prompt":"This African animal is the tallest in the world and has the same number of neck bones as a human.","answer":"The giraffe","acceptable":["Giraffe"]},
+    {"category":"EXPLORERS","prompt":"Sponsored by Spain in 1492, he reached the Caribbean while looking for a westward route to Asia.","answer":"Christopher Columbus","acceptable":["Columbus"]},
+    {"category":"ISLANDS","prompt":"The largest island on Earth, it is mostly covered in ice and is governed by Denmark.","answer":"Greenland","acceptable":[]},
+    {"category":"MUSIC HISTORY","prompt":"This Austrian child prodigy wrote his first symphony at eight and 'The Magic Flute' before dying at 35.","answer":"Mozart","acceptable":["Wolfgang Amadeus Mozart"]},
+    {"category":"INVENTIVE MINDS","prompt":"This American founding father flew a kite in a thunderstorm and invented the lightning rod.","answer":"Benjamin Franklin","acceptable":["Ben Franklin","Franklin"]}
   ]
 }

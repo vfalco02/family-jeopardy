@@ -32,12 +32,22 @@ export const BANK_TOPICS = [
 
 export type BankTopic = (typeof BANK_TOPICS)[number]
 
+/** 1 = easiest ($200/$400) through 5 = hardest ($1000/$2000). */
+export type ClueDifficulty = 1 | 2 | 3 | 4 | 5
+
+export type BankClue = {
+  difficulty: ClueDifficulty
+  prompt: string
+  answer: string
+  acceptable: string[]
+}
+
 /** Tier 1 plays in round 1, tier 2 in Double Jeopardy. */
 export type BankCategory = {
   title: string
   tier: 1 | 2
   topic: string
-  clues: { prompt: string; answer: string; acceptable: string[] }[]
+  clues: BankClue[]
 }
 
 export type BankFinal = {
@@ -116,16 +126,21 @@ const draw = (pool: BankCategory[], count: number, usage: Usage): BankCategory[]
 }
 
 const toRound = (cats: BankCategory[], round: number): Category[] =>
-  cats.map((c) => ({
-    title: c.title,
-    clues: c.clues.map((q, i) => ({
-      value: ROUND_VALUES[round]![i]!,
-      prompt: q.prompt,
-      answer: q.answer,
-      acceptable: q.acceptable,
-      played: false,
-    })),
-  }))
+  cats.map((c) => {
+    const ordered = c.clues
+      .map((q, idx) => ({ q, slot: q.difficulty ?? idx + 1, idx }))
+      .sort((a, b) => a.slot - b.slot || a.idx - b.idx)
+    return {
+      title: c.title,
+      clues: ordered.map(({ q }, i) => ({
+        value: ROUND_VALUES[round]![i]!,
+        prompt: q.prompt,
+        answer: q.answer,
+        acceptable: q.acceptable,
+        played: false,
+      })),
+    }
+  })
 
 export type AssembledBoard = { id: string; rounds: Category[][]; final: BankFinal }
 

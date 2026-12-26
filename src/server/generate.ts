@@ -4,7 +4,7 @@ import Anthropic from '@anthropic-ai/sdk'
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod'
 import { z } from 'zod'
 import { ROUND_VALUES, type Category } from '../shared/types.js'
-import { BANK_TOPICS, loadBank, saveBankPack, type BankCategory } from './bank.js'
+import { BANK_TOPICS, loadBank, saveBankPack, type BankCategory, type ClueDifficulty } from './bank.js'
 import { builtInContent } from './sampleBoard.js'
 
 const dataDir = () =>
@@ -19,6 +19,7 @@ const ledgerFile = () => resolve(dataDir(), 'ledger.json')
  * less thing the model can get wrong, and the board layout depends on them.
  */
 const GenClue = z.object({
+  difficulty: z.number().int().min(1).max(5),
   prompt: z.string(),
   answer: z.string(),
   acceptable: z.array(z.string()),
@@ -139,7 +140,7 @@ The players are children and teenagers aged 9 to 15, playing alongside their par
 House style:
 - A clue is a STATEMENT, not a question. "This planet is closest to the Sun." — not "Which planet is closest to the Sun?"
 - The answer is a short, concrete person, place, thing or term. Never a sentence, never a list.
-- Within a category the five clues run strictly easiest to hardest.
+- Within a category the five clues run strictly easiest to hardest, tagged with "difficulty" 1 (easiest, $200/$400) through 5 (hardest, $1000/$2000).
 - Round 2 is harder than round 1 across the board — its dollar values are doubled.
 - "acceptable" holds other phrasings a host should count as correct: shortenings, common alternate names, a first name where the surname alone would do. Empty array when the answer only has one sensible form.
 - Category titles are ALL CAPS and at most 22 characters, because they have to fit a TV grid.
@@ -205,7 +206,13 @@ export const validate = (game: GenGame, ledger: Ledger): string[] => {
       if (bannedCats.has(catKey)) problems.push(`category "${cat.title}" was used in a recent game`)
       if (seenCats.has(catKey)) problems.push(`category "${cat.title}" appears twice in this game`)
       seenCats.add(catKey)
+      const diffs = new Set<number>()
       for (const clue of cat.clues) {
+        if (!Number.isInteger(clue.difficulty) || clue.difficulty < 1 || clue.difficulty > 5)
+          problems.push(`clue "${clue.answer}" in "${cat.title}" has invalid difficulty`)
+        else if (diffs.has(clue.difficulty))
+          problems.push(`duplicate difficulty ${clue.difficulty} in "${cat.title}"`)
+        else diffs.add(clue.difficulty)
         if (!clue.prompt.trim() || !clue.answer.trim())
           problems.push(`empty clue or answer in "${cat.title}"`)
         if (clue.prompt.trim().endsWith('?'))
@@ -239,16 +246,19 @@ export const validate = (game: GenGame, ledger: Ledger): string[] => {
 
 const toBoard = (game: GenGame, topics: string): GeneratedBoard => {
   const build = (cats: GenGame['round1'], round: number): Category[] =>
-    cats.map((c) => ({
-      title: c.title.toUpperCase(),
-      clues: c.clues.map((q, i) => ({
-        value: ROUND_VALUES[round]![i]!,
-        prompt: q.prompt,
-        answer: q.answer,
-        acceptable: q.acceptable,
-        played: false,
-      })),
-    }))
+    cats.map((c) => {
+      const ordered = [...c.clues].sort((a, b) => a.difficulty - b.difficulty)
+      return {
+        title: c.title.toUpperCase(),
+        clues: ordered.map((q, i) => ({
+          value: ROUND_VALUES[round]![i]!,
+          prompt: q.prompt,
+          answer: q.answer,
+          acceptable: q.acceptable,
+          played: false,
+        })),
+      }
+    })
 
   return {
     id: `${new Date().toISOString().slice(0, 19).replace(/[:T]/g, '')}-${Math.random().toString(36).slice(2, 6)}`,
@@ -313,7 +323,14 @@ export async function generateGame(topics = '', onProgress?: (s: string) => void
           title: c.title.toUpperCase(),
           tier,
           topic: c.topic,
-          clues: c.clues.map(({ prompt, answer, acceptable }) => ({ prompt, answer, acceptable })),
+          clues: [...c.clues]
+            .sort((a, b) => a.difficulty - b.difficulty)
+            .map(({ difficulty, prompt, answer, acceptable }) => ({
+              difficulty: difficulty as ClueDifficulty,
+              prompt,
+              answer,
+              acceptable,
+            })),
         }))
       saveBankPack(`gen-${board.id}.json`, {
         categories: [...toBankCats(game.round1, 1), ...toBankCats(game.round2, 2)],

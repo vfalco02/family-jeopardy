@@ -1,94 +1,94 @@
 {
   "categories": [
     { "title": "OUTER SPACE FACTS", "tier": 1, "topic": "space", "clues": [
-      { "prompt": "Famous for its wide rings of ice and rock, this gas giant is the sixth planet from the Sun.", "answer": "Saturn", "acceptable": [] },
-      { "prompt": "The largest planet in our solar system, it is home to the swirling Great Red Spot.", "answer": "Jupiter", "acceptable": [] },
-      { "prompt": "This tiny cratered world is the closest planet to the Sun.", "answer": "Mercury", "acceptable": [] },
-      { "prompt": "This icy visitor grows a glowing tail whenever its orbit swings close to the Sun.", "answer": "A comet", "acceptable": ["Comet"] },
-      { "prompt": "Once called the ninth planet, this icy dwarf world orbits out in the Kuiper Belt.", "answer": "Pluto", "acceptable": [] }
+      {"difficulty":1,"prompt":"Famous for its wide rings of ice and rock, this gas giant is the sixth planet from the Sun.","answer":"Saturn","acceptable":[]},
+      {"difficulty":2,"prompt":"The largest planet in our solar system, it is home to the swirling Great Red Spot.","answer":"Jupiter","acceptable":[]},
+      {"difficulty":3,"prompt":"This tiny cratered world is the closest planet to the Sun.","answer":"Mercury","acceptable":[]},
+      {"difficulty":4,"prompt":"This icy visitor grows a glowing tail whenever its orbit swings close to the Sun.","answer":"A comet","acceptable":["Comet"]},
+      {"difficulty":5,"prompt":"Once called the ninth planet, this icy dwarf world orbits out in the Kuiper Belt.","answer":"Pluto","acceptable":[]}
     ]},
     { "title": "WORLD CUISINE", "tier": 1, "topic": "food", "clues": [
-      { "prompt": "Folded tortillas filled with seasoned meat, cheese, and salsa are this Mexican favorite.", "answer": "Tacos", "acceptable": ["A taco", "Taco"] },
-      { "prompt": "Long, thin Italian noodles often topped with marinara sauce and meatballs go by this name.", "answer": "Spaghetti", "acceptable": [] },
-      { "prompt": "Steamed or pan-fried pockets of dough stuffed with meat or vegetables are known as these.", "answer": "Dumplings", "acceptable": ["A dumpling", "Dumpling", "Potstickers"] },
-      { "prompt": "This Japanese noodle soup is served in a rich savory broth with scallions and a soft-boiled egg.", "answer": "Ramen", "acceptable": [] },
-      { "prompt": "This Spanish rice dish is cooked in a wide shallow pan with saffron, vegetables, and seafood or chicken.", "answer": "Paella", "acceptable": [] }
+      {"difficulty":1,"prompt":"Folded tortillas filled with seasoned meat, cheese, and salsa are this Mexican favorite.","answer":"Tacos","acceptable":["A taco","Taco"]},
+      {"difficulty":2,"prompt":"Long, thin Italian noodles often topped with marinara sauce and meatballs go by this name.","answer":"Spaghetti","acceptable":[]},
+      {"difficulty":3,"prompt":"Steamed or pan-fried pockets of dough stuffed with meat or vegetables are known as these.","answer":"Dumplings","acceptable":["A dumpling","Dumpling","Potstickers"]},
+      {"difficulty":4,"prompt":"This Japanese noodle soup is served in a rich savory broth with scallions and a soft-boiled egg.","answer":"Ramen","acceptable":[]},
+      {"difficulty":5,"prompt":"This Spanish rice dish is cooked in a wide shallow pan with saffron, vegetables, and seafood or chicken.","answer":"Paella","acceptable":[]}
     ]},
     { "title": "WINTER WONDERLAND", "tier": 1, "topic": "nature", "clues": [
-      { "prompt": "This huge white Arctic bear has black skin under its fur to soak up warmth.", "answer": "A polar bear", "acceptable": ["Polar bear"] },
-      { "prompt": "Every one of these falling ice crystals forms with six sides and a unique pattern.", "answer": "A snowflake", "acceptable": ["Snowflake"] },
-      { "prompt": "This slow-moving river of compacted snow and ice carves deep valleys over centuries.", "answer": "A glacier", "acceptable": ["Glacier"] },
-      { "prompt": "Glowing curtains of green and purple light dancing across polar night skies are called this.", "answer": "The Northern Lights", "acceptable": ["Northern Lights", "Aurora borealis", "Aurora"] },
-      { "prompt": "Bears, groundhogs, and hedgehogs survive freezing winters by entering this deep energy-saving sleep.", "answer": "Hibernation", "acceptable": [] }
+      {"difficulty":1,"prompt":"This huge white Arctic bear has black skin under its fur to soak up warmth.","answer":"A polar bear","acceptable":["Polar bear"]},
+      {"difficulty":2,"prompt":"Every one of these falling ice crystals forms with six sides and a unique pattern.","answer":"A snowflake","acceptable":["Snowflake"]},
+      {"difficulty":3,"prompt":"This slow-moving river of compacted snow and ice carves deep valleys over centuries.","answer":"A glacier","acceptable":["Glacier"]},
+      {"difficulty":4,"prompt":"Glowing curtains of green and purple light dancing across polar night skies are called this.","answer":"The Northern Lights","acceptable":["Northern Lights","Aurora borealis","Aurora"]},
+      {"difficulty":5,"prompt":"Bears, groundhogs, and hedgehogs survive freezing winters by entering this deep energy-saving sleep.","answer":"Hibernation","acceptable":[]}
     ]},
     { "title": "ANIMATED HITS", "tier": 1, "topic": "screen", "clues": [
-      { "prompt": "This grumpy green ogre just wants to be left alone in his swamp with Donkey.", "answer": "Shrek", "acceptable": [] },
-      { "prompt": "Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.", "answer": "The Minions", "acceptable": ["Minions", "Minion"] },
-      { "prompt": "A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.", "answer": "How to Train Your Dragon", "acceptable": [] },
-      { "prompt": "Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.", "answer": "Zootopia", "acceptable": [] },
-      { "prompt": "In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.", "answer": "Spider-Man: Into the Spider-Verse", "acceptable": ["Into the Spider-Verse", "Spider-Verse"] }
+      {"difficulty":1,"prompt":"This grumpy green ogre just wants to be left alone in his swamp with Donkey.","answer":"Shrek","acceptable":[]},
+      {"difficulty":2,"prompt":"Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.","answer":"The Minions","acceptable":["Minions","Minion"]},
+      {"difficulty":3,"prompt":"A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.","answer":"How to Train Your Dragon","acceptable":[]},
+      {"difficulty":4,"prompt":"Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.","answer":"Zootopia","acceptable":[]},
+      {"difficulty":5,"prompt":"In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.","answer":"Spider-Man: Into the Spider-Verse","acceptable":["Into the Spider-Verse","Spider-Verse"]}
     ]},
     { "title": "BODY SHOP", "tier": 1, "topic": "science", "clues": [
-      { "prompt": "This fist-sized muscular organ pumps blood around your entire body day and night.", "answer": "The heart", "acceptable": ["Heart"] },
-      { "prompt": "This pair of spongy organs in your chest fills with air every time you breathe.", "answer": "The lungs", "acceptable": ["Lungs", "Lung"] },
-      { "prompt": "Tiny sensors on your tongue let you detect sweet, salty, sour, and bitter flavors.", "answer": "Taste buds", "acceptable": ["Taste bud"] },
-      { "prompt": "This strong cord at the back of your ankle is named after a legendary Greek warrior.", "answer": "The Achilles tendon", "acceptable": ["Achilles tendon", "Achilles"] },
-      { "prompt": "This hard, shiny white outer layer covering your teeth is the strongest substance in your body.", "answer": "Enamel", "acceptable": ["Tooth enamel"] }
+      {"difficulty":1,"prompt":"This fist-sized muscular organ pumps blood around your entire body day and night.","answer":"The heart","acceptable":["Heart"]},
+      {"difficulty":2,"prompt":"This pair of spongy organs in your chest fills with air every time you breathe.","answer":"The lungs","acceptable":["Lungs","Lung"]},
+      {"difficulty":3,"prompt":"Tiny sensors on your tongue let you detect sweet, salty, sour, and bitter flavors.","answer":"Taste buds","acceptable":["Taste bud"]},
+      {"difficulty":4,"prompt":"This strong cord at the back of your ankle is named after a legendary Greek warrior.","answer":"The Achilles tendon","acceptable":["Achilles tendon","Achilles"]},
+      {"difficulty":5,"prompt":"This hard, shiny white outer layer covering your teeth is the strongest substance in your body.","answer":"Enamel","acceptable":["Tooth enamel"]}
     ]},
     { "title": "STORYBOOK HEROES", "tier": 1, "topic": "books", "clues": [
-      { "prompt": "This honey-loving bear lives in the Hundred Acre Wood with Piglet and Tigger.", "answer": "Winnie-the-Pooh", "acceptable": ["Winnie the Pooh", "Pooh"] },
-      { "prompt": "This boy who refuses to grow up flies to Neverland alongside Tinker Bell.", "answer": "Peter Pan", "acceptable": [] },
-      { "prompt": "Roald Dahl created this brilliant young bookworm who discovers she can move objects with her mind.", "answer": "Matilda", "acceptable": [] },
-      { "prompt": "Four siblings step through an old wardrobe into a snowy magical kingdom in this C.S. Lewis series.", "answer": "The Chronicles of Narnia", "acceptable": ["Narnia", "The Lion, the Witch and the Wardrobe"] },
-      { "prompt": "This sharp Victorian detective lives at 221B Baker Street with his partner Dr. Watson.", "answer": "Sherlock Holmes", "acceptable": ["Holmes"] }
+      {"difficulty":1,"prompt":"This honey-loving bear lives in the Hundred Acre Wood with Piglet and Tigger.","answer":"Winnie-the-Pooh","acceptable":["Winnie the Pooh","Pooh"]},
+      {"difficulty":2,"prompt":"This boy who refuses to grow up flies to Neverland alongside Tinker Bell.","answer":"Peter Pan","acceptable":[]},
+      {"difficulty":3,"prompt":"Roald Dahl created this brilliant young bookworm who discovers she can move objects with her mind.","answer":"Matilda","acceptable":[]},
+      {"difficulty":4,"prompt":"Four siblings step through an old wardrobe into a snowy magical kingdom in this C.S. Lewis series.","answer":"The Chronicles of Narnia","acceptable":["Narnia","The Lion, the Witch and the Wardrobe"]},
+      {"difficulty":5,"prompt":"This sharp Victorian detective lives at 221B Baker Street with his partner Dr. Watson.","answer":"Sherlock Holmes","acceptable":["Holmes"]}
     ]},
     { "title": "DC COMICS WORLD", "tier": 2, "topic": "comics", "clues": [
-      { "prompt": "This Scarlet Speedster taps into the Speed Force to outrun lightning.", "answer": "The Flash", "acceptable": ["Flash", "Barry Allen"] },
-      { "prompt": "With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.", "answer": "The Joker", "acceptable": ["Joker"] },
-      { "prompt": "This Atlantean hero commands sea creatures and wields a golden trident.", "answer": "Aquaman", "acceptable": ["Arthur Curry"] },
-      { "prompt": "Glowing green fragments of Superman's destroyed home planet drain his powers.", "answer": "Kryptonite", "acceptable": [] },
-      { "prompt": "Members of this intergalactic police force create solid emerald constructs using willpower rings.", "answer": "The Green Lantern Corps", "acceptable": ["Green Lantern", "Green Lanterns"] }
+      {"difficulty":1,"prompt":"This Scarlet Speedster taps into the Speed Force to outrun lightning.","answer":"The Flash","acceptable":["Flash","Barry Allen"]},
+      {"difficulty":2,"prompt":"With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.","answer":"The Joker","acceptable":["Joker"]},
+      {"difficulty":3,"prompt":"This Atlantean hero commands sea creatures and wields a golden trident.","answer":"Aquaman","acceptable":["Arthur Curry"]},
+      {"difficulty":4,"prompt":"Glowing green fragments of Superman's destroyed home planet drain his powers.","answer":"Kryptonite","acceptable":[]},
+      {"difficulty":5,"prompt":"Members of this intergalactic police force create solid emerald constructs using willpower rings.","answer":"The Green Lantern Corps","acceptable":["Green Lantern","Green Lanterns"]}
     ]},
     { "title": "SOUTH AMERICA", "tier": 2, "topic": "geography", "clues": [
-      { "prompt": "Famous for Carnival in Rio de Janeiro, this is the largest country in South America.", "answer": "Brazil", "acceptable": [] },
-      { "prompt": "Stretching more than 2,600 miles down the western coast, this long narrow country borders the Pacific.", "answer": "Chile", "acceptable": [] },
-      { "prompt": "This country takes its name from the imaginary line around Earth's middle that runs right through it.", "answer": "Ecuador", "acceptable": [] },
-      { "prompt": "This large coastal capital of Peru shares its name with a pale green bean.", "answer": "Lima", "acceptable": [] },
-      { "prompt": "Stretching across northern Chile, this plateau is the driest non-polar desert on Earth.", "answer": "The Atacama Desert", "acceptable": ["Atacama", "Atacama Desert"] }
+      {"difficulty":1,"prompt":"Famous for Carnival in Rio de Janeiro, this is the largest country in South America.","answer":"Brazil","acceptable":[]},
+      {"difficulty":2,"prompt":"Stretching more than 2,600 miles down the western coast, this long narrow country borders the Pacific.","answer":"Chile","acceptable":[]},
+      {"difficulty":3,"prompt":"This country takes its name from the imaginary line around Earth's middle that runs right through it.","answer":"Ecuador","acceptable":[]},
+      {"difficulty":4,"prompt":"This large coastal capital of Peru shares its name with a pale green bean.","answer":"Lima","acceptable":[]},
+      {"difficulty":5,"prompt":"Stretching across northern Chile, this plateau is the driest non-polar desert on Earth.","answer":"The Atacama Desert","acceptable":["Atacama","Atacama Desert"]}
     ]},
     { "title": "HOW STUFF WORKS", "tier": 2, "topic": "tech", "clues": [
-      { "prompt": "This kitchen appliance heats food quickly by vibrating water molecules with invisible waves.", "answer": "A microwave", "acceptable": ["Microwave", "Microwave oven"] },
-      { "prompt": "Satellites orbiting Earth pinpoint your phone's location on a map using this three-letter system.", "answer": "GPS", "acceptable": ["Global Positioning System"] },
-      { "prompt": "Panels mounted on rooftops turn sunlight directly into electricity using silicon cells called these.", "answer": "Solar panels", "acceptable": ["Solar cells", "Photovoltaic cells", "Solar panel"] },
-      { "prompt": "Ships and submarines bounce sound pulses through water to map the ocean floor using this technology.", "answer": "Sonar", "acceptable": [] },
-      { "prompt": "Named after a 10th-century Danish king, this short-range wireless tech connects headphones to phones.", "answer": "Bluetooth", "acceptable": [] }
+      {"difficulty":1,"prompt":"This kitchen appliance heats food quickly by vibrating water molecules with invisible waves.","answer":"A microwave","acceptable":["Microwave","Microwave oven"]},
+      {"difficulty":2,"prompt":"Satellites orbiting Earth pinpoint your phone's location on a map using this three-letter system.","answer":"GPS","acceptable":["Global Positioning System"]},
+      {"difficulty":3,"prompt":"Panels mounted on rooftops turn sunlight directly into electricity using silicon cells called these.","answer":"Solar panels","acceptable":["Solar cells","Photovoltaic cells","Solar panel"]},
+      {"difficulty":4,"prompt":"Ships and submarines bounce sound pulses through water to map the ocean floor using this technology.","answer":"Sonar","acceptable":[]},
+      {"difficulty":5,"prompt":"Named after a 10th-century Danish king, this short-range wireless tech connects headphones to phones.","answer":"Bluetooth","acceptable":[]}
     ]},
     { "title": "POP MUSIC ICONS", "tier": 2, "topic": "music", "clues": [
-      { "prompt": "Fans known as Swifties packed stadiums worldwide for her record-breaking Eras Tour.", "answer": "Taylor Swift", "acceptable": ["Swift"] },
-      { "prompt": "Known as the King of Pop, he popularized the moonwalk and released 'Thriller'.", "answer": "Michael Jackson", "acceptable": ["Jackson"] },
-      { "prompt": "Known as the King of Rock and Roll, he made Graceland famous and recorded 'Jailhouse Rock'.", "answer": "Elvis Presley", "acceptable": ["Elvis"] },
-      { "prompt": "This superstar singer from Houston rose to fame in Destiny's Child before releasing 'Lemonade'.", "answer": "Beyoncé", "acceptable": ["Beyonce"] },
-      { "prompt": "This Swedish quartet won Eurovision in 1974 and recorded 'Dancing Queen' and 'Mamma Mia'.", "answer": "ABBA", "acceptable": [] }
+      {"difficulty":1,"prompt":"Fans known as Swifties packed stadiums worldwide for her record-breaking Eras Tour.","answer":"Taylor Swift","acceptable":["Swift"]},
+      {"difficulty":2,"prompt":"Known as the King of Pop, he popularized the moonwalk and released 'Thriller'.","answer":"Michael Jackson","acceptable":["Jackson"]},
+      {"difficulty":3,"prompt":"Known as the King of Rock and Roll, he made Graceland famous and recorded 'Jailhouse Rock'.","answer":"Elvis Presley","acceptable":["Elvis"]},
+      {"difficulty":4,"prompt":"This superstar singer from Houston rose to fame in Destiny's Child before releasing 'Lemonade'.","answer":"Beyoncé","acceptable":["Beyonce"]},
+      {"difficulty":5,"prompt":"This Swedish quartet won Eurovision in 1974 and recorded 'Dancing Queen' and 'Mamma Mia'.","answer":"ABBA","acceptable":[]}
     ]},
     { "title": "WORLD HISTORY", "tier": 2, "topic": "history", "clues": [
-      { "prompt": "In 1789 citizens of Paris stormed this fortress-prison, igniting the French Revolution.", "answer": "The Bastille", "acceptable": ["Bastille"] },
-      { "prompt": "This Venetian merchant traveled to Asia in the 1200s and wrote a famous account of Kublai Khan's court.", "answer": "Marco Polo", "acceptable": [] },
-      { "prompt": "This cultural rebirth began in Italy in the 1300s and produced Leonardo da Vinci and Michelangelo.", "answer": "The Renaissance", "acceptable": ["Renaissance"] },
-      { "prompt": "Signed in England in 1215, this historic charter placed legal limits on a king's power.", "answer": "The Magna Carta", "acceptable": ["Magna Carta"] },
-      { "prompt": "In 1519 Ferdinand Magellan launched the first expedition to do this all the way around Earth.", "answer": "Circumnavigate", "acceptable": ["Sail around the world", "Circumnavigate the globe", "Circumnavigation"] }
+      {"difficulty":1,"prompt":"In 1789 citizens of Paris stormed this fortress-prison, igniting the French Revolution.","answer":"The Bastille","acceptable":["Bastille"]},
+      {"difficulty":2,"prompt":"This Venetian merchant traveled to Asia in the 1200s and wrote a famous account of Kublai Khan's court.","answer":"Marco Polo","acceptable":[]},
+      {"difficulty":3,"prompt":"This cultural rebirth began in Italy in the 1300s and produced Leonardo da Vinci and Michelangelo.","answer":"The Renaissance","acceptable":["Renaissance"]},
+      {"difficulty":4,"prompt":"Signed in England in 1215, this historic charter placed legal limits on a king's power.","answer":"The Magna Carta","acceptable":["Magna Carta"]},
+      {"difficulty":5,"prompt":"In 1519 Ferdinand Magellan launched the first expedition to do this all the way around Earth.","answer":"Circumnavigate","acceptable":["Sail around the world","Circumnavigate the globe","Circumnavigation"]}
     ]},
     { "title": "NINTENDO CLASSICS", "tier": 2, "topic": "games", "clues": [
-      { "prompt": "Mario's taller, green-capped younger brother hunts ghosts in 'Luigi's Mansion'.", "answer": "Luigi", "acceptable": [] },
-      { "prompt": "This round pink Nintendo hero inhales enemies to copy their powers.", "answer": "Kirby", "acceptable": [] },
-      { "prompt": "This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.", "answer": "Donkey Kong", "acceptable": ["DK"] },
-      { "prompt": "Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.", "answer": "Super Smash Bros.", "acceptable": ["Smash Bros", "Super Smash Brothers", "Smash"] },
-      { "prompt": "Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.", "answer": "Metroid", "acceptable": [] }
+      {"difficulty":1,"prompt":"Mario's taller, green-capped younger brother hunts ghosts in 'Luigi's Mansion'.","answer":"Luigi","acceptable":[]},
+      {"difficulty":2,"prompt":"This round pink Nintendo hero inhales enemies to copy their powers.","answer":"Kirby","acceptable":[]},
+      {"difficulty":3,"prompt":"This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.","answer":"Donkey Kong","acceptable":["DK"]},
+      {"difficulty":4,"prompt":"Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.","answer":"Super Smash Bros.","acceptable":["Smash Bros","Super Smash Brothers","Smash"]},
+      {"difficulty":5,"prompt":"Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.","answer":"Metroid","acceptable":[]}
     ]}
   ],
   "finals": [
-    { "category": "WORLD CAPITALS", "prompt": "Home to the Louvre and the Seine River, this European capital is nicknamed the City of Light.", "answer": "Paris", "acceptable": [] },
-    { "category": "OCEAN GIANTS", "prompt": "Despite its fierce-sounding name, this spotted creature is the largest fish in the ocean and eats only tiny plankton.", "answer": "The whale shark", "acceptable": ["Whale shark"] },
-    { "category": "THE NIGHT SKY", "prompt": "Sailors navigated the northern seas for centuries by spotting this bright star at the tip of the Little Dipper's handle.", "answer": "Polaris", "acceptable": ["The North Star", "North Star"] },
-    { "category": "FAMOUS INVENTORS", "prompt": "A painter, sculptor, and engineer of the Italian Renaissance, he filled notebooks with early designs for flying machines and submarines.", "answer": "Leonardo da Vinci", "acceptable": ["Da Vinci", "Leonardo"] }
+    {"category":"WORLD CAPITALS","prompt":"Home to the Louvre and the Seine River, this European capital is nicknamed the City of Light.","answer":"Paris","acceptable":[]},
+    {"category":"OCEAN GIANTS","prompt":"Despite its fierce-sounding name, this spotted creature is the largest fish in the ocean and eats only tiny plankton.","answer":"The whale shark","acceptable":["Whale shark"]},
+    {"category":"THE NIGHT SKY","prompt":"Sailors navigated the northern seas for centuries by spotting this bright star at the tip of the Little Dipper's handle.","answer":"Polaris","acceptable":["The North Star","North Star"]},
+    {"category":"FAMOUS INVENTORS","prompt":"A painter, sculptor, and engineer of the Italian Renaissance, he filled notebooks with early designs for flying machines and submarines.","answer":"Leonardo da Vinci","acceptable":["Da Vinci","Leonardo"]}
   ]
 }

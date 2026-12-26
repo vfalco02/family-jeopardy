@@ -18,13 +18,26 @@ for (const cat of bank.categories) {
   if (seenTitle.has(cat.title)) problems.push(`${cat.title}: duplicate category title`)
   seenTitle.add(cat.title)
 
+  const seenDiff = new Set<number>()
   for (const clue of cat.clues) {
+    if (!Number.isInteger(clue.difficulty) || clue.difficulty < 1 || clue.difficulty > 5) {
+      problems.push(`${cat.title}: clue "${clue.answer}" has invalid difficulty ${String(clue.difficulty)} (needs 1–5)`)
+    } else if (seenDiff.has(clue.difficulty)) {
+      problems.push(`${cat.title}: duplicate difficulty ${clue.difficulty} ("${clue.answer}")`)
+    } else {
+      seenDiff.add(clue.difficulty)
+    }
     if (!clue.prompt.trim() || !clue.answer.trim()) problems.push(`${cat.title}: empty prompt or answer`)
     if (clue.prompt.trim().endsWith('?')) problems.push(`${cat.title}: "${clue.prompt}" is phrased as a question`)
     const key = normalizeAnswer(clue.answer)
     const prev = seenAnswer.get(key)
     if (prev) problems.push(`duplicate answer: "${clue.answer}" (${cat.title}) vs "${prev}"`)
     else seenAnswer.set(key, `${clue.answer} (${cat.title})`)
+  }
+  if (cat.clues.length === 5 && seenDiff.size === 5) {
+    for (let d = 1; d <= 5; d++) {
+      if (!seenDiff.has(d)) problems.push(`${cat.title}: missing difficulty ${d}`)
+    }
   }
 }
 

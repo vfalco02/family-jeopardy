@@ -1,497 +1,94 @@
 {
   "categories": [
-    {
-      "title": "ANIMAL PLANET",
-      "tier": 1,
-      "topic": "nature",
-      "clues": [
-        {
-          "prompt": "The male of this big African cat grows a thick mane around his head.",
-          "answer": "The lion",
-          "acceptable": [
-            "Lion"
-          ]
-        },
-        {
-          "prompt": "This black-and-white bird cannot fly, but it swims and huddles in Antarctica.",
-          "answer": "The penguin",
-          "acceptable": [
-            "Penguin"
-          ]
-        },
-        {
-          "prompt": "This lizard is famous for changing color to match its surroundings.",
-          "answer": "The chameleon",
-          "acceptable": [
-            "Chameleon"
-          ]
-        },
-        {
-          "prompt": "The fastest animal on land, it can hit 70 miles an hour in short bursts.",
-          "answer": "The cheetah",
-          "acceptable": [
-            "Cheetah"
-          ]
-        },
-        {
-          "prompt": "It spends its days in African rivers, and its closest living relative is the whale.",
-          "answer": "The hippopotamus",
-          "acceptable": [
-            "Hippo",
-            "Hippopotamus"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "SATURDAY CARTOONS",
-      "tier": 1,
-      "topic": "screen",
-      "clues": [
-        {
-          "prompt": "This yellow sponge lives in a pineapple under the sea.",
-          "answer": "SpongeBob SquarePants",
-          "acceptable": [
-            "SpongeBob"
-          ]
-        },
-        {
-          "prompt": "Phineas builds summer inventions with this stepbrother while their platypus fights evil.",
-          "answer": "Ferb",
-          "acceptable": []
-        },
-        {
-          "prompt": "A boy named Finn and a stretchy dog named Jake explore the Land of Ooo in this show.",
-          "answer": "Adventure Time",
-          "acceptable": []
-        },
-        {
-          "prompt": "Aang is the last Airbender in this Nickelodeon series.",
-          "answer": "Avatar: The Last Airbender",
-          "acceptable": [
-            "Avatar"
-          ]
-        },
-        {
-          "prompt": "In this Cartoon Network show, a boy inherits his mother's gem and her powers.",
-          "answer": "Steven Universe",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "THE SOLAR SYSTEM",
-      "tier": 1,
-      "topic": "space",
-      "clues": [
-        {
-          "prompt": "It is Earth's only natural satellite.",
-          "answer": "The Moon",
-          "acceptable": [
-            "Moon"
-          ]
-        },
-        {
-          "prompt": "Dusty and red, this neighbor of Earth is nicknamed the Red Planet.",
-          "answer": "Mars",
-          "acceptable": []
-        },
-        {
-          "prompt": "Almost exactly the size of Earth, it is the hottest planet in the solar system.",
-          "answer": "Venus",
-          "acceptable": []
-        },
-        {
-          "prompt": "This belt of rocky leftovers orbits between Mars and Jupiter.",
-          "answer": "The asteroid belt",
-          "acceptable": [
-            "Asteroid belt"
-          ]
-        },
-        {
-          "prompt": "Tipped over on its side, this ice giant rolls around the Sun like a barrel.",
-          "answer": "Uranus",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "AROUND THE WORLD",
-      "tier": 1,
-      "topic": "geography",
-      "clues": [
-        {
-          "prompt": "Kangaroos and koalas live in the wild only on this country-sized continent.",
-          "answer": "Australia",
-          "acceptable": []
-        },
-        {
-          "prompt": "This South American river shares its name with the rainforest around it.",
-          "answer": "The Amazon",
-          "acceptable": [
-            "Amazon",
-            "Amazon River"
-          ]
-        },
-        {
-          "prompt": "Mount Everest sits on the border of China and this country.",
-          "answer": "Nepal",
-          "acceptable": []
-        },
-        {
-          "prompt": "Stretching across northern Africa, it is the largest hot desert on Earth.",
-          "answer": "The Sahara",
-          "acceptable": [
-            "Sahara",
-            "Sahara Desert"
-          ]
-        },
-        {
-          "prompt": "Made of more than 17,000 islands, this country has its capital at Jakarta.",
-          "answer": "Indonesia",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "IN THE KITCHEN",
-      "tier": 1,
-      "topic": "food",
-      "clues": [
-        {
-          "prompt": "Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.",
-          "answer": "Corn",
-          "acceptable": [
-            "Maize"
-          ]
-        },
-        {
-          "prompt": "This Italian favorite is a flat round of dough baked with sauce and cheese on top.",
-          "answer": "Pizza",
-          "acceptable": []
-        },
-        {
-          "prompt": "Chocolate is made from the roasted beans of this tropical tree.",
-          "answer": "Cacao",
-          "acceptable": [
-            "Cocoa",
-            "The cacao tree"
-          ]
-        },
-        {
-          "prompt": "This Japanese dish rolls rice and raw fish up in a sheet of seaweed.",
-          "answer": "Sushi",
-          "acceptable": []
-        },
-        {
-          "prompt": "Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.",
-          "answer": "Saffron",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "SPORTS BALL",
-      "tier": 1,
-      "topic": "sports",
-      "clues": [
-        {
-          "prompt": "You score in this sport by putting a ball through a hoop ten feet off the floor.",
-          "answer": "Basketball",
-          "acceptable": []
-        },
-        {
-          "prompt": "A hat trick means scoring three of these in one game of hockey or soccer.",
-          "answer": "Goals",
-          "acceptable": [
-            "Goal"
-          ]
-        },
-        {
-          "prompt": "Held every four years, these games use a logo of five interlocking rings.",
-          "answer": "The Olympics",
-          "acceptable": [
-            "Olympics",
-            "The Olympic Games"
-          ]
-        },
-        {
-          "prompt": "In baseball, three strikes gives the batter one of these.",
-          "answer": "A strikeout",
-          "acceptable": [
-            "Strikeout"
-          ]
-        },
-        {
-          "prompt": "Every four years this tournament crowns the champion nation of soccer.",
-          "answer": "The World Cup",
-          "acceptable": [
-            "World Cup"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "MARVEL UNIVERSE",
-      "tier": 2,
-      "topic": "screen",
-      "clues": [
-        {
-          "prompt": "Bitten by a radioactive spider, this teenager swings between New York skyscrapers.",
-          "answer": "Spider-Man",
-          "acceptable": [
-            "Spiderman",
-            "Peter Parker"
-          ]
-        },
-        {
-          "prompt": "Trapped in a cave, Tony Stark builds the first suit of armor and becomes this hero.",
-          "answer": "Iron Man",
-          "acceptable": []
-        },
-        {
-          "prompt": "This Asgardian swings the hammer Mjolnir and calls down lightning.",
-          "answer": "Thor",
-          "acceptable": []
-        },
-        {
-          "prompt": "T'Challa rules this hidden African nation, the world's only source of vibranium.",
-          "answer": "Wakanda",
-          "acceptable": []
-        },
-        {
-          "prompt": "This purple titan gathers all six Infinity Stones and snaps his fingers.",
-          "answer": "Thanos",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "U.S. HISTORY",
-      "tier": 2,
-      "topic": "history",
-      "clues": [
-        {
-          "prompt": "He was the first president of the United States.",
-          "answer": "George Washington",
-          "acceptable": [
-            "Washington"
-          ]
-        },
-        {
-          "prompt": "Adopted on July 4, 1776, it announced that the colonies were free of Britain.",
-          "answer": "The Declaration of Independence",
-          "acceptable": [
-            "Declaration of Independence"
-          ]
-        },
-        {
-          "prompt": "He gave the Gettysburg Address and led the country through the Civil War.",
-          "answer": "Abraham Lincoln",
-          "acceptable": [
-            "Lincoln"
-          ]
-        },
-        {
-          "prompt": "Bought from France in 1803, this stretch of land doubled the size of the country.",
-          "answer": "The Louisiana Purchase",
-          "acceptable": [
-            "Louisiana Purchase"
-          ]
-        },
-        {
-          "prompt": "In 1955 she refused to give up her bus seat in Montgomery, Alabama.",
-          "answer": "Rosa Parks",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "MYTHS & LEGENDS",
-      "tier": 2,
-      "topic": "myth",
-      "clues": [
-        {
-          "prompt": "King of the Greek gods, he hurls lightning bolts from Mount Olympus.",
-          "answer": "Zeus",
-          "acceptable": []
-        },
-        {
-          "prompt": "This Greek strongman had to complete twelve labors.",
-          "answer": "Hercules",
-          "acceptable": [
-            "Heracles"
-          ]
-        },
-        {
-          "prompt": "Half man and half bull, it prowled a labyrinth on the island of Crete.",
-          "answer": "The Minotaur",
-          "acceptable": [
-            "Minotaur"
-          ]
-        },
-        {
-          "prompt": "This Norse trickster is Thor's adopted brother and a constant problem.",
-          "answer": "Loki",
-          "acceptable": []
-        },
-        {
-          "prompt": "This jackal-headed Egyptian god guided the dead and weighed their hearts.",
-          "answer": "Anubis",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "THE HUMAN BODY",
-      "tier": 2,
-      "topic": "science",
-      "clues": [
-        {
-          "prompt": "An adult human skeleton contains 206 of these.",
-          "answer": "Bones",
-          "acceptable": [
-            "Bone"
-          ]
-        },
-        {
-          "prompt": "Protected by the skull, this organ runs everything you think and do.",
-          "answer": "The brain",
-          "acceptable": [
-            "Brain"
-          ]
-        },
-        {
-          "prompt": "Red blood cells carry this gas from your lungs out to the rest of your body.",
-          "answer": "Oxygen",
-          "acceptable": []
-        },
-        {
-          "prompt": "Weighing about eight pounds, it is the largest organ of the human body.",
-          "answer": "The skin",
-          "acceptable": [
-            "Skin"
-          ]
-        },
-        {
-          "prompt": "The smallest bone in your body, the stirrup, sits inside this part of you.",
-          "answer": "The ear",
-          "acceptable": [
-            "Ear"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "VIDEO GAMES",
-      "tier": 2,
-      "topic": "games",
-      "clues": [
-        {
-          "prompt": "This mustachioed Nintendo plumber keeps rescuing Princess Peach.",
-          "answer": "Mario",
-          "acceptable": []
-        },
-        {
-          "prompt": "In this block-building game you mine, craft, and try not to meet a creeper.",
-          "answer": "Minecraft",
-          "acceptable": []
-        },
-        {
-          "prompt": "Pikachu and Charizard come from this Nintendo franchise about catching creatures.",
-          "answer": "Pokémon",
-          "acceptable": [
-            "Pokemon"
-          ]
-        },
-        {
-          "prompt": "This green-clad hero of Hyrule carries the Master Sword against Ganon.",
-          "answer": "Link",
-          "acceptable": []
-        },
-        {
-          "prompt": "A hundred players drop onto an island and build ramps in this battle royale.",
-          "answer": "Fortnite",
-          "acceptable": []
-        }
-      ]
-    },
-    {
-      "title": "BOOKS & AUTHORS",
-      "tier": 2,
-      "topic": "books",
-      "clues": [
-        {
-          "prompt": "This bear from darkest Peru turns up at a London train station loving marmalade.",
-          "answer": "Paddington",
-          "acceptable": [
-            "Paddington Bear"
-          ]
-        },
-        {
-          "prompt": "He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.",
-          "answer": "Dr. Seuss",
-          "acceptable": [
-            "Theodor Geisel"
-          ]
-        },
-        {
-          "prompt": "Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.",
-          "answer": "The Hunger Games",
-          "acceptable": [
-            "Hunger Games"
-          ]
-        },
-        {
-          "prompt": "Bilbo Baggins leaves his hole to hunt dragon treasure in this Tolkien novel.",
-          "answer": "The Hobbit",
-          "acceptable": [
-            "Hobbit"
-          ]
-        },
-        {
-          "prompt": "This author sent Percy Jackson to Camp Half-Blood.",
-          "answer": "Rick Riordan",
-          "acceptable": []
-        }
-      ]
-    }
+    { "title": "ANIMAL PLANET", "tier": 1, "topic": "nature", "clues": [
+      {"difficulty":1,"prompt":"The male of this big African cat grows a thick mane around his head.","answer":"The lion","acceptable":["Lion"]},
+      {"difficulty":2,"prompt":"This black-and-white bird cannot fly, but it swims and huddles in Antarctica.","answer":"The penguin","acceptable":["Penguin"]},
+      {"difficulty":3,"prompt":"This lizard is famous for changing color to match its surroundings.","answer":"The chameleon","acceptable":["Chameleon"]},
+      {"difficulty":4,"prompt":"The fastest animal on land, it can hit 70 miles an hour in short bursts.","answer":"The cheetah","acceptable":["Cheetah"]},
+      {"difficulty":5,"prompt":"It spends its days in African rivers, and its closest living relative is the whale.","answer":"The hippopotamus","acceptable":["Hippo","Hippopotamus"]}
+    ]},
+    { "title": "SATURDAY CARTOONS", "tier": 1, "topic": "screen", "clues": [
+      {"difficulty":1,"prompt":"This yellow sponge lives in a pineapple under the sea.","answer":"SpongeBob SquarePants","acceptable":["SpongeBob"]},
+      {"difficulty":2,"prompt":"Phineas builds summer inventions with this stepbrother while their platypus fights evil.","answer":"Ferb","acceptable":[]},
+      {"difficulty":3,"prompt":"A boy named Finn and a stretchy dog named Jake explore the Land of Ooo in this show.","answer":"Adventure Time","acceptable":[]},
+      {"difficulty":4,"prompt":"Aang is the last Airbender in this Nickelodeon series.","answer":"Avatar: The Last Airbender","acceptable":["Avatar"]},
+      {"difficulty":5,"prompt":"In this Cartoon Network show, a boy inherits his mother's gem and her powers.","answer":"Steven Universe","acceptable":[]}
+    ]},
+    { "title": "THE SOLAR SYSTEM", "tier": 1, "topic": "space", "clues": [
+      {"difficulty":1,"prompt":"It is Earth's only natural satellite.","answer":"The Moon","acceptable":["Moon"]},
+      {"difficulty":2,"prompt":"Dusty and red, this neighbor of Earth is nicknamed the Red Planet.","answer":"Mars","acceptable":[]},
+      {"difficulty":3,"prompt":"Almost exactly the size of Earth, it is the hottest planet in the solar system.","answer":"Venus","acceptable":[]},
+      {"difficulty":4,"prompt":"This belt of rocky leftovers orbits between Mars and Jupiter.","answer":"The asteroid belt","acceptable":["Asteroid belt"]},
+      {"difficulty":5,"prompt":"Tipped over on its side, this ice giant rolls around the Sun like a barrel.","answer":"Uranus","acceptable":[]}
+    ]},
+    { "title": "AROUND THE WORLD", "tier": 1, "topic": "geography", "clues": [
+      {"difficulty":1,"prompt":"Kangaroos and koalas live in the wild only on this country-sized continent.","answer":"Australia","acceptable":[]},
+      {"difficulty":2,"prompt":"This South American river shares its name with the rainforest around it.","answer":"The Amazon","acceptable":["Amazon","Amazon River"]},
+      {"difficulty":3,"prompt":"Mount Everest sits on the border of China and this country.","answer":"Nepal","acceptable":[]},
+      {"difficulty":4,"prompt":"Stretching across northern Africa, it is the largest hot desert on Earth.","answer":"The Sahara","acceptable":["Sahara","Sahara Desert"]},
+      {"difficulty":5,"prompt":"Made of more than 17,000 islands, this country has its capital at Jakarta.","answer":"Indonesia","acceptable":[]}
+    ]},
+    { "title": "IN THE KITCHEN", "tier": 1, "topic": "food", "clues": [
+      {"difficulty":1,"prompt":"Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.","answer":"Corn","acceptable":["Maize"]},
+      {"difficulty":2,"prompt":"This Italian favorite is a flat round of dough baked with sauce and cheese on top.","answer":"Pizza","acceptable":[]},
+      {"difficulty":3,"prompt":"Chocolate is made from the roasted beans of this tropical tree.","answer":"Cacao","acceptable":["Cocoa","The cacao tree"]},
+      {"difficulty":4,"prompt":"This Japanese dish rolls rice and raw fish up in a sheet of seaweed.","answer":"Sushi","acceptable":[]},
+      {"difficulty":5,"prompt":"Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.","answer":"Saffron","acceptable":[]}
+    ]},
+    { "title": "SPORTS BALL", "tier": 1, "topic": "sports", "clues": [
+      {"difficulty":1,"prompt":"You score in this sport by putting a ball through a hoop ten feet off the floor.","answer":"Basketball","acceptable":[]},
+      {"difficulty":2,"prompt":"A hat trick means scoring three of these in one game of hockey or soccer.","answer":"Goals","acceptable":["Goal"]},
+      {"difficulty":3,"prompt":"Held every four years, these games use a logo of five interlocking rings.","answer":"The Olympics","acceptable":["Olympics","The Olympic Games"]},
+      {"difficulty":4,"prompt":"In baseball, three strikes gives the batter one of these.","answer":"A strikeout","acceptable":["Strikeout"]},
+      {"difficulty":5,"prompt":"Every four years this tournament crowns the champion nation of soccer.","answer":"The World Cup","acceptable":["World Cup"]}
+    ]},
+    { "title": "MARVEL UNIVERSE", "tier": 2, "topic": "screen", "clues": [
+      {"difficulty":1,"prompt":"Bitten by a radioactive spider, this teenager swings between New York skyscrapers.","answer":"Spider-Man","acceptable":["Spiderman","Peter Parker"]},
+      {"difficulty":2,"prompt":"Trapped in a cave, Tony Stark builds the first suit of armor and becomes this hero.","answer":"Iron Man","acceptable":[]},
+      {"difficulty":3,"prompt":"This Asgardian swings the hammer Mjolnir and calls down lightning.","answer":"Thor","acceptable":[]},
+      {"difficulty":4,"prompt":"T'Challa rules this hidden African nation, the world's only source of vibranium.","answer":"Wakanda","acceptable":[]},
+      {"difficulty":5,"prompt":"This purple titan gathers all six Infinity Stones and snaps his fingers.","answer":"Thanos","acceptable":[]}
+    ]},
+    { "title": "U.S. HISTORY", "tier": 2, "topic": "history", "clues": [
+      {"difficulty":1,"prompt":"He was the first president of the United States.","answer":"George Washington","acceptable":["Washington"]},
+      {"difficulty":2,"prompt":"Adopted on July 4, 1776, it announced that the colonies were free of Britain.","answer":"The Declaration of Independence","acceptable":["Declaration of Independence"]},
+      {"difficulty":3,"prompt":"He gave the Gettysburg Address and led the country through the Civil War.","answer":"Abraham Lincoln","acceptable":["Lincoln"]},
+      {"difficulty":4,"prompt":"Bought from France in 1803, this stretch of land doubled the size of the country.","answer":"The Louisiana Purchase","acceptable":["Louisiana Purchase"]},
+      {"difficulty":5,"prompt":"In 1955 she refused to give up her bus seat in Montgomery, Alabama.","answer":"Rosa Parks","acceptable":[]}
+    ]},
+    { "title": "MYTHS & LEGENDS", "tier": 2, "topic": "myth", "clues": [
+      {"difficulty":1,"prompt":"King of the Greek gods, he hurls lightning bolts from Mount Olympus.","answer":"Zeus","acceptable":[]},
+      {"difficulty":2,"prompt":"This Greek strongman had to complete twelve labors.","answer":"Hercules","acceptable":["Heracles"]},
+      {"difficulty":3,"prompt":"Half man and half bull, it prowled a labyrinth on the island of Crete.","answer":"The Minotaur","acceptable":["Minotaur"]},
+      {"difficulty":4,"prompt":"This Norse trickster is Thor's adopted brother and a constant problem.","answer":"Loki","acceptable":[]},
+      {"difficulty":5,"prompt":"This jackal-headed Egyptian god guided the dead and weighed their hearts.","answer":"Anubis","acceptable":[]}
+    ]},
+    { "title": "THE HUMAN BODY", "tier": 2, "topic": "science", "clues": [
+      {"difficulty":1,"prompt":"An adult human skeleton contains 206 of these.","answer":"Bones","acceptable":["Bone"]},
+      {"difficulty":2,"prompt":"Protected by the skull, this organ runs everything you think and do.","answer":"The brain","acceptable":["Brain"]},
+      {"difficulty":3,"prompt":"Red blood cells carry this gas from your lungs out to the rest of your body.","answer":"Oxygen","acceptable":[]},
+      {"difficulty":4,"prompt":"Weighing about eight pounds, it is the largest organ of the human body.","answer":"The skin","acceptable":["Skin"]},
+      {"difficulty":5,"prompt":"The smallest bone in your body, the stirrup, sits inside this part of you.","answer":"The ear","acceptable":["Ear"]}
+    ]},
+    { "title": "VIDEO GAMES", "tier": 2, "topic": "games", "clues": [
+      {"difficulty":1,"prompt":"This mustachioed Nintendo plumber keeps rescuing Princess Peach.","answer":"Mario","acceptable":[]},
+      {"difficulty":2,"prompt":"In this block-building game you mine, craft, and try not to meet a creeper.","answer":"Minecraft","acceptable":[]},
+      {"difficulty":3,"prompt":"Pikachu and Charizard come from this Nintendo franchise about catching creatures.","answer":"Pokémon","acceptable":["Pokemon"]},
+      {"difficulty":4,"prompt":"This green-clad hero of Hyrule carries the Master Sword against Ganon.","answer":"Link","acceptable":[]},
+      {"difficulty":5,"prompt":"A hundred players drop onto an island and build ramps in this battle royale.","answer":"Fortnite","acceptable":[]}
+    ]},
+    { "title": "BOOKS & AUTHORS", "tier": 2, "topic": "books", "clues": [
+      {"difficulty":1,"prompt":"This bear from darkest Peru turns up at a London train station loving marmalade.","answer":"Paddington","acceptable":["Paddington Bear"]},
+      {"difficulty":2,"prompt":"He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.","answer":"Dr. Seuss","acceptable":["Theodor Geisel"]},
+      {"difficulty":3,"prompt":"Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.","answer":"The Hunger Games","acceptable":["Hunger Games"]},
+      {"difficulty":4,"prompt":"Bilbo Baggins leaves his hole to hunt dragon treasure in this Tolkien novel.","answer":"The Hobbit","acceptable":["Hobbit"]},
+      {"difficulty":5,"prompt":"This author sent Percy Jackson to Camp Half-Blood.","answer":"Rick Riordan","acceptable":[]}
+    ]}
   ],
   "finals": [
-    {
-      "category": "GIANTS OF NATURE",
-      "prompt": "It is the largest animal that has ever lived on Earth — bigger than any dinosaur.",
-      "answer": "The blue whale",
-      "acceptable": [
-        "Blue whale",
-        "Whale"
-      ]
-    },
-    {
-      "category": "BRIGHT IDEAS",
-      "prompt": "Thomas Edison spent years perfecting this invention, which replaced candles and gas lamps in ordinary homes.",
-      "answer": "The light bulb",
-      "acceptable": [
-        "Light bulb",
-        "The lightbulb"
-      ]
-    },
-    {
-      "category": "WORLD LANDMARKS",
-      "prompt": "An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.",
-      "answer": "The Taj Mahal",
-      "acceptable": [
-        "Taj Mahal"
-      ]
-    },
-    {
-      "category": "THE SEVEN SEAS",
-      "prompt": "Covering about a third of the planet, it is the largest ocean on Earth.",
-      "answer": "The Pacific Ocean",
-      "acceptable": [
-        "Pacific",
-        "The Pacific"
-      ]
-    }
+    {"category":"GIANTS OF NATURE","prompt":"It is the largest animal that has ever lived on Earth — bigger than any dinosaur.","answer":"The blue whale","acceptable":["Blue whale","Whale"]},
+    {"category":"BRIGHT IDEAS","prompt":"Thomas Edison spent years perfecting this invention, which replaced candles and gas lamps in ordinary homes.","answer":"The light bulb","acceptable":["Light bulb","The lightbulb"]},
+    {"category":"WORLD LANDMARKS","prompt":"An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.","answer":"The Taj Mahal","acceptable":["Taj Mahal"]},
+    {"category":"THE SEVEN SEAS","prompt":"Covering about a third of the planet, it is the largest ocean on Earth.","answer":"The Pacific Ocean","acceptable":["Pacific","The Pacific"]}
   ]
 }
