@@ -472,32 +472,45 @@ function FinalPanel({
 
       {final.stage === 'adjudicate' && (
         <>
-          <h2>Who got it?</h2>
+          <h2>
+            Who got it? ({Object.keys(final.marks).length}/{players.length} marked)
+          </h2>
           <div className="award">
             {players.map((p) => {
               const mark = final.marks[p.id]
               const resp = final.responses[p.id]
+              const wager = final.wagers[p.id] ?? 0
+              const rowClass =
+                mark === true ? ' is-yes' : mark === false ? ' is-no' : ''
               return (
-                <div className="award-row final-judge-row" key={p.id}>
+                <div className={`award-row final-judge-row${rowClass}`} key={p.id}>
                   <div className="nm">
-                    <div>
-                      {p.name}{' '}
-                      <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
-                        bet {money(final.wagers[p.id] ?? 0)}
-                      </span>
+                    <div className="judge-head">
+                      <span>{p.name}</span>
+                      {mark === true ? (
+                        <span className="final-pill ready">✓ +{money(wager).replace('-', '')}</span>
+                      ) : mark === false ? (
+                        <span className="final-pill wrong">✕ −{money(wager).replace('-', '')}</span>
+                      ) : (
+                        <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
+                          bet {money(wager)}
+                        </span>
+                      )}
                     </div>
                     <div className={`final-reply${resp ? '' : ' empty'}`}>
                       {resp ? `“${resp}”` : 'No phone answer'}
                     </div>
                   </div>
                   <button
-                    className={`yes${mark === true ? ' marked-yes' : ''}`}
+                    className={`judge-yes${mark === true ? ' selected' : mark === false ? ' dimmed' : ''}`}
+                    aria-pressed={mark === true}
                     onClick={() => send({ t: 'final:mark', playerId: p.id, correct: true })}
                   >
                     ✓
                   </button>
                   <button
-                    className={`no${mark === false ? ' marked-no' : ''}`}
+                    className={`judge-no${mark === false ? ' selected' : mark === true ? ' dimmed' : ''}`}
+                    aria-pressed={mark === false}
                     onClick={() => send({ t: 'final:mark', playerId: p.id, correct: false })}
                   >
                     ✕
@@ -506,7 +519,7 @@ function FinalPanel({
               )
             })}
           </div>
-          <div className="status">Anyone left unmarked simply doesn't move.</div>
+          <div className="status">Tap ✓ or ✕ for each player — you can still switch before Show results.</div>
         </>
       )}
 

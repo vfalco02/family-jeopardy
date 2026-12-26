@@ -375,7 +375,79 @@ input {
   color: var(--green-bright);
 }
 
-.final-judge-row .nm { white-space: normal; gap: 2px; }
+.final-pill.wrong {
+  background: rgba(78, 18, 28, 0.9);
+  color: #ff9da6;
+}
+
+.final-judge-row {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 12px;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.final-judge-row.is-yes {
+  background: rgba(14, 52, 34, 0.75);
+  border-color: var(--green-bright);
+}
+
+.final-judge-row.is-no {
+  background: rgba(62, 16, 24, 0.75);
+  border-color: var(--red);
+}
+
+.final-judge-row .nm {
+  white-space: normal;
+  gap: 4px;
+  padding-left: 0;
+}
+
+.judge-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.judge-yes,
+.judge-no {
+  font-size: 22px;
+  font-weight: 900;
+  transition: opacity 140ms ease, transform 70ms ease, box-shadow 140ms ease;
+}
+
+.judge-yes {
+  background: rgba(34, 189, 111, 0.16);
+  border: 1px solid rgba(110, 247, 178, 0.45);
+  color: var(--green-bright);
+}
+
+.judge-no {
+  background: rgba(240, 82, 96, 0.16);
+  border: 1px solid rgba(255, 130, 142, 0.45);
+  color: #ff8e98;
+}
+
+.judge-yes.selected {
+  background: linear-gradient(180deg, var(--green-bright) 0%, var(--green) 100%);
+  border-color: #ffffff;
+  color: #032110;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 18px rgba(56, 232, 146, 0.55);
+}
+
+.judge-no.selected {
+  background: linear-gradient(180deg, #ff707d 0%, var(--red) 100%);
+  border-color: #ffffff;
+  color: #2b0508;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 18px rgba(240, 82, 96, 0.55);
+}
+
+.judge-yes.dimmed,
+.judge-no.dimmed {
+  opacity: 0.25;
+}
 
 .final-reply {
   font-size: 14px;
