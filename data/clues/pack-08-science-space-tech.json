@@ -1,0 +1,91 @@
+{
+  "categories": [
+    { "title": "CREATURE FEATURES", "tier": 1, "topic": "animals", "clues": [
+      {"difficulty":1,"prompt":"This fluffy Australian marsupial gets almost all of its water from eucalyptus leaves and sleeps up to 18 to 22 hours a day.","answer":"A koala","acceptable":["Koala","Koala bear"]},
+      {"difficulty":2,"prompt":"To keep from drifting apart while napping on the ocean surface, these furry marine mammals often wrap themselves in kelp and hold paws.","answer":"Sea otters","acceptable":["Sea otter","Otter","Otters"]},
+      {"difficulty":3,"prompt":"In many woodpeckers, the slender hyoid bone loops completely around the back of the skull to anchor and retract this extra-long, sticky organ.","answer":"Its tongue","acceptable":["Tongue","A tongue"]},
+      {"difficulty":4,"prompt":"Found across the American Southwest, this speedy ground-dwelling cuckoo would rather sprint at up to 20 miles per hour than fly, and it really does hunt rattlesnakes.","answer":"A roadrunner","acceptable":["Roadrunner","Greater roadrunner"]},
+      {"difficulty":5,"prompt":"Unlike almost all other mammals, which have seven neck vertebrae, the three-toed variety of this slow-moving tree dweller can have as many as nine or ten—letting it swivel its head nearly 270 degrees.","answer":"A sloth","acceptable":["Sloth","Three-toed sloth","Sloths"]}
+    ]},
+    { "title": "WEATHER OR NOT", "tier": 1, "topic": "nature", "clues": [
+      {"difficulty":1,"prompt":"Divide the seconds between seeing this giant sky spark and hearing its boom by five to estimate miles away—its channel heats the air hotter than the sun's surface.","answer":"Lightning","acceptable":[]},
+      {"difficulty":2,"prompt":"When warm air cools overnight, excess moisture condenses into these tiny morning droplets clinging to blades of grass—or turns to frost below freezing.","answer":"Dew","acceptable":[]},
+      {"difficulty":3,"prompt":"Unlike sleet, which freezes into pellets before landing, this icy hazard gets tossed up and down inside tall storm clouds, adding onion-like layers before falling hard.","answer":"Hail","acceptable":["Hailstones","Hailstone"]},
+      {"difficulty":4,"prompt":"Named from the Greek word for \"wind,\" this spinning-cup weather instrument measures wind speed.","answer":"An anemometer","acceptable":["Anemometer"]},
+      {"difficulty":5,"prompt":"Devised by a British Royal Navy officer and future rear admiral in 1805, this 0-to-12 scale links wind speed to observable signs like ripples on water, swaying branches, and breaking waves.","answer":"The Beaufort scale","acceptable":["Beaufort scale","Beaufort"]}
+    ]},
+    { "title": "CLICK & CONNECT", "tier": 1, "topic": "tech", "clues": [
+      {"difficulty":1,"prompt":"Created in Japan in 1999 by Shigetaka Kurita for mobile phones, these colorful keyboard icons take their name from Japanese words meaning \"picture\" and \"character.\"","answer":"Emoji","acceptable":["Emojis"]},
+      {"difficulty":2,"prompt":"Every device connected to the internet gets one of these unique numbered addresses, named for the \"Internet Protocol\" that routes data to the right spot.","answer":"An IP address","acceptable":["IP address","IP"]},
+      {"difficulty":3,"prompt":"Today they open restaurant menus everywhere, yet this two-dimensional square barcode was invented in 1994 by a Toyota subsidiary to track car parts on the factory floor.","answer":"A QR code","acceptable":["QR code","Quick Response code","QR"]},
+      {"difficulty":4,"prompt":"Chosen by programmer Ray Tomlinson in 1971 to separate a user from a host in the first network email, this curly symbol once helped merchants write prices like \"10 apples ___ 5¢.\"","answer":"The at sign","acceptable":["At sign","@","The @ sign","At symbol","The at symbol"]},
+      {"difficulty":5,"prompt":"Invented by Lou Montulli at Netscape in 1994 so websites could remember your shopping cart, this tasty-sounding browser file took its name from a UNIX term with the word \"magic\" in front.","answer":"A cookie","acceptable":["Cookie","Cookies","HTTP cookie","Web cookie","Browser cookie"]}
+    ]},
+    { "title": "LAB BENCH BASICS", "tier": 1, "topic": "science", "clues": [
+      {"difficulty":1,"prompt":"When a puddle disappears on a sunny sidewalk without boiling, liquid water is slowly turning into invisible gas through this process.","answer":"Evaporation","acceptable":[]},
+      {"difficulty":2,"prompt":"Used by chemists and gardeners alike, this 0-to-14 scale places pure water right in the middle at 7, lemon juice near 2, and baking soda solution above 8.","answer":"The pH scale","acceptable":["pH","pH scale"]},
+      {"difficulty":3,"prompt":"Massive steel ships stay afloat thanks to this upward force equal to the weight of the water they push aside, famously explained by Archimedes.","answer":"Buoyancy","acceptable":["Buoyant force","Archimedes' principle","Archimedes principle"]},
+      {"difficulty":4,"prompt":"Sound intensity is measured on this logarithmic unit named after the inventor of the telephone, so adding 10 units makes a sound ten times as intense.","answer":"A decibel","acceptable":["Decibel","Decibels","dB"]},
+      {"difficulty":5,"prompt":"Always read a water-filled glass graduated cylinder at eye level from the very bottom of this curved surface created by adhesion and surface tension.","answer":"The meniscus","acceptable":["Meniscus","A meniscus"]}
+    ]},
+    { "title": "BLAST OFF!", "tier": 1, "topic": "space", "clues": [
+      {"difficulty":1,"prompt":"Kids make wishes on these glowing streaks in the night sky, which aren't stars at all—they're tiny bits of space rock burning up in Earth's atmosphere.","answer":"A meteor","acceptable":["Meteors","Shooting star","A shooting star","Falling star"]},
+      {"difficulty":2,"prompt":"Easy to spot thanks to a distinctive three-star belt, this bright winter constellation depicts a mythical Greek hunter.","answer":"Orion","acceptable":[]},
+      {"difficulty":3,"prompt":"In July 1969, Buzz Aldrin and Neil Armstrong landed at a smooth, dark basalt plain on the Moon whose peaceful English name sounds watery despite having no liquid water.","answer":"The Sea of Tranquility","acceptable":["Sea of Tranquility","Mare Tranquillitatis"]},
+      {"difficulty":4,"prompt":"First achieved by Soviet cosmonaut Alexei Leonov for 12 minutes outside Voskhod 2 in March 1965, this risky chore outside a spacecraft has an everyday strolling nickname.","answer":"A spacewalk","acceptable":["Spacewalk","EVA","Extravehicular activity"]},
+      {"difficulty":5,"prompt":"Visible to the naked eye under dark skies roughly 2.5 million light-years away, this giant spiral neighbor is the closest major galaxy to our Milky Way.","answer":"Andromeda","acceptable":["The Andromeda Galaxy","Andromeda Galaxy","M31"]}
+    ]},
+    { "title": "BOTANY IN BLOOM", "tier": 1, "topic": "nature", "clues": [
+      {"difficulty":1,"prompt":"Every spring, a dandelion's yellow flower turns into a fluffy white puffball loaded with parachute-equipped ones of these, ready to drift on the breeze.","answer":"Seeds","acceptable":["Seed","A seed"]},
+      {"difficulty":2,"prompt":"Rather than producing flowers or cones, these feathery green forest plants reproduce using microscopic spores tucked on the undersides of their fronds.","answer":"Ferns","acceptable":["Fern","A fern"]},
+      {"difficulty":3,"prompt":"Native only to boggy wetlands in North and South Carolina, this famous carnivorous plant waits for two bumps on its trigger hairs within about 20 seconds before snapping shut.","answer":"The Venus flytrap","acceptable":["Venus flytrap","A Venus flytrap"]},
+      {"difficulty":4,"prompt":"Nicknamed the \"upside-down tree\" because its bare branches resemble roots, this wide-trunked tree of Africa and Madagascar stores thousands of gallons of water inside its trunk.","answer":"The baobab","acceptable":["Baobab","Baobabs","A baobab"]},
+      {"difficulty":5,"prompt":"Dotting mostly the undersides of leaves, these microscopic pores—each flanked by a pair of guard cells—open to let carbon dioxide in and release oxygen and water vapor.","answer":"Stomata","acceptable":["Stoma","A stoma"]}
+    ]},
+    { "title": "ELEMENTARY, REALLY", "tier": 2, "topic": "science", "clues": [
+      {"difficulty":1,"prompt":"Second-lightest element on the periodic table—and spotted in sunlight in 1868 before anyone isolated it on Earth—this noble gas lifts party balloons.","answer":"Helium","acceptable":["He"]},
+      {"difficulty":2,"prompt":"With atomic number 6, this versatile element forms the backbone of all known life on Earth and shows up as both slippery graphite and sparkling diamond.","answer":"Carbon","acceptable":["C"]},
+      {"difficulty":3,"prompt":"Taking the symbol Na from Latin natrium, this soft silvery metal fizzes wildly in water yet pairs safely with chlorine to season your fries.","answer":"Sodium","acceptable":["Na"]},
+      {"difficulty":4,"prompt":"Sitting in the halogen column at atomic number 35, this reddish-brown substance is the only nonmetal—and one of just two elements—that is liquid at room temperature.","answer":"Bromine","acceptable":["Br"]},
+      {"difficulty":5,"prompt":"Nearly twice as dense as lead at about 22.6 grams per cubic centimeter, this bluish-white platinum-group metal named for its pungent oxide is the densest naturally occurring element.","answer":"Osmium","acceptable":["Os"]}
+    ]},
+    { "title": "DEEP SPACE MISSIONS", "tier": 2, "topic": "space", "clues": [
+      {"difficulty":1,"prompt":"Touching down in Mars's Jezero Crater in February 2021, this car-sized NASA rover carried a pioneering little helicopter named Ingenuity.","answer":"Perseverance","acceptable":["Percy","Perseverance rover"]},
+      {"difficulty":2,"prompt":"After a nine-year, three-billion-mile trip, this piano-sized NASA probe zoomed past Pluto in July 2015, beaming home the first close-ups of its heart-shaped icy plain.","answer":"New Horizons","acceptable":[]},
+      {"difficulty":3,"prompt":"Orbiting Saturn for 13 years before plunging into its clouds in 2017, this joint NASA–European spacecraft deployed the Huygens lander onto Saturn's hazy moon Titan.","answer":"Cassini","acceptable":["Cassini-Huygens","Cassini orbiter"]},
+      {"difficulty":4,"prompt":"In September 2022, NASA deliberately slammed this vending-machine-sized spacecraft into the asteroid moonlet Dimorphos, shortening its orbit in humanity's first planetary-defense test.","answer":"DART","acceptable":["Double Asteroid Redirection Test"]},
+      {"difficulty":5,"prompt":"Named for an Italian-French mathematician and astronomer, these five balanced gravitational parking spots include L2—about a million miles past Earth from the Sun—where the Webb telescope orbits.","answer":"Lagrange points","acceptable":["Lagrange point","Lagrangian points","Lagrangian point"]}
+    ]},
+    { "title": "CODE & SILICON", "tier": 2, "topic": "tech", "clues": [
+      {"difficulty":1,"prompt":"When you open a game or type a document, your computer keeps active working data in this speedy temporary memory whose three-letter acronym clears out when power shuts off.","answer":"RAM","acceptable":["Random-access memory","Random access memory"]},
+      {"difficulty":2,"prompt":"Demonstrated at Bell Labs in December 1947 by Bardeen, Brattain, and Shockley, this tiny solid-state switch replaced bulky vacuum tubes and launched modern electronics.","answer":"The transistor","acceptable":["Transistor","Transistors","A transistor"]},
+      {"difficulty":3,"prompt":"First sketched out in 1965 by Intel co-founder Gordon Moore, this famous observation notes that the number of transistors on a microchip roughly doubles about every two years.","answer":"Moore's Law","acceptable":["Moore's law","Moores law"]},
+      {"difficulty":4,"prompt":"A pioneer on Harvard's Mark I in the 1940s, this U.S. Navy rear admiral nicknamed \"Amazing Grace\" created an early compiler and championed English-like code such as COBOL.","answer":"Grace Hopper","acceptable":["Hopper","Admiral Grace Hopper"]},
+      {"difficulty":5,"prompt":"Often nicknamed the \"phone book of the internet,\" this decentralized system created in 1983 translates human-friendly addresses like nasa.gov into numbered IP addresses.","answer":"DNS","acceptable":["Domain Name System","The Domain Name System"]}
+    ]},
+    { "title": "ROCKS, FAULTS & TIME", "tier": 2, "topic": "nature", "clues": [
+      {"difficulty":1,"prompt":"When volcanic rock cools so rapidly it forms no crystals, it hardens into this glossy, jet-black glass once flaked into razor-sharp arrowheads.","answer":"Obsidian","acceptable":[]},
+      {"difficulty":2,"prompt":"Greek for \"all Earth,\" this ancient supercontinent packed almost every landmass together around 250 million years ago before breaking apart.","answer":"Pangaea","acceptable":["Pangea"]},
+      {"difficulty":3,"prompt":"Hanging like stony icicles from limestone cave ceilings, these formations grow downward drop by mineral-rich drop—just keep the \"C\" for ceiling in mind.","answer":"Stalactites","acceptable":["Stalactite","A stalactite"]},
+      {"difficulty":4,"prompt":"Devised by a German mineralogist in 1812, this 1-to-10 scratch scale puts soft talc at the bottom, quartz at 7, and diamond at the top.","answer":"The Mohs scale","acceptable":["Mohs scale","Mohs hardness scale","Mohs"]},
+      {"difficulty":5,"prompt":"At this dramatic type of plate boundary, a denser slab of oceanic crust sinks beneath a lighter continent into the mantle, carving deep trenches and fueling volcanic arcs like the Cascades.","answer":"A subduction zone","acceptable":["Subduction zone","Subduction"]}
+    ]},
+    { "title": "GENES & MICROBES", "tier": 2, "topic": "science", "clues": [
+      {"difficulty":1,"prompt":"Every living cell relies on these tiny protein-building factories to read messenger instructions and link amino acids into chains.","answer":"Ribosomes","acceptable":["Ribosome","A ribosome"]},
+      {"difficulty":2,"prompt":"Unlike its famous double-helix cousin DNA, this genetic molecule is typically single-stranded and swaps the base thymine for uracil.","answer":"RNA","acceptable":["Ribonucleic acid"]},
+      {"difficulty":3,"prompt":"Borrowed from bacterial immune defenses, this gene-editing toolkit—short for \"clustered regularly interspaced short palindromic repeats\"—acts like programmable molecular scissors.","answer":"CRISPR","acceptable":["CRISPR-Cas9","CRISPR/Cas9"]},
+      {"difficulty":4,"prompt":"Most of a woodland mushroom's living mass actually stretches underground as this vast, spiderweb-like network of fungal threads called hyphae.","answer":"Mycelium","acceptable":["A mycelium"]},
+      {"difficulty":5,"prompt":"Earned Elizabeth Blackburn, Carol Greider, and Jack Szostak the 2009 Nobel Prize, these repeating caps at the ends of chromosomes shield DNA like plastic tips on shoelaces.","answer":"Telomeres","acceptable":["Telomere","A telomere"]}
+    ]},
+    { "title": "ODD ANIMAL KINGDOM", "tier": 2, "topic": "animals", "clues": [
+      {"difficulty":1,"prompt":"This duck-billed, beaver-tailed Australian mammal breaks almost every mammalian rule: it lays eggs, senses electricity underwater, and males even sport venomous ankle spurs.","answer":"The platypus","acceptable":["Platypus","A platypus","Duck-billed platypus"]},
+      {"difficulty":2,"prompt":"Nicknamed the \"unicorn of the sea,\" this Arctic whale grows a spiral tusk up to 10 feet long that is actually an overgrown upper-left canine tooth.","answer":"The narwhal","acceptable":["Narwhal","A narwhal"]},
+      {"difficulty":3,"prompt":"This permanently aquatic Mexican salamander keeps its feathery gills into adulthood and can regrow lost limbs, heart tissue, and even parts of its brain.","answer":"The axolotl","acceptable":["Axolotl","An axolotl"]},
+      {"difficulty":4,"prompt":"Covered from head to tail in overlapping keratin scales, this shy mammal of Africa and Asia curls into an armored ball when threatened.","answer":"The pangolin","acceptable":["Pangolin","A pangolin","Pangolins"]},
+      {"difficulty":5,"prompt":"Microscopic eight-legged extremophiles nicknamed \"moss piglets,\" these tough invertebrates can dry into a dormant \"tun\" state and survive extreme radiation, deep cold, and the vacuum of space.","answer":"Tardigrades","acceptable":["Tardigrade","A tardigrade","Water bear","Water bears"]}
+    ]}
+  ],
+  "finals": [
+    {"category":"HISTORY OF SCIENCE","prompt":"In 1869, this Russian chemist left deliberate gaps in his groundbreaking table, accurately predicting the density and atomic weight of elements like gallium and germanium years before they were discovered.","answer":"Dmitri Mendeleev","acceptable":["Mendeleev","Dmitry Mendeleev","Mendeleyev"]}
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "categories": [
+    { "title": "THIRST QUENCHERS", "tier": 1, "topic": "food", "clues": [
+      {"difficulty":1,"prompt":"The star of a classic float with vanilla ice cream, this fizzy dark soda originally got its flavor from sassafras bark.","answer":"Root beer","acceptable":[]},
+      {"difficulty":2,"prompt":"Served over ice with a maraschino cherry, this bubbly pink mocktail mixes ginger ale or lemon-lime soda with grenadine and honors a 1930s child star.","answer":"Shirley Temple","acceptable":["A Shirley Temple"]},
+      {"difficulty":3,"prompt":"This vivid green Japanese powdered tea is whisked with hot water in ceremonies and flavors lattes, pastries, and ice cream.","answer":"Matcha","acceptable":["Matcha tea","Matcha green tea"]},
+      {"difficulty":4,"prompt":"This half-and-half blend of iced tea and lemonade bears the name of a Hall of Fame golfer who brought a thermos of it onto the course.","answer":"Arnold Palmer","acceptable":["An Arnold Palmer"]},
+      {"difficulty":5,"prompt":"In Valencia, Spain, this milky chilled beverage is pressed from tiger nuts, while Mexico's spiced version uses soaked white rice and cinnamon.","answer":"Horchata","acceptable":["Agua de horchata"]}
+    ]},
+    { "title": "SILENT LETTERS", "tier": 1, "topic": "language", "clues": [
+      {"difficulty":1,"prompt":"You raise this short, opposable digit to signal approval, though its final 'B' stays completely quiet.","answer":"Thumb","acceptable":["A thumb"]},
+      {"difficulty":2,"prompt":"This pink-fleshed fish famous for leaping upstream to spawn hides a silent 'L' right in the middle of its name.","answer":"Salmon","acceptable":["A salmon"]},
+      {"difficulty":3,"prompt":"Hang on to this printed proof of purchase in case you need to make a return, silent 'P' and all.","answer":"Receipt","acceptable":["A receipt"]},
+      {"difficulty":4,"prompt":"A sneaky silent 'T' kicks off this Japanese word for a towering ocean wave typically triggered by an undersea earthquake.","answer":"Tsunami","acceptable":["A tsunami"]},
+      {"difficulty":5,"prompt":"Used by authors like Mark Twain and George Orwell, this term for a fictitious pen name starts with a silent 'P' and comes from Greek for 'false name.'","answer":"Pseudonym","acceptable":["A pseudonym"]}
+    ]},
+    { "title": "YOUNG ADULT SHELF", "tier": 1, "topic": "books", "clues": [
+      {"difficulty":1,"prompt":"Jeff Kinney's illustrated hit series follows middle-schooler Greg Heffley surviving cafeteria drama, the Cheese Touch, and chaotic family trips.","answer":"Diary of a Wimpy Kid","acceptable":[]},
+      {"difficulty":2,"prompt":"In R.J. Palacio's uplifting bestseller, fifth-grader Auggie Pullman enters a mainstream school for the first time and inspires classmates to 'choose kind.'","answer":"Wonder","acceptable":[]},
+      {"difficulty":3,"prompt":"Wrongly accused of stealing sneakers, Stanley Yelnats must dig one five-foot-deep trench every day at Camp Green Lake in this Louis Sachar novel.","answer":"Holes","acceptable":[]},
+      {"difficulty":4,"prompt":"At age twelve, Jonas is chosen as the Receiver of Memory in a seemingly perfect, colorless society in this Lois Lowry dystopian novel.","answer":"The Giver","acceptable":["Giver"]},
+      {"difficulty":5,"prompt":"S.E. Hinton was still a teenager when she wrote this 1967 novel following Ponyboy Curtis and the Greasers' rivalry with the wealthy Socs.","answer":"The Outsiders","acceptable":["Outsiders"]}
+    ]},
+    { "title": "COMICS & MANGA", "tier": 1, "topic": "comics", "clues": [
+      {"difficulty":1,"prompt":"Created by Jim Davis in 1978, this plump orange tabby loathes Mondays, teases Odie, and lives for lasagna.","answer":"Garfield","acceptable":[]},
+      {"difficulty":2,"prompt":"Dav Pilkey's wildly popular graphic novel series stars a part-canine, part-police-officer hero who protects the city alongside a cat named Petey.","answer":"Dog Man","acceptable":[]},
+      {"difficulty":3,"prompt":"During its ten-year newspaper run by Bill Watterson, this beloved comic strip chronicled an imaginative six-year-old boy and his witty stuffed tiger.","answer":"Calvin and Hobbes","acceptable":[]},
+      {"difficulty":4,"prompt":"Guinness World Records honors this Eiichiro Oda pirate epic—led by stretchy captain Monkey D. Luffy—as the best-selling manga series of all time.","answer":"One Piece","acceptable":[]},
+      {"difficulty":5,"prompt":"Drawn by Belgian cartoonist Hergé beginning in 1929, this quiff-haired young reporter circles the globe with his loyal white wire fox terrier, Snowy.","answer":"Tintin","acceptable":["The Adventures of Tintin"]}
+    ]},
+    { "title": "BRANDS & LOGOS", "tier": 1, "topic": "misc", "clues": [
+      {"difficulty":1,"prompt":"A cheerful white miniature bull terrier named Bullseye serves as the mascot for this retail giant known for its concentric red-and-white logo.","answer":"Target","acceptable":[]},
+      {"difficulty":2,"prompt":"Combining the French word for chalk with 'ola,' Edwin Binney's wife Alice coined this brand name for a nickel eight-pack of wax crayons introduced in 1903.","answer":"Crayola","acceptable":[]},
+      {"difficulty":3,"prompt":"Founded in Seattle's Pike Place Market in 1971, this coffeehouse chain picked a mythical twin-tailed siren as its green-and-white emblem.","answer":"Starbucks","acceptable":[]},
+      {"difficulty":4,"prompt":"This Swedish furniture giant's name is an acronym combining founder Ingvar Kamprad's initials with his family farm and home parish, Elmtaryd and Agunnaryd.","answer":"IKEA","acceptable":[]},
+      {"difficulty":5,"prompt":"To get early motorists driving farther and wearing out treads, two French brothers launched this tire company's red travel guide—now famed for three-star restaurants—in 1900.","answer":"Michelin","acceptable":["Michelin Guide","The Michelin Guide"]}
+    ]},
+    { "title": "SAY CHEESE", "tier": 1, "topic": "food", "clues": [
+      {"difficulty":1,"prompt":"Traditionally made in southern Italy from water buffalo milk, this stretchy white cheese crowns a classic Neapolitan pizza Margherita.","answer":"Mozzarella","acceptable":[]},
+      {"difficulty":2,"prompt":"Britain's most famous cheese takes its name from a Somerset village and gorge, where wheels were traditionally matured in cool limestone caves.","answer":"Cheddar","acceptable":["Cheddar cheese"]},
+      {"difficulty":3,"prompt":"Crumbled over cucumbers, tomatoes, and olives in a Greek salad, this tangy white cheese is cured in brine and made chiefly from sheep's milk.","answer":"Feta","acceptable":["Feta cheese"]},
+      {"difficulty":4,"prompt":"Named for a Dutch trading city and often wrapped in bright red or yellow wax, this semi-hard cow's milk cheese is pronounced closer to 'HOW-duh' in Dutch.","answer":"Gouda","acceptable":["Gouda cheese"]},
+      {"difficulty":5,"prompt":"Protected under strict French law, this pungent blue-veined ewe's milk cheese must be aged inside the natural limestone caves of Mount Combalou.","answer":"Roquefort","acceptable":["Roquefort cheese"]}
+    ]},
+    { "title": "CULINARY TERMS", "tier": 2, "topic": "food", "clues": [
+      {"difficulty":1,"prompt":"Italian for 'to the tooth,' this two-word phrase describes pasta cooked until it stays pleasantly firm when bitten.","answer":"Al dente","acceptable":[]},
+      {"difficulty":2,"prompt":"Borrowed from French, this knife cut slices carrots, celery, or bell peppers into crisp, uniform strips the size of matchsticks.","answer":"Julienne","acceptable":["Julienne cut"]},
+      {"difficulty":3,"prompt":"Meaning 'under vacuum' in French, this precision cooking method seals food in a bag and warms it slowly in a temperature-controlled water bath.","answer":"Sous-vide","acceptable":["Sous vide"]},
+      {"difficulty":4,"prompt":"One of Escoffier's five French mother sauces, this velvety white sauce thickens milk with a butter-and-flour roux and forms the base of classic lasagna and macaroni and cheese sauces.","answer":"Béchamel","acceptable":["Bechamel","Béchamel sauce","Bechamel sauce"]},
+      {"difficulty":5,"prompt":"Named for a French chemist, this high-heat browning process between amino acids and sugars creates the savory crust on seared steaks and toasted bread.","answer":"Maillard reaction","acceptable":["The Maillard reaction"]}
+    ]},
+    { "title": "CLASSIC NOVELS", "tier": 2, "topic": "books", "clues": [
+      {"difficulty":1,"prompt":"Still 18 when she began writing it in 1816, Mary Shelley subtitled this gothic tale of a scientist and his creation 'The Modern Prometheus.'","answer":"Frankenstein","acceptable":[]},
+      {"difficulty":2,"prompt":"Narrated by Scout Finch, Harper Lee's 1960 Pulitzer winner follows her lawyer father Atticus defending a wrongly accused man in Maycomb, Alabama.","answer":"To Kill a Mockingbird","acceptable":[]},
+      {"difficulty":3,"prompt":"In F. Scott Fitzgerald's Jazz Age classic, narrator Nick Carraway sees his mysterious West Egg neighbor reach toward a glowing green light across the bay.","answer":"The Great Gatsby","acceptable":["Great Gatsby"]},
+      {"difficulty":4,"prompt":"In Franz Kafka's 1915 novella, dutiful traveling salesman Gregor Samsa wakes up one morning inexplicably transformed into a monstrous insect.","answer":"The Metamorphosis","acceptable":["Metamorphosis"]},
+      {"difficulty":5,"prompt":"Published in 1967, Gabriel García Márquez's magical-realist masterpiece chronicles seven generations of the Buendía family in the fictional town of Macondo.","answer":"One Hundred Years of Solitude","acceptable":["100 Years of Solitude"]}
+    ]},
+    { "title": "DOUBLE DOUBLES", "tier": 2, "topic": "language", "clues": [
+      {"difficulty":1,"prompt":"Often inflated with helium for birthday parties, this floating party favorite contains two doubled-letter pairs—one of consonants, one of vowels.","answer":"Balloon","acceptable":["A balloon"]},
+      {"difficulty":2,"prompt":"Named for the color of the hooded brown robes worn by Capuchin friars, this frothy espresso-and-milk drink doubles two separate consonants in its Italian name.","answer":"Cappuccino","acceptable":["A cappuccino"]},
+      {"difficulty":3,"prompt":"This famously misspelled verb meaning to provide lodging or adapt to someone's needs pairs two different doubled consonants near its middle.","answer":"Accommodate","acceptable":[]},
+      {"difficulty":4,"prompt":"Derived from the Latin words for 'thousand' and 'year,' this noun for a ten-century span packs two separate doubled-consonant pairs.","answer":"Millennium","acceptable":["A millennium"]},
+      {"difficulty":5,"prompt":"This office specialist who logs a business's daily financial ledgers bears the most familiar unhyphenated English word with three back-to-back doubled-letter pairs.","answer":"Bookkeeper","acceptable":["A bookkeeper"]}
+    ]},
+    { "title": "PORTMANTEAUS", "tier": 2, "topic": "language", "clues": [
+      {"difficulty":1,"prompt":"Coined by British writer Guy Beringer in 1895 as 'a plea' for late Sunday risers, this appetizing blend merges breakfast and lunch.","answer":"Brunch","acceptable":[]},
+      {"difficulty":2,"prompt":"First coined for the Milestone roadside lodge in San Luis Obispo, California in 1925, this travelers' staple fuses motor and hotel.","answer":"Motel","acceptable":["A motel"]},
+      {"difficulty":3,"prompt":"Journalist Ben Hammersley blended Apple's portable music player with 'broadcast' in a 2004 Guardian article to coin this episodic audio format.","answer":"Podcast","acceptable":["A podcast"]},
+      {"difficulty":4,"prompt":"Blending 'chuckle' and 'snort,' Lewis Carroll invented this delighted verb in his 1871 nonsense poem 'Jabberwocky.'","answer":"Chortle","acceptable":[]},
+      {"difficulty":5,"prompt":"An 1812 Boston Gazette cartoon mashed a Massachusetts governor's surname with 'salamander' to coin this term for twisting voting-district maps.","answer":"Gerrymander","acceptable":["Gerrymandering"]}
+    ]},
+    { "title": "ARCHITECTURAL TERMS", "tier": 2, "topic": "misc", "clues": [
+      {"difficulty":1,"prompt":"Carved like stone monsters along medieval Gothic rooflines, these spooky cathedral sculptures actually function as rainwater spouts.","answer":"Gargoyle","acceptable":["A gargoyle","Gargoyles"]},
+      {"difficulty":2,"prompt":"Common at Buddhist temples across China, Japan, and Korea, this multi-tiered tower features upturned, layered eaves on every story.","answer":"Pagoda","acceptable":["A pagoda"]},
+      {"difficulty":3,"prompt":"Fitted last at the very crown of a masonry arch, this wedge-shaped block locks every surrounding stone safely into place.","answer":"Keystone","acceptable":["A keystone"]},
+      {"difficulty":4,"prompt":"This exterior arched stone brace leaps across open air to absorb sideways thrust, letting Gothic cathedrals like Notre-Dame soar with vast stained glass.","answer":"Flying buttress","acceptable":["A flying buttress","Flying buttresses"]},
+      {"difficulty":5,"prompt":"Six sculpted marble maidens act as supporting columns on the south porch of the Erechtheion on Athens's Acropolis, exemplifying this architectural term.","answer":"Caryatid","acceptable":["Caryatids","A caryatid"]}
+    ]},
+    { "title": "ART MOVEMENTS", "tier": 2, "topic": "misc", "clues": [
+      {"difficulty":1,"prompt":"Andy Warhol's soup cans and Roy Lichtenstein's comic-book dots defined this bold 1950s and '60s movement lifted from mass media and consumer culture.","answer":"Pop art","acceptable":[]},
+      {"difficulty":2,"prompt":"Quick, visible brushstrokes capturing fleeting outdoor light gave this French movement its name, taken from an 1872 Monet painting of Le Havre harbor.","answer":"Impressionism","acceptable":[]},
+      {"difficulty":3,"prompt":"Melting pocket watches by Salvador Dalí and floating bowler hats by René Magritte typify this dream-fueled movement launched in Paris in the 1920s.","answer":"Surrealism","acceptable":[]},
+      {"difficulty":4,"prompt":"Celebrated for sinuous 'whiplash' curves and botanical flourishes, this turn-of-the-century style shines in Alphonse Mucha's posters and Hector Guimard's Paris Métro entrances.","answer":"Art Nouveau","acceptable":[]},
+      {"difficulty":5,"prompt":"Founded by Walter Gropius in Weimar in 1919, this influential German school sought to unite fine art, craft, and mass-producible modern architecture.","answer":"Bauhaus","acceptable":["The Bauhaus"]}
+    ]}
+  ],
+  "finals": [
+    {"category":"CULINARY ORIGINS","prompt":"Often assumed to honor an ancient Roman ruler, this restaurant classic of romaine lettuce, croutons, Parmesan, and a tangy egg-based dressing was actually created in Tijuana, Mexico on July 4, 1924.","answer":"Caesar salad","acceptable":["A Caesar salad","Caesar"]}
+  ]
+}

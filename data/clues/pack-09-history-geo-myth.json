@@ -1,0 +1,91 @@
+{
+  "categories": [
+    { "title": "NATIONAL PARKS", "tier": 1, "topic": "geography", "clues": [
+      {"difficulty":1,"prompt":"America's very first national park, established in 1872, is home to the world-famous geyser Old Faithful.","answer":"Yellowstone","acceptable":["Yellowstone National Park"]},
+      {"difficulty":2,"prompt":"El Capitan and Half Dome are towering granite landmarks inside this California national park.","answer":"Yosemite","acceptable":["Yosemite National Park"]},
+      {"difficulty":3,"prompt":"The Virgin River carved the dramatic sandstone cliffs of this Utah park, one of the state's 'Mighty Five.'","answer":"Zion","acceptable":["Zion National Park"]},
+      {"difficulty":4,"prompt":"Set mostly on Maine's Mount Desert Island, this was established in 1919 as the first U.S. national park east of the Mississippi River.","answer":"Acadia","acceptable":["Acadia National Park"]},
+      {"difficulty":5,"prompt":"Accessible only by boat or seaplane west of Key West, this Florida park protects the massive 19th-century fortress called Fort Jefferson.","answer":"Dry Tortugas","acceptable":["Dry Tortugas National Park"]}
+    ]},
+    { "title": "FAMOUS PENINSULAS", "tier": 1, "topic": "geography", "clues": [
+      {"difficulty":1,"prompt":"Shared mainly by Spain and Portugal, this southwestern European peninsula is separated from Africa by a narrow strait.","answer":"The Iberian Peninsula","acceptable":["Iberian Peninsula","Iberia"]},
+      {"difficulty":2,"prompt":"Saudi Arabia takes up most of this massive West Asian landmass, the largest peninsula on Earth.","answer":"The Arabian Peninsula","acceptable":["Arabian Peninsula","Arabia"]},
+      {"difficulty":3,"prompt":"Separating the Gulf of Mexico from the Caribbean Sea, this mostly Mexican peninsula is dotted with natural sinkholes called cenotes.","answer":"The Yucatán Peninsula","acceptable":["Yucatán Peninsula","Yucatán","Yucatan Peninsula","Yucatan"]},
+      {"difficulty":4,"prompt":"Denmark's mainland occupies most of this peninsula, which also extends south into northern Germany.","answer":"Jutland","acceptable":["The Jutland Peninsula","Jutland Peninsula"]},
+      {"difficulty":5,"prompt":"Stretching more than 750 miles along Russia's Far East between the Sea of Okhotsk and the Pacific Ocean, this peninsula bristles with active volcanoes.","answer":"Kamchatka","acceptable":["The Kamchatka Peninsula","Kamchatka Peninsula"]}
+    ]},
+    { "title": "AMERICAN REVOLUTION", "tier": 1, "topic": "history", "clues": [
+      {"difficulty":1,"prompt":"On December 16, 1773, disguised colonists tossed 342 chests of cargo into a harbor during this fiery protest.","answer":"The Boston Tea Party","acceptable":["Boston Tea Party"]},
+      {"difficulty":2,"prompt":"In April 1775, this Boston silversmith rode through the night to warn colonists that British troops were heading toward Concord.","answer":"Paul Revere","acceptable":["Revere"]},
+      {"difficulty":3,"prompt":"The Continental Army endured a harsh 1777–1778 winter encampment at this Pennsylvania site northwest of Philadelphia.","answer":"Valley Forge","acceptable":[]},
+      {"difficulty":4,"prompt":"Published in January 1776, Thomas Paine's best-selling pamphlet arguing for independence bore this two-word title.","answer":"Common Sense","acceptable":[]},
+      {"difficulty":5,"prompt":"The 1781 British surrender at Yorktown effectively ended major fighting, sealing defeat for this British general.","answer":"Charles Cornwallis","acceptable":["Cornwallis","Lord Cornwallis"]}
+    ]},
+    { "title": "TURNING POINTS", "tier": 1, "topic": "history", "clues": [
+      {"difficulty":1,"prompt":"In 1989, jubilant crowds tore down this Cold War barrier that had divided a German city for 28 years.","answer":"The Berlin Wall","acceptable":["Berlin Wall"]},
+      {"difficulty":2,"prompt":"In January 1848, James W. Marshall's shiny discovery at Sutter's Mill sparked this massive migration to the West Coast.","answer":"The California Gold Rush","acceptable":["California Gold Rush","Gold Rush"]},
+      {"difficulty":3,"prompt":"Beginning in late 18th-century Britain, this shift from hand tools to steam-powered factory machines transformed daily life worldwide.","answer":"The Industrial Revolution","acceptable":["Industrial Revolution"]},
+      {"difficulty":4,"prompt":"In 1066, William, Duke of Normandy, defeated England's King Harold II at this decisive battle.","answer":"The Battle of Hastings","acceptable":["Battle of Hastings","Hastings"]},
+      {"difficulty":5,"prompt":"This 1868 political upheaval ended centuries of shogun rule in Japan and launched the nation's rapid modernization.","answer":"The Meiji Restoration","acceptable":["Meiji Restoration"]}
+    ]},
+    { "title": "TRICKSTER TALES", "tier": 1, "topic": "myth", "clues": [
+      {"difficulty":1,"prompt":"Long before starring in a hit Disney movie, this Polynesian demigod was celebrated in folklore for lassoing the sun and fishing up islands.","answer":"Maui","acceptable":[]},
+      {"difficulty":2,"prompt":"In West African and Caribbean folklore, this witty trickster takes the form of a spider and wins ownership of all the world's stories.","answer":"Anansi","acceptable":["Kwaku Anansi","Ananse"]},
+      {"difficulty":3,"prompt":"In the 16th-century Chinese novel Journey to the West, this mischievous immortal primate wields a magic size-changing staff.","answer":"The Monkey King","acceptable":["Monkey King","Sun Wukong"]},
+      {"difficulty":4,"prompt":"In many Native American traditions, this adaptable prairie trickster steals fire, scatters the stars, and plays pranks on gods and mortals alike.","answer":"Coyote","acceptable":["The Coyote"]},
+      {"difficulty":5,"prompt":"Known in German folklore as Reineke, this sly woodland creature outwits lions, wolves, and bears in medieval tales that inspired Chaucer and Goethe.","answer":"Reynard the Fox","acceptable":["Reynard","Reineke"]}
+    ]},
+    { "title": "MYTHIC PLACES", "tier": 1, "topic": "myth", "clues": [
+      {"difficulty":1,"prompt":"In Greek myth, the twelve major gods ruled from glittering palaces atop this highest mountain in Greece.","answer":"Mount Olympus","acceptable":["Olympus"]},
+      {"difficulty":2,"prompt":"First described by Plato, this advanced island civilization supposedly sank beneath the waves in a single day and night.","answer":"Atlantis","acceptable":[]},
+      {"difficulty":3,"prompt":"Spanish explorers scoured South America for this fabled 'City of Gold,' a legend inspired by a gold-dusted Muisca ruler.","answer":"El Dorado","acceptable":[]},
+      {"difficulty":4,"prompt":"In Arthurian legend, this misty 'Isle of Apples' is where Excalibur was forged and where King Arthur was taken to heal after his final battle.","answer":"Avalon","acceptable":["Isle of Avalon"]},
+      {"difficulty":5,"prompt":"James Hilton's 1933 novel Lost Horizon introduced this peaceful, hidden Tibetan valley where residents age extraordinarily slowly.","answer":"Shangri-La","acceptable":["Shangri La"]}
+    ]},
+    { "title": "TRICKY CAPITALS", "tier": 2, "topic": "geography", "clues": [
+      {"difficulty":1,"prompt":"Though Toronto is larger and Montreal is older, this Ontario city serves as the capital of Canada.","answer":"Ottawa","acceptable":[]},
+      {"difficulty":2,"prompt":"Created as a compromise between rival cities Sydney and Melbourne, this planned inland city is Australia's capital.","answer":"Canberra","acceptable":[]},
+      {"difficulty":3,"prompt":"Smaller than both Zurich and Geneva, this city along the Aare River serves as Switzerland's de facto capital.","answer":"Bern","acceptable":["Berne"]},
+      {"difficulty":4,"prompt":"Purpose-built inland in the 1980s, this city officially replaced Lagos as the capital of Nigeria in 1991.","answer":"Abuja","acceptable":[]},
+      {"difficulty":5,"prompt":"Renamed several times since becoming capital in 1997 — even spending three years as Nur-Sultan before reverting in 2022 — this planned city leads Kazakhstan.","answer":"Astana","acceptable":[]}
+    ]},
+    { "title": "STRAITS & CANALS", "tier": 2, "topic": "geography", "clues": [
+      {"difficulty":1,"prompt":"Opened in 1914, this roughly 50-mile waterway uses giant locks to lift ships between the Atlantic and Pacific Oceans.","answer":"The Panama Canal","acceptable":["Panama Canal"]},
+      {"difficulty":2,"prompt":"Only about 8 miles wide at its narrowest point, this famous strait separates southern Spain from Morocco.","answer":"The Strait of Gibraltar","acceptable":["Strait of Gibraltar","Gibraltar Strait"]},
+      {"difficulty":3,"prompt":"Separating Asia from North America between Russia and Alaska, this strait honors a Danish-born explorer who sailed for Russia.","answer":"The Bering Strait","acceptable":["Bering Strait"]},
+      {"difficulty":4,"prompt":"Dividing Europe and Asia right through Istanbul, this slender Turkish strait links the Black Sea to the Sea of Marmara.","answer":"The Bosphorus","acceptable":["Bosporus","The Bosporus","Bosphorus Strait","Strait of Istanbul"]},
+      {"difficulty":5,"prompt":"One of the world's busiest shipping lanes, this narrow passage runs between the Malay Peninsula and Sumatra, linking the Indian Ocean to the South China Sea.","answer":"The Strait of Malacca","acceptable":["Strait of Malacca","Malacca Strait"]}
+    ]},
+    { "title": "TREATIES & PACTS", "tier": 2, "topic": "history", "clues": [
+      {"difficulty":1,"prompt":"Signed in 1919 inside a French palace's Hall of Mirrors, this treaty officially ended World War I between Germany and the Allied Powers.","answer":"The Treaty of Versailles","acceptable":["Treaty of Versailles","Versailles Treaty"]},
+      {"difficulty":2,"prompt":"Drafted aboard a wooden ship in Cape Cod harbor in 1620, this brief agreement established self-government for the Plymouth colonists.","answer":"The Mayflower Compact","acceptable":["Mayflower Compact"]},
+      {"difficulty":3,"prompt":"Brokered by President Jimmy Carter in 1978, these accords paved the way for a historic peace treaty between Egypt and Israel.","answer":"The Camp David Accords","acceptable":["Camp David Accords","Camp David"]},
+      {"difficulty":4,"prompt":"Signed in 1494, this treaty divided newly claimed lands outside Europe between Spain and Portugal along an Atlantic meridian line.","answer":"The Treaty of Tordesillas","acceptable":["Treaty of Tordesillas","Tordesillas"]},
+      {"difficulty":5,"prompt":"Concluded in 1648 in Münster and Osnabrück, this pair of treaties ended the Thirty Years' War and reshaped European ideas of national sovereignty.","answer":"The Peace of Westphalia","acceptable":["Peace of Westphalia","Treaty of Westphalia","Treaties of Westphalia","Westphalia"]}
+    ]},
+    { "title": "EMPIRES OF OLD", "tier": 2, "topic": "history", "clues": [
+      {"difficulty":1,"prompt":"Centered in Peru's Andes Mountains, this empire built stone-fitted citadels and kept records without writing by using knotted strings called quipus.","answer":"The Inca Empire","acceptable":["Inca","Incas","Inca Empire","The Incas"]},
+      {"difficulty":2,"prompt":"Centered in modern-day Turkey, this empire kept its glittering capital at Constantinople for more than a thousand years until 1453.","answer":"The Byzantine Empire","acceptable":["Byzantine Empire","Byzantium","Eastern Roman Empire"]},
+      {"difficulty":3,"prompt":"In 1324, this West African empire's wealthy ruler Mansa Musa gave away so much gold on his pilgrimage to Mecca that prices tumbled in Cairo.","answer":"The Mali Empire","acceptable":["Mali Empire","Mali"]},
+      {"difficulty":4,"prompt":"Growing out of coastal cities like Tyre and Sidon, this ancient seafaring civilization became famed for purple dye and an alphabet later adapted by the Greeks.","answer":"Phoenicia","acceptable":["The Phoenicians","Phoenicians","Phoenician Empire"]},
+      {"difficulty":5,"prompt":"Based at Hattusa in central Anatolia, this Bronze Age empire fought Ramesses II to a stalemate at Kadesh, yielding one of history's earliest surviving peace treaties.","answer":"The Hittite Empire","acceptable":["Hittites","The Hittites","Hittite Empire","Hittite"]}
+    ]},
+    { "title": "GODS BEYOND GREECE", "tier": 2, "topic": "myth", "clues": [
+      {"difficulty":1,"prompt":"Often depicted with a falcon's head crowned by a solar disk, this supreme Egyptian sun god sailed across the sky each day in a sacred barque.","answer":"Ra","acceptable":["Re","Amun-Ra"]},
+      {"difficulty":2,"prompt":"Easily recognized by his elephant head and fondness for sweets, this Hindu deity is revered as the remover of obstacles.","answer":"Ganesha","acceptable":["Ganesh","Ganapati"]},
+      {"difficulty":3,"prompt":"The Aztecs revered this deity of wind, learning, and wisdom, often depicted as a bright serpent adorned with emerald feathers.","answer":"Quetzalcoatl","acceptable":[]},
+      {"difficulty":4,"prompt":"In Japan's Shinto tradition, this sun goddess is the mythical ancestor of the imperial line and was once lured out of a cave with a mirror.","answer":"Amaterasu","acceptable":["Amaterasu-ōmikami","Amaterasu Omikami"]},
+      {"difficulty":5,"prompt":"The ancient Sumerians worshipped this clever god of freshwater, wisdom, and crafts, known to the later Babylonians as Ea.","answer":"Enki","acceptable":["Ea"]}
+    ]},
+    { "title": "UNDERWORLD LORE", "tier": 2, "topic": "myth", "clues": [
+      {"difficulty":1,"prompt":"In Greek myth, this three-headed dog guards the gates of the underworld to keep departed souls from escaping.","answer":"Cerberus","acceptable":[]},
+      {"difficulty":2,"prompt":"Greek spirits crossed into the land of the dead by paying this grim ferryman a coin placed beneath the tongue.","answer":"Charon","acceptable":[]},
+      {"difficulty":3,"prompt":"The daughter of Demeter, she became queen of the Greek underworld after eating pomegranate seeds during her stay below.","answer":"Persephone","acceptable":["Proserpina","Kore"]},
+      {"difficulty":4,"prompt":"In Norse myth, Loki's daughter — described as half flesh-colored and half blue-black — shares her name with the cold realm of the dead she rules.","answer":"Hel","acceptable":["Helheim","Hela"]},
+      {"difficulty":5,"prompt":"Ancient Egyptian souls traveled through this vast underworld realm, where their hearts were weighed against the feather of Ma'at.","answer":"Duat","acceptable":["Tuat"]}
+    ]}
+  ],
+  "finals": [
+    {"category":"ANCIENT WONDERS","prompt":"Completed around 280 B.C., this giant bronze statue of the sun god Helios stood on a Greek island for just over half a century before an earthquake toppled it.","answer":"The Colossus of Rhodes","acceptable":["Colossus of Rhodes"]}
+  ]
+}
