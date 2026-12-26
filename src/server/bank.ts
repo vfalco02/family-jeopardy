@@ -2,8 +2,13 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { ROUND_VALUES, type Category } from '../shared/types.js'
 
-const CLUES = resolve(import.meta.dirname, '../../data/clues')
-const USAGE = resolve(import.meta.dirname, '../../data/bank-usage.json')
+const BUILTIN_CLUES = resolve(import.meta.dirname, '../../data/clues')
+const runtimeData = () =>
+  process.env.DATA_DIR
+    ? resolve(process.env.DATA_DIR)
+    : resolve(import.meta.dirname, '../../data')
+const runtimeClues = () => resolve(runtimeData(), 'clues')
+const usageFile = () => resolve(runtimeData(), 'bank-usage.json')
 
 export const BANK_TOPICS = [
   'science',
@@ -49,7 +54,7 @@ type Usage = { categories: Record<string, number>; finals: Record<string, number
 
 const readUsage = (): Usage => {
   try {
-    const u = JSON.parse(readFileSync(USAGE, 'utf8'))
+    const u = JSON.parse(readFileSync(usageFile(), 'utf8'))
     return { categories: u.categories ?? {}, finals: u.finals ?? {} }
   } catch {
     return { categories: {}, finals: {} }
@@ -58,16 +63,20 @@ const readUsage = (): Usage => {
 
 export const loadBank = (): Bank => {
   const bank: Bank = { categories: [], finals: [] }
-  let files: string[]
-  try {
-    files = readdirSync(CLUES).filter((f) => f.endsWith('.json')).sort()
-  } catch {
-    return bank
-  }
-  for (const file of files) {
-    const pack = JSON.parse(readFileSync(resolve(CLUES, file), 'utf8'))
-    bank.categories.push(...(pack.categories ?? []))
-    bank.finals.push(...(pack.finals ?? []))
+  const extraClues = runtimeClues()
+  const dirs = extraClues === BUILTIN_CLUES ? [BUILTIN_CLUES] : [BUILTIN_CLUES, extraClues]
+  for (const dir of dirs) {
+    let files: string[]
+    try {
+      files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
+    } catch {
+      continue
+    }
+    for (const file of files) {
+      const pack = JSON.parse(readFileSync(resolve(dir, file), 'utf8'))
+      bank.categories.push(...(pack.categories ?? []))
+      bank.finals.push(...(pack.finals ?? []))
+    }
   }
   return bank
 }
@@ -122,7 +131,8 @@ export type AssembledBoard = { id: string; rounds: Category[][]; final: BankFina
 
 const writeUsage = (usage: Usage) => {
   try {
-    writeFileSync(USAGE, JSON.stringify(usage, null, 2))
+    mkdirSync(runtimeData(), { recursive: true })
+    writeFileSync(usageFile(), JSON.stringify(usage, null, 2))
   } catch {
     // A read-only data dir just means less rotation, not a broken game.
   }
@@ -132,8 +142,9 @@ const boardId = () => `bank-${Date.now().toString(36)}`
 
 /** Save a newly generated board as a drop-in clue pack so it joins the bank. */
 export const saveBankPack = (filename: string, pack: Bank): string => {
-  mkdirSync(CLUES, { recursive: true })
-  const dest = resolve(CLUES, filename)
+  const dir = runtimeClues()
+  mkdirSync(dir, { recursive: true })
+  const dest = resolve(dir, filename)
   writeFileSync(dest, JSON.stringify(pack, null, 2))
   return dest
 }

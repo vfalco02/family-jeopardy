@@ -7,9 +7,12 @@ import { ROUND_VALUES, type Category } from '../shared/types.js'
 import { BANK_TOPICS, loadBank, saveBankPack, type BankCategory } from './bank.js'
 import { builtInContent } from './sampleBoard.js'
 
-const DATA = resolve(import.meta.dirname, '../../data')
-const BOARDS = resolve(DATA, 'boards')
-const LEDGER = resolve(DATA, 'ledger.json')
+const dataDir = () =>
+  process.env.DATA_DIR
+    ? resolve(process.env.DATA_DIR)
+    : resolve(import.meta.dirname, '../../data')
+const boardsDir = () => resolve(dataDir(), 'boards')
+const ledgerFile = () => resolve(dataDir(), 'ledger.json')
 
 /**
  * Values are assigned in code from ROUND_VALUES rather than asked for — one
@@ -74,7 +77,7 @@ const singular = (s: string) => {
 
 const readLedger = (): Ledger => {
   try {
-    const l = JSON.parse(readFileSync(LEDGER, 'utf8'))
+    const l = JSON.parse(readFileSync(ledgerFile(), 'utf8'))
     return {
       categories: l.categories ?? [],
       answers: l.answers ?? [],
@@ -86,8 +89,8 @@ const readLedger = (): Ledger => {
 }
 
 const writeLedger = (l: Ledger) => {
-  mkdirSync(DATA, { recursive: true })
-  writeFileSync(LEDGER, JSON.stringify(l, null, 2))
+  mkdirSync(dataDir(), { recursive: true })
+  writeFileSync(ledgerFile(), JSON.stringify(l, null, 2))
 }
 
 /**
@@ -338,8 +341,9 @@ export async function generateGame(topics = '', onProgress?: (s: string) => void
 }
 
 export const saveBoard = (board: GeneratedBoard) => {
-  mkdirSync(BOARDS, { recursive: true })
-  writeFileSync(resolve(BOARDS, `${board.id}.json`), JSON.stringify(board, null, 2))
+  const dir = boardsDir()
+  mkdirSync(dir, { recursive: true })
+  writeFileSync(resolve(dir, `${board.id}.json`), JSON.stringify(board, null, 2))
 }
 
 /** Fold a board's categories and answers into the do-not-repeat ledger. */
@@ -366,10 +370,11 @@ export const markBoardUsed = (id: string) => {
 /** Pre-generated boards that have not been played yet, newest first. */
 export const unplayedBoards = (): GeneratedBoard[] => {
   const used = new Set(readLedger().usedBoards)
+  const dir = boardsDir()
   try {
-    return readdirSync(BOARDS)
+    return readdirSync(dir)
       .filter((f) => f.endsWith('.json'))
-      .map((f) => JSON.parse(readFileSync(resolve(BOARDS, f), 'utf8')) as GeneratedBoard)
+      .map((f) => JSON.parse(readFileSync(resolve(dir, f), 'utf8')) as GeneratedBoard)
       .filter((b) => !used.has(b.id))
       .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
   } catch {

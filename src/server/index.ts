@@ -1,5 +1,5 @@
 import { createServer } from 'node:http'
-import { readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { networkInterfaces } from 'node:os'
 import { resolve } from 'node:path'
 import express from 'express'
@@ -24,7 +24,10 @@ const game = new Game()
  * mid-game throws away everyone's scores — which is exactly the moment you
  * least want to be re-typing them.
  */
-const SESSION_FILE = resolve(import.meta.dirname, '../../data/session.json')
+const DATA_DIR = process.env.DATA_DIR
+  ? resolve(process.env.DATA_DIR)
+  : resolve(import.meta.dirname, '../../data')
+const SESSION_FILE = resolve(DATA_DIR, 'session.json')
 const SESSION_VERSION = 4
 
 const loadSession = () => {
@@ -48,6 +51,7 @@ const saveSession = () => {
   saveTimer = setTimeout(() => {
     saveTimer = null
     try {
+      mkdirSync(DATA_DIR, { recursive: true })
       const tmp = `${SESSION_FILE}.tmp`
       writeFileSync(tmp, JSON.stringify({ version: SESSION_VERSION, state: game.state }))
       renameSync(tmp, SESSION_FILE) // atomic, so a crash mid-write can't corrupt it
@@ -230,6 +234,13 @@ wss.on('connection', (ws) => {
     if (claims.delete(ws)) broadcast(false)
   })
 })
+
+// Keep WebSockets alive through cloud reverse proxies (e.g. Railway) that drop idle sockets.
+setInterval(() => {
+  for (const ws of wss.clients) {
+    if (ws.readyState === ws.OPEN) ws.ping()
+  }
+}, 25_000).unref()
 
 app.get('/api/health', (_req, res) => {
   res.json({
