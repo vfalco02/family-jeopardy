@@ -150,6 +150,7 @@ export default function Host() {
           final={state.final}
           players={state.players}
           teamMode={isTeams}
+          timersEnabled={state.settings?.timersEnabled ?? true}
           countdown={countdown}
           send={send}
           canUndo={canUndo}
@@ -545,6 +546,7 @@ function FinalPanel({
   final,
   players,
   teamMode,
+  timersEnabled,
   countdown,
   send,
   canUndo,
@@ -552,11 +554,13 @@ function FinalPanel({
   final: FinalRound
   players: Player[]
   teamMode: boolean
+  timersEnabled: boolean
   countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
   send: (m: ClientMsg) => void
   canUndo: boolean
 }) {
-  const label = ADVANCE_LABEL[final.stage]
+  const label =
+    final.stage === 'clue' && !timersEnabled ? '🔓 Allow answers' : ADVANCE_LABEL[final.stage]
   const standings = [...players].sort((a, b) => b.score - a.score)
   // Real Jeopardy reveals Final Jeopardy answers lowest-score-first to build suspense!
   const revealOrder = [...players].sort((a, b) => a.score - b.score)
@@ -609,9 +613,20 @@ function FinalPanel({
       )}
 
       {final.stage === 'clue' && (
-        <div className="status">
-          The clue is on the TV and player phones are locked while you read it aloud. Tap “Start
-          timer &amp; allow answers” when you finish reading.
+        <div className="buzz-panel open" style={{ marginTop: 12 }}>
+          <div className="buzz-tag">🔒 Reading clue — phones locked</div>
+          <div className="status" style={{ padding: 0, textAlign: 'left' }}>
+            Read the clue aloud, then tap below to unlock player phones
+            {timersEnabled ? ' and start the countdown timer' : ''}.
+          </div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'final:advance' })}
+          >
+            {label}
+          </button>
         </div>
       )}
 

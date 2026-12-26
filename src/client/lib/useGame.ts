@@ -26,6 +26,7 @@ export function useGame<S extends GameState | PublicState>(
   const [status, setStatus] = useState<Status>('connecting')
   const [denyReason, setDenyReason] = useState('')
   const ws = useRef<WebSocket | null>(null)
+  const buildIdRef = useRef<string | null>(null)
   const onJoinedRef = useRef(onJoined)
   onJoinedRef.current = onJoined
 
@@ -48,6 +49,13 @@ export function useGame<S extends GameState | PublicState>(
       sock.onmessage = (e) => {
         const msg: ServerMsg = JSON.parse(e.data)
         if (msg.t === 'state') {
+          if (msg.buildId && msg.buildId !== 'dev') {
+            if (buildIdRef.current && buildIdRef.current !== msg.buildId) {
+              window.location.reload()
+              return
+            }
+            buildIdRef.current = msg.buildId
+          }
           setState(msg.state as S)
           setCanUndo(msg.canUndo)
           setOnlineIds(msg.onlineIds ?? [])

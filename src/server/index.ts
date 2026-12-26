@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { createServer } from 'node:http'
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { networkInterfaces } from 'node:os'
@@ -16,6 +17,22 @@ try { process.loadEnvFile() } catch { /* no .env */ }
 const PORT = Number(process.env.PORT ?? 3000)
 const HOST_PIN = process.env.HOST_PIN ?? ''
 const PROD = process.env.NODE_ENV === 'production'
+
+// Fingerprints the built client assets so already-open TV/Host/Buzzer tabs
+// automatically reload after a new Railway deploy instead of running stale UI.
+const BUILD_ID = (() => {
+  if (!PROD) return 'dev'
+  try {
+    const dist = resolve(import.meta.dirname, '../../dist/client')
+    const h = createHash('sha256')
+    for (const f of ['host.html', 'board.html', 'buzz.html']) {
+      h.update(readFileSync(resolve(dist, f)))
+    }
+    return h.digest('hex').slice(0, 12)
+  } catch {
+    return Date.now().toString(36)
+  }
+})()
 
 const game = new Game()
 
@@ -99,6 +116,7 @@ const stateFor = (role: Role): ServerMsg =>
         onlineIds: onlineIds(),
         onlineMembers: onlineMembers(),
         serverNow: Date.now(),
+        buildId: BUILD_ID,
       }
     : {
         t: 'state',
@@ -108,6 +126,7 @@ const stateFor = (role: Role): ServerMsg =>
         onlineIds: onlineIds(),
         onlineMembers: onlineMembers(),
         serverNow: Date.now(),
+        buildId: BUILD_ID,
       }
 
 let buzzExpiryTimer: ReturnType<typeof setTimeout> | null = null
@@ -307,11 +326,15 @@ app.get('/api/health', (_req, res) => {
 
 if (PROD) {
   const dist = resolve(import.meta.dirname, '../../dist/client')
-  app.use(express.static(dist))
-  app.get('/board', (_req, res) => res.sendFile(resolve(dist, 'board.html')))
-  app.get('/host', (_req, res) => res.sendFile(resolve(dist, 'host.html')))
-  app.get('/buzz', (_req, res) => res.sendFile(resolve(dist, 'buzz.html')))
-  app.get('/', (_req, res) => res.sendFile(resolve(dist, 'index.html')))
+  app.use(express.static(dist, { index: false }))
+  const sendHtml = (file: string) => (_req: express.Request, res: express.Response) => {
+    res.setHeader('Cache-Control', 'no-store')
+    res.sendFile(resolve(dist, file))
+  }
+  app.get('/board', sendHtml('board.html'))
+  app.get('/host', sendHtml('host.html'))
+  app.get('/buzz', sendHtml('buzz.html'))
+  app.get('/', sendHtml('index.html'))
 }
 
 const lanAddress = () =>

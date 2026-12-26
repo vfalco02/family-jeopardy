@@ -82,6 +82,7 @@ export type ServerMsg =
       onlineIds: string[]
       onlineMembers: Record<string, string[]>
       serverNow: number
+      buildId?: string
     }
   | {
       t: 'state'
@@ -91,6 +92,7 @@ export type ServerMsg =
       onlineIds: string[]
       onlineMembers: Record<string, string[]>
       serverNow: number
+      buildId?: string
     }
   | { t: 'joined'; playerId: string }
   | { t: 'catalog'; categories: CatalogEntry[]; finals: CatalogFinal[] }
