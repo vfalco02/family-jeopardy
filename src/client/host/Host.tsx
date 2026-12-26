@@ -376,6 +376,17 @@ export default function Host() {
         >
           🧪 Test mode
         </button>
+        {state.phase !== 'lobby' && (
+          <button
+            className="ghost"
+            onClick={() =>
+              confirm('Return to the waiting lobby? Scores reset to $0 and the current board is cleared.') &&
+              send({ t: 'game:lobby' })
+            }
+          >
+            Back to lobby
+          </button>
+        )}
       </div>
 
       <div className="footer">
@@ -554,8 +565,11 @@ function FinalPanel({
           </button>
         ) : (
           <button
-            className="ghost"
-            onClick={() => confirm('Start a new game? Scores reset to zero.') && send({ t: 'game:new' })}
+            className="advance"
+            onClick={() =>
+              confirm('Start a new game? Scores reset to zero and the TV returns to the lobby.') &&
+              send({ t: 'game:lobby' })
+            }
           >
             New game
           </button>

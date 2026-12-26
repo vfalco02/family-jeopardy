@@ -569,6 +569,15 @@ export class Game {
         return true
       }
 
+      case 'game:lobby': {
+        if (from !== 'host') return false
+        this.snapshot()
+        const players = s.players.map((p) => ({ ...p, score: 0 }))
+        const autoOpenBuzzers = s.autoOpenBuzzers
+        this.state = { ...blankGame(), players, autoOpenBuzzers }
+        return true
+      }
+
       case 'game:new': {
         if (from !== 'host') return false
         this.snapshot()

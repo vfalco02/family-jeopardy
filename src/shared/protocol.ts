@@ -46,6 +46,8 @@ export type ClientMsg =
   | { t: 'final:mark'; playerId: string; correct: boolean }
   /** Move the final round to its next stage. */
   | { t: 'final:advance' }
+  /** Reset to the pre-game lobby (waiting for host to pick categories & contestants). */
+  | { t: 'game:lobby' }
   | { t: 'game:new' }
   /** Fetch the bank catalog for the host's category picker. */
   | { t: 'catalog:get' }
