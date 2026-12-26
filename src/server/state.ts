@@ -5,6 +5,7 @@ import {
   activeBoard,
   dailyDoubleCap,
   isRoundComplete,
+  ROUND_VALUES,
   wagerCap,
   type FinalStage,
   type GameState,
@@ -39,6 +40,31 @@ const placeDailyDoubles = (rounds: Category[][]): Category[][] =>
     }
     return copy
   })
+
+/** Dummy two-round board where every clue and answer is "Test" for quick playtesting. */
+const testBoard = () => {
+  const makeRound = (roundIdx: number, offset: number): Category[] =>
+    Array.from({ length: 6 }, (_, c) => ({
+      title: `TEST ${offset + c + 1}`,
+      clues: ROUND_VALUES[roundIdx]!.map((value) => ({
+        value,
+        prompt: 'Test',
+        answer: 'Test',
+        acceptable: [],
+        played: false,
+      })),
+    }))
+  return {
+    id: 'test-board',
+    rounds: [makeRound(0, 0), makeRound(1, 6)],
+    final: {
+      category: 'TEST',
+      prompt: 'Test',
+      answer: 'Test',
+      acceptable: [],
+    },
+  }
+}
 
 export const newGame = (): GameState => {
   const dealt = assembleBoard()
@@ -549,6 +575,12 @@ export class Game {
         const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
         this.state = { ...newGame(), players, autoOpenBuzzers }
+        return true
+      }
+
+      case 'game:test': {
+        if (from !== 'host') return false
+        this.installBoard(testBoard())
         return true
       }
 

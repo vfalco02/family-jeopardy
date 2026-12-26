@@ -367,6 +367,15 @@ export default function Host() {
             Use a saved board ({state.savedBoards})
           </button>
         )}
+        <button
+          className="ghost"
+          onClick={() =>
+            confirm('Load Test Mode? All clues and answers will be set to "Test" (does not mark bank categories played).') &&
+            send({ t: 'game:test' })
+          }
+        >
+          🧪 Test mode
+        </button>
       </div>
 
       <div className="footer">

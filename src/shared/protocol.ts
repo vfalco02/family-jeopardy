@@ -57,6 +57,8 @@ export type ClientMsg =
   | { t: 'game:generate'; topics: string }
   /** Play the newest board sitting in data/boards/. */
   | { t: 'game:useSaved' }
+  /** Load a dummy board where every clue and answer is "Test" (does not mark bank played). */
+  | { t: 'game:test' }
   | { t: 'undo' }
 
 export type ServerMsg =
