@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useGame } from '../lib/useGame.js'
 import { formatMembers, money } from '../lib/format.js'
 import { qrSvgData } from '../lib/qr.js'
-import { playSound, unlockAudio } from '../lib/sound.js'
+import { playSound, setThinkUrgent, startThinkMusic, stopThinkMusic, unlockAudio } from '../lib/sound.js'
 import { useAppOrigin } from '../lib/useBuzzUrl.js'
 import { useCountdown } from '../lib/useCountdown.js'
 import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
@@ -25,8 +25,29 @@ export default function Board() {
   }>({ ddKey: null, winnerId: null, answerRevealed: false, finalStage: null, scores: {} })
 
   const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, () => {
+    stopThinkMusic()
     if (soundOn) playSound('timeUp')
   })
+
+  // Run the Final Jeopardy think-music loop during the 30s Final clue countdown.
+  const thinkShouldPlay =
+    soundOn &&
+    state?.final?.stage === 'clue' &&
+    countdown.active &&
+    !countdown.expired
+  useEffect(() => {
+    if (thinkShouldPlay) {
+      startThinkMusic(countdown.secondsLeft <= 5)
+    } else {
+      stopThinkMusic()
+    }
+  }, [thinkShouldPlay])
+
+  useEffect(() => {
+    if (thinkShouldPlay) setThinkUrgent(countdown.secondsLeft <= 5)
+  }, [thinkShouldPlay, countdown.secondsLeft])
+
+  useEffect(() => () => stopThinkMusic(), [])
 
   // Unlock Web Audio on first user interaction (remote press or click).
   useEffect(() => {
