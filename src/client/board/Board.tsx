@@ -3,7 +3,7 @@ import { useGame } from '../lib/useGame.js'
 import { money } from '../lib/format.js'
 import { qrSvgData } from '../lib/qr.js'
 import { playSound, unlockAudio } from '../lib/sound.js'
-import { useBuzzUrl } from '../lib/useBuzzUrl.js'
+import { useAppOrigin } from '../lib/useBuzzUrl.js'
 import { useCountdown } from '../lib/useCountdown.js'
 import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
 import './board.css'
@@ -12,7 +12,8 @@ const TV_SOUND_KEY = 'fj.tvSound'
 
 export default function Board() {
   const { state, status, send } = useGame<PublicState>('board', '')
-  const buzzUrl = useBuzzUrl()
+  const appOrigin = useAppOrigin()
+  const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
   const [soundOn, setSoundOn] = useState(() => localStorage.getItem(TV_SOUND_KEY) !== 'off')
   const prevRef = useRef<{
     ddKey: string | null
@@ -91,10 +92,22 @@ export default function Board() {
     }
   }
 
+  const isQrVisible =
+    !!state &&
+    !state.generating &&
+    (state.phase === 'lobby' ||
+      state.rounds[state.round]?.length === 0 ||
+      (state.showQr && !state.active))
+
   // The Google TV remote arrives as plain arrow keys in a WebView, so we drive
   // our own highlight instead of fighting DOM focus. Same code works on a keyboard.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (isQrVisible && (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'h' || e.key === 'H')) {
+        setQrMode((m) => (m === 'buzz' ? 'host' : 'buzz'))
+        e.preventDefault()
+        return
+      }
       const move = (dx: number, dy: number) => send({ t: 'cursor:move', dx, dy })
       switch (e.key) {
         case 'ArrowLeft': move(-1, 0); break
@@ -123,7 +136,7 @@ export default function Board() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [send, state?.active, state?.answerRevealed, state?.showQr])
+  }, [send, isQrVisible, state?.active, state?.answerRevealed, state?.showQr])
 
   if (!state) {
     return (
@@ -148,9 +161,11 @@ export default function Board() {
   if (state.phase === 'lobby' || state.rounds[state.round]?.length === 0)
     return (
       <JoinQrScreen
-        url={buzzUrl}
+        origin={appOrigin}
+        mode={qrMode}
+        onMode={setQrMode}
         players={state.players}
-        sub="Waiting on the host to pick categories"
+        sub="Waiting on the host to pick categories · Press ◀ ▶ to switch Player / Host QR"
       />
     )
 
@@ -276,9 +291,11 @@ export default function Board() {
 
       {state.showQr && !active && (
         <JoinQrScreen
-          url={buzzUrl}
+          origin={appOrigin}
+          mode={qrMode}
+          onMode={setQrMode}
           players={state.players}
-          sub="Ready to play — pick a clue or hide QR on the host phone"
+          sub="Pick a clue or hide QR on host · Press ◀ ▶ to switch Player / Host QR"
         />
       )}
 
@@ -453,47 +470,81 @@ function ConfettiBurst() {
 }
 
 function JoinQrScreen({
-  url,
+  origin,
+  mode,
+  onMode,
   players,
   sub,
 }: {
-  url: string
+  origin: string
+  mode: 'buzz' | 'host'
+  onMode: (m: 'buzz' | 'host') => void
   players: { id: string; name: string }[]
   sub: string
 }) {
+  const url = `${origin}/${mode}`
   const qr = useMemo(() => qrSvgData(url), [url])
+  const isHost = mode === 'host'
 
   return (
     <div className="final-screen qr-screen">
       <div className="kicker">Family Jeopardy</div>
       <div className="qr-layout">
-        <div className="qr-card" aria-label={`QR code for ${url}`}>
-          <svg
-            viewBox={`-4 -4 ${qr.size + 8} ${qr.size + 8}`}
-            shapeRendering="crispEdges"
-            role="img"
-            aria-label={url}
-          >
-            <rect x={-4} y={-4} width={qr.size + 8} height={qr.size + 8} fill="#ffffff" />
-            <path d={qr.path} fill="#000000" />
-          </svg>
+        <div className="qr-col">
+          <div className="qr-tabs">
+            <button
+              type="button"
+              className={`qr-tab${!isHost ? ' active' : ''}`}
+              onClick={() => onMode('buzz')}
+            >
+              🔔 Players
+            </button>
+            <button
+              type="button"
+              className={`qr-tab${isHost ? ' active' : ''}`}
+              onClick={() => onMode('host')}
+            >
+              📱 Host
+            </button>
+          </div>
+          <div className={`qr-card${isHost ? ' host-qr' : ''}`} aria-label={`QR code for ${url}`}>
+            <svg
+              viewBox={`-4 -4 ${qr.size + 8} ${qr.size + 8}`}
+              shapeRendering="crispEdges"
+              role="img"
+              aria-label={url}
+            >
+              <rect x={-4} y={-4} width={qr.size + 8} height={qr.size + 8} fill="#ffffff" />
+              <path d={qr.path} fill="#000000" />
+            </svg>
+          </div>
         </div>
 
         <div className="qr-info">
-          <div className="qr-heading">Scan to set up buzzers</div>
+          <div className="qr-heading">
+            {isHost ? 'Scan for host controls' : 'Scan to set up buzzers'}
+          </div>
           <div className="qr-url">{url}</div>
           <div className="qr-roster">
-            <div className="qr-roster-label">
-              {players.length > 0 ? `Players joined (${players.length})` : 'Scan with your phone camera'}
-            </div>
-            {players.length > 0 && (
-              <div className="qr-pills">
-                {players.map((p) => (
-                  <span key={p.id} className="qr-pill">
-                    {p.name}
-                  </span>
-                ))}
+            {isHost ? (
+              <div className="qr-roster-label">
+                Open on the host phone only — answers are visible there
               </div>
+            ) : (
+              <>
+                <div className="qr-roster-label">
+                  {players.length > 0 ? `Players joined (${players.length})` : 'Scan with your phone camera'}
+                </div>
+                {players.length > 0 && (
+                  <div className="qr-pills">
+                    {players.map((p) => (
+                      <span key={p.id} className="qr-pill">
+                        {p.name}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </>
             )}
           </div>
         </div>
