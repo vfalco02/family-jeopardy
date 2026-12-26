@@ -17,6 +17,7 @@ import {
 import './host.css'
 
 const PIN_KEY = 'fj.hostPin'
+const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533']
 
 export default function Host() {
   const [pin, setPin] = useState(() => localStorage.getItem(PIN_KEY) ?? '')
@@ -221,7 +222,11 @@ export default function Host() {
           )}
           <div className="picker">
             {board.map((c, col) => (
-              <div className="col" key={c.title}>
+              <div
+                className="col"
+                key={c.title}
+                style={{ '--col-color': COL_COLORS[col % COL_COLORS.length] } as React.CSSProperties}
+              >
                 <div className="head" title={c.title}>{c.title}</div>
                 {c.clues.map((q, row) => {
                   const isCursor = state.cursor.cat === col && state.cursor.clue === row

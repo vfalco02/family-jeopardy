@@ -9,6 +9,8 @@ import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '..
 import './board.css'
 
 const TV_SOUND_KEY = 'fj.tvSound'
+const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533']
+const PLAYER_COLORS = ['#2cf6ff', '#ff4d94', '#b8ff2c', '#ffe600', '#b983ff', '#ff8533', '#5ce1e6', '#ff99cc']
 
 export default function Board() {
   const { state, status, send } = useGame<PublicState>('board', '')
@@ -177,6 +179,7 @@ export default function Board() {
   const rows = board[0]?.clues.length ?? 0
   const active = state.active ? board[state.active.cat]?.clues[state.active.clue] : null
   const activeCategory = state.active ? board[state.active.cat]?.title : null
+  const activeColor = state.active ? COL_COLORS[state.active.cat % COL_COLORS.length]! : '#2cf6ff'
   const buzzer = state.buzzer
   const dd = state.dailyDouble
   const ddPlayer = dd?.playerId ? state.players.find((p) => p.id === dd.playerId) ?? null : null
@@ -192,48 +195,82 @@ export default function Board() {
   return (
     <div className="screen">
       <div className="top-strip">
-        <div className="round-banner">
-          <span className="round-dot" />
-          {ROUND_NAMES[state.round]}
+        <div className="brand-group">
+          <span className="brand-bolt">⚡</span>
+          <div className="brand-title">
+            Family <span className="brand-pill">Jeopardy!</span>
+          </div>
+          <span className={`round-banner${state.round > 0 ? ' r2' : ''}`}>
+            {ROUND_NAMES[state.round]}
+          </span>
         </div>
-        {picker && <div className="picker-banner">★ {picker.name}&apos;s pick</div>}
-        <button
-          className={`sound-pill${soundOn ? '' : ' muted'}`}
-          onClick={toggleSound}
-          title={soundOn ? 'Mute TV sound effects' : 'Enable TV sound effects'}
-        >
-          {soundOn ? '🔊 Sound' : '🔇 Muted'}
-        </button>
+        <div className="top-right">
+          {picker && <div className="picker-banner">★ {picker.name}&apos;s pick</div>}
+          <button
+            className={`sound-pill${soundOn ? '' : ' muted'}`}
+            onClick={toggleSound}
+            title={soundOn ? 'Mute TV sound effects' : 'Enable TV sound effects'}
+          >
+            {soundOn ? '🔊 Sound' : '🔇 Muted'}
+          </button>
+        </div>
       </div>
-      <div className="grid" style={{ '--cols': cols, '--rows': rows } as React.CSSProperties}>
-        {board.map((c) => (
-          <div key={c.title} className="cell category">{c.title}</div>
-        ))}
-        {Array.from({ length: rows }, (_, row) =>
-          board.map((c, col) => {
-            const clue = c.clues[row]!
-            const isCursor = !state.active && state.cursor.cat === col && state.cursor.clue === row
-            return (
-              <div
-                key={`${col}-${row}`}
-                className={`cell value${clue.played ? ' played' : ''}${isCursor ? ' cursor' : ''}`}
-                style={{ gridColumn: col + 1, gridRow: row + 2 }}
-              >
-                {clue.played ? '' : <span className="val-num">${clue.value}</span>}
-              </div>
-            )
-          }),
-        )}
+
+      <div className="board-panel">
+        <div className="grid" style={{ '--cols': cols, '--rows': rows } as React.CSSProperties}>
+          {board.map((c, col) => (
+            <div
+              key={c.title}
+              className="cell category"
+              style={{ '--col-color': COL_COLORS[col % COL_COLORS.length] } as React.CSSProperties}
+            >
+              {c.title}
+            </div>
+          ))}
+          {Array.from({ length: rows }, (_, row) =>
+            board.map((c, col) => {
+              const clue = c.clues[row]!
+              const isCursor = !state.active && state.cursor.cat === col && state.cursor.clue === row
+              return (
+                <div
+                  key={`${col}-${row}`}
+                  className={`cell value${clue.played ? ' played' : ''}${isCursor ? ' cursor' : ''}`}
+                  style={
+                    {
+                      gridColumn: col + 1,
+                      gridRow: row + 2,
+                      '--col-color': COL_COLORS[col % COL_COLORS.length],
+                    } as React.CSSProperties
+                  }
+                >
+                  {clue.played ? (
+                    <span className="done-tag">DONE</span>
+                  ) : (
+                    <>
+                      <span className="val-num">${clue.value}</span>
+                      <span className="tile-dot" />
+                    </>
+                  )}
+                </div>
+              )
+            }),
+          )}
+        </div>
       </div>
 
       <div className="scores">
         {state.players.length === 0 ? (
-          <div className="player empty">Add players on the host phone to start</div>
+          <div className="player empty">Add players on the host phone or scan QR to join</div>
         ) : (
-          state.players.map((p) => {
+          state.players.map((p, idx) => {
             const picking = state.pickerId === p.id
+            const pColor = PLAYER_COLORS[idx % PLAYER_COLORS.length]!
             return (
-              <div key={p.id} className={`player${picking ? ' picking' : ''}`}>
+              <div
+                key={p.id}
+                className={`player${picking ? ' picking' : ''}`}
+                style={{ '--team-color': pColor } as React.CSSProperties}
+              >
                 <div className="name">
                   {picking && <span className="pick-badge">★ </span>}
                   {p.name}
@@ -246,46 +283,62 @@ export default function Board() {
       </div>
 
       {active && dd?.stage === 'wager' && (
-        <div className="final-screen dd-splash">
-          <div className="kicker">★ Daily Double ★</div>
-          <div className="body">
-            <div className="dd-title">Daily Double!</div>
-            <div className="dd-cat">{activeCategory}</div>
-            {ddPlayer && <div className="dd-who">{ddPlayer.name} — make your wager</div>}
+        <div className="clue-backdrop">
+          <div className="clue-modal dd-modal">
+            <div className="clue-topbar dd-bar">
+              <span>🔥 DAILY DOUBLE! 🔥</span>
+              <span className="clue-val-badge">{activeCategory}</span>
+            </div>
+            <div className="clue-modal-body">
+              <div className="dd-sticker">🔥 DAILY DOUBLE! 🔥</div>
+              <div className="dd-cat">{activeCategory}</div>
+              {ddPlayer && <div className="dd-who">{ddPlayer.name} — make your wager!</div>}
+              <div className="clue-hint">Waiting for wager on phone…</div>
+            </div>
           </div>
-          <div className="sub">Waiting for wager…</div>
         </div>
       )}
 
       {active && dd?.stage !== 'wager' && (
-        <div className={`clue${buzzer?.open ? ' buzz-open' : ''}${buzzWinner ? ' buzz-won' : ''}${dd ? ' dd-clue' : ''}`}>
-          <div className="clue-meta">
-            {dd
-              ? `★ Daily Double · ${activeCategory} — ${ddPlayer?.name ?? ''} for ${money(dd.wager)}`
-              : `${activeCategory} — $${active.value}`}
-          </div>
-          <div className="clue-body">
-            <div className="clue-text">{active.prompt}</div>
-            {state.revealedAnswer && (
-              <div className="clue-answer">{state.revealedAnswer}</div>
-            )}
-          </div>
-          {state.revealedAnswer ? (
-            <div className="clue-hint">Answer revealed</div>
-          ) : dd ? (
-            <div className="clue-buzz won">★ {ddPlayer?.name ?? 'Daily Double'} · {money(dd.wager)}</div>
-          ) : buzzWinner ? (
-            <div className="clue-footer">
-              <div className="clue-buzz won">⚡ {buzzWinner.name} buzzed in!</div>
-              {countdown.active && <TimerBar countdown={countdown} />}
+        <div className="clue-backdrop">
+          <div
+            className={`clue-modal${buzzer?.open ? ' buzz-open' : ''}${buzzWinner ? ' buzz-won' : ''}${dd ? ' dd-clue' : ''}`}
+            style={{ '--col-color': dd ? '#ffe600' : activeColor } as React.CSSProperties}
+          >
+            <div className="clue-topbar">
+              <span className="clue-cat-label">
+                {dd ? `🔥 DAILY DOUBLE · ${activeCategory}` : activeCategory}
+              </span>
+              <span className="clue-val-badge">
+                {dd ? `${ddPlayer?.name ?? ''} · ${money(dd.wager)}` : `$${active.value}`}
+              </span>
             </div>
-          ) : buzzer?.open ? (
-            <div className="clue-buzz open">🔔 Buzzers open</div>
-          ) : (
-            <div className="clue-hint">
-              {allTried ? 'Everyone tried' : 'Answer in the form of a question'}
+            <div className="clue-modal-body">
+              <div className="clue-text">{active.prompt}</div>
+              {state.revealedAnswer && (
+                <div className="clue-answer">
+                  <div className="clue-answer-label">✅ Correct Answer</div>
+                  <div className="clue-answer-text">{state.revealedAnswer}</div>
+                </div>
+              )}
+              {state.revealedAnswer ? (
+                <div className="clue-hint">Answer revealed</div>
+              ) : dd ? (
+                <div className="clue-buzz won">🔥 {ddPlayer?.name ?? 'Daily Double'} · {money(dd.wager)}</div>
+              ) : buzzWinner ? (
+                <div className="clue-footer">
+                  <div className="clue-buzz won">⚡ {buzzWinner.name} buzzed in!</div>
+                  {countdown.active && <TimerBar countdown={countdown} />}
+                </div>
+              ) : buzzer?.open ? (
+                <div className="clue-buzz open">🔔 Buzzers Open!</div>
+              ) : (
+                <div className="clue-hint">
+                  {allTried ? 'Everyone tried' : 'Answer in the form of a question'}
+                </div>
+              )}
             </div>
-          )}
+          </div>
         </div>
       )}
 
@@ -442,12 +495,12 @@ function TimerBar({
   )
 }
 
-const CONFETTI_PIECES = Array.from({ length: 36 }, (_, i) => ({
+const CONFETTI_PIECES = Array.from({ length: 40 }, (_, i) => ({
   id: i,
-  left: `${(i * 2.8 + (i % 5) * 1.1) % 98}%`,
+  left: `${(i * 2.5 + (i % 5) * 1.1) % 98}%`,
   delay: `${(i % 9) * 0.22}s`,
-  duration: `${3.2 + (i % 5) * 0.55}s`,
-  color: ['#ffe58f', '#38e892', '#6ea8ff', '#ff7096', '#ffffff'][i % 5]!,
+  duration: `${3.0 + (i % 5) * 0.55}s`,
+  color: ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533'][i % 6]!,
 }))
 
 function ConfettiBurst() {
