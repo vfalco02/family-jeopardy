@@ -275,22 +275,24 @@ export default function Host() {
 
       <h2>{isTeams ? 'Teams' : 'Players'}</h2>
       <div className="players">
-        <div className="mode-toggle" role="group" aria-label="Game mode">
-          <button
-            type="button"
-            className={`mode-opt${!isTeams ? ' active' : ''}`}
-            onClick={() => send({ t: 'game:teamMode', enabled: false })}
-          >
-            👤 Solo
-          </button>
-          <button
-            type="button"
-            className={`mode-opt${isTeams ? ' active' : ''}`}
-            onClick={() => send({ t: 'game:teamMode', enabled: true })}
-          >
-            👥 Teams
-          </button>
-        </div>
+        {state.phase === 'lobby' && (
+          <div className="mode-toggle" role="group" aria-label="Game mode">
+            <button
+              type="button"
+              className={`mode-opt${!isTeams ? ' active' : ''}`}
+              onClick={() => send({ t: 'game:teamMode', enabled: false })}
+            >
+              👤 Solo
+            </button>
+            <button
+              type="button"
+              className={`mode-opt${isTeams ? ' active' : ''}`}
+              onClick={() => send({ t: 'game:teamMode', enabled: true })}
+            >
+              👥 Teams
+            </button>
+          </div>
+        )}
 
         {state.players.map((p) => {
           const members = onlineMembers[p.id] ?? []

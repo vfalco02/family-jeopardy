@@ -374,13 +374,10 @@ export class Game {
       }
 
       case 'game:teamMode': {
-        if (from !== 'host') return false
+        if (from !== 'host' || s.phase !== 'lobby') return false
         if (s.teamMode === msg.enabled) return false
         this.snapshot()
         s.teamMode = msg.enabled
-        if (!msg.enabled && s.buzzer) {
-          s.buzzer.winnerBy = null
-        }
         return true
       }
 
