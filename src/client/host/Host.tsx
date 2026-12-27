@@ -27,18 +27,68 @@ import './host.css'
 const PIN_KEY = 'fj.hostPin'
 const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533']
 
+function fillTierCategories(
+  categories: CatalogEntry[],
+  n: 1 | 2,
+  current: string[],
+): string[] {
+  const need = 6 - current.length
+  if (need <= 0) return current
+  const rank = (c: CatalogEntry) => (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays)
+  const pool = categories
+    .filter((c) => c.tier === n && !current.includes(c.title))
+    .sort(() => Math.random() - 0.5)
+  const levels = [...new Set(pool.map(rank))].sort((a, b) => a - b)
+  const chosenTopics = new Set(
+    categories.filter((c) => current.includes(c.title)).map((c) => c.topic),
+  )
+  const added: string[] = []
+  for (const lvl of levels) {
+    const atLevel = pool.filter((c) => rank(c) === lvl)
+    for (const c of atLevel) {
+      if (added.length === need) return [...current, ...added]
+      if (chosenTopics.has(c.topic)) continue
+      added.push(c.title)
+      chosenTopics.add(c.topic)
+    }
+    for (const c of atLevel) {
+      if (added.length === need) return [...current, ...added]
+      if (!added.includes(c.title)) added.push(c.title)
+    }
+  }
+  return [...current, ...added]
+}
+
 export default function Host() {
   const [pin, setPin] = useState(() => localStorage.getItem(PIN_KEY) ?? '')
   const [pinDraft, setPinDraft] = useState('')
   const [name, setName] = useState('')
   const [topics, setTopics] = useState('')
   const [building, setBuilding] = useState(false)
+  const [draftR1, setDraftR1] = useState<string[]>([])
+  const [draftR2, setDraftR2] = useState<string[]>([])
+  const [draftFinal, setDraftFinal] = useState<string | null>(null)
   const [settingsOpen, setSettingsOpen] = useState(false)
   const [freezeNow, setFreezeNow] = useState(() => Date.now())
   const { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send } =
     useGame<GameState>('host', pin)
   const countdown = useCountdown(state?.timerEndsAt, state?.timerDurationMs, undefined, serverOffset)
   const buzzUrl = useBuzzUrl()
+
+  const clearDraft = () => {
+    setDraftR1([])
+    setDraftR2([])
+    setDraftFinal(null)
+  }
+
+  const startPickedBoard = () => {
+    if (!catalog) return
+    const round1 = fillTierCategories(catalog.categories, 1, draftR1)
+    const round2 = fillTierCategories(catalog.categories, 2, draftR2)
+    send({ t: 'game:build', round1, round2, finalAnswer: draftFinal })
+    clearDraft()
+    setBuilding(false)
+  }
 
   const maxFrozenUntil = Math.max(0, ...Object.values(state?.buzzer?.frozenUntil ?? {}))
   useEffect(() => {
@@ -88,6 +138,14 @@ export default function Host() {
     return (
       <BoardBuilder
         catalog={catalog}
+        r1={draftR1}
+        r2={draftR2}
+        finalAnswer={draftFinal}
+        setR1={setDraftR1}
+        setR2={setDraftR2}
+        setFinalAnswer={setDraftFinal}
+        onClear={clearDraft}
+        onStart={startPickedBoard}
         send={send}
         onClose={() => setBuilding(false)}
       />
@@ -550,11 +608,47 @@ export default function Host() {
       <div className="players">
         {state.phase === 'lobby' ? (
           <>
-            <button className="advance" onClick={() => { send({ t: 'catalog:get' }); setBuilding(true) }}>
-              Pick categories
-            </button>
+            {(() => {
+              const pickedCount = draftR1.length + draftR2.length
+              const hasDraft = pickedCount > 0 || draftFinal !== null
+              const remaining = 12 - pickedCount
+              return hasDraft ? (
+                <>
+                  <button
+                    className="advance"
+                    disabled={!catalog}
+                    onClick={startPickedBoard}
+                  >
+                    {remaining === 0
+                      ? '▶ Start picked board (12/12)'
+                      : `▶ Start board (${pickedCount} picked, auto-fill ${remaining})`}
+                  </button>
+                  <button
+                    onClick={() => {
+                      send({ t: 'catalog:get' })
+                      setBuilding(true)
+                    }}
+                  >
+                    Edit picked categories ({pickedCount}/12{draftFinal ? ' + Final' : ''})
+                  </button>
+                </>
+              ) : (
+                <button
+                  className="advance"
+                  onClick={() => {
+                    send({ t: 'catalog:get' })
+                    setBuilding(true)
+                  }}
+                >
+                  Pick categories
+                </button>
+              )
+            })()}
             <button
-              onClick={() => send({ t: 'game:new' })}
+              onClick={() => {
+                clearDraft()
+                send({ t: 'game:new' })
+              }}
             >
               Auto-pick for me
             </button>
@@ -1381,50 +1475,45 @@ function DailyDoubleHostPanel({
  */
 function BoardBuilder({
   catalog,
+  r1,
+  r2,
+  finalAnswer,
+  setR1,
+  setR2,
+  setFinalAnswer,
+  onClear,
+  onStart,
   send,
   onClose,
 }: {
   catalog: { categories: CatalogEntry[]; finals: CatalogFinal[] } | null
+  r1: string[]
+  r2: string[]
+  finalAnswer: string | null
+  setR1: (v: string[] | ((prev: string[]) => string[])) => void
+  setR2: (v: string[] | ((prev: string[]) => string[])) => void
+  setFinalAnswer: (v: string | null) => void
+  onClear: () => void
+  onStart: () => void
   send: (m: ClientMsg) => void
   onClose: () => void
 }) {
-  const [r1, setR1] = useState<string[]>([])
-  const [r2, setR2] = useState<string[]>([])
-  const [finalAnswer, setFinalAnswer] = useState<string | null>(null)
   const [topicFilter, setTopicFilter] = useState<string>('all')
 
-  if (!catalog) return <div className="status">Loading the clue bank…</div>
+  if (!catalog) {
+    return (
+      <>
+        <div className="build-head">
+          <h2 style={{ margin: '12px 0 0' }}>Build a board</h2>
+          <button className="tiny ghost" onClick={onClose}>← Back</button>
+        </div>
+        <div className="status">Loading the clue bank…</div>
+      </>
+    )
+  }
 
   const toggle = (list: string[], set: (v: string[]) => void, title: string) =>
     set(list.includes(title) ? list.filter((t) => t !== title) : list.length < 6 ? [...list, title] : list)
-
-  const fillTier = (n: 1 | 2, current: string[]): string[] => {
-    const need = 6 - current.length
-    if (need <= 0) return current
-    const rank = (c: CatalogEntry) => (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays)
-    const pool = catalog.categories
-      .filter((c) => c.tier === n && !current.includes(c.title))
-      .sort(() => Math.random() - 0.5)
-    const levels = [...new Set(pool.map(rank))].sort((a, b) => a - b)
-    const chosenTopics = new Set(
-      catalog.categories.filter((c) => current.includes(c.title)).map((c) => c.topic),
-    )
-    const added: string[] = []
-    for (const lvl of levels) {
-      const atLevel = pool.filter((c) => rank(c) === lvl)
-      for (const c of atLevel) {
-        if (added.length === need) return [...current, ...added]
-        if (chosenTopics.has(c.topic)) continue
-        added.push(c.title)
-        chosenTopics.add(c.topic)
-      }
-      for (const c of atLevel) {
-        if (added.length === need) return [...current, ...added]
-        if (!added.includes(c.title)) added.push(c.title)
-      }
-    }
-    return [...current, ...added]
-  }
 
   const topics = ['all', ...new Set(catalog.categories.map((c) => c.topic))].sort((a, b) =>
     a === 'all' ? -1 : b === 'all' ? 1 : a.localeCompare(b),
@@ -1434,7 +1523,9 @@ function BoardBuilder({
     catalog.categories.filter(
       (c) => c.tier === n && (topicFilter === 'all' || c.topic === topicFilter),
     )
-  const ready = r1.length === 6 && r2.length === 6
+  const pickedCount = r1.length + r2.length
+  const remaining = 12 - pickedCount
+  const ready = remaining === 0
 
   const section = (label: string, n: 1 | 2, list: string[], set: (v: string[]) => void) => (
     <>
@@ -1488,7 +1579,19 @@ function BoardBuilder({
     <>
       <div className="build-head">
         <h2 style={{ margin: '12px 0 0' }}>Build a board</h2>
-        <button className="tiny ghost" onClick={onClose}>Cancel</button>
+        <div className="host-topbar-actions">
+          {(pickedCount > 0 || finalAnswer !== null) && (
+            <button type="button" className="tiny ghost" onClick={onClear}>
+              Clear
+            </button>
+          )}
+          <button type="button" className="tiny" onClick={onClose}>
+            ← Back
+          </button>
+        </div>
+      </div>
+      <div className="status" style={{ padding: '6px 0 0', textAlign: 'left' }}>
+        Pick as many categories as you want — any open slots auto-fill when you start. Tap <strong>← Back</strong> anytime to return to the lobby with your picks saved.
       </div>
 
       <div className="topic-bar">
@@ -1507,8 +1610,8 @@ function BoardBuilder({
       {section('Double Jeopardy', 2, r2, setR2)}
 
       <div className="build-head">
-        <h2 style={{ margin: '18px 0 8px' }}>Final Jeopardy</h2>
-        <span className="count">{finalAnswer ? 'chosen' : 'least played'}</span>
+        <h2 style={{ margin: '18px 0 8px' }}>Final Jeopardy (optional)</h2>
+        <span className="count">{finalAnswer ? 'chosen' : 'auto · least played'}</span>
       </div>
       <div className="chips">
         {catalog.finals.map((f) => {
@@ -1533,27 +1636,35 @@ function BoardBuilder({
       </div>
 
       <div className="build-actions">
-        {!ready && (
-          <button
-            onClick={() => {
-              setR1((prev) => fillTier(1, prev))
-              setR2((prev) => fillTier(2, prev))
-            }}
-          >
-            Fill remaining randomly ({12 - r1.length - r2.length} left)
-          </button>
-        )}
-        <button
-          className="advance"
-          disabled={!ready}
-          onClick={() => {
-            send({ t: 'game:build', round1: r1, round2: r2, finalAnswer })
-            onClose()
-          }}
-        >
-          {ready ? 'Start this board' : `Pick ${12 - r1.length - r2.length} more categor${12 - r1.length - r2.length === 1 ? 'y' : 'ies'}`}
+        <button type="button" className="advance" onClick={onStart}>
+          {ready
+            ? '▶ Start this board'
+            : pickedCount === 0
+              ? '▶ Start board (auto-fill all 12)'
+              : `▶ Start board (auto-fill ${remaining} left)`}
         </button>
+        <div className="row2">
+          <button type="button" onClick={onClose}>
+            ← Back (keep picks)
+          </button>
+          {!ready ? (
+            <button
+              type="button"
+              onClick={() => {
+                setR1((prev) => fillTierCategories(catalog.categories, 1, prev))
+                setR2((prev) => fillTierCategories(catalog.categories, 2, prev))
+              }}
+            >
+              Preview auto-fill ({remaining})
+            </button>
+          ) : (
+            <button type="button" className="ghost" onClick={onClear}>
+              Clear picks
+            </button>
+          )}
+        </div>
         <button
+          type="button"
           className="ghost"
           onClick={() =>
             confirm('Clear every "played" mark in the bank? Categories will all show as new again.') &&
