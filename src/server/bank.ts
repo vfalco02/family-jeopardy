@@ -324,6 +324,7 @@ export const buildBoard = (
   round1: string[],
   round2: string[],
   finalAnswer: string | null,
+  record = true,
 ): AssembledBoard | null => {
   const bank = loadBank()
   const byTitle = new Map(bank.categories.map((c) => [c.title, c]))
@@ -348,7 +349,7 @@ export const buildBoard = (
   if (!final) return null
 
   const rounds = [toRound(r1, 0, usage), toRound(r2, 1, usage)]
-  recordUse(rounds.flat(), final.answer)
+  if (record) recordUse(rounds.flat(), final.answer)
   return { id: boardId(), rounds, final }
 }
 
@@ -356,7 +357,7 @@ export const buildBoard = (
  * Auto-deal, kept as a shortcut for when the host doesn't want to choose.
  * Categories with fresh game sets first, least-played first, spreading across topics.
  */
-export const assembleBoard = (): AssembledBoard | null => {
+export const assembleBoard = (record = true): AssembledBoard | null => {
   const bank = loadBank()
   const usage = readUsage(bank)
   const tier1 = bank.categories.filter((c) => c.tier === 1)
@@ -370,7 +371,7 @@ export const assembleBoard = (): AssembledBoard | null => {
     .sort((a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0))[0]!
 
   const rounds = [toRound(r1, 0, usage), toRound(r2, 1, usage)]
-  recordUse(rounds.flat(), final.answer)
+  if (record) recordUse(rounds.flat(), final.answer)
   return { id: boardId(), rounds, final }
 }
 

@@ -133,12 +133,12 @@ const testBoard = () => {
   }
 }
 
-export const newGame = (dailyDoubles = true): GameState => {
-  const dealt = assembleBoard()
+export const newGame = (dailyDoubles = true, startNow = false): GameState => {
+  const dealt = assembleBoard(startNow)
   const rounds = dealt?.rounds ?? sampleRounds()
   return {
     ...blankGame(),
-    phase: 'board',
+    phase: startNow ? 'board' : 'lobby',
     rounds: dailyDoubles ? placeDailyDoubles(rounds) : rounds,
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
@@ -271,22 +271,26 @@ export const publicView = (s: GameState, forPlayerId?: string | null): PublicSta
     ...rest,
     revealedAnswer: showRevealedAnswer ? activeClueObj!.answer : null,
     myHint,
-    rounds: s.rounds.map((board, rIdx) =>
-      board.map((c, cIdx) => ({
-        title: c.title,
-        clues: c.clues.map(({ value, prompt, played }, qIdx) => ({
-          value,
-          prompt:
-            hidePrompt &&
-            rIdx === s.round &&
-            s.active?.cat === cIdx &&
-            s.active?.clue === qIdx
-              ? ''
-              : prompt,
-          played,
-        })),
-      })),
-    ),
+    // Keep staged lobby boards private to the host until the game actually starts.
+    rounds:
+      s.phase === 'lobby'
+        ? [[], []]
+        : s.rounds.map((board, rIdx) =>
+            board.map((c, cIdx) => ({
+              title: c.title,
+              clues: c.clues.map(({ value, prompt, played }, qIdx) => ({
+                value,
+                prompt:
+                  hidePrompt &&
+                  rIdx === s.round &&
+                  s.active?.cat === cIdx &&
+                  s.active?.clue === qIdx
+                    ? ''
+                    : prompt,
+                played,
+              })),
+            })),
+          ),
     final: publicFinal,
     wagerClue: publicWagerClue,
   }
@@ -312,12 +316,15 @@ export class Game {
     if (this.history.length > UNDO_DEPTH) this.history.shift()
   }
 
-  /** Swap in a generated board, keeping the roster but resetting the game. */
-  installBoard(board: {
-    id: string
-    rounds: Category[][]
-    final?: { category: string; prompt: string; answer: string; acceptable: string[] }
-  }) {
+  /** Stage (or start) a built/generated board, keeping the roster and settings. */
+  installBoard(
+    board: {
+      id: string
+      rounds: Category[][]
+      final?: { category: string; prompt: string; answer: string; acceptable: string[] }
+    },
+    startNow = false,
+  ) {
     const autoOpenBuzzers = this.state.autoOpenBuzzers
     const tvSoundOn = this.state.tvSoundOn
     const teamMode = this.state.teamMode
@@ -334,7 +341,7 @@ export class Game {
     // installs a board they chose themselves.
     this.state = {
       ...blankGame(),
-      phase: 'board',
+      phase: startNow ? 'board' : 'lobby',
       players,
       autoOpenBuzzers,
       tvSoundOn,
@@ -427,7 +434,7 @@ export class Game {
 
     switch (msg.t) {
       case 'cursor:move': {
-        if (from === 'player') return false
+        if (from === 'player' || s.phase !== 'board') return false
         const board = activeBoard(s)
         if (s.active || s.final || board.length === 0) return false
         const cols = board.length
@@ -440,7 +447,7 @@ export class Game {
       }
 
       case 'cursor:set': {
-        if (from === 'player') return false
+        if (from === 'player' || s.phase !== 'board') return false
         if (s.active || s.final) return false
         if (!clueAt(s, { cat: msg.cat, clue: msg.clue })) return false
         s.cursor = { cat: msg.cat, clue: msg.clue }
@@ -448,7 +455,7 @@ export class Game {
       }
 
       case 'cursor:select': {
-        if (from === 'player') return false
+        if (from === 'player' || s.phase !== 'board') return false
         if (s.active || s.final) return false
         const clue = clueAt(s, s.cursor)
         if (!clue || clue.played) return false
@@ -627,6 +634,17 @@ export class Game {
         s.gameMode = msg.mode
         const initScore = startingScore(msg.mode, s.settings)
         for (const p of s.players) p.score = initScore
+        if (s.rounds[0]?.length) {
+          s.rounds =
+            msg.mode === 'classic' && s.settings.dailyDoubles
+              ? placeDailyDoubles(s.rounds)
+              : s.rounds.map((board) =>
+                  board.map((c) => ({
+                    title: c.title,
+                    clues: c.clues.map((q) => ({ ...q, dailyDouble: false })),
+                  })),
+                )
+        }
         return true
       }
 
@@ -1270,6 +1288,33 @@ export class Game {
         return true
       }
 
+      case 'game:start': {
+        if (from !== 'host' || s.phase !== 'lobby' || !s.rounds[0]?.length) return false
+        this.snapshot()
+        const initScore = startingScore(s.gameMode, s.settings)
+        for (const p of s.players) {
+          p.score = initScore
+          p.powerUps = startingPowers(p.junior)
+        }
+        const hasDD = s.rounds.some((b) => b.some((c) => c.clues.some((q) => q.dailyDouble)))
+        if (s.gameMode === 'classic' && s.settings.dailyDoubles && !hasDD) {
+          s.rounds = placeDailyDoubles(s.rounds)
+        } else if ((s.gameMode === 'wager' || !s.settings.dailyDoubles) && hasDD) {
+          s.rounds = s.rounds.map((board) =>
+            board.map((c) => ({
+              title: c.title,
+              clues: c.clues.map((q) => ({ ...q, dailyDouble: false })),
+            })),
+          )
+        }
+        s.round = 0
+        s.cursor = { cat: 0, clue: 0 }
+        s.active = null
+        s.showQr = false
+        s.phase = 'board'
+        return true
+      }
+
       case 'game:new': {
         if (from !== 'host') return false
         this.snapshot()
@@ -1285,7 +1330,7 @@ export class Game {
           powerUps: startingPowers(p.junior),
         }))
         this.state = {
-          ...newGame(settings.dailyDoubles && gameMode === 'classic'),
+          ...newGame(settings.dailyDoubles && gameMode === 'classic', false),
           players,
           autoOpenBuzzers,
           tvSoundOn,
@@ -1298,7 +1343,7 @@ export class Game {
 
       case 'game:test': {
         if (from !== 'host') return false
-        this.installBoard(testBoard())
+        this.installBoard(testBoard(), false)
         return true
       }
 

@@ -81,13 +81,27 @@ export default function Host() {
     setDraftFinal(null)
   }
 
-  const startPickedBoard = () => {
+  const buildPickedBoard = () => {
     if (!catalog) return
     const round1 = fillTierCategories(catalog.categories, 1, draftR1)
     const round2 = fillTierCategories(catalog.categories, 2, draftR2)
     send({ t: 'game:build', round1, round2, finalAnswer: draftFinal })
     clearDraft()
     setBuilding(false)
+  }
+
+  const editStagedBoard = () => {
+    if (!state) return
+    const r1Titles = (state.rounds[0] ?? []).map((c) => c.title)
+    const r2Titles = (state.rounds[1] ?? []).map((c) => c.title)
+    // Only pre-fill if categories match the bank (skip dummy test-board titles).
+    if (state.boardId !== 'test-board' && r1Titles.length > 0) {
+      setDraftR1(r1Titles)
+      setDraftR2(r2Titles)
+      setDraftFinal(state.bankFinal?.answer ?? null)
+    }
+    send({ t: 'catalog:get' })
+    setBuilding(true)
   }
 
   const maxFrozenUntil = Math.max(0, ...Object.values(state?.buzzer?.frozenUntil ?? {}))
@@ -145,7 +159,7 @@ export default function Host() {
         setR2={setDraftR2}
         setFinalAnswer={setDraftFinal}
         onClear={clearDraft}
-        onStart={startPickedBoard}
+        onBuild={buildPickedBoard}
         send={send}
         onClose={() => setBuilding(false)}
       />
@@ -400,6 +414,14 @@ export default function Host() {
             </>
           )}
         </div>
+      ) : state.phase === 'lobby' && state.rounds[0]?.length ? (
+        <BoardPreviewPanel
+          state={state}
+          isWager={isWager}
+          onStartGame={() => send({ t: 'game:start' })}
+          onEditCategories={editStagedBoard}
+          onRedeal={() => send({ t: 'game:new' })}
+        />
       ) : (
         <>
           <h2>
@@ -413,7 +435,7 @@ export default function Host() {
             )}
           </h2>
           {board.length === 0 && (
-            <div className="status">Tap “Pick categories” below to build a board.</div>
+            <div className="status">Tap “Pick categories” or “Auto-pick for me” below to build &amp; preview a board.</div>
           )}
           <div className="picker">
             {board.map((c, col) => (
@@ -617,11 +639,11 @@ export default function Host() {
                   <button
                     className="advance"
                     disabled={!catalog}
-                    onClick={startPickedBoard}
+                    onClick={buildPickedBoard}
                   >
                     {remaining === 0
-                      ? '▶ Start picked board (12/12)'
-                      : `▶ Start board (${pickedCount} picked, auto-fill ${remaining})`}
+                      ? '📋 Build & preview board (12/12)'
+                      : `📋 Build & preview (${pickedCount} picked, auto-fill ${remaining})`}
                   </button>
                   <button
                     onClick={() => {
@@ -634,7 +656,7 @@ export default function Host() {
                 </>
               ) : (
                 <button
-                  className="advance"
+                  className={state.rounds[0]?.length ? '' : 'advance'}
                   onClick={() => {
                     send({ t: 'catalog:get' })
                     setBuilding(true)
@@ -1473,6 +1495,161 @@ function DailyDoubleHostPanel({
  * played is dimmed and badged rather than hidden — repeating a category on
  * purpose is a reasonable thing to want.
  */
+function BoardPreviewPanel({
+  state,
+  isWager,
+  onStartGame,
+  onEditCategories,
+  onRedeal,
+}: {
+  state: GameState
+  isWager: boolean
+  onStartGame: () => void
+  onEditCategories: () => void
+  onRedeal: () => void
+}) {
+  const [tab, setTab] = useState<'r1' | 'r2' | 'final'>('r1')
+  const [inspect, setInspect] = useState<{ round: number; cat: number; clue: number } | null>(null)
+
+  useEffect(() => {
+    setInspect(null)
+  }, [state.boardId])
+
+  const viewRoundIdx = tab === 'r2' ? 1 : 0
+  const viewBoard = state.rounds[viewRoundIdx] ?? []
+  const inspectedCat = inspect ? state.rounds[inspect.round]?.[inspect.cat] : null
+  const inspectedClue = inspect ? inspectedCat?.clues[inspect.clue] : null
+
+  return (
+    <div className="preview-panel">
+      <div className="preview-head">
+        <div>
+          <div className="preview-kicker">📋 Board preview · TV on Join QR</div>
+          <div className="preview-sub">
+            Tap any square to preview its clue &amp; answer privately before starting.
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        className="advance"
+        style={{ width: '100%' }}
+        onClick={onStartGame}
+      >
+        ▶ Start Game on TV
+      </button>
+
+      <div className="preview-tabs" role="tablist">
+        <button
+          type="button"
+          className={`mode-opt${tab === 'r1' ? ' active' : ''}`}
+          onClick={() => { setTab('r1'); setInspect(null) }}
+        >
+          Round 1
+        </button>
+        <button
+          type="button"
+          className={`mode-opt${tab === 'r2' ? ' active' : ''}`}
+          onClick={() => { setTab('r2'); setInspect(null) }}
+        >
+          Double
+        </button>
+        <button
+          type="button"
+          className={`mode-opt${tab === 'final' ? ' active' : ''}`}
+          onClick={() => { setTab('final'); setInspect(null) }}
+        >
+          Final
+        </button>
+      </div>
+
+      {tab === 'final' ? (
+        state.bankFinal ? (
+          <div className="clue-card preview-clue">
+            <div className="meta">Final Jeopardy · {state.bankFinal.category}</div>
+            <div className="prompt">{state.bankFinal.prompt}</div>
+            <div className="answer">
+              <div className="label">Answer</div>
+              <div className="text">{state.bankFinal.answer}</div>
+              {state.bankFinal.acceptable.length > 0 && (
+                <div className="alts">also accept: {state.bankFinal.acceptable.join(' · ')}</div>
+              )}
+            </div>
+          </div>
+        ) : (
+          <div className="status">Final Jeopardy will use the built-in sample clue.</div>
+        )
+      ) : (
+        <>
+          <div className="picker">
+            {viewBoard.map((c, col) => (
+              <div
+                className="col"
+                key={`${viewRoundIdx}-${c.title}`}
+                style={{ '--col-color': COL_COLORS[col % COL_COLORS.length] } as React.CSSProperties}
+              >
+                <div className="head" title={c.title}>{c.title}</div>
+                {c.clues.map((q, row) => {
+                  const isSelected =
+                    inspect?.round === viewRoundIdx && inspect.cat === col && inspect.clue === row
+                  return (
+                    <button
+                      key={row}
+                      type="button"
+                      className={`sq${isSelected ? ' cursor' : ''}${q.dailyDouble ? ' dd-mark' : ''}`}
+                      onClick={() =>
+                        setInspect(
+                          isSelected ? null : { round: viewRoundIdx, cat: col, clue: row },
+                        )
+                      }
+                    >
+                      {isWager ? `${row + 1}★` : `$${q.value}${q.dailyDouble ? '★' : ''}`}
+                    </button>
+                  )
+                })}
+              </div>
+            ))}
+          </div>
+
+          {inspectedCat && inspectedClue && (
+            <div className="clue-card preview-clue">
+              <div className="buzz-head">
+                <div className="meta">
+                  {inspectedCat.title} —{' '}
+                  {isWager
+                    ? `${'★'.repeat(inspect!.clue + 1)} (max ${money(wagerSquareCap(inspect!.clue + 1, inspect!.round))})`
+                    : `$${inspectedClue.value}${inspectedClue.dailyDouble ? ' · ★ Daily Double' : ''}`}
+                </div>
+                <button type="button" className="tiny ghost" onClick={() => setInspect(null)}>
+                  ✕
+                </button>
+              </div>
+              <div className="prompt">{inspectedClue.prompt}</div>
+              <div className="answer">
+                <div className="label">Answer</div>
+                <div className="text">{inspectedClue.answer}</div>
+                {inspectedClue.acceptable.length > 0 && (
+                  <div className="alts">also accept: {inspectedClue.acceptable.join(' · ')}</div>
+                )}
+              </div>
+            </div>
+          )}
+        </>
+      )}
+
+      <div className="row2">
+        <button type="button" onClick={onEditCategories}>
+          ✏️ Edit categories
+        </button>
+        <button type="button" className="ghost" onClick={onRedeal}>
+          🔀 Re-deal
+        </button>
+      </div>
+    </div>
+  )
+}
+
 function BoardBuilder({
   catalog,
   r1,
@@ -1482,7 +1659,7 @@ function BoardBuilder({
   setR2,
   setFinalAnswer,
   onClear,
-  onStart,
+  onBuild,
   send,
   onClose,
 }: {
@@ -1494,7 +1671,7 @@ function BoardBuilder({
   setR2: (v: string[] | ((prev: string[]) => string[])) => void
   setFinalAnswer: (v: string | null) => void
   onClear: () => void
-  onStart: () => void
+  onBuild: () => void
   send: (m: ClientMsg) => void
   onClose: () => void
 }) {
@@ -1591,7 +1768,7 @@ function BoardBuilder({
         </div>
       </div>
       <div className="status" style={{ padding: '6px 0 0', textAlign: 'left' }}>
-        Pick as many categories as you want — any open slots auto-fill when you start. Tap <strong>← Back</strong> anytime to return to the lobby with your picks saved.
+        Pick as many categories as you want — any open slots auto-fill when you build. You&apos;ll preview the full board in the lobby before starting the game.
       </div>
 
       <div className="topic-bar">
@@ -1636,12 +1813,12 @@ function BoardBuilder({
       </div>
 
       <div className="build-actions">
-        <button type="button" className="advance" onClick={onStart}>
+        <button type="button" className="advance" onClick={onBuild}>
           {ready
-            ? '▶ Start this board'
+            ? '📋 Build & preview board'
             : pickedCount === 0
-              ? '▶ Start board (auto-fill all 12)'
-              : `▶ Start board (auto-fill ${remaining} left)`}
+              ? '📋 Build board (auto-fill all 12)'
+              : `📋 Build & preview (auto-fill ${remaining} left)`}
         </button>
         <div className="row2">
           <button type="button" onClick={onClose}>

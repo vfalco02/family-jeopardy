@@ -72,6 +72,8 @@ export type ClientMsg =
   | { t: 'final:advance' }
   /** Reset to the pre-game lobby (waiting for host to pick categories & contestants). */
   | { t: 'game:lobby' }
+  /** Start the staged board from the lobby so it goes live on the TV. */
+  | { t: 'game:start' }
   | { t: 'game:new' }
   /** Fetch the bank catalog for the host's category picker. */
   | { t: 'catalog:get' }

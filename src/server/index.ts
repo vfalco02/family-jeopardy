@@ -184,8 +184,7 @@ const runGeneration = async (topics: string) => {
       broadcast()
     })
     markBoardUsed(board.id)
-    recordUse(board.rounds.flat(), board.final.answer)
-    game.installBoard(board)
+    game.installBoard(board, false)
     game.state.final = null
     broadcastCatalog()
     console.log(`generated board ${board.id}`)
@@ -230,14 +229,29 @@ wss.on('connection', (ws) => {
 
     if (msg.t === 'game:build') {
       if (role !== 'host') return
-      const board = buildBoard(msg.round1, msg.round2, msg.finalAnswer)
+      const board = buildBoard(msg.round1, msg.round2, msg.finalAnswer, false)
       if (!board) {
         game.state.genError = 'That board could not be built — pick 6 categories per round.'
       } else {
-        game.installBoard(board)
+        game.installBoard(board, false)
       }
       broadcast()
       return send(ws, { t: 'catalog', ...catalog() })
+    }
+
+    if (msg.t === 'game:start') {
+      if (role !== 'host') return
+      const started = game.apply(msg, role)
+      if (started) {
+        if (game.state.boardId !== 'test-board' && game.state.bankFinal) {
+          recordUse(game.state.rounds.flat(), game.state.bankFinal.answer)
+          broadcastCatalog()
+        }
+        broadcast()
+      } else {
+        send(ws, stateFor(role, ws))
+      }
+      return
     }
 
     if (msg.t === 'bank:reset') {
@@ -259,8 +273,7 @@ wss.on('connection', (ws) => {
         game.state.genError = 'No saved boards. Run `npm run generate` first.'
       } else {
         markBoardUsed(board.id)
-        recordUse(board.rounds.flat(), board.final.answer)
-        game.installBoard(board)
+        game.installBoard(board, false)
         broadcastCatalog()
       }
       refreshSavedCount()
