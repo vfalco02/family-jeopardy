@@ -302,11 +302,17 @@ export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal' | 'wa
  *  house rule, so nobody is locked out of the last question. */
 export const wagerCap = (score: number) => Math.max(score, 1000)
 
-/** Cap on a Wager Mode clue bet: max of player's bankroll or $200 House Stake comeback floor. */
-export const wagerClueCap = (score: number) => Math.max(score, 200)
+/** Max table bet for a Wager Mode square: $500–$2,500 in Round 1, $1,000–$5,000 in Round 2. */
+export const wagerSquareCap = (difficulty: number, round: number) =>
+  Math.max(1, Math.min(5, Math.round(difficulty))) * (round === 0 ? 500 : 1000)
+
+/** Cap on a Wager Mode clue bet: min of player's bankroll (with $200 House Stake floor) and the square's difficulty cap. */
+export const wagerClueCap = (score: number, difficulty = 5, round = 0) =>
+  Math.min(Math.max(score, 200), wagerSquareCap(difficulty, round))
 
 /** Minimum bet in Wager Mode ($100) so the leader can't turtle at $0. */
-export const wagerClueMin = (score: number) => Math.min(100, wagerClueCap(score))
+export const wagerClueMin = (score: number, difficulty = 5, round = 0) =>
+  Math.min(100, wagerClueCap(score, difficulty, round))
 
 /** Build a Wheel-of-Fortune style hint pattern from any answer string (never reveals the full answer). */
 export const makeHintPattern = (answer: string): string => {

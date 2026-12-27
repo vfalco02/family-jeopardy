@@ -8,6 +8,7 @@ import { useCountdown } from '../lib/useCountdown.js'
 import {
   activeBoard,
   ROUND_NAMES,
+  wagerSquareCap,
   type CluePowers,
   type Player,
   type PowerEvent,
@@ -365,6 +366,9 @@ export default function Board() {
                       <span className="val-stars" aria-label={`Difficulty ${row + 1}`}>
                         {starsFor(row + 1)}
                       </span>
+                      <span className="val-cap">
+                        max {money(wagerSquareCap(row + 1, state.round))}
+                      </span>
                       <span className="tile-dot" />
                     </>
                   ) : (
@@ -417,6 +421,7 @@ export default function Board() {
         <WagerClueModal
           wagerClue={state.wagerClue}
           clue={active}
+          round={state.round}
           category={activeCategory ?? ''}
           color={activeColor}
           players={state.players}
@@ -809,6 +814,7 @@ function PowerStrip({ powers, players }: { powers: CluePowers; players: Player[]
 function WagerClueModal({
   wagerClue,
   clue,
+  round,
   category,
   color,
   players,
@@ -819,6 +825,7 @@ function WagerClueModal({
 }: {
   wagerClue: PublicWagerClue
   clue: { value: number; prompt: string }
+  round: number
   category: string
   color: string
   players: Player[]
@@ -827,6 +834,7 @@ function WagerClueModal({
   countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
   juniorHalfPenalty: boolean
 }) {
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
   const stageBadge = {
     wager: '🎰 Place Wagers',
     clue: '📖 Listen to Clue',
@@ -862,7 +870,10 @@ function WagerClueModal({
 
           {wagerClue.stage === 'wager' && (
             <>
-              <div className="wager-stars-hero">{starsFor(wagerClue.difficulty)}</div>
+              <div className="wager-stars-hero">
+                {starsFor(wagerClue.difficulty)}
+                <span className="wager-cap-pill">MAX BET {money(tableCap)}</span>
+              </div>
               <div className="dd-cat">{category}</div>
               <div className="dd-who">Stack your bet — 🔥 2× &amp; 🧊 Sit Out open now!</div>
               <div className="ready-pills">

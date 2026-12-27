@@ -1020,10 +1020,21 @@ body {
 
 .val-stars {
   font-family: var(--font-display);
-  font-size: 2.15rem;
-  letter-spacing: 0.06em;
+  font-size: 1.95rem;
+  letter-spacing: 0.05em;
   color: var(--col-color, var(--yellow));
   text-shadow: 0.16rem 0.16rem 0 #000000;
+  line-height: 1;
+}
+
+.val-cap {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+  opacity: 0.82;
+  margin-top: -0.35rem;
 }
 
 .jr-badge {
@@ -1098,11 +1109,28 @@ body {
 }
 
 .wager-stars-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
   font-family: var(--font-display);
-  font-size: 4rem;
-  letter-spacing: 0.2rem;
+  font-size: 3.6rem;
+  letter-spacing: 0.16rem;
   color: var(--yellow);
   text-shadow: 0.28rem 0.28rem 0 #000;
+}
+
+.wager-cap-pill {
+  font-size: 1.45rem;
+  letter-spacing: 0.06em;
+  text-shadow: none;
+  background: var(--cyan);
+  color: var(--ink);
+  border: 0.18rem solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 0.3rem 0.3rem 0 #000;
+  padding: 0.4rem 1.4rem;
 }
 
 .ready-pill.frozen {

@@ -13,6 +13,7 @@ import {
   wagerCap,
   wagerClueCap,
   wagerClueMin,
+  wagerSquareCap,
   type CluePowers,
   type DailyDoubleState,
   type FinalRound,
@@ -164,6 +165,7 @@ export default function Host() {
       ) : active && state.wagerClue ? (
         <WagerHostPanel
           wagerClue={state.wagerClue}
+          round={state.round}
           powers={state.cluePowers}
           players={state.players}
           teamMode={isTeams}
@@ -890,6 +892,7 @@ function PowerBadges({ id, powers }: { id: string; powers: CluePowers | null }) 
 
 function WagerHostPanel({
   wagerClue,
+  round,
   powers,
   players,
   teamMode,
@@ -903,6 +906,7 @@ function WagerHostPanel({
   send,
 }: {
   wagerClue: WagerClueState
+  round: number
   powers: CluePowers | null
   players: Player[]
   teamMode: boolean
@@ -915,6 +919,7 @@ function WagerHostPanel({
   acceptable: string[]
   send: (m: ClientMsg) => void
 }) {
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
   const skipped = new Set(powers?.skipped ?? [])
   const halved = new Set(powers?.halved ?? [])
   const doubled = new Set(powers?.doubled ?? [])
@@ -927,7 +932,7 @@ function WagerHostPanel({
   return (
     <div className="clue-card">
       <div className="meta">
-        🎰 {category} · {'★'.repeat(wagerClue.difficulty)}
+        🎰 {category} · {'★'.repeat(wagerClue.difficulty)} · Max {money(tableCap)}
       </div>
       <div className="prompt">{prompt}</div>
       <div className="answer">
@@ -960,7 +965,9 @@ function WagerHostPanel({
                 <WagerClueInput
                   key={p.id}
                   player={p}
-                  value={wagerClue.wagers[p.id] ?? wagerClueMin(p.score)}
+                  difficulty={wagerClue.difficulty}
+                  round={round}
+                  value={wagerClue.wagers[p.id] ?? wagerClueMin(p.score, wagerClue.difficulty, round)}
                   ready={wagerClue.wagerReady.includes(p.id)}
                   by={teamMode ? wagerClue.wagerBy?.[p.id] : undefined}
                   powers={powers}
@@ -1061,7 +1068,8 @@ function WagerHostPanel({
               }
               const mark = wagerClue.marks[p.id]
               const resp = wagerClue.responses[p.id]
-              const rawBet = wagerClue.wagers[p.id] ?? wagerClueMin(p.score)
+              const rawBet =
+                wagerClue.wagers[p.id] ?? wagerClueMin(p.score, wagerClue.difficulty, round)
               const isHalf = halved.has(p.id)
               const isDbl = doubled.has(p.id)
               const isShld = shielded.has(p.id)
@@ -1143,6 +1151,8 @@ function WagerHostPanel({
 
 function WagerClueInput({
   player,
+  difficulty,
+  round,
   value,
   ready,
   by,
@@ -1150,6 +1160,8 @@ function WagerClueInput({
   send,
 }: {
   player: Player
+  difficulty: number
+  round: number
   value: number
   ready: boolean
   by?: string
@@ -1158,8 +1170,8 @@ function WagerClueInput({
 }) {
   const [draft, setDraft] = useState(String(value))
   useEffect(() => setDraft(String(value)), [value])
-  const minBet = wagerClueMin(player.score)
-  const cap = wagerClueCap(player.score)
+  const minBet = wagerClueMin(player.score, difficulty, round)
+  const cap = wagerClueCap(player.score, difficulty, round)
   const commit = () => send({ t: 'wager:bet', playerId: player.id, amount: Number(draft) || minBet })
 
   return (

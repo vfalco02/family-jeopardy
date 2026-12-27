@@ -12,6 +12,7 @@ import {
   wagerCap,
   wagerClueCap,
   wagerClueMin,
+  wagerSquareCap,
   type CluePowers,
   type DailyDoubleState,
   type Player,
@@ -506,6 +507,7 @@ export default function Buzz() {
         <WagerClueCard
           wagerClue={state.wagerClue}
           clue={active}
+          round={state.round}
           category={activeCategory ?? ''}
           players={state.players}
           me={me}
@@ -944,11 +946,13 @@ function PowerUpTray({
   )
 }
 
-const chipLabel = (n: number) => (n >= 1000 ? `+$${n / 1000}K` : `+$${n}`)
+const chipLabel = (n: number) =>
+  n >= 1000 ? `+$${Number.isInteger(n / 1000) ? n / 1000 : (n / 1000).toFixed(1)}K` : `+$${n}`
 
 function WagerClueCard({
   wagerClue,
   clue,
+  round,
   category,
   players,
   me,
@@ -964,6 +968,7 @@ function WagerClueCard({
 }: {
   wagerClue: PublicWagerClue
   clue: { value: number; prompt: string }
+  round: number
   category: string
   players: Player[]
   me: Player
@@ -977,8 +982,10 @@ function WagerClueCard({
   onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
-  const minBet = wagerClueMin(me.score)
-  const cap = wagerClueCap(me.score)
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
+  const minBet = wagerClueMin(me.score, wagerClue.difficulty, round)
+  const cap = wagerClueCap(me.score, wagerClue.difficulty, round)
+  const cappedByTable = me.score > tableCap
   const isSkipped = !!powers?.skipped.includes(me.id)
   const isHalved = !!powers?.halved.includes(me.id)
   const serverBet = wagerClue.wagers[me.id]
@@ -1100,16 +1107,16 @@ function WagerClueCard({
   const chipDenoms =
     cap <= 500
       ? [50, 100, 200]
-      : cap < 5000
+      : cap <= 2500
         ? [100, 250, 500, 1000]
-        : [100, 500, 1000, 5000]
+        : [100, 500, 1000, 2500]
   const halfAmount = Math.max(minBet, Math.floor(cap / 2))
   const canLock = betAmount >= minBet
   const isUnchangedLock = wagerReady && serverBet === betAmount
 
   return (
     <main className="stage final-card">
-      <div className="kicker">🎰 Wager · {'★'.repeat(wagerClue.difficulty)}</div>
+      <div className="kicker">🎰 Wager · {'★'.repeat(wagerClue.difficulty)} · Max {money(tableCap)}</div>
       <div className="final-cat">{category}</div>
 
       {isHalved && (
@@ -1127,7 +1134,11 @@ function WagerClueCard({
             <div className="bet-display-amount">{money(betAmount)}</div>
             <div className="bet-display-sub">
               Min {money(minBet)} · Max {money(cap)}
-              {me.score < 200 ? ' (House Stake!)' : ''}
+              {me.score < 200
+                ? ' (House Stake!)'
+                : cappedByTable
+                  ? ' (Table cap)'
+                  : ''}
             </div>
           </div>
 
@@ -1166,7 +1177,7 @@ function WagerClueCard({
               className="bet-act-btn allin"
               onClick={() => setBetAmount(cap)}
             >
-              All-In ({money(cap)})
+              {cappedByTable ? `Max (${money(cap)})` : `All-In (${money(cap)})`}
             </button>
           </div>
 

@@ -772,7 +772,11 @@ export class Game {
         const player = s.players.find((p) => p.id === msg.playerId)
         if (!player || !Number.isFinite(msg.amount)) return false
         if (s.cluePowers?.skipped.includes(player.id)) return false
-        const amount = clamp(Math.round(msg.amount), wagerClueMin(player.score), wagerClueCap(player.score))
+        const amount = clamp(
+          Math.round(msg.amount),
+          wagerClueMin(player.score, s.wagerClue.difficulty, s.round),
+          wagerClueCap(player.score, s.wagerClue.difficulty, s.round),
+        )
         const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
         const alreadyReady = s.wagerClue.wagerReady.includes(player.id)
         if (
@@ -837,7 +841,7 @@ export class Game {
           for (const p of s.players) {
             if (s.cluePowers?.skipped.includes(p.id)) continue
             if (!(p.id in s.wagerClue.wagers)) {
-              s.wagerClue.wagers[p.id] = wagerClueMin(p.score)
+              s.wagerClue.wagers[p.id] = wagerClueMin(p.score, s.wagerClue.difficulty, s.round)
             }
           }
           this.clearTimer()
@@ -852,7 +856,8 @@ export class Game {
               deltas[p.id] = 0
               continue
             }
-            const rawWager = s.wagerClue.wagers[p.id] ?? wagerClueMin(p.score)
+            const rawWager =
+              s.wagerClue.wagers[p.id] ?? wagerClueMin(p.score, s.wagerClue.difficulty, s.round)
             const isHalved = !!s.cluePowers?.halved.includes(p.id)
             const isDoubled = !!s.cluePowers?.doubled.includes(p.id)
             const isShielded = !!s.cluePowers?.shielded.includes(p.id)
