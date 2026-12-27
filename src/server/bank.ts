@@ -1,6 +1,8 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { ROUND_VALUES, type Category } from '../shared/types.js'
+import { ROUND_VALUES, type CatalogEntry, type CatalogFinal, type Category } from '../shared/types.js'
+
+export type { CatalogEntry, CatalogFinal }
 
 const BUILTIN_CLUES = resolve(import.meta.dirname, '../../data/clues')
 const runtimeData = () =>
@@ -269,24 +271,6 @@ export const recordUse = (
 }
 
 export const resetUsage = () => writeUsage({ categories: {}, clues: {}, finals: {} })
-
-/**
- * What the host page shows in the picker: enough to choose from, without
- * shipping hundreds of clues to the phone on every refresh.
- */
-export type CatalogEntry = {
-  title: string
-  tier: 1 | 2
-  topic: string
-  plays: number
-  /** Complete unplayed 5-clue game sets (difficulties 1–5) left in this category. */
-  freshSets: number
-  /** Unplayed clues left in this category. */
-  freshClues: number
-  /** Total clues in this category. */
-  totalClues: number
-}
-export type CatalogFinal = { answer: string; category: string; plays: number }
 
 export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] } => {
   const bank = loadBank()

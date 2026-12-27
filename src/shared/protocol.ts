@@ -1,5 +1,12 @@
-import type { CatalogEntry, CatalogFinal } from '../server/bank.js'
-import type { GameMode, GameSettings, GameState, PowerUpKind, PublicState } from './types.js'
+import type {
+  CatalogEntry,
+  CatalogFinal,
+  GameMode,
+  GameSettings,
+  GameState,
+  PowerUpKind,
+  PublicState,
+} from './types.js'
 
 export type ClientMsg =
   | { t: 'hello'; role: 'board' }

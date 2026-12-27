@@ -5,10 +5,11 @@ import { networkInterfaces } from 'node:os'
 import { resolve } from 'node:path'
 import express from 'express'
 import { WebSocketServer, type WebSocket } from 'ws'
-import type { ClientMsg, ServerMsg } from '../shared/protocol.js'
+import type { ServerMsg } from '../shared/protocol.js'
+import { parseClientMsg } from '../shared/protocolSchema.js'
 import type { GameState } from '../shared/types.js'
 import { buildBoard, catalog, ensureUsageMigrated, recordUse, resetUsage } from './bank.js'
-import { generateGame, GenerationError, markBoardUsed, unplayedBoards } from './generate.js'
+import { markBoardUsed, unplayedBoards } from './generate.js'
 import { Game, publicView } from './state.js'
 
 // Node's built-in .env loader; the file is optional in dev.
@@ -168,45 +169,16 @@ const broadcastCatalog = () => {
   }
 }
 
-/**
- * Generation takes a minute or two, so the state carries a progress string and
- * both screens react to it. Only one run at a time.
- */
-const runGeneration = async (topics: string) => {
-  if (game.state.generating) return
-  game.state.genError = null
-  game.state.generating = 'Asking Claude for a board…'
-  broadcast()
-
-  try {
-    const board = await generateGame(topics, (step) => {
-      game.state.generating = step
-      broadcast()
-    })
-    markBoardUsed(board.id)
-    game.installBoard(board, false)
-    game.state.final = null
-    broadcastCatalog()
-    console.log(`generated board ${board.id}`)
-  } catch (err) {
-    game.state.genError =
-      err instanceof GenerationError ? err.message : `Generation failed: ${String(err)}`
-    console.error(err)
-  } finally {
-    game.state.generating = null
-    refreshSavedCount()
-    broadcast()
-  }
-}
-
 wss.on('connection', (ws) => {
   ws.on('message', (raw) => {
-    let msg: ClientMsg
+    let parsed: unknown
     try {
-      msg = JSON.parse(String(raw))
+      parsed = JSON.parse(String(raw))
     } catch {
       return send(ws, { t: 'error', message: 'bad json' })
     }
+    const msg = parseClientMsg(parsed)
+    if (!msg) return send(ws, { t: 'error', message: 'invalid message' })
 
     if (msg.t === 'hello') {
       if (msg.role === 'host' && HOST_PIN && msg.pin !== HOST_PIN) {
@@ -262,8 +234,7 @@ wss.on('connection', (ws) => {
 
     if (msg.t === 'game:generate') {
       if (role !== 'host') return
-      void runGeneration(msg.topics)
-      return
+      return send(ws, { t: 'error', message: 'Board generation with Claude is disabled.' })
     }
 
     if (msg.t === 'game:useSaved') {

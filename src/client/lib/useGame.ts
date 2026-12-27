@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { CatalogEntry, CatalogFinal } from '../../server/bank.js'
 import type { ClientMsg, ServerMsg } from '../../shared/protocol.js'
-import type { GameState, PublicState } from '../../shared/types.js'
+import type { CatalogEntry, CatalogFinal, GameState, PublicState } from '../../shared/types.js'
 
 type Status = 'connecting' | 'open' | 'denied' | 'closed'
 
@@ -25,6 +24,7 @@ export function useGame<S extends GameState | PublicState>(
   const [serverOffset, setServerOffset] = useState(0)
   const [status, setStatus] = useState<Status>('connecting')
   const [denyReason, setDenyReason] = useState('')
+  const [error, setError] = useState<string | null>(null)
   const ws = useRef<WebSocket | null>(null)
   const buildIdRef = useRef<string | null>(null)
   const onJoinedRef = useRef(onJoined)
@@ -68,6 +68,8 @@ export function useGame<S extends GameState | PublicState>(
         } else if (msg.t === 'denied') {
           setStatus('denied')
           setDenyReason(msg.reason)
+        } else if (msg.t === 'error') {
+          setError(msg.message)
         }
       }
       sock.onclose = () => {
@@ -85,10 +87,28 @@ export function useGame<S extends GameState | PublicState>(
     }
   }, [role, pin])
 
+  useEffect(() => {
+    if (!error) return
+    const id = setTimeout(() => setError(null), 4500)
+    return () => clearTimeout(id)
+  }, [error])
+
   const send = useCallback((msg: ClientMsg) => {
     const sock = ws.current
     if (sock?.readyState === WebSocket.OPEN) sock.send(JSON.stringify(msg))
   }, [])
 
-  return { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send }
+  return {
+    state,
+    catalog,
+    canUndo,
+    onlineIds,
+    onlineMembers,
+    serverOffset,
+    status,
+    denyReason,
+    error,
+    clearError: () => setError(null),
+    send,
+  }
 }

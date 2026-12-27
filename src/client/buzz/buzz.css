@@ -1,27 +1,4 @@
-:root {
-  --bg: #0f0f13;
-  --surface: #181820;
-  --surface-2: #22222e;
-  --ink: #050507;
-  --white: #f8fafc;
-  --muted: #a1a1aa;
-  --pink: #ff4d94;
-  --lime: #b8ff2c;
-  --cyan: #2cf6ff;
-  --yellow: #ffe600;
-  --purple: #b983ff;
-  --orange: #ff8533;
-  --font-display: 'Archivo Black', Impact, 'Arial Black', system-ui, sans-serif;
-  --font-playful: 'Fredoka', -apple-system, system-ui, sans-serif;
-  --font-geo: 'Space Grotesk', -apple-system, system-ui, sans-serif;
-  color-scheme: dark;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  -webkit-tap-highlight-color: transparent;
-}
+@import '../theme.css';
 
 html,
 body,

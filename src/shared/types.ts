@@ -345,3 +345,22 @@ export const dailyDoubleCap = (score: number, round: number) =>
 
 export const isRoundComplete = (board: { clues: { played: boolean }[] }[]): boolean =>
   board.length > 0 && board.every((c) => c.clues.every((q) => q.played))
+
+/**
+ * What the host page shows in the category picker: enough to choose from,
+ * without shipping hundreds of clues to the phone on every refresh.
+ */
+export type CatalogEntry = {
+  title: string
+  tier: 1 | 2
+  topic: string
+  plays: number
+  /** Complete unplayed 5-clue game sets (difficulties 1–5) left in this category. */
+  freshSets: number
+  /** Unplayed clues left in this category. */
+  freshClues: number
+  /** Total clues in this category. */
+  totalClues: number
+}
+
+export type CatalogFinal = { answer: string; category: string; plays: number }

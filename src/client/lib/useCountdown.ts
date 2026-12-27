@@ -26,18 +26,21 @@ export function useCountdown(
     return () => clearInterval(id)
   }, [endsAt])
 
-  if (!endsAt || !durationMs || durationMs <= 0) {
-    return { active: false, secondsLeft: 0, ratio: 0, expired: false }
-  }
+  const active = !!endsAt && !!durationMs && durationMs > 0
+  const remainingMs = active ? Math.max(0, endsAt! - (now + serverOffset)) : 0
+  const expired = active && remainingMs === 0
+  const secondsLeft = active ? Math.ceil(remainingMs / 1000) : 0
+  const ratio = active ? Math.max(0, Math.min(1, remainingMs / durationMs!)) : 0
 
-  const remainingMs = Math.max(0, endsAt - (now + serverOffset))
-  const expired = remainingMs === 0
-  const secondsLeft = Math.ceil(remainingMs / 1000)
-  const ratio = Math.max(0, Math.min(1, remainingMs / durationMs))
-
-  if (expired && firedForRef.current !== endsAt) {
+  useEffect(() => {
+    if (!active || !expired || !endsAt) return
+    if (firedForRef.current === endsAt) return
     firedForRef.current = endsAt
-    queueMicrotask(() => onExpireRef.current?.())
+    onExpireRef.current?.()
+  }, [active, expired, endsAt])
+
+  if (!active) {
+    return { active: false, secondsLeft: 0, ratio: 0, expired: false }
   }
 
   return { active: true, secondsLeft, ratio, expired }

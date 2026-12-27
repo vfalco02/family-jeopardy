@@ -19,16 +19,10 @@ export type SoundEffect =
 
 type SoundKey = SoundEffect | 'think'
 
-const CUSTOM_FILES: Record<SoundKey, string> = {
-  dailyDouble: '/sounds/daily-double.mp3',
-  buzz: '/sounds/buzz.mp3',
-  correct: '/sounds/correct.mp3',
-  wrong: '/sounds/wrong.mp3',
-  reveal: '/sounds/reveal.mp3',
-  timeUp: '/sounds/time-up.mp3',
-  victory: '/sounds/victory.mp3',
-  powerUp: '/sounds/power-up.mp3',
-  sabotage: '/sounds/sabotage.mp3',
+// Only preload custom audio clips that are actually shipped in public/sounds/
+// to avoid unnecessary 404 requests on every TV boot; add entries here whenever
+// dropping new clips into public/sounds/.
+const CUSTOM_FILES: Partial<Record<SoundKey, string>> = {
   think: '/sounds/think.m4a',
 }
 
