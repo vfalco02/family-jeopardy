@@ -92,14 +92,14 @@ input {
 .players { display: grid; gap: 9px; }
 .player-row {
   display: grid;
-  grid-template-columns: 1fr auto auto auto;
+  grid-template-columns: 1fr auto auto auto auto;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   background: var(--surface);
   border: 2.5px solid var(--white);
   border-radius: 15px;
   box-shadow: 4px 4px 0 #000;
-  padding: 10px 12px;
+  padding: 10px 10px;
 }
 .player-row .who { min-width: 0; }
 .player-row .nm { font-family: var(--font-display); font-size: 15px; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -701,4 +701,41 @@ input {
   font-family: var(--font-display);
   font-size: 16px;
   color: var(--cyan);
+}
+
+.mode-opt.wager-opt.active {
+  background: var(--yellow);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.jr-on {
+  background: var(--yellow);
+  border-color: var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+}
+
+.power-mini {
+  display: inline-block;
+  margin-right: 4px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--cyan);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--white);
+  vertical-align: middle;
+}
+
+.frozen-row {
+  border-color: var(--cyan);
+  opacity: 0.78;
+}
+
+.final-pill.frozen {
+  background: var(--cyan);
+  border-color: var(--ink);
+  color: var(--ink);
 }

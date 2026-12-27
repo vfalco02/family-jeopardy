@@ -25,10 +25,85 @@ export type Category = {
   clues: Clue[]
 }
 
+export type GameMode = 'classic' | 'wager'
+
+export type PowerUpKind = 'hint' | 'shield' | 'double' | 'skip' | 'halve'
+
+export type PowerInventory = Record<PowerUpKind, number>
+
+export const STANDARD_POWERS: PowerInventory = {
+  hint: 1,
+  shield: 1,
+  double: 1,
+  skip: 0,
+  halve: 0,
+}
+
+export const JUNIOR_POWERS: PowerInventory = {
+  hint: 3,
+  shield: 2,
+  double: 2,
+  skip: 2,
+  halve: 2,
+}
+
+export const startingPowers = (junior?: boolean): PowerInventory =>
+  junior ? { ...JUNIOR_POWERS } : { ...STANDARD_POWERS }
+
 export type Player = {
   id: string
   name: string
   score: number
+  /** ⭐ Junior players get half miss-penalty + Mischief cards + extra Boost charges. */
+  junior?: boolean
+  /** Remaining one-use power-up charges for the current round. */
+  powerUps?: PowerInventory
+}
+
+export type PowerEvent = {
+  id: string
+  kind: PowerUpKind
+  byId: string
+  byName: string
+  targetId?: string
+  targetName?: string
+}
+
+export type CluePowers = {
+  /** Player/team IDs who unlocked a private 💡 Hint on this clue. */
+  hinted: string[]
+  /** Player/team IDs protected by 🛡️ Shield (lose $0 on wrong answer). */
+  shielded: string[]
+  /** Player/team IDs boosted by 🔥 2× Double (2× payout on correct answer). */
+  doubled: string[]
+  /** Player/team IDs forced to sit out this clue by 🧊 Sit Out. */
+  skipped: string[]
+  /** Player/team IDs whose wager/payout on this clue is cut in half by ✂️ Halve. */
+  halved: string[]
+  /** Latest power-up event for animated TV sticker + sound effect. */
+  lastEvent: PowerEvent | null
+}
+
+export type WagerClueStage = 'wager' | 'clue' | 'writing' | 'judge' | 'results'
+
+export type WagerClueState = {
+  stage: WagerClueStage
+  /** Difficulty 1–5 of the open square (shown as ★–★★★★★ before wagering). */
+  difficulty: number
+  /** playerId -> wager amount (secret until judge/results). */
+  wagers: Record<string, number>
+  /** Player IDs who have locked in a wager. */
+  wagerReady: string[]
+  /** In team mode, playerId -> teammate name who last locked in the wager. */
+  wagerBy?: Record<string, string>
+  /** playerId -> submitted response (secret until judge/results). */
+  responses: Record<string, string>
+  /** In team mode, playerId -> teammate name who last submitted the response. */
+  responseBy?: Record<string, string>
+  /** playerId -> got it right. Absent means not judged yet. */
+  marks: Record<string, boolean>
+  /** Net score change per player computed when entering results. */
+  deltas?: Record<string, number>
 }
 
 export type Cursor = { cat: number; clue: number }
@@ -54,6 +129,12 @@ export type GameSettings = {
   freezeMs: number
   /** Whether Daily Doubles are placed on newly built/dealt boards. */
   dailyDoubles: boolean
+  /** Starting bankroll in Wager Mode (default $2,000). */
+  startingBankroll: number
+  /** Seconds to write an answer per clue in Wager Mode (default 20s). */
+  wagerAnswerSec: number
+  /** Whether ⭐ Junior players only lose 50% on wrong answers. */
+  juniorHalfPenalty: boolean
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -65,6 +146,9 @@ export const DEFAULT_SETTINGS: GameSettings = {
   earlyBuzzFreeze: true,
   freezeMs: EARLY_BUZZ_FREEZE_MS,
   dailyDoubles: true,
+  startingBankroll: 2000,
+  wagerAnswerSec: 20,
+  juniorHalfPenalty: true,
 }
 
 export type BuzzerState = {
@@ -152,6 +236,14 @@ export type GameState = {
   tvSoundOn: boolean
   /** When true, contestants are teams and multiple player phones can share a team buzzer. */
   teamMode: boolean
+  /** Classic Jeopardy buzzers vs All-Play Bankroll Wager Mode. */
+  gameMode: GameMode
+  /** Active Wager Mode clue state machine when a square is open in Wager Mode; null otherwise. */
+  wagerClue: WagerClueState | null
+  /** Active power-ups / mischief effects on the currently open clue; null when no clue is open. */
+  cluePowers: CluePowers | null
+  /** Players who were forced to sit out on the previous clue (prevents back-to-back targeting). */
+  lastSkippedIds: string[]
   /** Configurable timer, buzzer, and gameplay rules. */
   settings: GameSettings
   /** Set when a board came from Claude; null for the built-in sample. */
@@ -184,18 +276,59 @@ export type PublicFinal = Omit<FinalRound, 'prompt' | 'answer' | 'acceptable'> &
   responseReady: string[]
 }
 
+export type PublicWagerClue = Omit<WagerClueState, 'wagers' | 'responses' | 'marks'> & {
+  wagers: Record<string, number>
+  responses: Record<string, string>
+  responseReady: string[]
+  marks: Record<string, boolean>
+}
+
 // bankFinal is omitted, not nulled: it holds the Final Jeopardy answer for the
 // board currently in play, and publicView spreads GameState wholesale.
-export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal'> & {
+export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal' | 'wagerClue'> & {
   rounds: { title: string; clues: PublicClue[] }[][]
   final: PublicFinal | null
-  /** Populated only when the host reveals the answer on TV after nobody got it. */
+  wagerClue: PublicWagerClue | null
+  /** Populated only when the host reveals the answer on TV after nobody got it (or Wager Mode results). */
   revealedAnswer: string | null
+  /** Private Wheel-of-Fortune hint pattern sent ONLY to a phone whose player/team used 💡 Hint on this clue. */
+  myHint?: string | null
 }
 
 /** Cap on a Final Jeopardy wager. Anyone at or below zero can still bet $1000 —
  *  house rule, so nobody is locked out of the last question. */
 export const wagerCap = (score: number) => Math.max(score, 1000)
+
+/** Cap on a Wager Mode clue bet: max of player's bankroll or $200 House Stake comeback floor. */
+export const wagerClueCap = (score: number) => Math.max(score, 200)
+
+/** Minimum bet in Wager Mode ($100) so the leader can't turtle at $0. */
+export const wagerClueMin = (score: number) => Math.min(100, wagerClueCap(score))
+
+/** Build a Wheel-of-Fortune style hint pattern from any answer string (never reveals the full answer). */
+export const makeHintPattern = (answer: string): string => {
+  const words = answer.trim().split(/\s+/).filter(Boolean)
+  if (words.length === 0) return ''
+  const maskWord = (w: string) => {
+    let revealedFirst = false
+    return [...w]
+      .map((ch) => {
+        if (/[A-Za-z0-9]/.test(ch)) {
+          if (!revealedFirst) {
+            revealedFirst = true
+            return ch.toUpperCase()
+          }
+          return '_'
+        }
+        return ch
+      })
+      .join(' ')
+  }
+  const masked = words.map(maskWord).join('   ')
+  const letterCount = [...answer].filter((ch) => /[A-Za-z0-9]/.test(ch)).length
+  const prefix = words.length === 1 ? `${letterCount} letters` : `${words.length} words`
+  return `${prefix} · ${masked}`
+}
 
 /** Cap on a Daily Double wager: max of player's score or the round's top clue value. */
 export const dailyDoubleCap = (score: number, round: number) =>

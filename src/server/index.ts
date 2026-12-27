@@ -106,28 +106,31 @@ const send = (ws: WebSocket, msg: ServerMsg) => {
   if (ws.readyState === ws.OPEN) ws.send(JSON.stringify(msg))
 }
 
-const stateFor = (role: Role): ServerMsg =>
-  role === 'host'
-    ? {
-        t: 'state',
-        role: 'host',
-        state: game.state,
-        canUndo: game.canUndo,
-        onlineIds: onlineIds(),
-        onlineMembers: onlineMembers(),
-        serverNow: Date.now(),
-        buildId: BUILD_ID,
-      }
-    : {
-        t: 'state',
-        role,
-        state: publicView(game.state),
-        canUndo: game.canUndo,
-        onlineIds: onlineIds(),
-        onlineMembers: onlineMembers(),
-        serverNow: Date.now(),
-        buildId: BUILD_ID,
-      }
+const stateFor = (role: Role, ws?: WebSocket): ServerMsg => {
+  if (role === 'host') {
+    return {
+      t: 'state',
+      role: 'host',
+      state: game.state,
+      canUndo: game.canUndo,
+      onlineIds: onlineIds(),
+      onlineMembers: onlineMembers(),
+      serverNow: Date.now(),
+      buildId: BUILD_ID,
+    }
+  }
+  const claimedId = role === 'player' && ws ? claims.get(ws)?.playerId ?? null : null
+  return {
+    t: 'state',
+    role,
+    state: publicView(game.state, claimedId),
+    canUndo: game.canUndo,
+    onlineIds: onlineIds(),
+    onlineMembers: onlineMembers(),
+    serverNow: Date.now(),
+    buildId: BUILD_ID,
+  }
+}
 
 let buzzExpiryTimer: ReturnType<typeof setTimeout> | null = null
 const syncBuzzExpiryTimer = () => {
@@ -149,7 +152,7 @@ const broadcast = (persist = true) => {
   syncBuzzExpiryTimer()
   for (const ws of wss.clients) {
     const role = roles.get(ws)
-    if (role) send(ws, stateFor(role))
+    if (role) send(ws, stateFor(role, ws))
   }
   if (persist) saveSession()
 }
@@ -211,7 +214,7 @@ wss.on('connection', (ws) => {
         return send(ws, { t: 'denied', reason: 'Wrong PIN' })
       }
       roles.set(ws, msg.role)
-      send(ws, stateFor(msg.role))
+      send(ws, stateFor(msg.role, ws))
       // The host's category picker needs the bank up front.
       if (msg.role === 'host') send(ws, { t: 'catalog', ...catalog() })
       return
@@ -300,7 +303,7 @@ wss.on('connection', (ws) => {
         }
       }
       broadcast()
-    } else send(ws, stateFor(role)) // keep a rejected client in sync
+    } else send(ws, stateFor(role, ws)) // keep a rejected client in sync
   })
 
   ws.on('close', () => {

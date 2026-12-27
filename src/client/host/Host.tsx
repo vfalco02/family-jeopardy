@@ -11,11 +11,15 @@ import {
   DEFAULT_SETTINGS,
   ROUND_NAMES,
   wagerCap,
+  wagerClueCap,
+  wagerClueMin,
+  type CluePowers,
   type DailyDoubleState,
   type FinalRound,
   type GameSettings,
   type GameState,
   type Player,
+  type WagerClueState,
 } from '../../shared/types.js'
 import './host.css'
 
@@ -114,6 +118,8 @@ export default function Host() {
     ? state.players.find((p) => p.id === state.pickerId) ?? null
     : null
   const isTeams = state.teamMode
+  const isWager = state.gameMode === 'wager'
+  const initScore = isWager ? (state.settings?.startingBankroll ?? 2000) : 0
   const frozenNowList = buzzer
     ? state.players.filter((p) => (buzzer.frozenUntil?.[p.id] ?? 0) > freezeNow + serverOffset)
     : []
@@ -122,7 +128,7 @@ export default function Host() {
     <>
       <div className="host-topbar">
         <span className="host-badge">
-          ⚡ Host{isTeams ? ' · Teams' : ''}
+          ⚡ Host{isWager ? ' · 🎰 Wager' : ''}{isTeams ? ' · Teams' : ''}
         </span>
         <div className="host-topbar-actions">
           <button
@@ -154,6 +160,21 @@ export default function Host() {
           countdown={countdown}
           send={send}
           canUndo={canUndo}
+        />
+      ) : active && state.wagerClue ? (
+        <WagerHostPanel
+          wagerClue={state.wagerClue}
+          powers={state.cluePowers}
+          players={state.players}
+          teamMode={isTeams}
+          timersEnabled={state.settings?.timersEnabled ?? true}
+          juniorHalfPenalty={state.settings?.juniorHalfPenalty ?? true}
+          countdown={countdown}
+          category={activeCategory ?? ''}
+          prompt={active.prompt}
+          answer={active.answer}
+          acceptable={active.acceptable}
+          send={send}
         />
       ) : active && dd ? (
         <DailyDoubleHostPanel
@@ -209,10 +230,12 @@ export default function Host() {
                       </div>
                       <div className="award-row">
                         <div className="nm">
+                          {buzzWinner.junior ? '⭐ ' : ''}
                           {buzzWinner.name}
                           {buzzer.winnerBy && (
                             <span className="buzz-by"> · {buzzer.winnerBy}</span>
                           )}{' '}
+                          <PowerBadges id={buzzWinner.id} powers={state.cluePowers} />
                           <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
                             {money(buzzWinner.score)}
                           </span>
@@ -277,17 +300,32 @@ export default function Host() {
               ) : (
                 <div className="award">
                   {state.players.map((p) => {
-                    const tried = !!buzzer?.lockedOut.includes(p.id)
+                    const skipped = !!state.cluePowers?.skipped.includes(p.id)
+                    const tried = !!buzzer?.lockedOut.includes(p.id) || skipped
                     return (
                       <div className={`award-row${tried ? ' tried' : ''}`} key={p.id}>
                         <div className="nm">
+                          {p.junior ? '⭐ ' : ''}
                           {p.name}{' '}
+                          <PowerBadges id={p.id} powers={state.cluePowers} />
                           <span style={{ color: 'var(--muted)', fontWeight: 400 }}>
-                            {money(p.score)}{tried ? ' · tried' : ''}
+                            {money(p.score)}{skipped ? ' · 🧊 frozen' : tried ? ' · tried' : ''}
                           </span>
                         </div>
-                        <button className="yes" onClick={() => send({ t: 'award', playerId: p.id, correct: true })}>✓</button>
-                        <button className="no" onClick={() => send({ t: 'award', playerId: p.id, correct: false })}>✕</button>
+                        <button
+                          className="yes"
+                          disabled={skipped}
+                          onClick={() => send({ t: 'award', playerId: p.id, correct: true })}
+                        >
+                          ✓
+                        </button>
+                        <button
+                          className="no"
+                          disabled={skipped}
+                          onClick={() => send({ t: 'award', playerId: p.id, correct: false })}
+                        >
+                          ✕
+                        </button>
                       </div>
                     )
                   })}
@@ -337,7 +375,11 @@ export default function Host() {
                         send({ t: 'cursor:select' })
                       }}
                     >
-                      {q.played ? '—' : `$${q.value}${q.dailyDouble ? '★' : ''}`}
+                      {q.played
+                        ? '—'
+                        : isWager
+                          ? `${row + 1}★`
+                          : `$${q.value}${q.dailyDouble ? '★' : ''}`}
                     </button>
                   )
                 })}
@@ -362,22 +404,45 @@ export default function Host() {
       <h2>{isTeams ? 'Teams' : 'Players'}</h2>
       <div className="players">
         {state.phase === 'lobby' && (
-          <div className="mode-toggle" role="group" aria-label="Game mode">
-            <button
-              type="button"
-              className={`mode-opt${!isTeams ? ' active' : ''}`}
-              onClick={() => send({ t: 'game:teamMode', enabled: false })}
-            >
-              👤 Solo
-            </button>
-            <button
-              type="button"
-              className={`mode-opt${isTeams ? ' active' : ''}`}
-              onClick={() => send({ t: 'game:teamMode', enabled: true })}
-            >
-              👥 Teams
-            </button>
-          </div>
+          <>
+            <div className="mode-toggle" role="group" aria-label="Game style">
+              <button
+                type="button"
+                className={`mode-opt${!isWager ? ' active' : ''}`}
+                onClick={() => send({ t: 'game:mode', mode: 'classic' })}
+              >
+                ⚡ Classic
+              </button>
+              <button
+                type="button"
+                className={`mode-opt wager-opt${isWager ? ' active' : ''}`}
+                onClick={() => send({ t: 'game:mode', mode: 'wager' })}
+              >
+                🎰 Wager Mode
+              </button>
+            </div>
+            <div className="mode-toggle" role="group" aria-label="Team mode">
+              <button
+                type="button"
+                className={`mode-opt${!isTeams ? ' active' : ''}`}
+                onClick={() => send({ t: 'game:teamMode', enabled: false })}
+              >
+                👤 Solo
+              </button>
+              <button
+                type="button"
+                className={`mode-opt${isTeams ? ' active' : ''}`}
+                onClick={() => send({ t: 'game:teamMode', enabled: true })}
+              >
+                👥 Teams
+              </button>
+            </div>
+            <div className="status" style={{ padding: '2px 0' }}>
+              {isWager
+                ? `Everyone starts with ${money(initScore)} and wagers on every clue. Tap ⭐ on kids for Junior perks & Mischief cards!`
+                : 'Tap ⭐ on any player to enable Junior perks (half miss-penalty + Mischief & extra Boost cards).'}
+            </div>
+          </>
         )}
 
         {state.players.map((p) => {
@@ -397,6 +462,14 @@ export default function Host() {
                 )}
                 <div className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
               </div>
+              <button
+                type="button"
+                className={`tiny ${p.junior ? 'jr-on' : 'ghost'}`}
+                title={p.junior ? 'Junior player (tap to turn off)' : 'Mark as Junior player'}
+                onClick={() => send({ t: 'player:junior', id: p.id, junior: !p.junior })}
+              >
+                {p.junior ? '⭐ JR' : '☆'}
+              </button>
               <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: -100 })}>−100</button>
               <button className="tiny" onClick={() => send({ t: 'score:adjust', id: p.id, delta: 100 })}>+100</button>
               <button className="tiny ghost" onClick={() => send({ t: 'player:remove', id: p.id })}>✕</button>
@@ -441,16 +514,16 @@ export default function Host() {
             {state.showQr ? 'Hide buzzer QR on TV' : 'Show buzzer QR on TV'}
           </button>
         )}
-        {state.players.some((p) => p.score !== 0) && (
+        {state.players.some((p) => p.score !== initScore) && (
           <button
             className="ghost"
             onClick={() =>
               confirm(
-                `Reset all ${isTeams ? 'team' : 'player'} scores to $0? The current board stays intact.`,
+                `Reset all ${isTeams ? 'team' : 'player'} scores to ${money(initScore)}? The current board stays intact.`,
               ) && send({ t: 'scores:reset' })
             }
           >
-            Reset scores to $0
+            Reset scores to {money(initScore)}
           </button>
         )}
       </div>
@@ -792,6 +865,323 @@ function FinalPanel({
         </button>
       </div>
     </>
+  )
+}
+
+function PowerBadges({ id, powers }: { id: string; powers: CluePowers | null }) {
+  if (!powers) return null
+  const tags: string[] = []
+  if (powers.doubled.includes(id)) tags.push('🔥2×')
+  if (powers.shielded.includes(id)) tags.push('🛡️')
+  if (powers.halved.includes(id)) tags.push('✂️½')
+  if (powers.hinted.includes(id)) tags.push('💡')
+  if (powers.skipped.includes(id)) tags.push('🧊')
+  if (tags.length === 0) return null
+  return (
+    <>
+      {tags.map((t) => (
+        <span key={t} className="power-mini">
+          {t}
+        </span>
+      ))}
+    </>
+  )
+}
+
+function WagerHostPanel({
+  wagerClue,
+  powers,
+  players,
+  teamMode,
+  timersEnabled,
+  juniorHalfPenalty,
+  countdown,
+  category,
+  prompt,
+  answer,
+  acceptable,
+  send,
+}: {
+  wagerClue: WagerClueState
+  powers: CluePowers | null
+  players: Player[]
+  teamMode: boolean
+  timersEnabled: boolean
+  juniorHalfPenalty: boolean
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
+  category: string
+  prompt: string
+  answer: string
+  acceptable: string[]
+  send: (m: ClientMsg) => void
+}) {
+  const skipped = new Set(powers?.skipped ?? [])
+  const halved = new Set(powers?.halved ?? [])
+  const doubled = new Set(powers?.doubled ?? [])
+  const shielded = new Set(powers?.shielded ?? [])
+  const activePlayers = players.filter((p) => !skipped.has(p.id))
+  const readyCount = activePlayers.filter((p) => wagerClue.wagerReady.includes(p.id)).length
+  const respCount = activePlayers.filter((p) => p.id in wagerClue.responses).length
+  const markCount = activePlayers.filter((p) => p.id in wagerClue.marks).length
+
+  return (
+    <div className="clue-card">
+      <div className="meta">
+        🎰 {category} · {'★'.repeat(wagerClue.difficulty)}
+      </div>
+      <div className="prompt">{prompt}</div>
+      <div className="answer">
+        <div className="label">Answer</div>
+        <div className="text">{answer}</div>
+        {acceptable.length > 0 && (
+          <div className="alts">also accept: {acceptable.join(' · ')}</div>
+        )}
+      </div>
+
+      {wagerClue.stage === 'wager' && (
+        <>
+          <h2>
+            Wagers ({readyCount}/{activePlayers.length} locked in)
+          </h2>
+          <div className="players">
+            {players.map((p) =>
+              skipped.has(p.id) ? (
+                <div key={p.id} className="final-status-row frozen-row">
+                  <span style={{ fontWeight: 700 }}>
+                    {p.junior ? '⭐ ' : ''}
+                    {p.name}
+                  </span>
+                  <span className="final-pill frozen">🧊 Frozen out</span>
+                </div>
+              ) : (
+                <WagerClueInput
+                  key={p.id}
+                  player={p}
+                  value={wagerClue.wagers[p.id] ?? wagerClueMin(p.score)}
+                  ready={wagerClue.wagerReady.includes(p.id)}
+                  by={teamMode ? wagerClue.wagerBy?.[p.id] : undefined}
+                  powers={powers}
+                  send={send}
+                />
+              ),
+            )}
+          </div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'wager:advance' })}
+          >
+            📺 Reveal clue on TV
+          </button>
+          <button type="button" className="ghost" onClick={() => send({ t: 'clue:close' })}>
+            Back to board
+          </button>
+        </>
+      )}
+
+      {wagerClue.stage === 'clue' && (
+        <div className="buzz-panel open">
+          <div className="buzz-tag">🔒 Reading clue — phones locked</div>
+          <div className="status" style={{ padding: 0, textAlign: 'left' }}>
+            Read the clue aloud (players can use 💡 Hint or other cards now), then tap below to start
+            answer entry{timersEnabled ? ' and the countdown timer' : ''}.
+          </div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'wager:advance' })}
+          >
+            {timersEnabled ? '⏱️ Start timer & allow answers' : '🔓 Allow answers'}
+          </button>
+        </div>
+      )}
+
+      {wagerClue.stage === 'writing' && (
+        <>
+          <h2>
+            Answers ({respCount}/{activePlayers.length} in)
+            {countdown.active && (
+              <span className="picker-turn">
+                {' '}· {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s`}
+              </span>
+            )}
+          </h2>
+          <div className="players">
+            {players.map((p) => {
+              const isSkip = skipped.has(p.id)
+              const submitted = p.id in wagerClue.responses
+              const by = teamMode ? wagerClue.responseBy?.[p.id] : undefined
+              return (
+                <div className={`final-status-row${isSkip ? ' frozen-row' : ''}`} key={p.id}>
+                  <span style={{ fontWeight: 700 }}>
+                    {p.junior ? '⭐ ' : ''}
+                    {p.name} <PowerBadges id={p.id} powers={powers} />
+                  </span>
+                  <span className={`final-pill${isSkip ? ' frozen' : submitted ? ' ready' : ''}`}>
+                    {isSkip ? '🧊 Frozen' : submitted ? (by ? `✓ ${by}` : '✓ In') : 'Typing…'}
+                  </span>
+                </div>
+              )
+            })}
+          </div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'wager:advance' })}
+          >
+            🛑 Pencils down — judge answers
+          </button>
+        </>
+      )}
+
+      {wagerClue.stage === 'judge' && (
+        <>
+          <h2>
+            Judge answers ({markCount}/{activePlayers.length} marked)
+          </h2>
+          <div className="award">
+            {players.map((p) => {
+              const isSkip = skipped.has(p.id)
+              if (isSkip) {
+                return (
+                  <div className="final-status-row frozen-row" key={p.id}>
+                    <span style={{ fontWeight: 700 }}>
+                      {p.junior ? '⭐ ' : ''}
+                      {p.name}
+                    </span>
+                    <span className="final-pill frozen">🧊 Frozen out ($0)</span>
+                  </div>
+                )
+              }
+              const mark = wagerClue.marks[p.id]
+              const resp = wagerClue.responses[p.id]
+              const rawBet = wagerClue.wagers[p.id] ?? wagerClueMin(p.score)
+              const isHalf = halved.has(p.id)
+              const isDbl = doubled.has(p.id)
+              const isShld = shielded.has(p.id)
+              const effBet = isHalf ? Math.round(rawBet / 2) : rawBet
+              const winAmt = isDbl ? effBet * 2 : effBet
+              const lossAmt = isShld
+                ? 0
+                : p.junior && juniorHalfPenalty
+                  ? Math.round(effBet / 2)
+                  : effBet
+              const rowClass = mark === true ? ' is-yes' : mark === false ? ' is-no' : ''
+              return (
+                <div className={`award-row final-judge-row${rowClass}`} key={p.id}>
+                  <div className="nm">
+                    <div className="judge-head">
+                      <span>
+                        {p.junior ? '⭐ ' : ''}
+                        {p.name}
+                      </span>
+                      <PowerBadges id={p.id} powers={powers} />
+                      <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: 12 }}>
+                        {isHalf ? `${money(rawBet)}→${money(effBet)}` : money(rawBet)}
+                        {mark === true
+                          ? ` (+${money(winAmt)})`
+                          : mark === false
+                            ? ` (−${money(lossAmt)})`
+                            : ''}
+                      </span>
+                    </div>
+                    <div className={`final-reply${resp ? '' : ' empty'}`}>
+                      {resp ? `“${resp}”` : 'No phone answer'}
+                    </div>
+                  </div>
+                  <button
+                    className={`judge-yes${mark === true ? ' selected' : mark === false ? ' dimmed' : ''}`}
+                    aria-pressed={mark === true}
+                    onClick={() => send({ t: 'wager:mark', playerId: p.id, correct: true })}
+                  >
+                    ✓
+                  </button>
+                  <button
+                    className={`judge-no${mark === false ? ' selected' : mark === true ? ' dimmed' : ''}`}
+                    aria-pressed={mark === false}
+                    onClick={() => send({ t: 'wager:mark', playerId: p.id, correct: false })}
+                  >
+                    ✕
+                  </button>
+                </div>
+              )
+            })}
+          </div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'wager:advance' })}
+          >
+            💰 Score &amp; show results on TV
+          </button>
+        </>
+      )}
+
+      {wagerClue.stage === 'results' && (
+        <>
+          <div className="status">Results are live on the TV.</div>
+          <button
+            type="button"
+            className="advance"
+            style={{ width: '100%' }}
+            onClick={() => send({ t: 'wager:advance' })}
+          >
+            Continue to board
+          </button>
+        </>
+      )}
+    </div>
+  )
+}
+
+function WagerClueInput({
+  player,
+  value,
+  ready,
+  by,
+  powers,
+  send,
+}: {
+  player: Player
+  value: number
+  ready: boolean
+  by?: string
+  powers: CluePowers | null
+  send: (m: ClientMsg) => void
+}) {
+  const [draft, setDraft] = useState(String(value))
+  useEffect(() => setDraft(String(value)), [value])
+  const minBet = wagerClueMin(player.score)
+  const cap = wagerClueCap(player.score)
+  const commit = () => send({ t: 'wager:bet', playerId: player.id, amount: Number(draft) || minBet })
+
+  return (
+    <div className="wager-row">
+      <div>
+        <div className="nm" style={{ fontWeight: 700 }}>
+          {player.junior ? '⭐ ' : ''}
+          {player.name} <PowerBadges id={player.id} powers={powers} />{' '}
+          {ready && <span className="final-pill ready">✓ {by ? by : 'locked'}</span>}
+        </div>
+        <div className="cap">
+          {money(player.score)} · {money(minBet)}–{money(cap)}
+        </div>
+      </div>
+      <input
+        type="number"
+        inputMode="numeric"
+        min={minBet}
+        max={cap}
+        value={draft}
+        onChange={(e) => setDraft(e.target.value)}
+        onBlur={commit}
+        onKeyDown={(e) => e.key === 'Enter' && (e.currentTarget.blur(), commit())}
+      />
+    </div>
   )
 }
 
@@ -1175,7 +1565,14 @@ function SettingsPanel({
   const update = (patch: Partial<GameSettings>) => send({ t: 'settings:update', patch })
 
   const stepNum = (
-    key: 'buzzOpenSec' | 'buzzStealSec' | 'buzzAnswerSec' | 'finalSec' | 'freezeMs',
+    key:
+      | 'buzzOpenSec'
+      | 'buzzStealSec'
+      | 'buzzAnswerSec'
+      | 'finalSec'
+      | 'freezeMs'
+      | 'startingBankroll'
+      | 'wagerAnswerSec',
     delta: number,
     min: number,
     max: number,
@@ -1303,6 +1700,41 @@ function SettingsPanel({
         <div className="status" style={{ padding: '2px 0' }}>
           Daily Doubles toggle takes effect on the next board.
         </div>
+      </div>
+
+      <h2>Wager Mode &amp; Junior</h2>
+      <div className="players">
+        <StepperRow
+          label="Starting bankroll"
+          sub="Starting cash in Wager Mode"
+          display={money(s.startingBankroll)}
+          onMinus={() => stepNum('startingBankroll', -500, 500, 10000)}
+          onPlus={() => stepNum('startingBankroll', 500, 500, 10000)}
+          minusLabel="−$500"
+          plusLabel="+$500"
+          disableMinus={s.startingBankroll <= 500}
+          disablePlus={s.startingBankroll >= 10000}
+        />
+        {s.timersEnabled && (
+          <StepperRow
+            label="Wager answer timer"
+            sub="Time to write answer in Wager Mode"
+            display={`${s.wagerAnswerSec}s`}
+            onMinus={() => stepNum('wagerAnswerSec', -5, 5, 90)}
+            onPlus={() => stepNum('wagerAnswerSec', 5, 5, 90)}
+            minusLabel="−5s"
+            plusLabel="+5s"
+            disableMinus={s.wagerAnswerSec <= 5}
+            disablePlus={s.wagerAnswerSec >= 90}
+          />
+        )}
+        <button
+          type="button"
+          className={s.juniorHalfPenalty ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ juniorHalfPenalty: !s.juniorHalfPenalty })}
+        >
+          ⭐ Junior half-penalty on misses: {s.juniorHalfPenalty ? 'ON' : 'OFF'}
+        </button>
       </div>
 
       <div className="footer">

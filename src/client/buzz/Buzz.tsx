@@ -8,11 +8,17 @@ import {
   dailyDoubleCap,
   EARLY_BUZZ_FREEZE_MS,
   ROUND_NAMES,
+  startingPowers,
   wagerCap,
+  wagerClueCap,
+  wagerClueMin,
+  type CluePowers,
   type DailyDoubleState,
   type Player,
+  type PowerUpKind,
   type PublicFinal,
   type PublicState,
+  type PublicWagerClue,
 } from '../../shared/types.js'
 import './buzz.css'
 
@@ -312,6 +318,8 @@ export default function Buzz() {
   const picker = state.pickerId ? state.players.find((p) => p.id === state.pickerId) ?? null : null
   const isMyPick = !active && !state.final && state.phase === 'board' && state.pickerId === me.id
   const lockedOut = !!buzzer?.lockedOut.includes(me.id)
+  const isSkipped = !!state.cluePowers?.skipped.includes(me.id)
+  const isHalved = !!state.cluePowers?.halved.includes(me.id)
   const freezeEnabled = state.settings?.earlyBuzzFreeze ?? true
   const freezeMs = state.settings?.freezeMs ?? EARLY_BUZZ_FREEZE_MS
   const freezeRemainingMs = freezeEnabled ? Math.max(0, frozenUntil - (freezeNow + serverOffset)) : 0
@@ -324,6 +332,7 @@ export default function Buzz() {
     | 'picking'
     | 'locked'
     | 'frozen'
+    | 'skipped'
     | 'open'
     | 'winner'
     | 'teammate'
@@ -334,6 +343,8 @@ export default function Buzz() {
   let mode: Mode = isMyPick ? 'picking' : 'idle'
   if (active && state.revealedAnswer) {
     mode = 'revealed'
+  } else if (active && isSkipped) {
+    mode = 'skipped'
   } else if (active && buzzer) {
     if (winnerId === me.id) {
       mode = isTeams && winnerClientId && winnerClientId !== clientId ? 'teammate' : 'winner'
@@ -411,6 +422,10 @@ export default function Buzz() {
         ? `${frozenBy} buzzed early · ${freezeSecs}s`
         : `Too early! Wait ${freezeSecs}s`,
     },
+    skipped: {
+      main: '🧊 FROZEN OUT',
+      sub: 'Sitting out this clue — safe next clue!',
+    },
     open: {
       main: 'BUZZ!',
       sub: `${isTeams ? `Tap to buzz for ${me.name}` : 'Tap now to answer'}${countdown.active ? ` · ${countdown.secondsLeft}s` : ''}`,
@@ -444,6 +459,7 @@ export default function Buzz() {
           <div className="nm">
             <span className={`conn-dot${status === 'open' ? ' live' : ''}`} />
             <span className="nm-text">{me.name}</span>
+            {me.junior && <span className="jr-tag">⭐ JR</span>}
             {isTeams && memberName.trim() && <span className="me-tag">{memberName.trim()}</span>}
           </div>
           <div className={`sc${me.score < 0 ? ' neg' : ''}`}>{money(me.score)}</div>
@@ -485,6 +501,27 @@ export default function Buzz() {
           countdown={countdown}
           send={send}
         />
+      ) : active && state.wagerClue ? (
+        <WagerClueCard
+          wagerClue={state.wagerClue}
+          clue={active}
+          category={activeCategory ?? ''}
+          players={state.players}
+          me={me}
+          powers={state.cluePowers}
+          lastSkippedIds={state.lastSkippedIds ?? []}
+          myHint={state.myHint ?? null}
+          revealedAnswer={state.revealedAnswer}
+          teamMode={isTeams}
+          memberName={memberName.trim()}
+          countdown={countdown}
+          onPlaySound={() => {
+            const ctx = ensureAudio()
+            if (soundOn) playChime(ctx, 'tap')
+            navigator.vibrate?.(30)
+          }}
+          send={send}
+        />
       ) : active && dd ? (
         <DailyDoubleCard
           dd={dd}
@@ -495,6 +532,15 @@ export default function Buzz() {
           category={activeCategory ?? ''}
           prompt={active.prompt}
           revealedAnswer={state.revealedAnswer}
+          myHint={state.myHint ?? null}
+          powers={state.cluePowers}
+          players={state.players}
+          lastSkippedIds={state.lastSkippedIds ?? []}
+          onPlaySound={() => {
+            const ctx = ensureAudio()
+            if (soundOn) playChime(ctx, 'tap')
+            navigator.vibrate?.(30)
+          }}
           send={send}
         />
       ) : (
@@ -505,6 +551,15 @@ export default function Buzz() {
                 {activeCategory} — ${active.value}
               </div>
               <div className="clue-prompt">{active.prompt}</div>
+              {state.myHint && (
+                <div className="hint-banner">
+                  <div className="hint-label">💡 Private Hint</div>
+                  <div className="hint-pattern">{state.myHint}</div>
+                </div>
+              )}
+              {isHalved && !state.revealedAnswer && (
+                <div className="sabotage-note">✂️ Someone cut your payout in HALF on this clue!</div>
+              )}
               {state.revealedAnswer && (
                 <div className="clue-reveal">{state.revealedAnswer}</div>
               )}
@@ -520,8 +575,28 @@ export default function Buzz() {
                 ? 'Boards complete — Final Jeopardy is next'
                 : state.round > 0
                   ? ROUND_NAMES[state.round]
-                  : 'Family Jeopardy'}
+                  : state.gameMode === 'wager'
+                    ? '🎰 Wager Mode'
+                    : 'Family Jeopardy'}
             </div>
+          )}
+
+          {active && !state.revealedAnswer && !isSkipped && (
+            <PowerUpTray
+              me={me}
+              players={state.players}
+              powers={state.cluePowers}
+              lastSkippedIds={state.lastSkippedIds ?? []}
+              hidePrompt={false}
+              lockedOut={lockedOut}
+              ddPlayerId={null}
+              onPlaySound={() => {
+                const ctx = ensureAudio()
+                if (soundOn) playChime(ctx, 'tap')
+                navigator.vibrate?.(30)
+              }}
+              send={send}
+            />
           )}
 
           <div className="pad-wrap">
@@ -553,6 +628,468 @@ export default function Buzz() {
   )
 }
 
+function PowerUpTray({
+  me,
+  players,
+  powers,
+  lastSkippedIds,
+  hidePrompt,
+  lockedOut,
+  ddPlayerId,
+  onPlaySound,
+  send,
+}: {
+  me: Player
+  players: Player[]
+  powers: CluePowers | null
+  lastSkippedIds: string[]
+  hidePrompt: boolean
+  lockedOut: boolean
+  ddPlayerId: string | null
+  onPlaySound: () => void
+  send: (m: ClientMsg) => void
+}) {
+  const [pickingKind, setPickingKind] = useState<'skip' | 'halve' | null>(null)
+  const inv = me.powerUps ?? startingPowers(me.junior)
+  const hasHinted = !!powers?.hinted.includes(me.id)
+  const hasShield = !!powers?.shielded.includes(me.id)
+  const hasDouble = !!powers?.doubled.includes(me.id)
+  const opponents = players.filter((p) => p.id !== me.id)
+  const showMischief = me.junior || inv.skip > 0 || inv.halve > 0
+
+  const fire = (kind: PowerUpKind, targetId?: string) => {
+    onPlaySound()
+    setPickingKind(null)
+    send({ t: 'power:use', playerId: me.id, kind, ...(targetId ? { targetId } : {}) })
+  }
+
+  return (
+    <div className="power-tray">
+      <div className="power-row">
+        <button
+          type="button"
+          className={`pwr-btn boost${hasHinted ? ' active' : ''}`}
+          disabled={hasHinted || hidePrompt || lockedOut || inv.hint <= 0}
+          onClick={() => fire('hint')}
+        >
+          <span>💡 Hint</span>
+          <span className="pwr-cnt">{hasHinted ? 'ON' : `×${inv.hint}`}</span>
+        </button>
+        <button
+          type="button"
+          className={`pwr-btn boost${hasShield ? ' active' : ''}`}
+          disabled={hasShield || lockedOut || inv.shield <= 0}
+          onClick={() => fire('shield')}
+        >
+          <span>🛡️ Shield</span>
+          <span className="pwr-cnt">{hasShield ? 'ON' : `×${inv.shield}`}</span>
+        </button>
+        <button
+          type="button"
+          className={`pwr-btn boost${hasDouble ? ' active' : ''}`}
+          disabled={hasDouble || lockedOut || inv.double <= 0}
+          onClick={() => fire('double')}
+        >
+          <span>🔥 2×</span>
+          <span className="pwr-cnt">{hasDouble ? 'ON' : `×${inv.double}`}</span>
+        </button>
+      </div>
+
+      {showMischief && opponents.length > 0 && (
+        <div className="power-row mischief-row">
+          <button
+            type="button"
+            className={`pwr-btn mischief${pickingKind === 'skip' ? ' picking' : ''}`}
+            disabled={inv.skip <= 0}
+            onClick={() => setPickingKind((k) => (k === 'skip' ? null : 'skip'))}
+          >
+            <span>🧊 Sit Out</span>
+            <span className="pwr-cnt">×{inv.skip}</span>
+          </button>
+          <button
+            type="button"
+            className={`pwr-btn mischief${pickingKind === 'halve' ? ' picking' : ''}`}
+            disabled={inv.halve <= 0}
+            onClick={() => setPickingKind((k) => (k === 'halve' ? null : 'halve'))}
+          >
+            <span>✂️ Halve</span>
+            <span className="pwr-cnt">×{inv.halve}</span>
+          </button>
+        </div>
+      )}
+
+      {pickingKind && (
+        <div className="target-picker">
+          <div className="target-head">
+            <span>
+              {pickingKind === 'skip'
+                ? '🧊 Pick who sits out this clue:'
+                : '✂️ Pick whose bet/payout to cut in HALF:'}
+            </span>
+            <button type="button" className="target-cancel" onClick={() => setPickingKind(null)}>
+              ✕
+            </button>
+          </div>
+          <div className="target-list">
+            {opponents.map((opp) => {
+              const alreadySkipped = !!powers?.skipped.includes(opp.id)
+              const alreadyHalved = !!powers?.halved.includes(opp.id)
+              const safeFromSkip = pickingKind === 'skip' && lastSkippedIds.includes(opp.id)
+              const ddProtected = pickingKind === 'skip' && ddPlayerId === opp.id
+              const disabled =
+                alreadySkipped ||
+                safeFromSkip ||
+                ddProtected ||
+                (pickingKind === 'halve' && alreadyHalved)
+              const note = alreadySkipped
+                ? 'frozen'
+                : safeFromSkip
+                  ? 'safe this clue'
+                  : ddProtected
+                    ? 'Daily Double'
+                    : pickingKind === 'halve' && alreadyHalved
+                      ? 'already ½'
+                      : ''
+              return (
+                <button
+                  key={opp.id}
+                  type="button"
+                  className="target-btn"
+                  disabled={disabled}
+                  onClick={() => fire(pickingKind, opp.id)}
+                >
+                  <span>{opp.name}</span>
+                  {note && <span className="target-note">{note}</span>}
+                </button>
+              )
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function WagerClueCard({
+  wagerClue,
+  clue,
+  category,
+  players,
+  me,
+  powers,
+  lastSkippedIds,
+  myHint,
+  revealedAnswer,
+  teamMode,
+  memberName,
+  countdown,
+  onPlaySound,
+  send,
+}: {
+  wagerClue: PublicWagerClue
+  clue: { value: number; prompt: string }
+  category: string
+  players: Player[]
+  me: Player
+  powers: CluePowers | null
+  lastSkippedIds: string[]
+  myHint: string | null
+  revealedAnswer: string | null
+  teamMode: boolean
+  memberName: string
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
+  onPlaySound: () => void
+  send: (m: ClientMsg) => void
+}) {
+  const minBet = wagerClueMin(me.score)
+  const cap = wagerClueCap(me.score)
+  const isSkipped = !!powers?.skipped.includes(me.id)
+  const isHalved = !!powers?.halved.includes(me.id)
+  const serverBet = wagerClue.wagers[me.id]
+  const serverResp = wagerClue.responses[me.id]
+  const wagerReady = wagerClue.wagerReady.includes(me.id)
+  const respReady = wagerClue.responseReady.includes(me.id)
+  const wagerBy = teamMode ? wagerClue.wagerBy?.[me.id] : undefined
+  const respBy = teamMode ? wagerClue.responseBy?.[me.id] : undefined
+
+  const [betDraft, setBetDraft] = useState(() => String(serverBet ?? minBet))
+  const [ansDraft, setAnsDraft] = useState(() => serverResp ?? '')
+
+  // Reset drafts whenever a fresh clue opens.
+  useEffect(() => {
+    setBetDraft(String(serverBet ?? minBet))
+    setAnsDraft(serverResp ?? '')
+  }, [category, clue.value, wagerClue.difficulty])
+
+  useEffect(() => {
+    if (serverBet !== undefined) setBetDraft(String(serverBet))
+  }, [serverBet])
+
+  const submitBet = (raw: number) => {
+    const clamped = Math.max(minBet, Math.min(cap, Math.round(Number.isFinite(raw) ? raw : minBet)))
+    setBetDraft(String(clamped))
+    send({
+      t: 'wager:bet',
+      playerId: me.id,
+      amount: clamped,
+      by: teamMode ? memberName || undefined : undefined,
+    })
+  }
+
+  const submitAns = () => {
+    const trimmed = ansDraft.trim().slice(0, 120)
+    if (!trimmed) return
+    send({
+      t: 'wager:response',
+      playerId: me.id,
+      text: trimmed,
+      by: teamMode ? memberName || undefined : undefined,
+    })
+  }
+
+  if (wagerClue.stage === 'results') {
+    const skippedSet = new Set(powers?.skipped ?? [])
+    const halvedSet = new Set(powers?.halved ?? [])
+    const doubledSet = new Set(powers?.doubled ?? [])
+    const shieldedSet = new Set(powers?.shielded ?? [])
+    return (
+      <main className="stage final-card">
+        <div className="kicker">🎰 {category} · {'★'.repeat(wagerClue.difficulty)}</div>
+        {revealedAnswer && <div className="final-answer">{revealedAnswer}</div>}
+        <div className="final-list">
+          {players.map((p) => {
+            const skip = skippedSet.has(p.id)
+            const resp = wagerClue.responses[p.id]
+            const mark = wagerClue.marks[p.id]
+            const delta = wagerClue.deltas?.[p.id] ?? 0
+            const deltaLabel =
+              skip
+                ? '🧊 Frozen'
+                : delta > 0
+                  ? `+${money(delta)}`
+                  : delta < 0
+                    ? `−${money(Math.abs(delta))}`
+                    : '$0'
+            return (
+              <div
+                key={p.id}
+                className={`final-row${p.id === me.id ? ' is-me' : ''}`}
+              >
+                <div className="final-who">
+                  <div className="final-nm">
+                    {p.junior ? '⭐ ' : ''}
+                    {p.name}
+                    {!skip && doubledSet.has(p.id) ? ' 🔥' : ''}
+                    {!skip && shieldedSet.has(p.id) ? ' 🛡️' : ''}
+                    {!skip && halvedSet.has(p.id) ? ' ✂️' : ''}
+                  </div>
+                  {!skip && resp && <div className="final-resp">“{resp}”</div>}
+                </div>
+                <div className="final-right">
+                  <span className={`final-bet ${mark === true ? 'ok' : mark === false ? 'bad' : ''}`}>
+                    {deltaLabel}
+                  </span>
+                  <span className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+        <div className="muted">Waiting for host to return to the board…</div>
+      </main>
+    )
+  }
+
+  if (isSkipped) {
+    return (
+      <main className="stage final-card">
+        <div className="kicker">🎰 {category} · {'★'.repeat(wagerClue.difficulty)}</div>
+        <div className="frozen-card">
+          <div className="frozen-big">🧊 FROZEN OUT!</div>
+          <div className="muted">
+            Someone played Sit Out on {teamMode ? 'your team' : 'you'} for this clue. Watch the TV —
+            you&apos;re protected on the next clue!
+          </div>
+        </div>
+      </main>
+    )
+  }
+
+  const quickPresets: { label: string; amount: number }[] = [
+    { label: money(minBet), amount: minBet },
+    ...(cap >= 250 && minBet < 250 ? [{ label: '$250', amount: 250 }] : []),
+    ...(cap >= 500 ? [{ label: '$500', amount: 500 }] : []),
+    ...(Math.floor(cap / 2) > minBet ? [{ label: `Half (${money(Math.floor(cap / 2))})`, amount: Math.floor(cap / 2) }] : []),
+    { label: `All-In (${money(cap)})`, amount: cap },
+  ]
+  const seenAmounts = new Set<number>()
+  const uniquePresets = quickPresets.filter((q) => {
+    if (seenAmounts.has(q.amount)) return false
+    seenAmounts.add(q.amount)
+    return true
+  })
+
+  return (
+    <main className="stage final-card">
+      <div className="kicker">🎰 Wager · {'★'.repeat(wagerClue.difficulty)}</div>
+      <div className="final-cat">{category}</div>
+
+      {isHalved && (
+        <div className="sabotage-note">✂️ Someone cut your wager in HALF on this clue!</div>
+      )}
+
+      {wagerClue.stage === 'wager' && (
+        <form
+          className="final-form"
+          onSubmit={(e) => {
+            e.preventDefault()
+            submitBet(Number(betDraft) || minBet)
+          }}
+        >
+          <div className="final-cap">
+            Bet {money(minBet)}–{money(cap)}
+            {me.score < 200 ? ' (House Stake $200!)' : ''}
+          </div>
+          <div className="quick-bets wager-quick">
+            {uniquePresets.map((q) => (
+              <button
+                key={q.amount}
+                type="button"
+                className="quick-btn"
+                onClick={() => submitBet(q.amount)}
+              >
+                {q.label}
+              </button>
+            ))}
+          </div>
+          <input
+            type="number"
+            inputMode="numeric"
+            min={minBet}
+            max={cap}
+            placeholder={String(minBet)}
+            value={betDraft}
+            onChange={(e) => setBetDraft(e.target.value)}
+          />
+          <button type="submit" className="final-submit">
+            {wagerReady ? 'Update bet' : 'Lock in bet'}
+          </button>
+          {wagerReady && (
+            <div className="final-saved">
+              ✓ {teamMode ? 'Team bet' : 'Bet'} locked: {money(serverBet ?? Number(betDraft) ?? minBet)}
+              {wagerBy ? ` by ${wagerBy}` : ''}
+            </div>
+          )}
+        </form>
+      )}
+
+      {wagerClue.stage === 'clue' && (
+        <div className="final-form">
+          <div className="clue-box">
+            <div className="clue-prompt">{clue.prompt}</div>
+            {myHint && (
+              <div className="hint-banner">
+                <div className="hint-label">💡 Private Hint</div>
+                <div className="hint-pattern">{myHint}</div>
+              </div>
+            )}
+          </div>
+          <input
+            type="text"
+            disabled
+            readOnly
+            value=""
+            placeholder="Listen to the host — typing opens soon…"
+          />
+          <button type="button" className="final-submit" disabled>
+            Answer entry locked
+          </button>
+        </div>
+      )}
+
+      {wagerClue.stage === 'writing' && (
+        <form
+          className="final-form"
+          onSubmit={(e) => {
+            e.preventDefault()
+            if (countdown.active && countdown.expired) return
+            submitAns()
+          }}
+        >
+          <div className="clue-box">
+            <div className="clue-prompt">{clue.prompt}</div>
+            {myHint && (
+              <div className="hint-banner">
+                <div className="hint-label">💡 Private Hint</div>
+                <div className="hint-pattern">{myHint}</div>
+              </div>
+            )}
+            {countdown.active && (
+              <div className={`mini-timer${countdown.secondsLeft <= 5 ? ' urgent' : ''}`}>
+                <div className="mini-timer-bar" style={{ width: `${countdown.ratio * 100}%` }} />
+              </div>
+            )}
+          </div>
+          {countdown.active && (
+            <div className="final-cap">
+              {countdown.expired ? "Time's up!" : `${countdown.secondsLeft}s remaining`}
+            </div>
+          )}
+          <input
+            type="text"
+            maxLength={120}
+            autoComplete="off"
+            disabled={countdown.active && countdown.expired}
+            placeholder={teamMode ? "Type your team's answer…" : 'Type your answer…'}
+            value={ansDraft}
+            onChange={(e) => setAnsDraft(e.target.value)}
+          />
+          <button
+            type="submit"
+            className="final-submit"
+            disabled={!ansDraft.trim() || (countdown.active && countdown.expired)}
+          >
+            {respReady ? 'Update answer' : 'Submit answer'}
+          </button>
+          {respReady && (
+            <div className="final-saved">
+              ✓ {teamMode ? 'Team answer' : 'Answer'} submitted
+              {respBy ? ` by ${respBy}` : ''}
+              {serverResp ? `: “${serverResp}”` : ''}
+            </div>
+          )}
+        </form>
+      )}
+
+      {wagerClue.stage === 'judge' && (
+        <div className="final-form">
+          <div className="clue-box">
+            <div className="clue-prompt">{clue.prompt}</div>
+          </div>
+          {serverResp && <div className="final-saved">Your answer: “{serverResp}”</div>}
+          <div className="muted">Pencils down — host is scoring answers…</div>
+        </div>
+      )}
+
+      {(wagerClue.stage === 'wager' ||
+        wagerClue.stage === 'clue' ||
+        wagerClue.stage === 'writing') && (
+        <PowerUpTray
+          me={me}
+          players={players}
+          powers={powers}
+          lastSkippedIds={lastSkippedIds}
+          hidePrompt={wagerClue.stage === 'wager'}
+          lockedOut={false}
+          ddPlayerId={null}
+          onPlaySound={onPlaySound}
+          send={send}
+        />
+      )}
+    </main>
+  )
+}
+
 function DailyDoubleCard({
   dd,
   ddPlayer,
@@ -562,6 +1099,11 @@ function DailyDoubleCard({
   category,
   prompt,
   revealedAnswer,
+  myHint,
+  powers,
+  players,
+  lastSkippedIds,
+  onPlaySound,
   send,
 }: {
   dd: DailyDoubleState
@@ -572,6 +1114,11 @@ function DailyDoubleCard({
   category: string
   prompt: string
   revealedAnswer: string | null
+  myHint: string | null
+  powers: CluePowers | null
+  players: Player[]
+  lastSkippedIds: string[]
+  onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
   const isMine = dd.playerId === me.id
@@ -650,8 +1197,27 @@ function DailyDoubleCard({
           </div>
           <div className="clue-box">
             <div className="clue-prompt">{prompt}</div>
+            {myHint && (
+              <div className="hint-banner">
+                <div className="hint-label">💡 Private Hint</div>
+                <div className="hint-pattern">{myHint}</div>
+              </div>
+            )}
             {revealedAnswer && <div className="clue-reveal">{revealedAnswer}</div>}
           </div>
+          {!revealedAnswer && (
+            <PowerUpTray
+              me={me}
+              players={players}
+              powers={powers}
+              lastSkippedIds={lastSkippedIds}
+              hidePrompt={false}
+              lockedOut={!isMine}
+              ddPlayerId={dd.playerId}
+              onPlaySound={onPlaySound}
+              send={send}
+            />
+          )}
           <div className="muted">
             {revealedAnswer
               ? 'Host will return to the board'

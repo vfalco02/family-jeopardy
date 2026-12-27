@@ -735,3 +735,212 @@ input {
 }
 
 .mini-timer.urgent .mini-timer-bar { background: var(--pink); }
+
+/* --- Junior badge, private hint, Power-Up tray & Wager Mode --- */
+.jr-tag {
+  font-family: var(--font-display);
+  font-size: 10px;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.buzz-pad.skipped {
+  background: #102a3c;
+  border-color: var(--cyan);
+  color: var(--cyan);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 8px var(--cyan);
+}
+
+.hint-banner {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  background: var(--purple);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 #000;
+  display: grid;
+  gap: 3px;
+}
+
+.hint-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hint-pattern {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  word-break: break-word;
+}
+
+.sabotage-note {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--cyan);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 #000;
+  font-family: var(--font-display);
+  font-size: 12px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.power-tray {
+  width: 100%;
+  display: grid;
+  gap: 8px;
+}
+
+.power-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+}
+
+.power-row.mischief-row {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.pwr-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 9px 10px;
+  min-height: 44px;
+  border-radius: 13px;
+  border: 2.5px solid var(--white);
+  background: var(--surface);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 12px;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 #000;
+  cursor: pointer;
+}
+
+.pwr-btn.boost { border-color: var(--yellow); }
+.pwr-btn.mischief { border-color: var(--cyan); background: #142230; }
+
+.pwr-btn.active {
+  background: var(--lime);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.pwr-btn.picking {
+  background: var(--cyan);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.pwr-btn:disabled:not(.active) {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pwr-cnt {
+  font-family: var(--font-geo);
+  font-size: 12px;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+.target-picker {
+  background: var(--surface);
+  border: 2.5px solid var(--cyan);
+  border-radius: 15px;
+  box-shadow: 4px 4px 0 #000;
+  padding: 10px 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.target-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.target-cancel {
+  background: var(--surface-2);
+  border: 2px solid #525266;
+  border-radius: 8px;
+  color: var(--muted);
+  padding: 3px 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.target-list {
+  display: grid;
+  gap: 6px;
+}
+
+.target-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  background: var(--surface-2);
+  border: 2px solid var(--white);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 14px;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 #000;
+  cursor: pointer;
+}
+
+.target-btn:disabled {
+  opacity: 0.4;
+  border-color: #4b4b5c;
+  cursor: default;
+}
+
+.target-note {
+  font-family: var(--font-geo);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: none;
+  color: var(--muted);
+}
+
+.frozen-card {
+  width: 100%;
+  padding: 26px 18px;
+  border-radius: 18px;
+  background: #102a3c;
+  border: 3px solid var(--cyan);
+  box-shadow: 6px 6px 0 #000;
+  display: grid;
+  gap: 10px;
+}
+
+.frozen-big {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--cyan);
+  text-shadow: 2px 2px 0 #000;
+}
+
+.wager-quick {
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+}

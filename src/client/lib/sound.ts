@@ -14,6 +14,8 @@ export type SoundEffect =
   | 'reveal'
   | 'timeUp'
   | 'victory'
+  | 'powerUp'
+  | 'sabotage'
 
 type SoundKey = SoundEffect | 'think'
 
@@ -25,6 +27,8 @@ const CUSTOM_FILES: Record<SoundKey, string> = {
   reveal: '/sounds/reveal.mp3',
   timeUp: '/sounds/time-up.mp3',
   victory: '/sounds/victory.mp3',
+  powerUp: '/sounds/power-up.mp3',
+  sabotage: '/sounds/sabotage.mp3',
   think: '/sounds/think.mp3',
 }
 
@@ -437,6 +441,23 @@ export function playSound(effect: SoundEffect): void {
         brassVoice(c, bus, 392.0, 0.7, 0.95, 0.11)
         bellNote(c, bus, 1318.51, 0.76, 0.85, 0.14)
         bellNote(c, bus, 1567.98, 0.82, 0.85, 0.15)
+        break
+      }
+
+      case 'powerUp': {
+        // Sparkling arcade boost arpeggio + upward shimmer
+        laserPew(c, bus, 520, 1480, 0, 0.14)
+        bellNote(c, bus, 659.25, 0.04, 0.24, 0.17)
+        bellNote(c, bus, 880.0, 0.1, 0.28, 0.19)
+        bellNote(c, bus, 1318.51, 0.16, 0.42, 0.21)
+        break
+      }
+
+      case 'sabotage': {
+        // Mischievous icy zap + playful downward sting
+        laserPew(c, bus, 1950, 380, 0, 0.18)
+        laserPew(c, bus, 1450, 260, 0.1, 0.2)
+        brassVoice(c, bus, 261.63, 0.14, 0.34, 0.15, { freqEnd: 185.0, cutoff: 1400 })
         break
       }
     }

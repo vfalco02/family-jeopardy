@@ -1,5 +1,5 @@
 import type { CatalogEntry, CatalogFinal } from '../server/bank.js'
-import type { GameSettings, GameState, PublicState } from './types.js'
+import type { GameMode, GameSettings, GameState, PowerUpKind, PublicState } from './types.js'
 
 export type ClientMsg =
   | { t: 'hello'; role: 'board' }
@@ -26,6 +26,20 @@ export type ClientMsg =
   | { t: 'player:claim'; playerId: string | null; memberName?: string }
   /** Toggle team mode (multiple player phones sharing a team slot & buzzer). */
   | { t: 'game:teamMode'; enabled: boolean }
+  /** Switch between Classic Jeopardy and All-Play Wager Mode (lobby only). */
+  | { t: 'game:mode'; mode: GameMode }
+  /** Toggle ⭐ Junior tier on a player/team (half miss-penalty + Mischief & extra Boost cards). */
+  | { t: 'player:junior'; id: string; junior: boolean }
+  /** Play a power-up or mischief card on the currently open clue. */
+  | { t: 'power:use'; playerId: string; kind: PowerUpKind; targetId?: string }
+  /** Lock in a player/team's bet on the open clue in Wager Mode. */
+  | { t: 'wager:bet'; playerId: string; amount: number; by?: string }
+  /** Submit a player/team's answer on the open clue in Wager Mode. */
+  | { t: 'wager:response'; playerId: string; text: string; by?: string }
+  /** Host judges a player/team's Wager Mode response ✓ or ✕. */
+  | { t: 'wager:mark'; playerId: string; correct: boolean }
+  /** Host advances the Wager Mode clue stage: wager -> clue -> writing -> judge -> results -> board. */
+  | { t: 'wager:advance' }
   /** Host assigns which player is answering the Daily Double. */
   | { t: 'dd:player'; playerId: string }
   /** Player or host locks in the Daily Double wager and reveals the clue. */

@@ -1002,3 +1002,198 @@ body {
 .fj-rev-pill.active { border-color: var(--cyan); color: var(--cyan); }
 .fj-rev-pill.ok { border-color: var(--lime); }
 .fj-rev-pill.bad { border-color: var(--pink); }
+
+/* --- Wager Mode, Junior badges & Power-Up stickers --- */
+.mode-banner {
+  background: var(--yellow);
+  color: var(--ink);
+  border: 0.16rem solid var(--ink);
+  border-radius: 999px;
+  padding: 0.25rem 0.95rem;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0.22rem 0.22rem 0 #000;
+  transform: rotate(1.5deg);
+}
+
+.val-stars {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  letter-spacing: 0.06em;
+  color: var(--col-color, var(--yellow));
+  text-shadow: 0.16rem 0.16rem 0 #000000;
+}
+
+.jr-badge {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.08rem 0.45rem;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 0.1rem solid var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  vertical-align: middle;
+}
+
+.power-toast {
+  position: fixed;
+  top: 2.8vh;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 2.2rem;
+  border-radius: 999px;
+  border: 0.24rem solid var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  box-shadow: 0.5rem 0.5rem 0 #000;
+  animation: powerPop 360ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.power-toast.boost { background: var(--lime); }
+.power-toast.mischief { background: var(--cyan); box-shadow: 0.5rem 0.5rem 0 var(--pink); }
+.power-toast-icon { font-size: 2.2rem; }
+
+@keyframes powerPop {
+  0% { opacity: 0; transform: translateX(-50%) translateY(-2.5rem) scale(0.75) rotate(-4deg); }
+  65% { opacity: 1; transform: translateX(-50%) translateY(0.2rem) scale(1.06) rotate(1.5deg); }
+  100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1) rotate(-1deg); }
+}
+
+.power-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.power-chip {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 0.14rem solid var(--ink);
+  box-shadow: 0.22rem 0.22rem 0 #000;
+  color: var(--ink);
+}
+
+.power-chip.boost { background: var(--yellow); }
+.power-chip.mischief { background: var(--cyan); }
+.power-chip.hint { background: var(--purple); }
+
+.wager-body {
+  padding: 2.4rem 3.2rem;
+  gap: 1.6rem;
+}
+
+.wager-stars-hero {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  letter-spacing: 0.2rem;
+  color: var(--yellow);
+  text-shadow: 0.28rem 0.28rem 0 #000;
+}
+
+.ready-pill.frozen {
+  background: var(--cyan);
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.wager-results {
+  width: 100%;
+  max-width: 68rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.wr-row {
+  display: grid;
+  grid-template-columns: 1fr auto 7.5rem 9rem;
+  align-items: center;
+  gap: 1.1rem;
+  background: var(--surface-2);
+  border: 0.18rem solid #4b4b60;
+  border-radius: 1rem;
+  box-shadow: 0.28rem 0.28rem 0 #000;
+  padding: 0.7rem 1.2rem;
+  text-align: left;
+}
+
+.wr-row.ok { border-color: var(--lime); }
+.wr-row.bad { border-color: var(--pink); }
+.wr-row.frozen { border-color: var(--cyan); opacity: 0.8; }
+
+.wr-who { min-width: 0; display: grid; gap: 0.2rem; }
+
+.wr-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+.wr-name .jr-badge { margin-left: 0; }
+
+.wr-tag {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  border: 0.1rem solid var(--ink);
+  color: var(--ink);
+}
+
+.wr-tag.boost { background: var(--yellow); }
+.wr-tag.mischief { background: var(--cyan); }
+.wr-tag.jr { background: var(--purple); }
+
+.wr-reply {
+  font-family: var(--font-playful);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--cyan);
+  overflow-wrap: anywhere;
+}
+
+.wr-bet {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.wr-delta {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  text-align: right;
+  color: var(--muted);
+}
+
+.wr-delta.pos { color: var(--lime); }
+.wr-delta.neg { color: var(--pink); }
+
+.wr-total {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  text-align: right;
+  color: var(--yellow);
+}
+
+.wr-total.neg { color: var(--pink); }

@@ -5,16 +5,43 @@ import { qrSvgData } from '../lib/qr.js'
 import { playSound, setThinkUrgent, startThinkMusic, stopThinkMusic, unlockAudio } from '../lib/sound.js'
 import { useAppOrigin } from '../lib/useBuzzUrl.js'
 import { useCountdown } from '../lib/useCountdown.js'
-import { activeBoard, ROUND_NAMES, type PublicFinal, type PublicState } from '../../shared/types.js'
+import {
+  activeBoard,
+  ROUND_NAMES,
+  type CluePowers,
+  type Player,
+  type PowerEvent,
+  type PublicFinal,
+  type PublicState,
+  type PublicWagerClue,
+} from '../../shared/types.js'
 import './board.css'
 
 const COL_COLORS = ['#ff4d94', '#b8ff2c', '#2cf6ff', '#ffe600', '#b983ff', '#ff8533']
 const PLAYER_COLORS = ['#2cf6ff', '#ff4d94', '#b8ff2c', '#ffe600', '#b983ff', '#ff8533', '#5ce1e6', '#ff99cc']
 
+const starsFor = (difficulty: number) => '★'.repeat(Math.max(1, Math.min(5, difficulty)))
+
+const powerToastText = (ev: PowerEvent): { icon: string; text: string; tone: 'boost' | 'mischief' } => {
+  switch (ev.kind) {
+    case 'hint':
+      return { icon: '💡', text: `${ev.byName} unlocked a private HINT!`, tone: 'boost' }
+    case 'shield':
+      return { icon: '🛡️', text: `${ev.byName} raised a SHIELD!`, tone: 'boost' }
+    case 'double':
+      return { icon: '🔥', text: `${ev.byName} activated 2× DOUBLE!`, tone: 'boost' }
+    case 'skip':
+      return { icon: '🧊', text: `${ev.byName} FROZE ${ev.targetName ?? 'opponent'} OUT!`, tone: 'mischief' }
+    case 'halve':
+      return { icon: '✂️', text: `${ev.byName} CUT ${ev.targetName ?? 'opponent'} in HALF!`, tone: 'mischief' }
+  }
+}
+
 export default function Board() {
   const { state, onlineMembers, serverOffset, status, send } = useGame<PublicState>('board', '')
   const appOrigin = useAppOrigin()
   const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
+  const [powerToast, setPowerToast] = useState<PowerEvent | null>(null)
   const soundOn = state?.tvSoundOn ?? true
   const prevRef = useRef<{
     ddKey: string | null
@@ -24,6 +51,7 @@ export default function Board() {
     finalAnswerRevealed: boolean
     finalSpotlightId: string | null
     finalMarks: Record<string, boolean>
+    powerEventId: string | null
     scores: Record<string, number>
   }>({
     ddKey: null,
@@ -33,6 +61,7 @@ export default function Board() {
     finalAnswerRevealed: false,
     finalSpotlightId: null,
     finalMarks: {},
+    powerEventId: null,
     scores: {},
   })
 
@@ -90,11 +119,21 @@ export default function Board() {
     const finalAnswerRevealed = !!state.final?.answerRevealed
     const finalSpotlightId = state.final?.spotlightId ?? null
     const finalMarks: Record<string, boolean> = { ...(state.final?.marks ?? {}) }
+    const powerEvent = state.cluePowers?.lastEvent ?? null
+    const powerEventId = powerEvent?.id ?? null
     const scores: Record<string, number> = {}
     for (const p of state.players) scores[p.id] = p.score
 
+    if (powerEvent && powerEventId !== prev.powerEventId) {
+      setPowerToast(powerEvent)
+    } else if (!state.active) {
+      setPowerToast(null)
+    }
+
     if (soundOn) {
-      if (ddKey && ddKey !== prev.ddKey) {
+      if (powerEvent && powerEventId !== prev.powerEventId) {
+        playSound(powerEvent.kind === 'skip' || powerEvent.kind === 'halve' ? 'sabotage' : 'powerUp')
+      } else if (ddKey && ddKey !== prev.ddKey) {
         playSound('dailyDouble')
       } else if (winnerId && winnerId !== prev.winnerId) {
         playSound('buzz')
@@ -137,9 +176,17 @@ export default function Board() {
       finalAnswerRevealed,
       finalSpotlightId,
       finalMarks,
+      powerEventId,
       scores,
     }
   }, [state, soundOn])
+
+  // Auto-dismiss the floating power-up sticker after 4.2s.
+  useEffect(() => {
+    if (!powerToast) return
+    const t = setTimeout(() => setPowerToast(null), 4200)
+    return () => clearTimeout(t)
+  }, [powerToast?.id])
 
   const prevSoundRef = useRef<boolean | null>(null)
   useEffect(() => {
@@ -231,6 +278,7 @@ export default function Board() {
         onMode={setQrMode}
         players={state.players}
         teamMode={state.teamMode}
+        gameMode={state.gameMode}
         onlineMembers={onlineMembers}
         sub="Waiting on the host to pick categories · Press ◀ ▶ to switch Player / Host QR"
       />
@@ -268,6 +316,9 @@ export default function Board() {
           <span className={`round-banner${state.round > 0 ? ' r2' : ''}`}>
             {ROUND_NAMES[state.round]}
           </span>
+          {state.gameMode === 'wager' && (
+            <span className="mode-banner">🎰 Wager Mode</span>
+          )}
         </div>
         <div className="top-right">
           {picker && <div className="picker-banner">★ {picker.name}&apos;s pick</div>}
@@ -310,6 +361,13 @@ export default function Board() {
                 >
                   {clue.played ? (
                     <span className="done-tag">DONE</span>
+                  ) : state.gameMode === 'wager' ? (
+                    <>
+                      <span className="val-stars" aria-label={`Difficulty ${row + 1}`}>
+                        {starsFor(row + 1)}
+                      </span>
+                      <span className="tile-dot" />
+                    </>
                   ) : (
                     <>
                       <span className="val-num">${clue.value}</span>
@@ -345,6 +403,7 @@ export default function Board() {
                   <div className="name">
                     {picking && <span className="pick-badge">★ </span>}
                     {p.name}
+                    {p.junior && <span className="jr-badge" title="Junior player">⭐ JR</span>}
                   </div>
                   {memberText && <div className="team-roster">{memberText}</div>}
                 </div>
@@ -355,7 +414,21 @@ export default function Board() {
         )}
       </div>
 
-      {active && dd?.stage === 'wager' && (
+      {active && state.wagerClue && (
+        <WagerClueModal
+          wagerClue={state.wagerClue}
+          clue={active}
+          category={activeCategory ?? ''}
+          color={activeColor}
+          players={state.players}
+          powers={state.cluePowers}
+          revealedAnswer={state.revealedAnswer}
+          countdown={countdown}
+          juniorHalfPenalty={state.settings.juniorHalfPenalty}
+        />
+      )}
+
+      {active && !state.wagerClue && dd?.stage === 'wager' && (
         <div className="clue-backdrop">
           <div className="clue-modal dd-modal">
             <div className="clue-topbar dd-bar">
@@ -372,7 +445,7 @@ export default function Board() {
         </div>
       )}
 
-      {active && dd?.stage !== 'wager' && (
+      {active && !state.wagerClue && dd?.stage !== 'wager' && (
         <div className="clue-backdrop">
           <div
             className={`clue-modal${buzzer?.open ? ' buzz-open' : ''}${buzzWinner ? ' buzz-won' : ''}${dd ? ' dd-clue' : ''}`}
@@ -387,6 +460,9 @@ export default function Board() {
               </span>
             </div>
             <div className="clue-modal-body">
+              {state.cluePowers && (
+                <PowerStrip powers={state.cluePowers} players={state.players} />
+              )}
               <div className="clue-text">{active.prompt}</div>
               {state.revealedAnswer && (
                 <div className="clue-answer">
@@ -432,6 +508,17 @@ export default function Board() {
         </div>
       )}
 
+      {powerToast && (
+        <div
+          key={powerToast.id}
+          className={`power-toast ${powerToastText(powerToast).tone}`}
+          role="status"
+        >
+          <span className="power-toast-icon">{powerToastText(powerToast).icon}</span>
+          <span>{powerToastText(powerToast).text}</span>
+        </div>
+      )}
+
       {state.showQr && !active && (
         <JoinQrScreen
           origin={appOrigin}
@@ -439,6 +526,7 @@ export default function Board() {
           onMode={setQrMode}
           players={state.players}
           teamMode={state.teamMode}
+          gameMode={state.gameMode}
           onlineMembers={onlineMembers}
           sub="Pick a clue or hide QR on host · Press ◀ ▶ to switch Player / Host QR"
         />
@@ -689,20 +777,224 @@ function ConfettiBurst() {
   )
 }
 
+function PowerStrip({ powers, players }: { powers: CluePowers; players: Player[] }) {
+  const byId = new Map(players.map((p) => [p.id, p.name]))
+  const chips: { key: string; cls: string; text: string }[] = []
+  for (const id of powers.skipped) {
+    chips.push({ key: `skip-${id}`, cls: 'mischief', text: `🧊 ${byId.get(id) ?? '?'} Frozen Out` })
+  }
+  for (const id of powers.halved) {
+    chips.push({ key: `halve-${id}`, cls: 'mischief', text: `✂️ ${byId.get(id) ?? '?'} ½ Bet` })
+  }
+  for (const id of powers.doubled) {
+    chips.push({ key: `double-${id}`, cls: 'boost', text: `🔥 ${byId.get(id) ?? '?'} 2×` })
+  }
+  for (const id of powers.shielded) {
+    chips.push({ key: `shield-${id}`, cls: 'boost', text: `🛡️ ${byId.get(id) ?? '?'} Shield` })
+  }
+  for (const id of powers.hinted) {
+    chips.push({ key: `hint-${id}`, cls: 'hint', text: `💡 ${byId.get(id) ?? '?'} Hint` })
+  }
+  if (chips.length === 0) return null
+  return (
+    <div className="power-strip">
+      {chips.map((c) => (
+        <span key={c.key} className={`power-chip ${c.cls}`}>
+          {c.text}
+        </span>
+      ))}
+    </div>
+  )
+}
+
+function WagerClueModal({
+  wagerClue,
+  clue,
+  category,
+  color,
+  players,
+  powers,
+  revealedAnswer,
+  countdown,
+  juniorHalfPenalty,
+}: {
+  wagerClue: PublicWagerClue
+  clue: { value: number; prompt: string }
+  category: string
+  color: string
+  players: Player[]
+  powers: CluePowers | null
+  revealedAnswer: string | null
+  countdown: { active: boolean; secondsLeft: number; ratio: number; expired: boolean }
+  juniorHalfPenalty: boolean
+}) {
+  const stageBadge = {
+    wager: '🎰 Place Wagers',
+    clue: '📖 Listen to Clue',
+    writing: '✍️ Write Answers',
+    judge: '⚖️ Host Judging',
+    results: '💰 Results',
+  }[wagerClue.stage]
+
+  const skipped = new Set(powers?.skipped ?? [])
+  const halved = new Set(powers?.halved ?? [])
+  const doubled = new Set(powers?.doubled ?? [])
+  const shielded = new Set(powers?.shielded ?? [])
+  const wagerReady = new Set(wagerClue.wagerReady)
+  const respReady = new Set(wagerClue.responseReady)
+
+  return (
+    <div className="clue-backdrop">
+      <div
+        className={`clue-modal wager-modal stage-${wagerClue.stage}`}
+        style={{ '--col-color': color } as React.CSSProperties}
+      >
+        <div className="clue-topbar">
+          <span className="clue-cat-label">{category}</span>
+          <span className="clue-val-badge">
+            {starsFor(wagerClue.difficulty)} · {stageBadge}
+          </span>
+        </div>
+
+        <div className="clue-modal-body wager-body">
+          {powers && wagerClue.stage !== 'results' && (
+            <PowerStrip powers={powers} players={players} />
+          )}
+
+          {wagerClue.stage === 'wager' && (
+            <>
+              <div className="wager-stars-hero">{starsFor(wagerClue.difficulty)}</div>
+              <div className="dd-cat">{category}</div>
+              <div className="dd-who">Lock in your bets &amp; play any cards on your phone!</div>
+              <div className="ready-pills">
+                {players.map((p) => {
+                  const isSkip = skipped.has(p.id)
+                  const done = wagerReady.has(p.id)
+                  return (
+                    <span
+                      key={p.id}
+                      className={`ready-pill${isSkip ? ' frozen' : done ? ' done' : ''}`}
+                    >
+                      {p.junior ? '⭐ ' : ''}
+                      {p.name}{' '}
+                      {isSkip ? '🧊 FROZEN' : done ? '✓ Locked' : '…'}
+                    </span>
+                  )
+                })}
+              </div>
+            </>
+          )}
+
+          {(wagerClue.stage === 'clue' || wagerClue.stage === 'writing' || wagerClue.stage === 'judge') && (
+            <>
+              <div className="clue-text">{clue.prompt}</div>
+              {wagerClue.stage === 'clue' && (
+                <div className="clue-hint">Listen to the host — writing opens shortly…</div>
+              )}
+              {wagerClue.stage === 'writing' && (
+                <div className="clue-footer">
+                  {countdown.active && <TimerBar countdown={countdown} />}
+                  <div className="ready-pills">
+                    {players.map((p) => {
+                      const isSkip = skipped.has(p.id)
+                      const done = respReady.has(p.id)
+                      return (
+                        <span
+                          key={p.id}
+                          className={`ready-pill${isSkip ? ' frozen' : done ? ' done' : ''}`}
+                        >
+                          {p.name} {isSkip ? '🧊' : done ? '✓' : '…'}
+                        </span>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+              {wagerClue.stage === 'judge' && (
+                <div className="clue-hint">Pencils down — host is scoring answers…</div>
+              )}
+            </>
+          )}
+
+          {wagerClue.stage === 'results' && (
+            <>
+              {revealedAnswer && (
+                <div className="clue-answer">
+                  <div className="clue-answer-label">✅ Correct Answer</div>
+                  <div className="clue-answer-text">{revealedAnswer}</div>
+                </div>
+              )}
+              <div className="wager-results">
+                {players.map((p) => {
+                  const isSkip = skipped.has(p.id)
+                  const isHalf = halved.has(p.id)
+                  const isDbl = doubled.has(p.id)
+                  const isShld = shielded.has(p.id)
+                  const rawBet = wagerClue.wagers[p.id] ?? 0
+                  const effBet = isHalf ? Math.round(rawBet / 2) : rawBet
+                  const resp = wagerClue.responses[p.id]
+                  const mark = wagerClue.marks[p.id]
+                  const delta = wagerClue.deltas?.[p.id] ?? 0
+                  const deltaStr =
+                    delta > 0 ? `+${money(delta)}` : delta < 0 ? `−${money(Math.abs(delta))}` : '$0'
+                  return (
+                    <div
+                      key={p.id}
+                      className={`wr-row${isSkip ? ' frozen' : mark === true ? ' ok' : mark === false ? ' bad' : ''}`}
+                    >
+                      <div className="wr-who">
+                        <div className="wr-name">
+                          {p.junior && <span className="jr-badge">⭐</span>}
+                          <span>{p.name}</span>
+                          {isSkip && <span className="wr-tag mischief">🧊 FROZEN</span>}
+                          {!isSkip && isHalf && <span className="wr-tag mischief">✂️ ½</span>}
+                          {!isSkip && isDbl && <span className="wr-tag boost">🔥 2×</span>}
+                          {!isSkip && isShld && <span className="wr-tag boost">🛡️</span>}
+                          {!isSkip && mark === false && !isShld && p.junior && juniorHalfPenalty && (
+                            <span className="wr-tag jr">⭐ ½-loss</span>
+                          )}
+                        </div>
+                        {!isSkip && (
+                          <div className="wr-reply">
+                            {resp ? `“${resp}”` : 'No answer'}
+                          </div>
+                        )}
+                      </div>
+                      <div className="wr-bet">
+                        {isSkip ? '—' : isHalf ? `${money(rawBet)} → ${money(effBet)}` : money(rawBet)}
+                      </div>
+                      <div className={`wr-delta${delta > 0 ? ' pos' : delta < 0 ? ' neg' : ''}`}>
+                        {isSkip ? '🧊' : deltaStr}
+                      </div>
+                      <div className={`wr-total${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
+                    </div>
+                  )
+                })}
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function JoinQrScreen({
   origin,
   mode,
   onMode,
   players,
   teamMode,
+  gameMode,
   onlineMembers,
   sub,
 }: {
   origin: string
   mode: 'buzz' | 'host'
   onMode: (m: 'buzz' | 'host') => void
-  players: { id: string; name: string }[]
+  players: { id: string; name: string; junior?: boolean }[]
   teamMode: boolean
+  gameMode: 'classic' | 'wager'
   onlineMembers: Record<string, string[]>
   sub: string
 }) {
@@ -712,7 +1004,9 @@ function JoinQrScreen({
 
   return (
     <div className="final-screen qr-screen">
-      <div className="kicker">Family Jeopardy</div>
+      <div className="kicker">
+        Family Jeopardy {gameMode === 'wager' ? '· 🎰 Wager Mode' : ''}
+      </div>
       <div className="qr-layout">
         <div className="qr-col">
           <div className="qr-tabs">
@@ -771,6 +1065,7 @@ function JoinQrScreen({
                       const memberText = teamMode ? formatMembers(onlineMembers[p.id]) : ''
                       return (
                         <span key={p.id} className="qr-pill">
+                          {p.junior ? '⭐ ' : ''}
                           {p.name}
                           {memberText && <span className="qr-pill-sub"> ({memberText})</span>}
                         </span>

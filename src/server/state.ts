@@ -6,12 +6,23 @@ import {
   dailyDoubleCap,
   DEFAULT_SETTINGS,
   isRoundComplete,
+  JUNIOR_POWERS,
+  makeHintPattern,
   ROUND_VALUES,
+  STANDARD_POWERS,
+  startingPowers,
   wagerCap,
+  wagerClueCap,
+  wagerClueMin,
+  type CluePowers,
   type FinalStage,
+  type GameMode,
   type GameSettings,
   type GameState,
+  type PowerInventory,
+  type PowerUpKind,
   type PublicState,
+  type WagerClueStage,
 } from '../shared/types.js'
 import { assembleBoard } from './bank.js'
 import { sampleFinal, sampleRounds } from './sampleBoard.js'
@@ -38,7 +49,39 @@ const sanitizeSettings = (input?: Partial<GameSettings>): GameSettings => ({
     ? clamp(Math.round(input!.freezeMs!), 250, 5000)
     : DEFAULT_SETTINGS.freezeMs,
   dailyDoubles: typeof input?.dailyDoubles === 'boolean' ? input.dailyDoubles : DEFAULT_SETTINGS.dailyDoubles,
+  startingBankroll: Number.isFinite(input?.startingBankroll)
+    ? clamp(Math.round(input!.startingBankroll!), 500, 10000)
+    : DEFAULT_SETTINGS.startingBankroll,
+  wagerAnswerSec: Number.isFinite(input?.wagerAnswerSec)
+    ? clamp(Math.round(input!.wagerAnswerSec!), 5, 90)
+    : DEFAULT_SETTINGS.wagerAnswerSec,
+  juniorHalfPenalty:
+    typeof input?.juniorHalfPenalty === 'boolean' ? input.juniorHalfPenalty : DEFAULT_SETTINGS.juniorHalfPenalty,
 })
+
+const blankCluePowers = (): CluePowers => ({
+  hinted: [],
+  shielded: [],
+  doubled: [],
+  skipped: [],
+  halved: [],
+  lastEvent: null,
+})
+
+const sanitizePowers = (input?: Partial<PowerInventory>, junior?: boolean): PowerInventory => {
+  const base = startingPowers(junior)
+  if (!input) return base
+  return {
+    hint: Number.isFinite(input.hint) ? clamp(Math.round(input.hint!), 0, 9) : base.hint,
+    shield: Number.isFinite(input.shield) ? clamp(Math.round(input.shield!), 0, 9) : base.shield,
+    double: Number.isFinite(input.double) ? clamp(Math.round(input.double!), 0, 9) : base.double,
+    skip: Number.isFinite(input.skip) ? clamp(Math.round(input.skip!), 0, 9) : base.skip,
+    halve: Number.isFinite(input.halve) ? clamp(Math.round(input.halve!), 0, 9) : base.halve,
+  }
+}
+
+const startingScore = (mode: GameMode, settings: GameSettings) =>
+  mode === 'wager' ? settings.startingBankroll : 0
 
 /**
  * Boards come from the local clue bank — instant, offline and free. The
@@ -121,6 +164,10 @@ const blankGame = (): GameState => ({
   showQr: false,
   tvSoundOn: true,
   teamMode: false,
+  gameMode: 'classic',
+  wagerClue: null,
+  cluePowers: null,
+  lastSkippedIds: [],
   settings: { ...DEFAULT_SETTINGS },
   boardId: null,
   final: null,
@@ -131,12 +178,22 @@ const blankGame = (): GameState => ({
 })
 
 const FINAL_STAGES: FinalStage[] = ['category', 'wagers', 'clue', 'writing', 'adjudicate', 'results']
+const WAGER_STAGES: WagerClueStage[] = ['wager', 'clue', 'writing', 'judge', 'results']
 
-/** Board clients get everything except the answers. */
-export const publicView = (s: GameState): PublicState => {
+/** Board & player clients get everything except the answers (plus a private hint if unlocked). */
+export const publicView = (s: GameState, forPlayerId?: string | null): PublicState => {
   const { bankFinal: _withheld, ...rest } = s
-  const activeClue = s.active && s.answerRevealed ? clueAt(s, s.active) : null
-  const hidePrompt = s.dailyDouble?.stage === 'wager'
+  const activeClueObj = s.active ? clueAt(s, s.active) : null
+  const hidePrompt = s.dailyDouble?.stage === 'wager' || s.wagerClue?.stage === 'wager'
+  const showRevealedAnswer = !!(activeClueObj && (s.answerRevealed || s.wagerClue?.stage === 'results'))
+  const myHint =
+    forPlayerId &&
+    activeClueObj &&
+    !hidePrompt &&
+    s.cluePowers?.hinted.includes(forPlayerId)
+      ? makeHintPattern(activeClueObj.answer)
+      : null
+
   const fin = s.final
   const revealedIds = fin?.revealedIds ?? []
   const revealedSet = new Set(revealedIds)
@@ -181,26 +238,55 @@ export const publicView = (s: GameState): PublicState => {
     }
   })()
 
+  const wc = s.wagerClue
+  const publicWagerClue = wc && (() => {
+    const isResults = wc.stage === 'results'
+    const wagers: Record<string, number> = {}
+    const responses: Record<string, string> = {}
+    if (isResults) {
+      Object.assign(wagers, wc.wagers)
+      Object.assign(responses, wc.responses)
+    } else if (forPlayerId) {
+      // Let a player (and their teammates) see their own submitted wager/response without leaking to others.
+      if (forPlayerId in wc.wagers) wagers[forPlayerId] = wc.wagers[forPlayerId]!
+      if (forPlayerId in wc.responses) responses[forPlayerId] = wc.responses[forPlayerId]!
+    }
+    return {
+      stage: wc.stage,
+      difficulty: wc.difficulty,
+      wagers,
+      wagerReady: wc.wagerReady,
+      wagerBy: wc.wagerBy ?? {},
+      responses,
+      responseReady: Object.keys(wc.responses),
+      responseBy: wc.responseBy ?? {},
+      marks: isResults ? wc.marks : {},
+      deltas: isResults ? wc.deltas : undefined,
+    }
+  })()
+
   return {
-  ...rest,
-  revealedAnswer: activeClue ? activeClue.answer : null,
-  rounds: s.rounds.map((board, rIdx) =>
-    board.map((c, cIdx) => ({
-      title: c.title,
-      clues: c.clues.map(({ value, prompt, played }, qIdx) => ({
-        value,
-        prompt:
-          hidePrompt &&
-          rIdx === s.round &&
-          s.active?.cat === cIdx &&
-          s.active?.clue === qIdx
-            ? ''
-            : prompt,
-        played,
+    ...rest,
+    revealedAnswer: showRevealedAnswer ? activeClueObj!.answer : null,
+    myHint,
+    rounds: s.rounds.map((board, rIdx) =>
+      board.map((c, cIdx) => ({
+        title: c.title,
+        clues: c.clues.map(({ value, prompt, played }, qIdx) => ({
+          value,
+          prompt:
+            hidePrompt &&
+            rIdx === s.round &&
+            s.active?.cat === cIdx &&
+            s.active?.clue === qIdx
+              ? ''
+              : prompt,
+          played,
+        })),
       })),
-    })),
-  ),
-  final: publicFinal,
+    ),
+    final: publicFinal,
+    wagerClue: publicWagerClue,
   }
 }
 
@@ -230,11 +316,17 @@ export class Game {
     rounds: Category[][]
     final?: { category: string; prompt: string; answer: string; acceptable: string[] }
   }) {
-    const players = this.state.players.map((p) => ({ ...p, score: 0 }))
     const autoOpenBuzzers = this.state.autoOpenBuzzers
     const tvSoundOn = this.state.tvSoundOn
     const teamMode = this.state.teamMode
+    const gameMode = this.state.gameMode
     const settings = { ...this.state.settings }
+    const initScore = startingScore(gameMode, settings)
+    const players = this.state.players.map((p) => ({
+      ...p,
+      score: initScore,
+      powerUps: startingPowers(p.junior),
+    }))
     // blankGame, not newGame: newGame deals from the bank and marks those
     // categories played, which would burn a random 12 every time the host
     // installs a board they chose themselves.
@@ -245,8 +337,9 @@ export class Game {
       autoOpenBuzzers,
       tvSoundOn,
       teamMode,
+      gameMode,
       settings,
-      rounds: settings.dailyDoubles ? placeDailyDoubles(board.rounds) : board.rounds,
+      rounds: settings.dailyDoubles && gameMode === 'classic' ? placeDailyDoubles(board.rounds) : board.rounds,
       boardId: board.id,
       bankFinal: board.final ?? null,
     }
@@ -255,8 +348,15 @@ export class Game {
 
   /** Adopt a state loaded from disk. Undo history does not survive a restart. */
   restore(state: GameState) {
+    const settings = sanitizeSettings(state.settings)
+    const gameMode: GameMode = state.gameMode === 'wager' ? 'wager' : 'classic'
     this.state = {
       ...state,
+      players: (state.players ?? []).map((p) => ({
+        ...p,
+        junior: !!p.junior,
+        powerUps: sanitizePowers(p.powerUps, !!p.junior),
+      })),
       answerRevealed: state.answerRevealed ?? false,
       buzzer: state.buzzer ?? null,
       dailyDouble: state.dailyDouble ?? null,
@@ -267,7 +367,11 @@ export class Game {
       showQr: state.showQr ?? false,
       tvSoundOn: state.tvSoundOn ?? true,
       teamMode: state.teamMode ?? false,
-      settings: sanitizeSettings(state.settings),
+      gameMode,
+      wagerClue: state.wagerClue ?? null,
+      cluePowers: state.cluePowers ?? null,
+      lastSkippedIds: state.lastSkippedIds ?? [],
+      settings,
       final: state.final
         ? {
             ...state.final,
@@ -293,7 +397,13 @@ export class Game {
     if (this.state.players.length >= 8) return null
     this.snapshot()
     const id = nanoid(8)
-    this.state.players.push({ id, name, score: 0 })
+    this.state.players.push({
+      id,
+      name,
+      score: startingScore(this.state.gameMode, this.state.settings),
+      junior: false,
+      powerUps: startingPowers(false),
+    })
     return { id, added: true }
   }
 
@@ -345,7 +455,23 @@ export class Game {
         s.answerRevealed = false
         s.showQr = false
         s.phase = 'clue'
-        if (clue.dailyDouble && s.players.length > 0) {
+        s.cluePowers = blankCluePowers()
+        if (s.gameMode === 'wager') {
+          s.dailyDouble = null
+          s.buzzer = null
+          this.clearTimer()
+          s.wagerClue = {
+            stage: 'wager',
+            difficulty: s.cursor.clue + 1,
+            wagers: {},
+            wagerReady: [],
+            wagerBy: {},
+            responses: {},
+            responseBy: {},
+            marks: {},
+          }
+        } else if (clue.dailyDouble && s.players.length > 0) {
+          s.wagerClue = null
           s.dailyDouble = {
             stage: 'wager',
             playerId: s.pickerId ?? s.players[0]!.id,
@@ -355,6 +481,7 @@ export class Game {
           s.timerEndsAt = null
           s.timerDurationMs = null
         } else {
+          s.wagerClue = null
           s.dailyDouble = null
           s.buzzer = {
             open: s.autoOpenBuzzers,
@@ -378,13 +505,15 @@ export class Game {
         this.snapshot()
         // If the answer was already revealed on the TV, closing finishes the clue
         // instead of putting an already-spoiled clue back on the board.
-        if (s.answerRevealed) {
+        if (s.answerRevealed || s.wagerClue?.stage === 'results') {
           this.closeActive()
         } else {
           s.active = null
           s.answerRevealed = false
           s.buzzer = null
           s.dailyDouble = null
+          s.wagerClue = null
+          s.cluePowers = null
           s.timerEndsAt = null
           s.timerDurationMs = null
           s.phase = 'board'
@@ -489,6 +618,241 @@ export class Game {
         return true
       }
 
+      case 'game:mode': {
+        if (from !== 'host' || s.phase !== 'lobby') return false
+        if (s.gameMode === msg.mode) return false
+        this.snapshot()
+        s.gameMode = msg.mode
+        const initScore = startingScore(msg.mode, s.settings)
+        for (const p of s.players) p.score = initScore
+        return true
+      }
+
+      case 'player:junior': {
+        if (from !== 'host') return false
+        const player = s.players.find((p) => p.id === msg.id)
+        if (!player || !!player.junior === msg.junior) return false
+        this.snapshot()
+        player.junior = msg.junior
+        if (s.phase === 'lobby') {
+          player.powerUps = startingPowers(msg.junior)
+        } else {
+          const cur = sanitizePowers(player.powerUps, !msg.junior)
+          const kinds: PowerUpKind[] = ['hint', 'shield', 'double', 'skip', 'halve']
+          for (const k of kinds) {
+            if (msg.junior) {
+              cur[k] = clamp(cur[k] + (JUNIOR_POWERS[k] - STANDARD_POWERS[k]), 0, 9)
+            } else {
+              cur[k] = Math.min(cur[k], STANDARD_POWERS[k])
+            }
+          }
+          player.powerUps = cur
+        }
+        return true
+      }
+
+      case 'power:use': {
+        if (from === 'board') return false
+        if (!s.active || s.answerRevealed || !s.cluePowers) return false
+        if (s.wagerClue && (s.wagerClue.stage === 'judge' || s.wagerClue.stage === 'results')) return false
+        const player = s.players.find((p) => p.id === msg.playerId)
+        if (!player) return false
+        if (s.cluePowers.skipped.includes(player.id)) return false
+        const powers = sanitizePowers(player.powerUps, player.junior)
+        if ((powers[msg.kind] ?? 0) <= 0) return false
+
+        const hidePrompt = s.dailyDouble?.stage === 'wager' || s.wagerClue?.stage === 'wager'
+        let target: { id: string; name: string } | undefined
+
+        if (msg.kind === 'hint') {
+          if (hidePrompt) return false
+          if (s.cluePowers.hinted.includes(player.id)) return false
+          if (s.buzzer?.lockedOut.includes(player.id)) return false
+        } else if (msg.kind === 'shield') {
+          if (s.cluePowers.shielded.includes(player.id)) return false
+          if (s.buzzer?.lockedOut.includes(player.id)) return false
+        } else if (msg.kind === 'double') {
+          if (s.cluePowers.doubled.includes(player.id)) return false
+          if (s.buzzer?.lockedOut.includes(player.id)) return false
+        } else if (msg.kind === 'skip') {
+          if (!msg.targetId || msg.targetId === player.id) return false
+          // Don't freeze the sole Daily Double player out of their own Daily Double.
+          if (s.dailyDouble?.playerId === msg.targetId) return false
+          if (s.cluePowers.skipped.includes(msg.targetId)) return false
+          if (s.lastSkippedIds.includes(msg.targetId)) return false
+          const found = s.players.find((p) => p.id === msg.targetId)
+          if (!found) return false
+          target = found
+        } else if (msg.kind === 'halve') {
+          if (!msg.targetId || msg.targetId === player.id) return false
+          if (s.cluePowers.halved.includes(msg.targetId) || s.cluePowers.skipped.includes(msg.targetId)) {
+            return false
+          }
+          const found = s.players.find((p) => p.id === msg.targetId)
+          if (!found) return false
+          target = found
+        }
+
+        this.snapshot()
+        powers[msg.kind] -= 1
+        player.powerUps = powers
+
+        if (msg.kind === 'hint') {
+          s.cluePowers.hinted.push(player.id)
+        } else if (msg.kind === 'shield') {
+          s.cluePowers.shielded.push(player.id)
+        } else if (msg.kind === 'double') {
+          s.cluePowers.doubled.push(player.id)
+        } else if (msg.kind === 'skip' && target) {
+          s.cluePowers.skipped.push(target.id)
+          if (s.wagerClue) {
+            delete s.wagerClue.wagers[target.id]
+            s.wagerClue.wagerReady = s.wagerClue.wagerReady.filter((id) => id !== target!.id)
+            delete s.wagerClue.responses[target.id]
+            delete s.wagerClue.marks[target.id]
+          }
+          if (s.buzzer) {
+            if (!s.buzzer.lockedOut.includes(target.id)) s.buzzer.lockedOut.push(target.id)
+            if (s.buzzer.winnerId === target.id) {
+              s.buzzer.winnerId = null
+              s.buzzer.winnerBy = null
+              s.buzzer.winnerClientId = null
+              s.buzzer.open = s.players.some((p) => !s.buzzer!.lockedOut.includes(p.id))
+              if (s.buzzer.open) {
+                const dur =
+                  (s.buzzer.lockedOut.length > 0 ? s.settings.buzzStealSec : s.settings.buzzOpenSec) * 1000
+                this.setTimer(dur)
+              } else {
+                this.clearTimer()
+              }
+            }
+          }
+        } else if (msg.kind === 'halve' && target) {
+          s.cluePowers.halved.push(target.id)
+        }
+
+        s.cluePowers.lastEvent = {
+          id: nanoid(6),
+          kind: msg.kind,
+          byId: player.id,
+          byName: player.name,
+          ...(target ? { targetId: target.id, targetName: target.name } : {}),
+        }
+        return true
+      }
+
+      case 'wager:bet': {
+        if (from === 'board' || !s.wagerClue || s.wagerClue.stage !== 'wager') return false
+        const player = s.players.find((p) => p.id === msg.playerId)
+        if (!player || !Number.isFinite(msg.amount)) return false
+        if (s.cluePowers?.skipped.includes(player.id)) return false
+        const amount = clamp(Math.round(msg.amount), wagerClueMin(player.score), wagerClueCap(player.score))
+        const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
+        const alreadyReady = s.wagerClue.wagerReady.includes(player.id)
+        if (
+          alreadyReady &&
+          s.wagerClue.wagers[player.id] === amount &&
+          (!by || s.wagerClue.wagerBy?.[player.id] === by)
+        ) {
+          return false
+        }
+        if (from === 'host') this.snapshot()
+        s.wagerClue.wagers[player.id] = amount
+        if (!alreadyReady) s.wagerClue.wagerReady.push(player.id)
+        s.wagerClue.wagerBy = s.wagerClue.wagerBy ?? {}
+        if (by) s.wagerClue.wagerBy[player.id] = by
+        else delete s.wagerClue.wagerBy[player.id]
+        return true
+      }
+
+      case 'wager:response': {
+        if (from === 'board' || !s.wagerClue || s.wagerClue.stage !== 'writing') return false
+        if (from === 'player' && s.timerEndsAt !== null && Date.now() > s.timerEndsAt + 1500) {
+          return false
+        }
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        if (s.cluePowers?.skipped.includes(msg.playerId)) return false
+        const text = msg.text.trim().slice(0, 120)
+        if (!text) return false
+        const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
+        if (
+          s.wagerClue.responses[msg.playerId] === text &&
+          (!by || s.wagerClue.responseBy?.[msg.playerId] === by)
+        ) {
+          return false
+        }
+        s.wagerClue.responses[msg.playerId] = text
+        s.wagerClue.responseBy = s.wagerClue.responseBy ?? {}
+        if (by) s.wagerClue.responseBy[msg.playerId] = by
+        else delete s.wagerClue.responseBy[msg.playerId]
+        return true
+      }
+
+      case 'wager:mark': {
+        if (from !== 'host' || !s.wagerClue || s.wagerClue.stage !== 'judge') return false
+        if (!s.players.some((p) => p.id === msg.playerId)) return false
+        if (s.cluePowers?.skipped.includes(msg.playerId)) return false
+        this.snapshot()
+        s.wagerClue.marks[msg.playerId] = msg.correct
+        return true
+      }
+
+      case 'wager:advance': {
+        if (from !== 'host' || !s.active || !s.wagerClue) return false
+        this.snapshot()
+        if (s.wagerClue.stage === 'results') {
+          this.closeActive()
+          return true
+        }
+        const next = WAGER_STAGES[WAGER_STAGES.indexOf(s.wagerClue.stage) + 1]
+        if (!next) return false
+        if (next === 'clue') {
+          // Ensure every non-skipped player has at least the minimum bet locked in.
+          for (const p of s.players) {
+            if (s.cluePowers?.skipped.includes(p.id)) continue
+            if (!(p.id in s.wagerClue.wagers)) {
+              s.wagerClue.wagers[p.id] = wagerClueMin(p.score)
+            }
+          }
+          this.clearTimer()
+        } else if (next === 'writing') {
+          this.setTimer(s.settings.wagerAnswerSec * 1000)
+        } else if (next === 'judge') {
+          this.clearTimer()
+        } else if (next === 'results') {
+          const deltas: Record<string, number> = {}
+          for (const p of s.players) {
+            if (s.cluePowers?.skipped.includes(p.id)) {
+              deltas[p.id] = 0
+              continue
+            }
+            const rawWager = s.wagerClue.wagers[p.id] ?? wagerClueMin(p.score)
+            const isHalved = !!s.cluePowers?.halved.includes(p.id)
+            const isDoubled = !!s.cluePowers?.doubled.includes(p.id)
+            const isShielded = !!s.cluePowers?.shielded.includes(p.id)
+            const effWager = isHalved ? Math.round(rawWager / 2) : rawWager
+            const mark = s.wagerClue.marks[p.id]
+            let delta = 0
+            if (mark === true) {
+              delta = isDoubled ? effWager * 2 : effWager
+            } else if (mark === false) {
+              if (isShielded) {
+                delta = 0
+              } else {
+                delta = -(p.junior && s.settings.juniorHalfPenalty ? Math.round(effWager / 2) : effWager)
+              }
+            }
+            p.score += delta
+            deltas[p.id] = delta
+          }
+          s.wagerClue.deltas = deltas
+          s.answerRevealed = true
+          this.clearTimer()
+        }
+        s.wagerClue.stage = next
+        return true
+      }
+
       case 'buzz': {
         if (
           from !== 'player' ||
@@ -553,6 +917,7 @@ export class Game {
 
       case 'settings:update': {
         if (from !== 'host') return false
+        const prevBankroll = s.settings.startingBankroll
         const next = sanitizeSettings({ ...s.settings, ...msg.patch })
         if (JSON.stringify(next) === JSON.stringify(s.settings)) return false
         s.settings = next
@@ -561,18 +926,35 @@ export class Game {
           s.buzzer.frozenUntil = {}
           s.buzzer.frozenBy = {}
         }
+        if (s.phase === 'lobby' && s.gameMode === 'wager' && next.startingBankroll !== prevBankroll) {
+          for (const p of s.players) p.score = next.startingBankroll
+        }
         return true
       }
 
       case 'award': {
-        if (from !== 'host' || !s.active || s.answerRevealed) return false
+        if (from !== 'host' || !s.active || s.answerRevealed || s.wagerClue) return false
         if (s.dailyDouble?.stage === 'wager') return false
         const player = s.players.find((p) => p.id === msg.playerId)
         const clue = clueAt(s, s.active)
         if (!player || !clue) return false
         this.snapshot()
-        const delta = s.dailyDouble ? s.dailyDouble.wager : clue.value
-        player.score += msg.correct ? delta : -delta
+        const base = s.dailyDouble ? s.dailyDouble.wager : clue.value
+        const isHalved = !!s.cluePowers?.halved.includes(player.id)
+        const isDoubled = !!s.cluePowers?.doubled.includes(player.id)
+        const isShielded = !!s.cluePowers?.shielded.includes(player.id)
+        if (msg.correct) {
+          let gain = isHalved ? Math.round(base / 2) : base
+          if (isDoubled) gain *= 2
+          player.score += gain
+        } else {
+          const loss = isShielded
+            ? 0
+            : player.junior && s.settings.juniorHalfPenalty
+              ? Math.round(base / 2)
+              : base
+          player.score -= loss
+        }
         if (msg.correct) {
           s.pickerId = msg.playerId
           this.closeActive()
@@ -622,7 +1004,13 @@ export class Game {
         const name = msg.name.trim().slice(0, 20)
         if (!name || s.players.length >= 8) return false
         this.snapshot()
-        s.players.push({ id: nanoid(8), name, score: 0 })
+        s.players.push({
+          id: nanoid(8),
+          name,
+          score: startingScore(s.gameMode, s.settings),
+          junior: false,
+          powerUps: startingPowers(false),
+        })
         return true
       }
 
@@ -634,6 +1022,20 @@ export class Game {
         s.players.splice(i, 1)
         if (s.pickerId === msg.id) s.pickerId = null
         if (s.dailyDouble?.playerId === msg.id) s.dailyDouble.playerId = s.players[0]?.id ?? null
+        s.lastSkippedIds = s.lastSkippedIds.filter((id) => id !== msg.id)
+        if (s.cluePowers) {
+          s.cluePowers.hinted = s.cluePowers.hinted.filter((id) => id !== msg.id)
+          s.cluePowers.shielded = s.cluePowers.shielded.filter((id) => id !== msg.id)
+          s.cluePowers.doubled = s.cluePowers.doubled.filter((id) => id !== msg.id)
+          s.cluePowers.skipped = s.cluePowers.skipped.filter((id) => id !== msg.id)
+          s.cluePowers.halved = s.cluePowers.halved.filter((id) => id !== msg.id)
+        }
+        if (s.wagerClue) {
+          delete s.wagerClue.wagers[msg.id]
+          s.wagerClue.wagerReady = s.wagerClue.wagerReady.filter((id) => id !== msg.id)
+          delete s.wagerClue.responses[msg.id]
+          delete s.wagerClue.marks[msg.id]
+        }
         if (s.buzzer) {
           s.buzzer.lockedOut = s.buzzer.lockedOut.filter((id) => id !== msg.id)
           if (s.buzzer.frozenUntil) delete s.buzzer.frozenUntil[msg.id]
@@ -666,9 +1068,10 @@ export class Game {
 
       case 'scores:reset': {
         if (from !== 'host' || s.players.length === 0) return false
-        if (s.players.every((p) => p.score === 0)) return false
+        const initScore = startingScore(s.gameMode, s.settings)
+        if (s.players.every((p) => p.score === initScore)) return false
         this.snapshot()
-        for (const p of s.players) p.score = 0
+        for (const p of s.players) p.score = initScore
         return true
       }
 
@@ -680,9 +1083,13 @@ export class Game {
         s.active = null
         s.buzzer = null
         s.dailyDouble = null
+        s.wagerClue = null
+        s.cluePowers = null
+        s.lastSkippedIds = []
         s.timerEndsAt = null
         s.timerDurationMs = null
         s.showQr = false
+        for (const p of s.players) p.powerUps = startingPowers(p.junior)
         s.phase = 'board'
         return true
       }
@@ -809,29 +1216,50 @@ export class Game {
       case 'game:lobby': {
         if (from !== 'host') return false
         this.snapshot()
-        const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
         const teamMode = s.teamMode
+        const gameMode = s.gameMode
         const settings = { ...s.settings }
-        this.state = { ...blankGame(), players, autoOpenBuzzers, tvSoundOn, teamMode, settings }
+        const initScore = startingScore(gameMode, settings)
+        const players = s.players.map((p) => ({
+          ...p,
+          score: initScore,
+          powerUps: startingPowers(p.junior),
+        }))
+        this.state = {
+          ...blankGame(),
+          players,
+          autoOpenBuzzers,
+          tvSoundOn,
+          teamMode,
+          gameMode,
+          settings,
+        }
         return true
       }
 
       case 'game:new': {
         if (from !== 'host') return false
         this.snapshot()
-        const players = s.players.map((p) => ({ ...p, score: 0 }))
         const autoOpenBuzzers = s.autoOpenBuzzers
         const tvSoundOn = s.tvSoundOn
         const teamMode = s.teamMode
+        const gameMode = s.gameMode
         const settings = { ...s.settings }
+        const initScore = startingScore(gameMode, settings)
+        const players = s.players.map((p) => ({
+          ...p,
+          score: initScore,
+          powerUps: startingPowers(p.junior),
+        }))
         this.state = {
-          ...newGame(settings.dailyDoubles),
+          ...newGame(settings.dailyDoubles && gameMode === 'classic'),
           players,
           autoOpenBuzzers,
           tvSoundOn,
           teamMode,
+          gameMode,
           settings,
         }
         return true
@@ -883,10 +1311,13 @@ export class Game {
     if (!s.active) return
     const clue = clueAt(s, s.active)
     if (clue) clue.played = true
+    s.lastSkippedIds = [...(s.cluePowers?.skipped ?? [])]
     s.active = null
     s.answerRevealed = false
     s.buzzer = null
     s.dailyDouble = null
+    s.wagerClue = null
+    s.cluePowers = null
     s.timerEndsAt = null
     s.timerDurationMs = null
     // A finished board pauses at roundEnd so the host can announce Double
