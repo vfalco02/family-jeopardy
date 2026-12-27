@@ -31,10 +31,13 @@ function fillTierCategories(
   categories: CatalogEntry[],
   n: 1 | 2,
   current: string[],
+  avoid: string[] = [],
 ): string[] {
   const need = 6 - current.length
   if (need <= 0) return current
-  const rank = (c: CatalogEntry) => (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays)
+  const avoidSet = new Set(avoid)
+  const rank = (c: CatalogEntry) =>
+    (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays) + (avoidSet.has(c.title) ? 10 : 0)
   const pool = categories
     .filter((c) => c.tier === n && !current.includes(c.title))
     .sort(() => Math.random() - 0.5)
@@ -68,6 +71,9 @@ export default function Host() {
   const [draftR1, setDraftR1] = useState<string[]>([])
   const [draftR2, setDraftR2] = useState<string[]>([])
   const [draftFinal, setDraftFinal] = useState<string | null>(null)
+  const [pinnedR1, setPinnedR1] = useState<string[]>([])
+  const [pinnedR2, setPinnedR2] = useState<string[]>([])
+  const [pinnedFinal, setPinnedFinal] = useState<string | null>(null)
   const [settingsOpen, setSettingsOpen] = useState(false)
   const [freezeNow, setFreezeNow] = useState(() => Date.now())
   const { state, catalog, canUndo, onlineIds, onlineMembers, serverOffset, status, denyReason, send } =
@@ -81,24 +87,58 @@ export default function Host() {
     setDraftFinal(null)
   }
 
+  const clearPins = () => {
+    setPinnedR1([])
+    setPinnedR2([])
+    setPinnedFinal(null)
+  }
+
   const buildPickedBoard = () => {
     if (!catalog) return
     const round1 = fillTierCategories(catalog.categories, 1, draftR1)
     const round2 = fillTierCategories(catalog.categories, 2, draftR2)
+    setPinnedR1([...draftR1])
+    setPinnedR2([...draftR2])
+    setPinnedFinal(draftFinal)
     send({ t: 'game:build', round1, round2, finalAnswer: draftFinal })
     clearDraft()
     setBuilding(false)
   }
 
+  const redealBoard = () => {
+    const hasPins = pinnedR1.length > 0 || pinnedR2.length > 0 || pinnedFinal !== null
+    if (hasPins && catalog) {
+      const prevAutoR1 = (state?.rounds[0] ?? [])
+        .map((c) => c.title)
+        .filter((t) => !pinnedR1.includes(t))
+      const prevAutoR2 = (state?.rounds[1] ?? [])
+        .map((c) => c.title)
+        .filter((t) => !pinnedR2.includes(t))
+      const round1 = fillTierCategories(catalog.categories, 1, pinnedR1, prevAutoR1)
+      const round2 = fillTierCategories(catalog.categories, 2, pinnedR2, prevAutoR2)
+      send({ t: 'game:build', round1, round2, finalAnswer: pinnedFinal })
+    } else {
+      clearPins()
+      send({ t: 'game:new' })
+    }
+  }
+
   const editStagedBoard = () => {
     if (!state) return
-    const r1Titles = (state.rounds[0] ?? []).map((c) => c.title)
-    const r2Titles = (state.rounds[1] ?? []).map((c) => c.title)
-    // Only pre-fill if categories match the bank (skip dummy test-board titles).
-    if (state.boardId !== 'test-board' && r1Titles.length > 0) {
-      setDraftR1(r1Titles)
-      setDraftR2(r2Titles)
-      setDraftFinal(state.bankFinal?.answer ?? null)
+    const hasPins = pinnedR1.length > 0 || pinnedR2.length > 0 || pinnedFinal !== null
+    if (hasPins) {
+      setDraftR1([...pinnedR1])
+      setDraftR2([...pinnedR2])
+      setDraftFinal(pinnedFinal)
+    } else {
+      const r1Titles = (state.rounds[0] ?? []).map((c) => c.title)
+      const r2Titles = (state.rounds[1] ?? []).map((c) => c.title)
+      // Only pre-fill if categories match the bank (skip dummy test-board titles).
+      if (state.boardId !== 'test-board' && r1Titles.length > 0) {
+        setDraftR1(r1Titles)
+        setDraftR2(r2Titles)
+        setDraftFinal(state.bankFinal?.answer ?? null)
+      }
     }
     send({ t: 'catalog:get' })
     setBuilding(true)
@@ -418,9 +458,16 @@ export default function Host() {
         <BoardPreviewPanel
           state={state}
           isWager={isWager}
-          onStartGame={() => send({ t: 'game:start' })}
+          pinnedR1={pinnedR1}
+          pinnedR2={pinnedR2}
+          pinnedFinal={pinnedFinal}
+          onStartGame={() => {
+            clearDraft()
+            clearPins()
+            send({ t: 'game:start' })
+          }}
           onEditCategories={editStagedBoard}
-          onRedeal={() => send({ t: 'game:new' })}
+          onRedeal={redealBoard}
         />
       ) : (
         <>
@@ -669,6 +716,7 @@ export default function Host() {
             <button
               onClick={() => {
                 clearDraft()
+                clearPins()
                 send({ t: 'game:new' })
               }}
             >
@@ -699,7 +747,11 @@ export default function Host() {
             )}
             <button
               className="ghost"
-              onClick={() => send({ t: 'game:test' })}
+              onClick={() => {
+                clearDraft()
+                clearPins()
+                send({ t: 'game:test' })
+              }}
             >
               🧪 Test mode
             </button>
@@ -1498,12 +1550,18 @@ function DailyDoubleHostPanel({
 function BoardPreviewPanel({
   state,
   isWager,
+  pinnedR1,
+  pinnedR2,
+  pinnedFinal,
   onStartGame,
   onEditCategories,
   onRedeal,
 }: {
   state: GameState
   isWager: boolean
+  pinnedR1: string[]
+  pinnedR2: string[]
+  pinnedFinal: string | null
   onStartGame: () => void
   onEditCategories: () => void
   onRedeal: () => void
@@ -1517,6 +1575,9 @@ function BoardPreviewPanel({
 
   const viewRoundIdx = tab === 'r2' ? 1 : 0
   const viewBoard = state.rounds[viewRoundIdx] ?? []
+  const pinnedForRound = new Set(viewRoundIdx === 0 ? pinnedR1 : pinnedR2)
+  const totalPinned = pinnedR1.length + pinnedR2.length
+  const hasPins = totalPinned > 0 || pinnedFinal !== null
   const inspectedCat = inspect ? state.rounds[inspect.round]?.[inspect.cat] : null
   const inspectedClue = inspect ? inspectedCat?.clues[inspect.clue] : null
 
@@ -1526,7 +1587,8 @@ function BoardPreviewPanel({
         <div>
           <div className="preview-kicker">📋 Board preview · TV on Join QR</div>
           <div className="preview-sub">
-            Tap any square to preview its clue &amp; answer privately before starting.
+            Tap any square to preview clues privately.
+            {hasPins && ` 📌 ${totalPinned} picked categor${totalPinned === 1 ? 'y' : 'ies'} locked on re-deal.`}
           </div>
         </div>
       </div>
@@ -1589,7 +1651,9 @@ function BoardPreviewPanel({
                 key={`${viewRoundIdx}-${c.title}`}
                 style={{ '--col-color': COL_COLORS[col % COL_COLORS.length] } as React.CSSProperties}
               >
-                <div className="head" title={c.title}>{c.title}</div>
+                <div className="head" title={c.title}>
+                  {pinnedForRound.has(c.title) ? `📌 ${c.title}` : c.title}
+                </div>
                 {c.clues.map((q, row) => {
                   const isSelected =
                     inspect?.round === viewRoundIdx && inspect.cat === col && inspect.clue === row
@@ -1643,7 +1707,11 @@ function BoardPreviewPanel({
           ✏️ Edit categories
         </button>
         <button type="button" className="ghost" onClick={onRedeal}>
-          🔀 Re-deal
+          {totalPinned > 0 && totalPinned < 12
+            ? '🔀 Re-deal open slots'
+            : totalPinned === 12
+              ? '🔀 Re-deal clues'
+              : '🔀 Re-deal'}
         </button>
       </div>
     </div>
