@@ -1738,6 +1738,13 @@ function SettingsPanel({
         >
           ⭐ Junior half-penalty on misses: {s.juniorHalfPenalty ? 'ON' : 'OFF'}
         </button>
+        <button
+          type="button"
+          className={s.classicPowerUps ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ classicPowerUps: !s.classicPowerUps })}
+        >
+          🃏 Power-ups in Classic Mode: {s.classicPowerUps ? 'ON' : 'OFF'}
+        </button>
       </div>
 
       <div className="footer">

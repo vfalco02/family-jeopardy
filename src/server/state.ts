@@ -57,6 +57,8 @@ const sanitizeSettings = (input?: Partial<GameSettings>): GameSettings => ({
     : DEFAULT_SETTINGS.wagerAnswerSec,
   juniorHalfPenalty:
     typeof input?.juniorHalfPenalty === 'boolean' ? input.juniorHalfPenalty : DEFAULT_SETTINGS.juniorHalfPenalty,
+  classicPowerUps:
+    typeof input?.classicPowerUps === 'boolean' ? input.classicPowerUps : DEFAULT_SETTINGS.classicPowerUps,
 })
 
 const blankCluePowers = (): CluePowers => ({
@@ -654,6 +656,7 @@ export class Game {
       case 'power:use': {
         if (from === 'board') return false
         if (!s.active || s.answerRevealed || !s.cluePowers) return false
+        if (s.gameMode === 'classic' && !s.settings.classicPowerUps) return false
         if (s.wagerClue && (s.wagerClue.stage === 'judge' || s.wagerClue.stage === 'results')) return false
         const player = s.players.find((p) => p.id === msg.playerId)
         if (!player) return false

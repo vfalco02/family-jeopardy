@@ -320,6 +320,7 @@ export default function Buzz() {
   const lockedOut = !!buzzer?.lockedOut.includes(me.id)
   const isSkipped = !!state.cluePowers?.skipped.includes(me.id)
   const isHalved = !!state.cluePowers?.halved.includes(me.id)
+  const classicPowersOn = state.settings?.classicPowerUps ?? true
   const freezeEnabled = state.settings?.earlyBuzzFreeze ?? true
   const freezeMs = state.settings?.freezeMs ?? EARLY_BUZZ_FREEZE_MS
   const freezeRemainingMs = freezeEnabled ? Math.max(0, frozenUntil - (freezeNow + serverOffset)) : 0
@@ -536,6 +537,7 @@ export default function Buzz() {
           powers={state.cluePowers}
           players={state.players}
           lastSkippedIds={state.lastSkippedIds ?? []}
+          powersEnabled={classicPowersOn}
           onPlaySound={() => {
             const ctx = ensureAudio()
             if (soundOn) playChime(ctx, 'tap')
@@ -581,7 +583,7 @@ export default function Buzz() {
             </div>
           )}
 
-          {active && !state.revealedAnswer && !isSkipped && (
+          {active && classicPowersOn && !state.revealedAnswer && !isSkipped && (
             <PowerUpTray
               me={me}
               players={state.players}
@@ -1305,6 +1307,7 @@ function DailyDoubleCard({
   powers,
   players,
   lastSkippedIds,
+  powersEnabled,
   onPlaySound,
   send,
 }: {
@@ -1320,6 +1323,7 @@ function DailyDoubleCard({
   powers: CluePowers | null
   players: Player[]
   lastSkippedIds: string[]
+  powersEnabled: boolean
   onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
@@ -1384,17 +1388,19 @@ function DailyDoubleCard({
             <button type="submit" className="final-submit">
               Lock in wager &amp; reveal clue
             </button>
-            <PowerUpTray
-              me={me}
-              players={players}
-              powers={powers}
-              lastSkippedIds={lastSkippedIds}
-              phase="dd-pre"
-              lockedOut={false}
-              ddPlayerId={dd.playerId}
-              onPlaySound={onPlaySound}
-              send={send}
-            />
+            {powersEnabled && (
+              <PowerUpTray
+                me={me}
+                players={players}
+                powers={powers}
+                lastSkippedIds={lastSkippedIds}
+                phase="dd-pre"
+                lockedOut={false}
+                ddPlayerId={dd.playerId}
+                onPlaySound={onPlaySound}
+                send={send}
+              />
+            )}
           </form>
         ) : (
           <div className="muted">
@@ -1418,7 +1424,7 @@ function DailyDoubleCard({
             )}
             {revealedAnswer && <div className="clue-reveal">{revealedAnswer}</div>}
           </div>
-          {!revealedAnswer && (
+          {!revealedAnswer && powersEnabled && (
             <PowerUpTray
               me={me}
               players={players}

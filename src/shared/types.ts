@@ -135,6 +135,8 @@ export type GameSettings = {
   wagerAnswerSec: number
   /** Whether ⭐ Junior players only lose 50% on wrong answers. */
   juniorHalfPenalty: boolean
+  /** Whether Boost & Mischief power-up cards are enabled in Classic Mode. */
+  classicPowerUps: boolean
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -149,6 +151,7 @@ export const DEFAULT_SETTINGS: GameSettings = {
   startingBankroll: 2000,
   wagerAnswerSec: 20,
   juniorHalfPenalty: true,
+  classicPowerUps: true,
 }
 
 export type BuzzerState = {

@@ -75,12 +75,11 @@ export default function Board() {
     serverOffset,
   )
 
-  // Run the Final Jeopardy think-music loop ONLY once the host starts the writing timer.
+  // Run the Final Jeopardy think music once the host opens answer entry.
   const thinkShouldPlay =
     soundOn &&
     state?.final?.stage === 'writing' &&
-    countdown.active &&
-    !countdown.expired
+    (!countdown.active || !countdown.expired)
   useEffect(() => {
     if (thinkShouldPlay) {
       startThinkMusic(countdown.secondsLeft <= 5)

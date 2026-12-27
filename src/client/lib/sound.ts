@@ -29,7 +29,7 @@ const CUSTOM_FILES: Record<SoundKey, string> = {
   victory: '/sounds/victory.mp3',
   powerUp: '/sounds/power-up.mp3',
   sabotage: '/sounds/sabotage.mp3',
-  think: '/sounds/think.mp3',
+  think: '/sounds/think.m4a',
 }
 
 type AudioBus = {
@@ -39,7 +39,7 @@ type AudioBus = {
 
 let ctx: AudioContext | null = null
 let bus: AudioBus | null = null
-let preloadStarted = false
+let preloadPromise: Promise<void> | null = null
 const customBuffers = new Map<SoundKey, AudioBuffer | null>()
 
 function buildReverbImpulse(c: AudioContext, seconds = 0.85, decay = 2.8): AudioBuffer {
@@ -82,9 +82,8 @@ function getCtx(): AudioContext | null {
     bus = { dry, wet }
   }
   if (ctx.state === 'suspended') void ctx.resume().catch(() => {})
-  if (!preloadStarted) {
-    preloadStarted = true
-    void preloadCustomSounds(ctx)
+  if (!preloadPromise) {
+    preloadPromise = preloadCustomSounds(ctx)
   }
   return ctx
 }
@@ -97,7 +96,10 @@ async function preloadCustomSounds(c: AudioContext): Promise<void> {
         const res = await fetch(url)
         const ct = res.headers.get('content-type') ?? ''
         // Ignore SPA HTML fallbacks or 404s.
-        if (!res.ok || (!ct.startsWith('audio/') && !ct.includes('octet-stream'))) {
+        if (
+          !res.ok ||
+          (!ct.startsWith('audio/') && !ct.includes('video/mp4') && !ct.includes('octet-stream'))
+        ) {
           customBuffers.set(key, null)
           return
         }
@@ -472,6 +474,8 @@ let thinkTimer: ReturnType<typeof setInterval> | null = null
 let thinkCustomNode: { src: AudioBufferSourceNode; gain: GainNode } | null = null
 let thinkStep = 0
 let thinkUrgent = false
+let thinkRunId = 0
+let thinkStarting = false
 
 // Original playful 16-step (4-bar) TV-quiz marimba + upright bass groove (C major / A minor)
 const THINK_MELODY: (number | null)[] = [
@@ -496,22 +500,8 @@ const THINK_BASS: (number | null)[] = [
   130.81, null, 196.0, null,
 ]
 
-export function startThinkMusic(urgent = false): void {
-  thinkUrgent = urgent
-  if (thinkTimer || thinkCustomNode) return
-  const c = getCtx()
-  if (!c || !bus) return
-
-  const custom = customBuffers.get('think')
-  if (custom) {
-    try {
-      thinkCustomNode = playCustomBuffer(c, bus, custom, true, 0.55)
-    } catch {
-      thinkCustomNode = null
-    }
-    return
-  }
-
+function startSynthThinkLoop() {
+  if (!ctx || !bus || thinkTimer) return
   thinkStep = 0
   const tick = () => {
     if (!ctx || !bus) return
@@ -532,11 +522,47 @@ export function startThinkMusic(urgent = false): void {
   thinkTimer = setInterval(tick, 245)
 }
 
+export function startThinkMusic(urgent = false): void {
+  thinkUrgent = urgent
+  if (thinkTimer || thinkCustomNode || thinkStarting) return
+  const c = getCtx()
+  if (!c || !bus) return
+
+  const playLoaded = (runId: number) => {
+    if (runId !== thinkRunId || !ctx || !bus) return
+    const custom = customBuffers.get('think')
+    if (custom) {
+      try {
+        thinkCustomNode = playCustomBuffer(ctx, bus, custom, true, 0.85)
+        return
+      } catch {
+        thinkCustomNode = null
+      }
+    }
+    startSynthThinkLoop()
+  }
+
+  const runId = ++thinkRunId
+  if (customBuffers.has('think')) {
+    playLoaded(runId)
+    return
+  }
+
+  // Wait for custom think track preload on cold boot before falling back to synth.
+  thinkStarting = true
+  void (preloadPromise ?? Promise.resolve()).finally(() => {
+    thinkStarting = false
+    playLoaded(runId)
+  })
+}
+
 export function setThinkUrgent(urgent: boolean): void {
   thinkUrgent = urgent
 }
 
 export function stopThinkMusic(): void {
+  thinkRunId += 1
+  thinkStarting = false
   if (thinkTimer) {
     clearInterval(thinkTimer)
     thinkTimer = null
