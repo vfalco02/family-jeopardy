@@ -661,20 +661,41 @@ export class Game {
         const powers = sanitizePowers(player.powerUps, player.junior)
         if ((powers[msg.kind] ?? 0) <= 0) return false
 
-        const hidePrompt = s.dailyDouble?.stage === 'wager' || s.wagerClue?.stage === 'wager'
+        const isWager = !!s.wagerClue
+        const isPreClue = isWager
+          ? s.wagerClue!.stage === 'wager'
+          : s.dailyDouble?.stage === 'wager'
+        const isPostClue = isWager
+          ? s.wagerClue!.stage === 'clue' || s.wagerClue!.stage === 'writing'
+          : s.dailyDouble
+            ? s.dailyDouble.stage === 'clue'
+            : true
+        const buzzWon = !isWager && !s.dailyDouble && !!s.buzzer?.winnerId
         let target: { id: string; name: string } | undefined
 
         if (msg.kind === 'hint') {
-          if (hidePrompt) return false
+          // Post-clue only: needs the clue visible.
+          if (!isPostClue) return false
+          if (s.dailyDouble && s.dailyDouble.playerId !== player.id) return false
           if (s.cluePowers.hinted.includes(player.id)) return false
           if (s.buzzer?.lockedOut.includes(player.id)) return false
         } else if (msg.kind === 'shield') {
+          // Post-clue only in Wager Mode / Daily Double (emergency save once you see the clue).
+          if (!isPostClue) return false
+          if (s.dailyDouble && s.dailyDouble.playerId !== player.id) return false
           if (s.cluePowers.shielded.includes(player.id)) return false
           if (s.buzzer?.lockedOut.includes(player.id)) return false
         } else if (msg.kind === 'double') {
+          // Pre-clue gamble in Wager Mode / Daily Double; pre-buzz in Classic Mode.
+          if ((isWager || s.dailyDouble) && !isPreClue) return false
+          if (buzzWon) return false
+          if (s.dailyDouble && s.dailyDouble.playerId !== player.id) return false
           if (s.cluePowers.doubled.includes(player.id)) return false
           if (s.buzzer?.lockedOut.includes(player.id)) return false
         } else if (msg.kind === 'skip') {
+          // Pre-clue only in Wager Mode (freeze before betting/writing); pre-buzz in Classic Mode.
+          if (isWager && !isPreClue) return false
+          if (buzzWon) return false
           if (!msg.targetId || msg.targetId === player.id) return false
           // Don't freeze the sole Daily Double player out of their own Daily Double.
           if (s.dailyDouble?.playerId === msg.targetId) return false
@@ -684,6 +705,8 @@ export class Game {
           if (!found) return false
           target = found
         } else if (msg.kind === 'halve') {
+          // Post-clue only in Wager Mode / Daily Double (after bets are locked so target can't dodge by raising).
+          if ((isWager || s.dailyDouble) && !isPostClue) return false
           if (!msg.targetId || msg.targetId === player.id) return false
           if (s.cluePowers.halved.includes(msg.targetId) || s.cluePowers.skipped.includes(msg.targetId)) {
             return false

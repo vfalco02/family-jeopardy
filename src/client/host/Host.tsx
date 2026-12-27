@@ -943,6 +943,9 @@ function WagerHostPanel({
           <h2>
             Wagers ({readyCount}/{activePlayers.length} locked in)
           </h2>
+          <div className="status" style={{ padding: '0 0 2px', textAlign: 'left' }}>
+            Pre-clue cards open now: 🔥 2× Double &amp; 🧊 Sit Out.
+          </div>
           <div className="players">
             {players.map((p) =>
               skipped.has(p.id) ? (
@@ -984,7 +987,7 @@ function WagerHostPanel({
         <div className="buzz-panel open">
           <div className="buzz-tag">🔒 Reading clue — phones locked</div>
           <div className="status" style={{ padding: 0, textAlign: 'left' }}>
-            Read the clue aloud (players can use 💡 Hint or other cards now), then tap below to start
+            Read the clue aloud (post-clue cards 💡 Hint, 🛡️ Shield &amp; ✂️ Halve are open now), then tap below to start
             answer entry{timersEnabled ? ' and the countdown timer' : ''}.
           </div>
           <button

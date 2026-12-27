@@ -865,7 +865,7 @@ function WagerClueModal({
             <>
               <div className="wager-stars-hero">{starsFor(wagerClue.difficulty)}</div>
               <div className="dd-cat">{category}</div>
-              <div className="dd-who">Lock in your bets &amp; play any cards on your phone!</div>
+              <div className="dd-who">Stack your bet — 🔥 2× &amp; 🧊 Sit Out open now!</div>
               <div className="ready-pills">
                 {players.map((p) => {
                   const isSkip = skipped.has(p.id)

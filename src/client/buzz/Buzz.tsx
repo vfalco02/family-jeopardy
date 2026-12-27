@@ -587,7 +587,7 @@ export default function Buzz() {
               players={state.players}
               powers={state.cluePowers}
               lastSkippedIds={state.lastSkippedIds ?? []}
-              hidePrompt={false}
+              phase={winnerId ? 'classic-buzzed' : 'classic-open'}
               lockedOut={lockedOut}
               ddPlayerId={null}
               onPlaySound={() => {
@@ -628,12 +628,82 @@ export default function Buzz() {
   )
 }
 
+type PowerPhase =
+  | 'wager-pre'
+  | 'wager-post'
+  | 'classic-open'
+  | 'classic-buzzed'
+  | 'dd-pre'
+  | 'dd-post'
+
+const POWER_GUIDE: {
+  kind: PowerUpKind
+  icon: string
+  name: string
+  short: string
+  help: string
+  timingWager: string
+  timingClassic: string
+  group: 'boost' | 'mischief'
+}[] = [
+  {
+    kind: 'double',
+    icon: '🔥',
+    name: '2× Double',
+    short: 'Double win',
+    help: 'Doubles your payout if you get it right (normal risk if you miss).',
+    timingWager: 'Before clue reveals',
+    timingClassic: 'Before anyone buzzes',
+    group: 'boost',
+  },
+  {
+    kind: 'hint',
+    icon: '💡',
+    name: 'Hint',
+    short: 'Letter clue',
+    help: 'Privately shows word count & first letters (e.g. H _ _ _  A _ _ _ _) on your phone only.',
+    timingWager: 'After clue reveals',
+    timingClassic: 'Anytime on clue',
+    group: 'boost',
+  },
+  {
+    kind: 'shield',
+    icon: '🛡️',
+    name: 'Shield',
+    short: '$0 if wrong',
+    help: 'Emergency save — lose $0 if your answer is wrong.',
+    timingWager: 'After clue reveals',
+    timingClassic: 'Anytime on clue',
+    group: 'boost',
+  },
+  {
+    kind: 'skip',
+    icon: '🧊',
+    name: 'Sit Out',
+    short: 'Freeze rival',
+    help: "Force an opponent to sit out this clue. Can't hit the same player twice in a row.",
+    timingWager: 'Before clue reveals',
+    timingClassic: 'Before anyone buzzes',
+    group: 'mischief',
+  },
+  {
+    kind: 'halve',
+    icon: '✂️',
+    name: 'Halve',
+    short: 'Cut bet ½',
+    help: "Slices an opponent's locked wager (or Classic payout) in half on this clue.",
+    timingWager: 'After clue reveals',
+    timingClassic: 'Anytime on clue',
+    group: 'mischief',
+  },
+]
+
 function PowerUpTray({
   me,
   players,
   powers,
   lastSkippedIds,
-  hidePrompt,
+  phase,
   lockedOut,
   ddPlayerId,
   onPlaySound,
@@ -643,19 +713,64 @@ function PowerUpTray({
   players: Player[]
   powers: CluePowers | null
   lastSkippedIds: string[]
-  hidePrompt: boolean
+  phase: PowerPhase
   lockedOut: boolean
   ddPlayerId: string | null
   onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
   const [pickingKind, setPickingKind] = useState<'skip' | 'halve' | null>(null)
+  const [showHelp, setShowHelp] = useState(false)
   const inv = me.powerUps ?? startingPowers(me.junior)
   const hasHinted = !!powers?.hinted.includes(me.id)
   const hasShield = !!powers?.shielded.includes(me.id)
   const hasDouble = !!powers?.doubled.includes(me.id)
   const opponents = players.filter((p) => p.id !== me.id)
   const showMischief = me.junior || inv.skip > 0 || inv.halve > 0
+  const isWager = phase === 'wager-pre' || phase === 'wager-post'
+
+  useEffect(() => {
+    setPickingKind(null)
+  }, [phase])
+
+  const phaseLockReason = (kind: PowerUpKind): string | null => {
+    if (phase === 'wager-pre') {
+      if (kind === 'hint' || kind === 'shield' || kind === 'halve') return 'After clue'
+      return null
+    }
+    if (phase === 'wager-post') {
+      if (kind === 'double' || kind === 'skip') return 'Before clue'
+      return null
+    }
+    if (phase === 'classic-buzzed') {
+      if (kind === 'double' || kind === 'skip') return 'Before buzz'
+      return null
+    }
+    if (phase === 'dd-pre') {
+      if (kind === 'skip') return 'Not on DD'
+      if (kind !== 'double') return 'After clue'
+      return null
+    }
+    if (phase === 'dd-post') {
+      if (kind === 'skip') return 'Not on DD'
+      if (kind === 'double') return 'Before clue'
+      return null
+    }
+    return null
+  }
+
+  const phaseBanner =
+    phase === 'wager-pre'
+      ? '🃏 Pre-Clue: 🔥 2× & 🧊 Sit Out'
+      : phase === 'wager-post'
+        ? '🃏 Post-Clue: 💡 Hint · 🛡️ Shield · ✂️ Halve'
+        : phase === 'dd-pre'
+          ? '🃏 Pre-Clue: 🔥 2× available'
+          : phase === 'dd-post'
+            ? '🃏 Post-Clue: 💡 Hint · 🛡️ Shield · ✂️ Halve'
+            : phase === 'classic-buzzed'
+              ? '🃏 Post-Buzz: 💡 Hint · 🛡️ Shield · ✂️ Halve'
+              : '🃏 Power-Up Cards'
 
   const fire = (kind: PowerUpKind, targetId?: string) => {
     onPlaySound()
@@ -663,35 +778,83 @@ function PowerUpTray({
     send({ t: 'power:use', playerId: me.id, kind, ...(targetId ? { targetId } : {}) })
   }
 
+  const doubleLock = phaseLockReason('double')
+  const hintLock = phaseLockReason('hint')
+  const shieldLock = phaseLockReason('shield')
+  const skipLock = phaseLockReason('skip')
+  const halveLock = phaseLockReason('halve')
+
   return (
     <div className="power-tray">
+      <div className="power-header">
+        <span className="power-phase">{phaseBanner}</span>
+        <button
+          type="button"
+          className={`power-help-btn${showHelp ? ' open' : ''}`}
+          aria-expanded={showHelp}
+          onClick={() => setShowHelp((v) => !v)}
+        >
+          {showHelp ? '✕ Close' : '? Cards'}
+        </button>
+      </div>
+
+      {showHelp && (
+        <div className="power-guide" role="region" aria-label="Power-up card guide">
+          {POWER_GUIDE.filter((g) => g.group === 'boost' || showMischief).map((g) => (
+            <div key={g.kind} className={`guide-item ${g.group}`}>
+              <div className="guide-top">
+                <span className="guide-name">
+                  {g.icon} {g.name}
+                </span>
+                <span className="guide-when">{isWager ? g.timingWager : g.timingClassic}</span>
+              </div>
+              <div className="guide-text">{g.help}</div>
+            </div>
+          ))}
+        </div>
+      )}
+
       <div className="power-row">
         <button
           type="button"
-          className={`pwr-btn boost${hasHinted ? ' active' : ''}`}
-          disabled={hasHinted || hidePrompt || lockedOut || inv.hint <= 0}
-          onClick={() => fire('hint')}
-        >
-          <span>💡 Hint</span>
-          <span className="pwr-cnt">{hasHinted ? 'ON' : `×${inv.hint}`}</span>
-        </button>
-        <button
-          type="button"
-          className={`pwr-btn boost${hasShield ? ' active' : ''}`}
-          disabled={hasShield || lockedOut || inv.shield <= 0}
-          onClick={() => fire('shield')}
-        >
-          <span>🛡️ Shield</span>
-          <span className="pwr-cnt">{hasShield ? 'ON' : `×${inv.shield}`}</span>
-        </button>
-        <button
-          type="button"
-          className={`pwr-btn boost${hasDouble ? ' active' : ''}`}
-          disabled={hasDouble || lockedOut || inv.double <= 0}
+          className={`pwr-btn boost${hasDouble ? ' active' : ''}${!hasDouble && !doubleLock && !lockedOut && inv.double > 0 ? ' ready' : ''}`}
+          disabled={hasDouble || !!doubleLock || lockedOut || inv.double <= 0}
+          title="Double your payout if you get it right (normal risk on miss)"
           onClick={() => fire('double')}
         >
-          <span>🔥 2×</span>
-          <span className="pwr-cnt">{hasDouble ? 'ON' : `×${inv.double}`}</span>
+          <span className="pwr-top">
+            <span>🔥 2×</span>
+            <span className="pwr-cnt">{hasDouble ? 'ON' : `×${inv.double}`}</span>
+          </span>
+          <span className="pwr-desc">{hasDouble ? 'Active!' : doubleLock ?? 'Double win'}</span>
+        </button>
+
+        <button
+          type="button"
+          className={`pwr-btn boost${hasHinted ? ' active' : ''}${!hasHinted && !hintLock && !lockedOut && inv.hint > 0 ? ' ready' : ''}`}
+          disabled={hasHinted || !!hintLock || lockedOut || inv.hint <= 0}
+          title="Privately reveal word count and first letters of the answer"
+          onClick={() => fire('hint')}
+        >
+          <span className="pwr-top">
+            <span>💡 Hint</span>
+            <span className="pwr-cnt">{hasHinted ? 'ON' : `×${inv.hint}`}</span>
+          </span>
+          <span className="pwr-desc">{hasHinted ? 'Unlocked' : hintLock ?? 'Letter clue'}</span>
+        </button>
+
+        <button
+          type="button"
+          className={`pwr-btn boost${hasShield ? ' active' : ''}${!hasShield && !shieldLock && !lockedOut && inv.shield > 0 ? ' ready' : ''}`}
+          disabled={hasShield || !!shieldLock || lockedOut || inv.shield <= 0}
+          title="Lose $0 if your answer is wrong"
+          onClick={() => fire('shield')}
+        >
+          <span className="pwr-top">
+            <span>🛡️ Shield</span>
+            <span className="pwr-cnt">{hasShield ? 'ON' : `×${inv.shield}`}</span>
+          </span>
+          <span className="pwr-desc">{hasShield ? 'Protected!' : shieldLock ?? '$0 if wrong'}</span>
         </button>
       </div>
 
@@ -699,21 +862,30 @@ function PowerUpTray({
         <div className="power-row mischief-row">
           <button
             type="button"
-            className={`pwr-btn mischief${pickingKind === 'skip' ? ' picking' : ''}`}
-            disabled={inv.skip <= 0}
+            className={`pwr-btn mischief${pickingKind === 'skip' ? ' picking' : ''}${!skipLock && inv.skip > 0 ? ' ready' : ''}`}
+            disabled={!!skipLock || inv.skip <= 0}
+            title="Force an opponent to sit out this clue"
             onClick={() => setPickingKind((k) => (k === 'skip' ? null : 'skip'))}
           >
-            <span>🧊 Sit Out</span>
-            <span className="pwr-cnt">×{inv.skip}</span>
+            <span className="pwr-top">
+              <span>🧊 Sit Out</span>
+              <span className="pwr-cnt">×{inv.skip}</span>
+            </span>
+            <span className="pwr-desc">{skipLock ?? 'Freeze rival'}</span>
           </button>
+
           <button
             type="button"
-            className={`pwr-btn mischief${pickingKind === 'halve' ? ' picking' : ''}`}
-            disabled={inv.halve <= 0}
+            className={`pwr-btn mischief${pickingKind === 'halve' ? ' picking' : ''}${!halveLock && inv.halve > 0 ? ' ready' : ''}`}
+            disabled={!!halveLock || inv.halve <= 0}
+            title="Cut an opponent's locked bet or payout in half"
             onClick={() => setPickingKind((k) => (k === 'halve' ? null : 'halve'))}
           >
-            <span>✂️ Halve</span>
-            <span className="pwr-cnt">×{inv.halve}</span>
+            <span className="pwr-top">
+              <span>✂️ Halve</span>
+              <span className="pwr-cnt">×{inv.halve}</span>
+            </span>
+            <span className="pwr-desc">{halveLock ?? 'Cut bet ½'}</span>
           </button>
         </div>
       )}
@@ -770,6 +942,8 @@ function PowerUpTray({
   )
 }
 
+const chipLabel = (n: number) => (n >= 1000 ? `+$${n / 1000}K` : `+$${n}`)
+
 function WagerClueCard({
   wagerClue,
   clue,
@@ -812,22 +986,28 @@ function WagerClueCard({
   const wagerBy = teamMode ? wagerClue.wagerBy?.[me.id] : undefined
   const respBy = teamMode ? wagerClue.responseBy?.[me.id] : undefined
 
-  const [betDraft, setBetDraft] = useState(() => String(serverBet ?? minBet))
+  const [betAmount, setBetAmount] = useState<number>(() => serverBet ?? 0)
   const [ansDraft, setAnsDraft] = useState(() => serverResp ?? '')
 
   // Reset drafts whenever a fresh clue opens.
   useEffect(() => {
-    setBetDraft(String(serverBet ?? minBet))
+    setBetAmount(serverBet ?? 0)
     setAnsDraft(serverResp ?? '')
   }, [category, clue.value, wagerClue.difficulty])
 
   useEffect(() => {
-    if (serverBet !== undefined) setBetDraft(String(serverBet))
+    if (serverBet !== undefined) setBetAmount(serverBet)
   }, [serverBet])
 
+  const addChip = (delta: number) => {
+    navigator.vibrate?.(12)
+    setBetAmount((prev) => Math.min(cap, prev + delta))
+  }
+
   const submitBet = (raw: number) => {
-    const clamped = Math.max(minBet, Math.min(cap, Math.round(Number.isFinite(raw) ? raw : minBet)))
-    setBetDraft(String(clamped))
+    const clamped = Math.max(minBet, Math.min(cap, Math.round(raw)))
+    setBetAmount(clamped)
+    onPlaySound()
     send({
       t: 'wager:bet',
       playerId: me.id,
@@ -915,19 +1095,15 @@ function WagerClueCard({
     )
   }
 
-  const quickPresets: { label: string; amount: number }[] = [
-    { label: money(minBet), amount: minBet },
-    ...(cap >= 250 && minBet < 250 ? [{ label: '$250', amount: 250 }] : []),
-    ...(cap >= 500 ? [{ label: '$500', amount: 500 }] : []),
-    ...(Math.floor(cap / 2) > minBet ? [{ label: `Half (${money(Math.floor(cap / 2))})`, amount: Math.floor(cap / 2) }] : []),
-    { label: `All-In (${money(cap)})`, amount: cap },
-  ]
-  const seenAmounts = new Set<number>()
-  const uniquePresets = quickPresets.filter((q) => {
-    if (seenAmounts.has(q.amount)) return false
-    seenAmounts.add(q.amount)
-    return true
-  })
+  const chipDenoms =
+    cap <= 500
+      ? [50, 100, 200]
+      : cap < 5000
+        ? [100, 250, 500, 1000]
+        : [100, 500, 1000, 5000]
+  const halfAmount = Math.max(minBet, Math.floor(cap / 2))
+  const canLock = betAmount >= minBet
+  const isUnchangedLock = wagerReady && serverBet === betAmount
 
   return (
     <main className="stage final-card">
@@ -939,48 +1115,74 @@ function WagerClueCard({
       )}
 
       {wagerClue.stage === 'wager' && (
-        <form
-          className="final-form"
-          onSubmit={(e) => {
-            e.preventDefault()
-            submitBet(Number(betDraft) || minBet)
-          }}
-        >
-          <div className="final-cap">
-            Bet {money(minBet)}–{money(cap)}
-            {me.score < 200 ? ' (House Stake $200!)' : ''}
+        <div className="final-form">
+          <div className={`bet-display${wagerReady ? ' locked' : ''}`} aria-live="polite">
+            <div className="bet-display-label">
+              {wagerReady && isUnchangedLock
+                ? `✓ ${teamMode ? 'Team bet' : 'Bet'} locked${wagerBy ? ` by ${wagerBy}` : ''}`
+                : 'Tap chips to stack your bet'}
+            </div>
+            <div className="bet-display-amount">{money(betAmount)}</div>
+            <div className="bet-display-sub">
+              Min {money(minBet)} · Max {money(cap)}
+              {me.score < 200 ? ' (House Stake!)' : ''}
+            </div>
           </div>
-          <div className="quick-bets wager-quick">
-            {uniquePresets.map((q) => (
+
+          <div className="chip-grid" style={{ '--chip-cols': chipDenoms.length } as React.CSSProperties}>
+            {chipDenoms.map((amt) => (
               <button
-                key={q.amount}
+                key={amt}
                 type="button"
-                className="quick-btn"
-                onClick={() => submitBet(q.amount)}
+                className="chip-btn"
+                disabled={betAmount >= cap}
+                onClick={() => addChip(amt)}
               >
-                {q.label}
+                {chipLabel(amt)}
               </button>
             ))}
           </div>
-          <input
-            type="number"
-            inputMode="numeric"
-            min={minBet}
-            max={cap}
-            placeholder={String(minBet)}
-            value={betDraft}
-            onChange={(e) => setBetDraft(e.target.value)}
-          />
-          <button type="submit" className="final-submit">
-            {wagerReady ? 'Update bet' : 'Lock in bet'}
+
+          <div className="bet-actions">
+            <button
+              type="button"
+              className="bet-act-btn clear"
+              disabled={betAmount === 0}
+              onClick={() => setBetAmount(0)}
+            >
+              Clear
+            </button>
+            <button
+              type="button"
+              className="bet-act-btn"
+              onClick={() => setBetAmount(halfAmount)}
+            >
+              Half ({money(halfAmount)})
+            </button>
+            <button
+              type="button"
+              className="bet-act-btn allin"
+              onClick={() => setBetAmount(cap)}
+            >
+              All-In ({money(cap)})
+            </button>
+          </div>
+
+          <button
+            type="button"
+            className="final-submit"
+            disabled={!canLock || isUnchangedLock}
+            onClick={() => submitBet(betAmount)}
+          >
+            {!canLock
+              ? `Add at least ${money(minBet)}`
+              : isUnchangedLock
+                ? `✓ Locked at ${money(betAmount)}`
+                : wagerReady
+                  ? `Update bet to ${money(betAmount)}`
+                  : `Lock in ${money(betAmount)}`}
           </button>
-          {wagerReady && (
-            <div className="final-saved">
-              ✓ {teamMode ? 'Team bet' : 'Bet'} locked: {money(serverBet ?? Number(betDraft) ?? minBet)}
-              {wagerBy ? ` by ${wagerBy}` : ''}
-            </div>
-          )}
-        </form>
+        </div>
       )}
 
       {wagerClue.stage === 'clue' && (
@@ -1079,7 +1281,7 @@ function WagerClueCard({
           players={players}
           powers={powers}
           lastSkippedIds={lastSkippedIds}
-          hidePrompt={wagerClue.stage === 'wager'}
+          phase={wagerClue.stage === 'wager' ? 'wager-pre' : 'wager-post'}
           lockedOut={false}
           ddPlayerId={null}
           onPlaySound={onPlaySound}
@@ -1182,6 +1384,17 @@ function DailyDoubleCard({
             <button type="submit" className="final-submit">
               Lock in wager &amp; reveal clue
             </button>
+            <PowerUpTray
+              me={me}
+              players={players}
+              powers={powers}
+              lastSkippedIds={lastSkippedIds}
+              phase="dd-pre"
+              lockedOut={false}
+              ddPlayerId={dd.playerId}
+              onPlaySound={onPlaySound}
+              send={send}
+            />
           </form>
         ) : (
           <div className="muted">
@@ -1211,7 +1424,7 @@ function DailyDoubleCard({
               players={players}
               powers={powers}
               lastSkippedIds={lastSkippedIds}
-              hidePrompt={false}
+              phase="dd-post"
               lockedOut={!isMine}
               ddPlayerId={dd.playerId}
               onPlaySound={onPlaySound}
