@@ -50,6 +50,14 @@ export type ClientMsg =
   | { t: 'power:trap'; playerId: string; cat: number; clue: number; kind: TrapKind }
   /** Play 🔀 Hijack Pick on the board screen to open any unplayed square immediately. */
   | { t: 'power:hijack'; playerId: string; cat: number; clue: number }
+  /** Host moves (or swaps) a Daily Double or hidden board space between two unplayed squares. */
+  | {
+      t: 'board:moveSpecial'
+      round: number
+      kind: 'dailyDouble' | 'hiddenSpace'
+      from: { cat: number; clue: number }
+      to: { cat: number; clue: number }
+    }
   /** Lock in a player/team's bet on the open clue in Wager Mode. */
   | { t: 'wager:bet'; playerId: string; amount: number; by?: string }
   /** Submit a player/team's answer on the open clue in Wager Mode. */

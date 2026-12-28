@@ -7,13 +7,8 @@ import { useCountdown } from '../lib/useCountdown.js'
 import { useFreezeClock } from '../lib/useFreezeClock.js'
 import { useWakeLock } from '../lib/useWakeLock.js'
 import { fillTierCategories } from '../../shared/rules.js'
-import { MAX_HAND_SIZE, SHOP_BY_ID, totalHandCount } from '../../shared/shop.js'
-import {
-  activeBoard,
-  ROUND_NAMES,
-  type GameState,
-  type HiddenSpaceKind,
-} from '../../shared/types.js'
+import { HIDDEN_SPACE_META, MAX_HAND_SIZE, SHOP_BY_ID, totalHandCount } from '../../shared/shop.js'
+import { activeBoard, ROUND_NAMES, type GameState } from '../../shared/types.js'
 import { BoardBuilder } from './components/BoardBuilder.js'
 import { BoardPreviewPanel } from './components/BoardPreviewPanel.js'
 import { DailyDoubleHostPanel } from './components/DailyDoubleHostPanel.js'
@@ -26,15 +21,11 @@ import './host.css'
 const PIN_KEY = 'fj.hostPin'
 const PINS_KEY = 'fj.hostPins'
 
-const HIDDEN_SPACE_META: Record<
-  HiddenSpaceKind,
-  { icon: string; label: string; tone: 'bonus' | 'hazard' }
-> = {
-  coins: { icon: '🪙', label: 'Bonus Stash (+250 coins)', tone: 'bonus' },
-  freeCard: { icon: '🎁', label: 'Free Card', tone: 'bonus' },
-  tax: { icon: '💸', label: 'Tax Hazard (-$200)', tone: 'hazard' },
-  sticky: { icon: '❄️', label: 'Sticky Buzzer / ½ Bet', tone: 'hazard' },
-  robinHood: { icon: '🏹', label: 'Robin Hood (+200 coins to last place)', tone: 'hazard' },
+type MovingSpecial = {
+  cat: number
+  clue: number
+  kind: 'dailyDouble' | 'hiddenSpace'
+  label: string
 }
 
 type HostPins = {
@@ -68,6 +59,8 @@ export default function Host() {
   const [draftFinal, setDraftFinal] = useState<string | null>(null)
   const [pins, setPins] = useState<HostPins>(loadPins)
   const [settingsOpen, setSettingsOpen] = useState(false)
+  const [moveMode, setMoveMode] = useState(false)
+  const [moving, setMoving] = useState<MovingSpecial | null>(null)
 
   const {
     state,
@@ -86,6 +79,13 @@ export default function Host() {
 
   const { r1: pinnedR1, r2: pinnedR2, final: pinnedFinal } = pins
   const hasPins = pinnedR1.length > 0 || pinnedR2.length > 0 || pinnedFinal !== null
+
+  useEffect(() => {
+    if (!state || state.phase !== 'board' || state.active || state.final) {
+      setMoveMode(false)
+      setMoving(null)
+    }
+  }, [state?.phase, state?.round, state?.active, state?.final])
 
   useEffect(() => {
     try {
@@ -525,19 +525,48 @@ export default function Host() {
           }}
           onEditCategories={editStagedBoard}
           onRedeal={redealBoard}
+          send={send}
         />
       ) : (
         <>
-          <h2>
-            {board.length === 0 ? (
-              'No board yet'
-            ) : (
-              <>
-                {ROUND_NAMES[state.round]} — pick a clue
-                {picker && <span className="picker-turn"> · ★ {picker.name}&apos;s pick</span>}
-              </>
-            )}
-          </h2>
+          <div className="board-head-row">
+            <h2>
+              {board.length === 0 ? (
+                'No board yet'
+              ) : (
+                <>
+                  {ROUND_NAMES[state.round]} — pick a clue
+                  {picker && <span className="picker-turn"> · ★ {picker.name}&apos;s pick</span>}
+                </>
+              )}
+            </h2>
+            {state.phase === 'board' &&
+              board.some((c) =>
+                c.clues.some(
+                  (q) =>
+                    !q.played &&
+                    (q.dailyDouble || (state.settings.boardSpaces && q.hiddenSpace)),
+                ),
+              ) && (
+                <button
+                  type="button"
+                  className={`tiny move-toggle${moveMode ? ' active' : ''}`}
+                  onClick={() => {
+                    setMoveMode((m) => !m)
+                    setMoving(null)
+                  }}
+                >
+                  {moveMode ? '✓ Done moving' : '🎯 Move DD / Tiles'}
+                </button>
+              )}
+          </div>
+          {moveMode && (
+            <div className="move-banner">
+              {moving
+                ? `Moving ${moving.label} — tap any unplayed tile to place/swap (tap again to cancel)`
+                : 'Tap any ★ Daily Double or hidden tile (🪙 🎁 💸 ❄️ 🏹) to pick it up'}
+            </div>
+          )}
           {board.length === 0 && (
             <div className="status">Tap “Pick categories” or “Auto-pick for me” below to build &amp; preview a board.</div>
           )}
@@ -550,7 +579,7 @@ export default function Host() {
               >
                 <div className="head" title={c.title}>{c.title}</div>
                 {c.clues.map((q, row) => {
-                  const isCursor = state.cursor.cat === col && state.cursor.clue === row
+                  const isCursor = !moveMode && state.cursor.cat === col && state.cursor.clue === row
                   const trap = !q.played
                     ? (state.traps ?? []).find(
                         (t) => t.round === state.round && t.cat === col && t.clue === row,
@@ -560,6 +589,9 @@ export default function Host() {
                     !q.played && !trap && state.settings.boardSpaces && q.hiddenSpace
                       ? HIDDEN_SPACE_META[q.hiddenSpace]
                       : null
+                  const isSpecial = !q.played && !!(q.dailyDouble || space)
+                  const isPicked = !!(moving && moving.cat === col && moving.clue === row)
+                  const blockedDrop = !!(moveMode && moving?.kind === 'hiddenSpace' && trap)
                   const tileTitle = trap
                     ? `${SHOP_BY_ID[trap.kind].name} planted by ${trap.byName}`
                     : space
@@ -570,12 +602,54 @@ export default function Host() {
                   return (
                     <button
                       key={row}
-                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}${q.dailyDouble && !q.played ? ' dd-mark' : ''}${trap ? ' has-trap' : ''}${space ? ` has-${space.tone}` : ''}`}
-                      disabled={q.played}
+                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}${q.dailyDouble && !q.played ? ' dd-mark' : ''}${trap ? ' has-trap' : ''}${space ? ` has-${space.tone}` : ''}${moveMode && !moving && isSpecial ? ' move-source' : ''}${isPicked ? ' moving-picked' : ''}${moveMode && moving && !isPicked && !q.played && !blockedDrop ? ' move-target' : ''}`}
+                      disabled={q.played || blockedDrop}
                       title={tileTitle}
                       onClick={() => {
-                        send({ t: 'cursor:set', cat: col, clue: row })
-                        send({ t: 'cursor:select' })
+                        if (!moveMode) {
+                          send({ t: 'cursor:set', cat: col, clue: row })
+                          send({ t: 'cursor:select' })
+                          return
+                        }
+                        if (!moving) {
+                          if (q.dailyDouble) {
+                            setMoving({
+                              cat: col,
+                              clue: row,
+                              kind: 'dailyDouble',
+                              label: '★ Daily Double',
+                            })
+                          } else if (space) {
+                            setMoving({
+                              cat: col,
+                              clue: row,
+                              kind: 'hiddenSpace',
+                              label: `${space.icon} ${space.name}`,
+                            })
+                          }
+                          return
+                        }
+                        if (moving.cat === col && moving.clue === row) {
+                          setMoving(null)
+                          return
+                        }
+                        if (moving.kind === 'dailyDouble' && q.dailyDouble) {
+                          setMoving({
+                            cat: col,
+                            clue: row,
+                            kind: 'dailyDouble',
+                            label: '★ Daily Double',
+                          })
+                          return
+                        }
+                        send({
+                          t: 'board:moveSpecial',
+                          round: state.round,
+                          kind: moving.kind,
+                          from: { cat: moving.cat, clue: moving.clue },
+                          to: { cat: col, clue: row },
+                        })
+                        setMoving(null)
                       }}
                     >
                       <span className="sq-val">

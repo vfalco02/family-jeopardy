@@ -322,6 +322,96 @@ describe('Game state machine', () => {
     assert.equal(g.state.rounds[0]![0]!.clues[0]!.hiddenSpace, undefined)
   })
 
+  it('lets the host move and swap Daily Doubles and hidden board spaces in preview and live play', () => {
+    const g = new Game()
+    setupPlayers(g, ['Dad', 'Mom'])
+    g.apply({ t: 'game:test' }, 'host')
+
+    // Clear all random specials in R1 and seed deterministic ones
+    for (const c of g.state.rounds[0]!) {
+      for (const q of c.clues) {
+        q.dailyDouble = false
+        delete q.hiddenSpace
+      }
+    }
+    g.state.rounds[0]![0]!.clues[2]!.dailyDouble = true
+    g.state.rounds[0]![1]!.clues[1]!.hiddenSpace = 'coins'
+    g.state.rounds[0]![2]!.clues[3]!.hiddenSpace = 'tax'
+
+    // Players cannot move specials
+    assert.equal(
+      g.apply(
+        {
+          t: 'board:moveSpecial',
+          round: 0,
+          kind: 'dailyDouble',
+          from: { cat: 0, clue: 2 },
+          to: { cat: 3, clue: 4 },
+        },
+        'player',
+      ),
+      false,
+    )
+
+    // Host moves Daily Double onto empty tile (3, 4) in lobby preview
+    assert.equal(
+      g.apply(
+        {
+          t: 'board:moveSpecial',
+          round: 0,
+          kind: 'dailyDouble',
+          from: { cat: 0, clue: 2 },
+          to: { cat: 3, clue: 4 },
+        },
+        'host',
+      ),
+      true,
+    )
+    assert.equal(g.state.rounds[0]![0]!.clues[2]!.dailyDouble, false)
+    assert.equal(g.state.rounds[0]![3]!.clues[4]!.dailyDouble, true)
+
+    // Host swaps two hidden spaces (1,1) <-> (2,3)
+    assert.equal(
+      g.apply(
+        {
+          t: 'board:moveSpecial',
+          round: 0,
+          kind: 'hiddenSpace',
+          from: { cat: 1, clue: 1 },
+          to: { cat: 2, clue: 3 },
+        },
+        'host',
+      ),
+      true,
+    )
+    assert.equal(g.state.rounds[0]![1]!.clues[1]!.hiddenSpace, 'tax')
+    assert.equal(g.state.rounds[0]![2]!.clues[3]!.hiddenSpace, 'coins')
+
+    // Moving Daily Double onto a hidden space swaps them cleanly
+    assert.equal(
+      g.apply(
+        {
+          t: 'board:moveSpecial',
+          round: 0,
+          kind: 'dailyDouble',
+          from: { cat: 3, clue: 4 },
+          to: { cat: 2, clue: 3 },
+        },
+        'host',
+      ),
+      true,
+    )
+    assert.equal(g.state.rounds[0]![2]!.clues[3]!.dailyDouble, true)
+    assert.equal(g.state.rounds[0]![2]!.clues[3]!.hiddenSpace, undefined)
+    assert.equal(g.state.rounds[0]![3]!.clues[4]!.dailyDouble, false)
+    assert.equal(g.state.rounds[0]![3]!.clues[4]!.hiddenSpace, 'coins')
+
+    // Undo restores previous placement
+    assert.equal(g.undo(), true)
+    assert.equal(g.state.rounds[0]![3]!.clues[4]!.dailyDouble, true)
+    assert.equal(g.state.rounds[0]![2]!.clues[3]!.hiddenSpace, 'coins')
+  })
+
   it('runs Final Jeopardy writing lock and one-by-one TV spotlight reveal', () => {
     const g = new Game()
     const [dad, mom] = setupPlayers(g, ['Dad', 'Mom'])

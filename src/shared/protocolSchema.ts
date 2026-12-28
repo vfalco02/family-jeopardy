@@ -100,6 +100,13 @@ const otherMsgSchema = z.discriminatedUnion('t', [
   }),
   z.object({ t: z.literal('power:hijack'), playerId: z.string(), cat: z.number(), clue: z.number() }),
   z.object({
+    t: z.literal('board:moveSpecial'),
+    round: z.number(),
+    kind: z.enum(['dailyDouble', 'hiddenSpace']),
+    from: z.object({ cat: z.number(), clue: z.number() }),
+    to: z.object({ cat: z.number(), clue: z.number() }),
+  }),
+  z.object({
     t: z.literal('wager:bet'),
     playerId: z.string(),
     amount: z.number(),

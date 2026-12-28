@@ -293,6 +293,46 @@ export const handleLobby = (
       return true
     }
 
+    case 'board:moveSpecial': {
+      if (from !== 'host' || s.active || s.final) return false
+      const board = s.rounds[msg.round]
+      if (!board) return false
+      if (msg.from.cat === msg.to.cat && msg.from.clue === msg.to.clue) return false
+      const src = board[msg.from.cat]?.clues[msg.from.clue]
+      const dst = board[msg.to.cat]?.clues[msg.to.clue]
+      if (!src || !dst || src.played || dst.played) return false
+
+      const hasTrapAt = (at: { cat: number; clue: number }) =>
+        s.traps.some((t) => t.round === msg.round && t.cat === at.cat && t.clue === at.clue)
+
+      if (msg.kind === 'dailyDouble') {
+        if (!src.dailyDouble || dst.dailyDouble) return false
+        ctx.snapshot()
+        src.dailyDouble = false
+        dst.dailyDouble = true
+        // Keep Daily Doubles and hidden spaces from colliding: swap any hidden space onto src.
+        if (dst.hiddenSpace && !hasTrapAt(msg.from)) {
+          src.hiddenSpace = dst.hiddenSpace
+          delete dst.hiddenSpace
+        }
+        return true
+      }
+
+      // Moving a hidden board space: don't overwrite a player-planted trap.
+      if (!src.hiddenSpace || hasTrapAt(msg.to)) return false
+      ctx.snapshot()
+      const movingSpace = src.hiddenSpace
+      delete src.hiddenSpace
+      if (dst.hiddenSpace) {
+        src.hiddenSpace = dst.hiddenSpace
+      } else if (dst.dailyDouble) {
+        dst.dailyDouble = false
+        src.dailyDouble = true
+      }
+      dst.hiddenSpace = movingSpace
+      return true
+    }
+
     default:
       return undefined
   }

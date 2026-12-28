@@ -1,4 +1,4 @@
-import type { GameMode, PowerInventory, PowerUpKind, TrapKind } from './types.js'
+import type { GameMode, HiddenSpaceKind, PowerInventory, PowerUpKind, TrapKind } from './types.js'
 
 export type ShopItemId = PowerUpKind | 'mystery'
 export type ShopTier = 'low' | 'mid' | 'high' | 'top' | 'mystery'
@@ -35,6 +35,22 @@ export const TRAP_KINDS: TrapKind[] = ['trapFreeze', 'trapSteal', 'trapHalve']
 
 export const isTrapKind = (kind: string): kind is TrapKind =>
   kind === 'trapFreeze' || kind === 'trapSteal' || kind === 'trapHalve'
+
+export const HIDDEN_SPACE_META: Record<
+  HiddenSpaceKind,
+  { icon: string; name: string; label: string; tone: 'bonus' | 'hazard' }
+> = {
+  coins: { icon: '🪙', name: 'Bonus Stash', label: 'Bonus Stash (+250 coins)', tone: 'bonus' },
+  freeCard: { icon: '🎁', name: 'Free Card', label: 'Free Card', tone: 'bonus' },
+  tax: { icon: '💸', name: 'Tax Hazard', label: 'Tax Hazard (-$200)', tone: 'hazard' },
+  sticky: { icon: '❄️', name: 'Sticky Buzzer', label: 'Sticky Buzzer / ½ Bet', tone: 'hazard' },
+  robinHood: {
+    icon: '🏹',
+    name: 'Robin Hood',
+    label: 'Robin Hood (+200 coins to last place)',
+    tone: 'hazard',
+  },
+}
 
 export const ALL_POWER_KINDS: PowerUpKind[] = [
   'hint',
