@@ -150,10 +150,8 @@ export default function Buzz() {
     if (state.myMystery && nextId !== prevMysteryIdRef.current) {
       prevMysteryIdRef.current = nextId
       setMysteryReveal(state.myMystery)
-      if (soundOn) playChime(audioRef.current, 'win')
-      navigator.vibrate?.([35, 30, 50])
     }
-  }, [state, soundOn])
+  }, [state])
 
   // Show brief notification banner whenever a new boardBanner fires (trap, hidden space, hijack, halftime).
   useEffect(() => {
@@ -504,7 +502,6 @@ export default function Buzz() {
           players={state.players}
           lastSkippedIds={state.lastSkippedIds ?? []}
           powersEnabled={classicPowersOn}
-          onPlaySound={playTapSound}
           send={send}
         />
       ) : (
@@ -574,10 +571,7 @@ export default function Buzz() {
                     <button
                       type="button"
                       className="tactic-btn trap trap-freeze"
-                      onClick={() => {
-                        playTapSound()
-                        setBoardPicker('trapFreeze')
-                      }}
+                      onClick={() => setBoardPicker('trapFreeze')}
                     >
                       🪤 Freeze Trap ({trapFreezeCount})
                     </button>
@@ -586,10 +580,7 @@ export default function Buzz() {
                     <button
                       type="button"
                       className="tactic-btn trap trap-steal"
-                      onClick={() => {
-                        playTapSound()
-                        setBoardPicker('trapSteal')
-                      }}
+                      onClick={() => setBoardPicker('trapSteal')}
                     >
                       🏴‍☠️ Steal 25% ({trapStealCount})
                     </button>
@@ -598,10 +589,7 @@ export default function Buzz() {
                     <button
                       type="button"
                       className="tactic-btn trap trap-halve"
-                      onClick={() => {
-                        playTapSound()
-                        setBoardPicker('trapHalve')
-                      }}
+                      onClick={() => setBoardPicker('trapHalve')}
                     >
                       💥 Lose 50% ({trapHalveCount})
                     </button>
@@ -611,10 +599,7 @@ export default function Buzz() {
                       type="button"
                       className="tactic-btn hijack"
                       disabled={!!state.pickHijacked}
-                      onClick={() => {
-                        playTapSound()
-                        setBoardPicker('hijack')
-                      }}
+                      onClick={() => setBoardPicker('hijack')}
                     >
                       {state.pickHijacked
                         ? '🔀 Hijack Used'
@@ -627,10 +612,7 @@ export default function Buzz() {
               <button
                 type="button"
                 className="shop-open-btn"
-                onClick={() => {
-                  playTapSound()
-                  setShopOpen(true)
-                }}
+                onClick={() => setShopOpen(true)}
               >
                 <span className="shop-open-main">🛒 Power-Up Shop</span>
                 <span className="shop-open-meta">🪙 {me.coins ?? 0}</span>
@@ -666,7 +648,6 @@ export default function Buzz() {
               gameMode={state.gameMode}
               lockedOut={lockedOut}
               ddPlayerId={null}
-              onPlaySound={playTapSound}
               send={send}
             />
           )}
@@ -703,7 +684,6 @@ export default function Buzz() {
           gameMode={state.gameMode}
           mysteryReveal={mysteryReveal}
           onDismissMystery={() => setMysteryReveal(null)}
-          onPlaySound={playTapSound}
           onClose={() => setShopOpen(false)}
           send={send}
         />
@@ -717,7 +697,6 @@ export default function Buzz() {
           myTraps={state.myTraps ?? []}
           playerId={me.id}
           onDone={(msg) => {
-            playTapSound()
             setBoardPicker(null)
             setToast(msg)
           }}

@@ -165,6 +165,7 @@ input {
   padding: 2px;
 }
 .sq {
+  position: relative;
   background: var(--surface-2);
   border: 2px solid var(--col-color, var(--white));
   color: var(--col-color, var(--yellow));
@@ -190,6 +191,70 @@ input {
 .sq.dd-mark {
   background: #2d2612;
   border-color: var(--yellow);
+}
+.sq.has-trap {
+  background: #331618;
+  border-color: var(--orange);
+}
+.sq.has-bonus {
+  background: #182b1e;
+}
+.sq.has-hazard {
+  background: #2b1824;
+}
+.sq-tag {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  font-size: 10px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.board-intel {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 2px solid #3c3c52;
+  display: grid;
+  gap: 6px;
+  font-size: 11px;
+}
+.intel-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.intel-label {
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.intel-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.intel-chip.trap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #331618;
+  border: 1.5px solid var(--orange);
+  color: var(--orange);
+  font-weight: 700;
+  font-size: 11px;
+}
+.intel-legend {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 11px;
 }
 
 /* --- clue --- */

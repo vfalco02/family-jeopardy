@@ -378,7 +378,6 @@ export function WagerClueCard({
           gameMode="wager"
           lockedOut={false}
           ddPlayerId={null}
-          onPlaySound={onPlaySound}
           send={send}
         />
       )}

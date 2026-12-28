@@ -7,8 +7,13 @@ import { useCountdown } from '../lib/useCountdown.js'
 import { useFreezeClock } from '../lib/useFreezeClock.js'
 import { useWakeLock } from '../lib/useWakeLock.js'
 import { fillTierCategories } from '../../shared/rules.js'
-import { MAX_HAND_SIZE, totalHandCount } from '../../shared/shop.js'
-import { activeBoard, ROUND_NAMES, type GameState } from '../../shared/types.js'
+import { MAX_HAND_SIZE, SHOP_BY_ID, totalHandCount } from '../../shared/shop.js'
+import {
+  activeBoard,
+  ROUND_NAMES,
+  type GameState,
+  type HiddenSpaceKind,
+} from '../../shared/types.js'
 import { BoardBuilder } from './components/BoardBuilder.js'
 import { BoardPreviewPanel } from './components/BoardPreviewPanel.js'
 import { DailyDoubleHostPanel } from './components/DailyDoubleHostPanel.js'
@@ -20,6 +25,17 @@ import './host.css'
 
 const PIN_KEY = 'fj.hostPin'
 const PINS_KEY = 'fj.hostPins'
+
+const HIDDEN_SPACE_META: Record<
+  HiddenSpaceKind,
+  { icon: string; label: string; tone: 'bonus' | 'hazard' }
+> = {
+  coins: { icon: '🪙', label: 'Bonus Stash (+250 coins)', tone: 'bonus' },
+  freeCard: { icon: '🎁', label: 'Free Card', tone: 'bonus' },
+  tax: { icon: '💸', label: 'Tax Hazard (-$200)', tone: 'hazard' },
+  sticky: { icon: '❄️', label: 'Sticky Buzzer / ½ Bet', tone: 'hazard' },
+  robinHood: { icon: '🏹', label: 'Robin Hood (+200 coins to last place)', tone: 'hazard' },
+}
 
 type HostPins = {
   r1: string[]
@@ -535,27 +551,101 @@ export default function Host() {
                 <div className="head" title={c.title}>{c.title}</div>
                 {c.clues.map((q, row) => {
                   const isCursor = state.cursor.cat === col && state.cursor.clue === row
+                  const trap = !q.played
+                    ? (state.traps ?? []).find(
+                        (t) => t.round === state.round && t.cat === col && t.clue === row,
+                      )
+                    : undefined
+                  const space =
+                    !q.played && !trap && state.settings.boardSpaces && q.hiddenSpace
+                      ? HIDDEN_SPACE_META[q.hiddenSpace]
+                      : null
+                  const tileTitle = trap
+                    ? `${SHOP_BY_ID[trap.kind].name} planted by ${trap.byName}`
+                    : space
+                      ? `Hidden space: ${space.label}`
+                      : q.dailyDouble && !q.played
+                        ? 'Daily Double'
+                        : undefined
                   return (
                     <button
                       key={row}
-                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}${q.dailyDouble && !q.played ? ' dd-mark' : ''}`}
+                      className={`sq${q.played ? ' played' : ''}${isCursor ? ' cursor' : ''}${q.dailyDouble && !q.played ? ' dd-mark' : ''}${trap ? ' has-trap' : ''}${space ? ` has-${space.tone}` : ''}`}
                       disabled={q.played}
+                      title={tileTitle}
                       onClick={() => {
                         send({ t: 'cursor:set', cat: col, clue: row })
                         send({ t: 'cursor:select' })
                       }}
                     >
-                      {q.played
-                        ? '—'
-                        : isWager
-                          ? `${row + 1}★`
-                          : `$${q.value}${q.dailyDouble ? '★' : ''}`}
+                      <span className="sq-val">
+                        {q.played
+                          ? '—'
+                          : isWager
+                            ? `${row + 1}★`
+                            : `$${q.value}${q.dailyDouble ? '★' : ''}`}
+                      </span>
+                      {trap && (
+                        <span className="sq-tag trap" aria-label={tileTitle}>
+                          {SHOP_BY_ID[trap.kind].icon}
+                        </span>
+                      )}
+                      {space && (
+                        <span className={`sq-tag ${space.tone}`} aria-label={tileTitle}>
+                          {space.icon}
+                        </span>
+                      )}
                     </button>
                   )
                 })}
               </div>
             ))}
           </div>
+          {(() => {
+            const roundTraps = (state.traps ?? []).filter((t) => {
+              if (t.round !== state.round) return false
+              const q = board[t.cat]?.clues[t.clue]
+              return !!q && !q.played
+            })
+            const hiddenSpacesCount = state.settings.boardSpaces
+              ? board.reduce(
+                  (sum, c) => sum + c.clues.filter((q) => !q.played && q.hiddenSpace).length,
+                  0,
+                )
+              : 0
+            if (roundTraps.length === 0 && hiddenSpacesCount === 0) return null
+            return (
+              <div className="board-intel">
+                {roundTraps.length > 0 && (
+                  <div className="intel-row">
+                    <span className="intel-label">Armed Traps:</span>
+                    <div className="intel-chips">
+                      {roundTraps.map((t, i) => {
+                        const catTitle = board[t.cat]?.title ?? `Col ${t.cat + 1}`
+                        const sqVal = isWager
+                          ? `${t.clue + 1}★`
+                          : `$${board[t.cat]?.clues[t.clue]?.value ?? ''}`
+                        const meta = SHOP_BY_ID[t.kind]
+                        return (
+                          <span key={`${t.cat}-${t.clue}-${i}`} className="intel-chip trap">
+                            {meta.icon} {t.byName} · {catTitle} {sqVal}
+                          </span>
+                        )
+                      })}
+                    </div>
+                  </div>
+                )}
+                {hiddenSpacesCount > 0 && (
+                  <div className="intel-row">
+                    <span className="intel-label">Hidden Tiles ({hiddenSpacesCount}):</span>
+                    <span className="intel-legend">
+                      🪙 +250 · 🎁 Free Card · 💸 -$200 · ❄️ Sticky · 🏹 Robin Hood
+                    </span>
+                  </div>
+                )}
+              </div>
+            )
+          })()}
           {state.phase === 'roundEnd' && (
             <button
               className="advance"

@@ -23,7 +23,6 @@ export function DailyDoubleCard({
   players,
   lastSkippedIds,
   powersEnabled,
-  onPlaySound,
   send,
 }: {
   dd: DailyDoubleState
@@ -39,7 +38,6 @@ export function DailyDoubleCard({
   players: Player[]
   lastSkippedIds: string[]
   powersEnabled: boolean
-  onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
   const isMine = dd.playerId === me.id
@@ -113,7 +111,6 @@ export function DailyDoubleCard({
                 gameMode="classic"
                 lockedOut={false}
                 ddPlayerId={dd.playerId}
-                onPlaySound={onPlaySound}
                 send={send}
               />
             )}
@@ -150,7 +147,6 @@ export function DailyDoubleCard({
               gameMode="classic"
               lockedOut={!isMine}
               ddPlayerId={dd.playerId}
-              onPlaySound={onPlaySound}
               send={send}
             />
           )}

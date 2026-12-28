@@ -23,7 +23,6 @@ export function ShopDrawer({
   gameMode,
   mysteryReveal,
   onDismissMystery,
-  onPlaySound,
   onClose,
   send,
 }: {
@@ -31,7 +30,6 @@ export function ShopDrawer({
   gameMode: GameMode
   mysteryReveal: { id: string; cards: PowerUpKind[] } | null
   onDismissMystery: () => void
-  onPlaySound: () => void
   onClose: () => void
   send: (m: ClientMsg) => void
 }) {
@@ -44,7 +42,6 @@ export function ShopDrawer({
 
   const handleBuy = (item: ShopItem) => {
     if (coins < item.cost || handFull) return
-    onPlaySound()
     send({ t: 'shop:buy', playerId: me.id, itemId: item.id })
   }
 

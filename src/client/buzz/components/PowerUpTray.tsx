@@ -38,7 +38,6 @@ export function PowerUpTray({
   gameMode,
   lockedOut,
   ddPlayerId,
-  onPlaySound,
   send,
 }: {
   me: Player
@@ -49,7 +48,6 @@ export function PowerUpTray({
   gameMode: GameMode
   lockedOut: boolean
   ddPlayerId: string | null
-  onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
   const [pickingKind, setPickingKind] = useState<PickerKind | null>(null)
@@ -156,7 +154,6 @@ export function PowerUpTray({
               : '🃏 Power-Up Cards'
 
   const fire = (kind: PowerUpKind, opts?: { targetId?: string; shift?: 'up' | 'down' }) => {
-    onPlaySound()
     setPickingKind(null)
     send({
       t: 'power:use',
