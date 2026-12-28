@@ -3,14 +3,12 @@ import type { ScoringModifiers } from '../../shared/rules.js'
 import {
   ALL_POWER_KINDS,
   drawMysteryCards,
-  FREEZE_POWER_MS,
   HAZARD_FREEZE_MS,
   HAZARD_TAX_CASH,
   MAX_HAND_SIZE,
   SHOP_BY_ID,
   startingCoins,
   totalHandCount,
-  TRAP_STEAL_CASH,
 } from '../../shared/shop.js'
 import type { Category, Cursor, HiddenSpaceKind, Player } from '../../shared/types.js'
 import {
@@ -196,29 +194,45 @@ export const openClueAt = (
     })
   }
 
-  // 1. Check for a secret player-planted 💣 Board Trap on this square (triggers on opponents only).
+  // 1. Check for a secret player-planted Board Trap on this square (triggers on opponents only).
   const trapIdx = s.traps.findIndex(
     (t) => t.round === s.round && t.cat === at.cat && t.clue === at.clue,
   )
-  if (trapIdx >= 0 && picker && s.traps[trapIdx]!.byId !== picker.id) {
+  if (trapIdx >= 0) {
     const trap = s.traps.splice(trapIdx, 1)[0]!
-    const owner = s.players.find((p) => p.id === trap.byId)
-    picker.score -= TRAP_STEAL_CASH
-    if (owner) owner.score += TRAP_STEAL_CASH
-    if (s.gameMode === 'wager') {
-      if (!s.cluePowers.halved.includes(picker.id)) s.cluePowers.halved.push(picker.id)
-      banners.push({
-        icon: '💣',
-        text: `TRAP! ${trap.byName} stole $${TRAP_STEAL_CASH} from ${picker.name} & halved their bet!`,
-        tone: 'mischief',
-      })
-    } else {
-      s.cluePowers.freezeOnOpen = { ...(s.cluePowers.freezeOnOpen ?? {}), [picker.id]: FREEZE_POWER_MS }
-      banners.push({
-        icon: '💣',
-        text: `TRAP! ${trap.byName} stole $${TRAP_STEAL_CASH} from ${picker.name} & froze their buzzer 3s!`,
-        tone: 'mischief',
-      })
+    if (picker && trap.byId !== picker.id) {
+      const owner = s.players.find((p) => p.id === trap.byId)
+      if (trap.kind === 'trapFreeze') {
+        if (!s.cluePowers.skipped.includes(picker.id)) s.cluePowers.skipped.push(picker.id)
+        banners.push({
+          icon: '🪤',
+          text: `FREEZE TRAP! ${trap.byName} froze out ${picker.name} for this clue!`,
+          tone: 'mischief',
+        })
+      } else if (trap.kind === 'trapSteal') {
+        const steal = picker.score > 0 ? Math.round(picker.score * 0.25) : 0
+        picker.score -= steal
+        if (owner) owner.score += steal
+        banners.push({
+          icon: '🏴‍☠️',
+          text:
+            steal > 0
+              ? `HEIST TRAP! ${trap.byName} stole 25% ($${steal.toLocaleString()}) from ${picker.name}!`
+              : `HEIST TRAP! ${trap.byName}'s 25% trap sprung on ${picker.name} (empty pockets)!`,
+          tone: 'mischief',
+        })
+      } else {
+        const loss = picker.score > 0 ? Math.round(picker.score * 0.5) : 0
+        picker.score -= loss
+        banners.push({
+          icon: '💥',
+          text:
+            loss > 0
+              ? `WIPEOUT TRAP! ${picker.name} hit ${trap.byName}'s trap and lost 50% (-$${loss.toLocaleString()})!`
+              : `WIPEOUT TRAP! ${picker.name} hit ${trap.byName}'s 50% trap with $0 to lose!`,
+          tone: 'mischief',
+        })
+      }
     }
   }
 
@@ -314,7 +328,11 @@ export const openClueAt = (
       responseBy: {},
       marks: {},
     }
-  } else if (clue.dailyDouble && s.players.length > 0) {
+  } else if (
+    clue.dailyDouble &&
+    s.players.length > 0 &&
+    !(picker && s.cluePowers.skipped.includes(picker.id))
+  ) {
     s.wagerClue = null
     s.dailyDouble = {
       stage: 'wager',
@@ -337,7 +355,7 @@ export const openClueAt = (
     s.buzzer = {
       open: s.autoOpenBuzzers,
       winnerId: null,
-      lockedOut: [],
+      lockedOut: [...s.cluePowers.skipped],
       frozenUntil: initialFreezes,
       frozenBy: {},
     }

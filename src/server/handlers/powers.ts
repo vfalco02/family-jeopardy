@@ -1,6 +1,6 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../../shared/protocol.js'
-import { FREEZE_POWER_MS } from '../../shared/shop.js'
+import { FREEZE_POWER_MS, isTrapKind } from '../../shared/shop.js'
 import { activeBoard, wagerClueCap, wagerClueMin } from '../../shared/types.js'
 import { drawReplacementClue } from '../bank.js'
 import {
@@ -25,7 +25,7 @@ export const handlePowers = (
   if (!powersEnabledForMode(s)) return false
   if (s.wagerClue && (s.wagerClue.stage === 'judge' || s.wagerClue.stage === 'results')) return false
   // Board-level cards use power:trap and power:hijack instead.
-  if (msg.kind === 'trap' || msg.kind === 'hijack') return false
+  if (isTrapKind(msg.kind) || msg.kind === 'hijack') return false
 
   const player = s.players.find((p) => p.id === msg.playerId)
   if (!player) return false

@@ -237,7 +237,10 @@ export default function Buzz() {
   const classicPowersOn = state.settings?.classicPowerUps ?? true
   const shopEnabled = state.gameMode === 'wager' || classicPowersOn
   const handCount = totalHandCount(me.powerUps)
-  const trapCount = me.powerUps?.trap ?? 0
+  const trapFreezeCount = me.powerUps?.trapFreeze ?? 0
+  const trapStealCount = me.powerUps?.trapSteal ?? 0
+  const trapHalveCount = me.powerUps?.trapHalve ?? 0
+  const anyTrapCount = trapFreezeCount + trapStealCount + trapHalveCount
   const hijackCount = me.powerUps?.hijack ?? 0
   const heldKinds = ALL_POWER_KINDS.filter((k) => (me.powerUps?.[k] ?? 0) > 0)
   const showBoardShop =
@@ -252,7 +255,7 @@ export default function Buzz() {
   const pendingFreezeMs = state.cluePowers?.freezeOnOpen?.[me.id] ?? 0
   const freezeEnabled = state.settings?.earlyBuzzFreeze ?? true
   const freezeMs = state.settings?.freezeMs ?? EARLY_BUZZ_FREEZE_MS
-  const freezeRemainingMs = freezeEnabled ? Math.max(0, frozenUntil - (freezeNow + serverOffset)) : 0
+  const freezeRemainingMs = Math.max(0, frozenUntil - (freezeNow + serverOffset))
   const isFrozen = freezeRemainingMs > 0
   const myMembers = onlineMembers[me.id] ?? []
   const myMembersText = formatMembers(myMembers)
@@ -565,18 +568,42 @@ export default function Buzz() {
 
           {showBoardShop && (
             <div className="board-shop-panel">
-              {canBoardTactics && (trapCount > 0 || hijackCount > 0) && (
+              {canBoardTactics && (anyTrapCount > 0 || hijackCount > 0) && (
                 <div className="board-tactics-row">
-                  {trapCount > 0 && (
+                  {trapFreezeCount > 0 && (
                     <button
                       type="button"
-                      className="tactic-btn trap"
+                      className="tactic-btn trap trap-freeze"
                       onClick={() => {
                         playTapSound()
-                        setBoardPicker('trap')
+                        setBoardPicker('trapFreeze')
                       }}
                     >
-                      💣 Plant Trap ({trapCount})
+                      🪤 Freeze Trap ({trapFreezeCount})
+                    </button>
+                  )}
+                  {trapStealCount > 0 && (
+                    <button
+                      type="button"
+                      className="tactic-btn trap trap-steal"
+                      onClick={() => {
+                        playTapSound()
+                        setBoardPicker('trapSteal')
+                      }}
+                    >
+                      🏴‍☠️ Steal 25% ({trapStealCount})
+                    </button>
+                  )}
+                  {trapHalveCount > 0 && (
+                    <button
+                      type="button"
+                      className="tactic-btn trap trap-halve"
+                      onClick={() => {
+                        playTapSound()
+                        setBoardPicker('trapHalve')
+                      }}
+                    >
+                      💥 Lose 50% ({trapHalveCount})
                     </button>
                   )}
                   {hijackCount > 0 && (

@@ -1316,6 +1316,9 @@ input {
 }
 
 .tactic-btn.trap { background: var(--orange); }
+.tactic-btn.trap-freeze { background: var(--cyan); }
+.tactic-btn.trap-steal { background: var(--orange); }
+.tactic-btn.trap-halve { background: var(--red); color: #fff; }
 .tactic-btn.hijack { background: var(--pink); }
 
 .tactic-btn:active:not(:disabled) {
@@ -1714,6 +1717,9 @@ input {
 }
 
 .board-picker-modal.trap { border-color: var(--orange); }
+.board-picker-modal.trapFreeze { border-color: var(--cyan); }
+.board-picker-modal.trapSteal { border-color: var(--orange); }
+.board-picker-modal.trapHalve { border-color: var(--red); }
 .board-picker-modal.hijack { border-color: var(--pink); }
 
 .mini-board-grid {

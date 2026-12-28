@@ -25,7 +25,7 @@ export const publicView = (s: GameState, forPlayerId?: string | null): PublicSta
   const myTraps = forPlayerId
     ? (traps ?? [])
         .filter((t) => t.round === s.round && t.byId === forPlayerId)
-        .map(({ cat, clue }) => ({ cat, clue }))
+        .map(({ cat, clue, kind }) => ({ cat, clue, kind }))
     : []
   const myMystery = forPlayerId ? (lastMysteryDraw?.[forPlayerId] ?? null) : null
 

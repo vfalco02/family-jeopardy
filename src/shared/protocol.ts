@@ -8,6 +8,7 @@ import type {
   GameState,
   PowerUpKind,
   PublicState,
+  TrapKind,
 } from './types.js'
 
 export type ClientMsg =
@@ -45,8 +46,8 @@ export type ClientMsg =
   | { t: 'power:use'; playerId: string; kind: PowerUpKind; targetId?: string; shift?: 'up' | 'down' }
   /** Buy a power-up, sabotage, or Mystery Box from the Brawl Coin Shop. */
   | { t: 'shop:buy'; playerId: string; itemId: ShopItemId }
-  /** Secretly plant a 💣 Board Trap on an unplayed square in the current round. */
-  | { t: 'power:trap'; playerId: string; cat: number; clue: number }
+  /** Secretly plant a tiered Board Trap on an unplayed square (overrides any existing trap or hidden space). */
+  | { t: 'power:trap'; playerId: string; cat: number; clue: number; kind: TrapKind }
   /** Play 🔀 Hijack Pick on the board screen to open any unplayed square immediately. */
   | { t: 'power:hijack'; playerId: string; cat: number; clue: number }
   /** Lock in a player/team's bet on the open clue in Wager Mode. */

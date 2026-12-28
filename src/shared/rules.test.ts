@@ -147,12 +147,16 @@ describe('shared rules & helpers', () => {
       playerId: 'p1',
       itemId: 'mystery',
     })
-    assert.deepEqual(parseClientMsg({ t: 'power:trap', playerId: 'p1', cat: 2, clue: 3 }), {
-      t: 'power:trap',
-      playerId: 'p1',
-      cat: 2,
-      clue: 3,
-    })
+    assert.deepEqual(
+      parseClientMsg({ t: 'power:trap', playerId: 'p1', cat: 2, clue: 3, kind: 'trapSteal' }),
+      {
+        t: 'power:trap',
+        playerId: 'p1',
+        cat: 2,
+        clue: 3,
+        kind: 'trapSteal',
+      },
+    )
     assert.deepEqual(parseClientMsg({ t: 'power:hijack', playerId: 'p1', cat: 0, clue: 4 }), {
       t: 'power:hijack',
       playerId: 'p1',

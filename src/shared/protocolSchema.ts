@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import type { ClientMsg } from './protocol.js'
 
+const trapKind = z.enum(['trapFreeze', 'trapSteal', 'trapHalve'])
 const powerUpKind = z.enum([
   'hint',
   'freeze',
@@ -9,7 +10,9 @@ const powerUpKind = z.enum([
   'swap',
   'halve',
   'double',
-  'trap',
+  'trapFreeze',
+  'trapSteal',
+  'trapHalve',
   'hijack',
   'skip',
 ])
@@ -21,7 +24,9 @@ const shopItemId = z.enum([
   'swap',
   'halve',
   'double',
-  'trap',
+  'trapFreeze',
+  'trapSteal',
+  'trapHalve',
   'hijack',
   'skip',
   'mystery',
@@ -86,7 +91,13 @@ const otherMsgSchema = z.discriminatedUnion('t', [
     shift: z.enum(['up', 'down']).optional(),
   }),
   z.object({ t: z.literal('shop:buy'), playerId: z.string(), itemId: shopItemId }),
-  z.object({ t: z.literal('power:trap'), playerId: z.string(), cat: z.number(), clue: z.number() }),
+  z.object({
+    t: z.literal('power:trap'),
+    playerId: z.string(),
+    cat: z.number(),
+    clue: z.number(),
+    kind: trapKind,
+  }),
   z.object({ t: z.literal('power:hijack'), playerId: z.string(), cat: z.number(), clue: z.number() }),
   z.object({
     t: z.literal('wager:bet'),

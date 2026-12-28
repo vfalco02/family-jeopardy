@@ -74,26 +74,37 @@ export const handleShop = (
       const player = s.players.find((p) => p.id === msg.playerId)
       if (!player) return false
       const inv = sanitizePowers(player.powerUps, player.junior)
-      if (inv.trap <= 0) return false
+      if ((inv[msg.kind] ?? 0) <= 0) return false
       const clue = clueAt(s, { cat: msg.cat, clue: msg.clue })
       if (!clue || clue.played) return false
-      // Max 1 trap per square.
+      // Don't let a player accidentally waste the exact same trap on a square they already trapped with it.
       if (
         s.traps.some(
-          (t) => t.round === s.round && t.cat === msg.cat && t.clue === msg.clue,
+          (t) =>
+            t.round === s.round &&
+            t.cat === msg.cat &&
+            t.clue === msg.clue &&
+            t.byId === player.id &&
+            t.kind === msg.kind,
         )
       ) {
         return false
       }
       ctx.snapshot()
-      inv.trap -= 1
+      inv[msg.kind] -= 1
       player.powerUps = inv
+      // Override any existing trap or hidden board space on this square.
+      s.traps = s.traps.filter(
+        (t) => !(t.round === s.round && t.cat === msg.cat && t.clue === msg.clue),
+      )
+      if (clue.hiddenSpace) delete clue.hiddenSpace
       s.traps.push({
         round: s.round,
         cat: msg.cat,
         clue: msg.clue,
         byId: player.id,
         byName: player.name,
+        kind: msg.kind,
       })
       return true
     }

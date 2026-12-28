@@ -1,4 +1,4 @@
-import type { GameMode, PowerInventory, PowerUpKind } from './types.js'
+import type { GameMode, PowerInventory, PowerUpKind, TrapKind } from './types.js'
 
 export type ShopItemId = PowerUpKind | 'mystery'
 export type ShopTier = 'low' | 'mid' | 'high' | 'top' | 'mystery'
@@ -27,10 +27,14 @@ export const CORRECT_BONUS_COINS = 125
 export const HALFTIME_COINS = 150
 export const JUNIOR_HALFTIME_COINS = 250
 export const LAST_PLACE_BOOST_COINS = 400
-export const TRAP_STEAL_CASH = 200
 export const HAZARD_TAX_CASH = 200
 export const FREEZE_POWER_MS = 3000
 export const HAZARD_FREEZE_MS = 2500
+
+export const TRAP_KINDS: TrapKind[] = ['trapFreeze', 'trapSteal', 'trapHalve']
+
+export const isTrapKind = (kind: string): kind is TrapKind =>
+  kind === 'trapFreeze' || kind === 'trapSteal' || kind === 'trapHalve'
 
 export const ALL_POWER_KINDS: PowerUpKind[] = [
   'hint',
@@ -40,7 +44,9 @@ export const ALL_POWER_KINDS: PowerUpKind[] = [
   'swap',
   'halve',
   'double',
-  'trap',
+  'trapFreeze',
+  'trapSteal',
+  'trapHalve',
   'hijack',
   'skip',
 ]
@@ -132,6 +138,18 @@ export const SHOP_CATALOG: ShopItem[] = [
     timingClassic: 'Anytime on clue',
   },
   {
+    id: 'trapFreeze',
+    icon: '🪤',
+    name: 'Freeze Trap',
+    short: 'Trap: sit out',
+    help: 'Secretly trap an unplayed tile (overrides any existing trap or hidden space). First rival who picks it is frozen out for that clue!',
+    cost: 500,
+    tier: 'mid',
+    group: 'board',
+    timingWager: 'On board screen',
+    timingClassic: 'On board screen',
+  },
+  {
     id: 'double',
     icon: '🔥',
     name: '2× Double',
@@ -144,24 +162,24 @@ export const SHOP_CATALOG: ShopItem[] = [
     timingClassic: 'Before anyone buzzes',
   },
   {
-    id: 'trap',
-    icon: '💣',
-    name: 'Board Trap',
-    short: 'Trap a tile',
-    help: 'Secretly booby-trap an unplayed board square! First opponent who picks it loses $200 to you + suffers a Freeze/Halve.',
-    cost: 650,
-    tier: 'high',
-    group: 'board',
-    timingWager: 'On board screen',
-    timingClassic: 'On board screen',
-  },
-  {
     id: 'hijack',
     icon: '🔀',
     name: 'Hijack Pick',
     short: 'Steal pick',
     help: 'Override whoever is picking and immediately open any unplayed square you choose!',
     cost: 700,
+    tier: 'high',
+    group: 'board',
+    timingWager: 'On board screen',
+    timingClassic: 'On board screen',
+  },
+  {
+    id: 'trapSteal',
+    icon: '🏴‍☠️',
+    name: 'Steal 25% Trap',
+    short: 'Trap: steal 25%',
+    help: 'Secretly trap an unplayed tile (overrides any existing trap or hidden space). First rival who picks it hands over 25% of their score to you!',
+    cost: 750,
     tier: 'high',
     group: 'board',
     timingWager: 'On board screen',
@@ -178,6 +196,18 @@ export const SHOP_CATALOG: ShopItem[] = [
     group: 'mischief',
     timingWager: 'Before clue reveals',
     timingClassic: 'Before anyone buzzes',
+  },
+  {
+    id: 'trapHalve',
+    icon: '💥',
+    name: 'Lose 50% Trap',
+    short: 'Trap: wipe 50%',
+    help: 'Secretly trap an unplayed tile (overrides any existing trap or hidden space). First rival who picks it loses 50% of their entire score!',
+    cost: 950,
+    tier: 'top',
+    group: 'board',
+    timingWager: 'On board screen',
+    timingClassic: 'On board screen',
   },
 ]
 
@@ -196,7 +226,9 @@ export const emptyPowers = (): PowerInventory => ({
   swap: 0,
   halve: 0,
   double: 0,
-  trap: 0,
+  trapFreeze: 0,
+  trapSteal: 0,
+  trapHalve: 0,
   hijack: 0,
   skip: 0,
 })
@@ -216,8 +248,8 @@ export const startingCoins = (junior?: boolean): number =>
  */
 export const drawMysteryCards = (mode: GameMode, rng = Math.random): PowerUpKind[] => {
   const low: PowerUpKind[] = mode === 'wager' ? ['hint', 'valueShift'] : ['hint', 'freeze', 'valueShift']
-  const mid: PowerUpKind[] = ['shield', 'swap', 'halve']
-  const high: PowerUpKind[] = ['double', 'trap', 'hijack', 'skip']
+  const mid: PowerUpKind[] = ['shield', 'swap', 'halve', 'trapFreeze']
+  const high: PowerUpKind[] = ['double', 'hijack', 'trapSteal', 'skip', 'trapHalve']
   const pick = (arr: PowerUpKind[]) => arr[Math.floor(rng() * arr.length)]!
 
   const r = rng()

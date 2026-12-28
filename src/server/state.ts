@@ -3,6 +3,7 @@ import type { ClientMsg } from '../shared/protocol.js'
 import {
   CLUE_PARTICIPATION_COINS,
   CORRECT_BONUS_COINS,
+  isTrapKind,
   JUNIOR_PARTICIPATION_COINS,
   startingCoins,
 } from '../shared/shop.js'
@@ -130,7 +131,10 @@ export class Game {
       wagerClue: state.wagerClue ?? null,
       cluePowers: state.cluePowers ?? null,
       lastSkippedIds: state.lastSkippedIds ?? [],
-      traps: state.traps ?? [],
+      traps: (state.traps ?? []).map((t) => ({
+        ...t,
+        kind: isTrapKind(t.kind) ? t.kind : 'trapSteal',
+      })),
       boardBanner: state.boardBanner ?? null,
       lastMysteryDraw: state.lastMysteryDraw ?? {},
       pickHijacked: state.pickHijacked ?? false,

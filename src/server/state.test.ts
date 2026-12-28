@@ -206,24 +206,67 @@ describe('Game state machine', () => {
     assert.ok((publicView(g.state, dad!.id).myMystery?.cards.length ?? 0) >= 1)
     assert.equal(publicView(g.state, mom!.id).myMystery, null)
 
-    // Plant a secret 💣 Board Trap on (1, 1)
-    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'trap' }, 'player'), true)
-    assert.equal(g.apply({ t: 'power:trap', playerId: dad!.id, cat: 1, clue: 1 }, 'player'), true)
-    assert.deepEqual(publicView(g.state, dad!.id).myTraps, [{ cat: 1, clue: 1 }])
+    // Give Mom $2,000 so percentage traps have real numbers to test
+    g.apply({ t: 'score:adjust', id: mom!.id, delta: 2000 }, 'host')
+
+    // Plant a secret 🏴‍☠️ Steal 25% Trap on (1, 1) — first seed a hidden space & rival trap to verify override!
+    g.state.rounds[0]![1]!.clues[1]!.hiddenSpace = 'coins'
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'trapFreeze' }, 'player'), true)
+    assert.equal(
+      g.apply({ t: 'power:trap', playerId: mom!.id, cat: 1, clue: 1, kind: 'trapFreeze' }, 'player'),
+      true,
+    )
+    assert.equal(g.state.rounds[0]![1]!.clues[1]!.hiddenSpace, undefined) // hidden space overridden!
+
+    // Dad plants Steal 25% Trap on (1, 1), overriding Mom's Freeze Trap!
+    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'trapSteal' }, 'player'), true)
+    assert.equal(
+      g.apply({ t: 'power:trap', playerId: dad!.id, cat: 1, clue: 1, kind: 'trapSteal' }, 'player'),
+      true,
+    )
+    assert.deepEqual(publicView(g.state, dad!.id).myTraps, [{ cat: 1, clue: 1, kind: 'trapSteal' }])
     assert.deepEqual(publicView(g.state, mom!.id).myTraps, [])
     assert.deepEqual(publicView(g.state, null).myTraps, [])
 
-    // When Mom picks (1, 1), trap steals $200 to Dad and queues 3s buzzer freeze on Mom!
+    // When Mom picks (1, 1), Dad's Heist Trap steals 25% of $2,000 ($500) to Dad!
     g.state.pickerId = mom!.id
     g.apply({ t: 'cursor:set', cat: 1, clue: 1 }, 'host')
     assert.equal(g.apply({ t: 'cursor:select' }, 'host'), true)
-    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 200)
-    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, -200)
-    assert.ok(g.state.boardBanner?.text.includes('TRAP'))
-    // Opening buzzers applies the queued 3s freeze even though earlyBuzzFreeze is false
+    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 500)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, 1500)
+    assert.ok(g.state.boardBanner?.text.includes('HEIST TRAP'))
+    g.apply({ t: 'pass' }, 'host')
+    g.apply({ t: 'pass' }, 'host')
+
+    // Type 1: 🪤 Freeze Trap locks out the picker for the entire clue!
+    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'trapFreeze' }, 'player'), true)
+    assert.equal(
+      g.apply({ t: 'power:trap', playerId: dad!.id, cat: 1, clue: 2, kind: 'trapFreeze' }, 'player'),
+      true,
+    )
+    g.state.pickerId = mom!.id
+    g.apply({ t: 'cursor:set', cat: 1, clue: 2 }, 'host')
+    assert.equal(g.apply({ t: 'cursor:select' }, 'host'), true)
+    assert.ok(g.state.cluePowers?.skipped.includes(mom!.id))
+    assert.ok(g.state.boardBanner?.text.includes('FREEZE TRAP'))
     assert.equal(g.apply({ t: 'buzz:open' }, 'host'), true)
     assert.equal(g.apply({ t: 'buzz', playerId: mom!.id }, 'player'), false)
     assert.equal(g.apply({ t: 'buzz', playerId: dad!.id }, 'player'), true)
+    g.apply({ t: 'pass' }, 'host')
+    g.apply({ t: 'pass' }, 'host')
+
+    // Type 3: 💥 Lose 50% Trap wipes 50% of picker's score!
+    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'trapHalve' }, 'player'), true)
+    assert.equal(
+      g.apply({ t: 'power:trap', playerId: dad!.id, cat: 1, clue: 3, kind: 'trapHalve' }, 'player'),
+      true,
+    )
+    g.state.pickerId = mom!.id // Mom currently has $1,500 -> loses $750 -> $750
+    g.apply({ t: 'cursor:set', cat: 1, clue: 3 }, 'host')
+    assert.equal(g.apply({ t: 'cursor:select' }, 'host'), true)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, 750)
+    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 500)
+    assert.ok(g.state.boardBanner?.text.includes('WIPEOUT TRAP'))
     g.apply({ t: 'pass' }, 'host')
     g.apply({ t: 'pass' }, 'host')
 

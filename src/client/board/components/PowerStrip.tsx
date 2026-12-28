@@ -36,12 +36,28 @@ export const powerToastText = (
         text: `${ev.byName} made ${ev.targetName ?? 'opponent'} SIT OUT!`,
         tone: 'mischief',
       }
-    case 'trap':
+    case 'trapFreeze':
       return {
-        icon: '💣',
+        icon: '🪤',
         text: ev.detail
-          ? `${ev.byName} sprung a Board Trap! ${ev.detail}`
-          : `${ev.byName} sprung a Board Trap!`,
+          ? `${ev.byName} sprung a Freeze Trap! ${ev.detail}`
+          : `${ev.byName} sprung a Freeze Trap!`,
+        tone: 'mischief',
+      }
+    case 'trapSteal':
+      return {
+        icon: '🏴‍☠️',
+        text: ev.detail
+          ? `${ev.byName} sprung a Steal 25% Trap! ${ev.detail}`
+          : `${ev.byName} sprung a Steal 25% Trap!`,
+        tone: 'mischief',
+      }
+    case 'trapHalve':
+      return {
+        icon: '💥',
+        text: ev.detail
+          ? `${ev.byName} sprung a Lose 50% Trap! ${ev.detail}`
+          : `${ev.byName} sprung a Lose 50% Trap!`,
         tone: 'mischief',
       }
     case 'hijack':

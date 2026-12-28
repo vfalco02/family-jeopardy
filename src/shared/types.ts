@@ -38,6 +38,8 @@ export type CategoryLevel = 'family' | 'adult' | 'extreme'
 /** Host-selected game difficulty filter ('all' mixes every bucket). */
 export type GameDifficulty = 'all' | CategoryLevel
 
+export type TrapKind = 'trapFreeze' | 'trapSteal' | 'trapHalve'
+
 export type PowerUpKind =
   | 'hint'
   | 'freeze'
@@ -46,7 +48,7 @@ export type PowerUpKind =
   | 'swap'
   | 'halve'
   | 'double'
-  | 'trap'
+  | TrapKind
   | 'hijack'
   | 'skip'
 
@@ -61,7 +63,9 @@ export const STANDARD_POWERS: PowerInventory = {
   swap: 0,
   halve: 0,
   double: 0,
-  trap: 0,
+  trapFreeze: 0,
+  trapSteal: 0,
+  trapHalve: 0,
   hijack: 0,
   skip: 0,
 }
@@ -89,6 +93,7 @@ export type BoardTrap = {
   clue: number
   byId: string
   byName: string
+  kind: TrapKind
 }
 
 /** Public announcement banner on the TV (power-up, trap, hidden space, hijack, halftime boost). */
@@ -357,8 +362,8 @@ export type PublicState = Omit<
   revealedAnswer: string | null
   /** Private Wheel-of-Fortune hint pattern sent ONLY to a phone whose player/team used 💡 Hint on this clue. */
   myHint?: string | null
-  /** Coordinates of board traps planted by THIS player/team in the active round (private to owner). */
-  myTraps?: Cursor[]
+  /** Coordinates & trap types planted by THIS player/team in the active round (private to owner). */
+  myTraps?: (Cursor & { kind: TrapKind })[]
   /** Latest Mystery Box cards won by THIS player/team (private to buyer). */
   myMystery?: { id: string; cards: PowerUpKind[] } | null
 }
