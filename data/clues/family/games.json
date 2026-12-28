@@ -71,6 +71,109 @@
           "prompt": "One of the oldest board games still played today, this two-player race moves 15 checkers per side across 24 narrow triangles called points using dice and a doubling cube.",
           "answer": "Backgammon",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Players take turns dropping red or yellow discs down an upright plastic grid, racing to line up a row of the same color horizontally, vertically, or diagonally.",
+          "answer": "Connect Four",
+          "acceptable": [
+            "Connect 4"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Descended from an ancient Indian morality game teaching karma, this race to square 100 rewards good deeds with tall climbs and setbacks with slippery slides.",
+          "answer": "Chutes and Ladders",
+          "acceptable": [
+            "Snakes and Ladders"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pressing levers in the corners of a bright arena makes four chomping plastic river beasts lunge forward to gobble up rolling white marbles in this noisy kids' game.",
+          "answer": "Hungry Hungry Hippos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Asking yes-or-no traits like \"Does your character wear glasses?\" lets players flip down cardboard portraits until a single mystery face remains in this classic deduction game.",
+          "answer": "Guess Who?",
+          "acceptable": [
+            "Guess Who"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Armed only with paper, pencil, and zero spoken clues or written letters, teammates race a sand timer to decode wild sketches in this drawing party game.",
+          "answer": "Pictionary",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Using numbered cards instead of dice, this slide-filled Hasbro race lets you swap places or knock a rival's pawn all the way back to Start with an exaggerated apology.",
+          "answer": "Sorry!",
+          "acceptable": [
+            "Sorry"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "One of the oldest known families of games, this ancient two-row counting game has players scoop and sow seeds, pebbles, or glass beads between carved wooden pits.",
+          "answer": "Mancala",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famous for the tagline \"A minute to learn... a lifetime to master,\" this strategy game uses reversible black-and-white discs to trap and flip an opponent's row.",
+          "answer": "Othello",
+          "acceptable": [
+            "Reversi"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sales skyrocketed in May 1966 after Johnny Carson and Eva Gabor tangled themselves on a spotted floor mat during a live Tonight Show demo of this spinner-directed party game.",
+          "answer": "Twister",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Designed by Matt Leacock, this cooperative game teams players up as roles like Medic and Scientist to treat outbreaks and cure four color-coded global diseases before time runs out.",
+          "answer": "Pandemic",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning the 2018 Spiel des Jahres, this tile-drafting game casts players as artisans decorating the walls of the Royal Palace of Évora with vibrant Portuguese ceramic patterns.",
+          "answer": "Azul",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Two players secretly arrange 40 rank-marked army pieces—including Scouts, a Spy, and a powerful Marshal—trying to outmaneuver bombs and capture the opponent's hidden Flag.",
+          "answer": "Stratego",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With more than 2,500 years of documented history, this 19-by-19 grid game played with black and white stones challenges opponents to surround more open territory than each other.",
+          "answer": "Go",
+          "acceptable": [
+            "Weiqi",
+            "Baduk"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed by Elizabeth Hargrave and winner of the 2019 Kennerspiel des Jahres, this richly illustrated engine-building game lets players manage bird-filled wildlife preserves using food tokens and eggs.",
+          "answer": "Wingspan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented in 1970 by Israeli postmaster Mordecai Meirowitz, this code-breaking board game uses small black and white key pegs to score guesses against four hidden colored pegs.",
+          "answer": "Mastermind",
+          "acceptable": []
         }
       ]
     },
@@ -159,6 +262,130 @@
             "An elytra",
             "Elytras"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crafted from four blocks of sand and five piles of gunpowder, this bright red explosive block blasts open tunnels, mines, and giant craters.",
+          "answer": "TNT",
+          "acceptable": [
+            "Dynamite"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made by placing one piece of coal or charcoal directly above one stick, this simple light source keeps dark caves bright so hostile monsters won't spawn nearby.",
+          "answer": "Torch",
+          "acceptable": [
+            "Torches",
+            "A torch"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wearing robes that match jobs like librarian, farmer, or blacksmith, these big-nosed townsfolk trade emeralds for supplies and hurry indoors at sunset.",
+          "answer": "Villager",
+          "acceptable": [
+            "Villagers",
+            "A villager"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Crafted from three wool blocks and three wooden planks, this furniture skips the night and sets your respawn point—yet famously explodes if you try to use it in the Nether or the End.",
+          "answer": "Bed",
+          "acceptable": [
+            "Beds",
+            "A bed"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dropped by tall black Endermen, this dark green sphere lets you teleport wherever it lands when thrown, at the cost of a little health.",
+          "answer": "Ender pearl",
+          "acceptable": [
+            "An ender pearl",
+            "Ender pearls"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Drifting over lava seas in the Nether, this giant floating white mob lets out eerie wails and launches explosive fireballs from its mouth.",
+          "answer": "Ghast",
+          "acceptable": [
+            "Ghasts",
+            "A ghast"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Forged from gold ingots and ancient debris, this ultra-tough metal upgrades diamond gear at a smithing table—and won't burn up if you accidentally drop it in lava.",
+          "answer": "Netherite",
+          "acceptable": [
+            "Netherite ingot"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Summoned by placing four soul sand or soul soil blocks in a T-shape topped with three dark fortress-skeleton skulls, this three-headed floating boss blasts everything in sight.",
+          "answer": "The Wither",
+          "acceptable": [
+            "Wither"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Emerging from sculk-covered Deep Dark caverns when shriekers sound too many times, this hulking blind monster tracks players using vibrations and smell instead of sight.",
+          "answer": "The Warden",
+          "acceptable": [
+            "Warden"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Crafted from a chest sandwiched between two shells dropped by teleporting End City creatures, this colorful portable container keeps all its stored items inside even after you break it.",
+          "answer": "Shulker Box",
+          "acceptable": [
+            "Shulker boxes",
+            "A shulker box"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dropped by spell-casting Evokers in Woodland Mansions and raids, holding this golden winged charm saves you from a fatal hit with a burst of sparkles and brief protection.",
+          "answer": "Totem of Undying",
+          "acceptable": [
+            "A totem of undying"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Crafted from a Heart of the Sea surrounded by eight Nautilus Shells, this glowing core activates inside a prismarine frame underwater to grant breathing, vision, and faster mining beneath the waves.",
+          "answer": "Conduit",
+          "acceptable": [
+            "A conduit"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Born from a 2010 fan creepypasta about a default-skinned figure with blank white eyes, this legendary myth inspired Mojang's recurring patch-note gag claiming he had been removed yet again.",
+          "answer": "Herobrine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Removed in Java Edition Beta 1.8, this towering glitch-warped wall of terrain began roughly 12.5 million blocks from the center of older Minecraft worlds.",
+          "answer": "The Far Lands",
+          "acceptable": [
+            "Far Lands"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dressed in a teal shirt and blue pants, this blocky default Minecraft hero was played on the big screen by Jack Black in 2025.",
+          "answer": "Steve",
+          "acceptable": [
+            "Minecraft Steve"
+          ]
         }
       ]
     },
@@ -230,6 +457,100 @@
           "difficulty": 5,
           "prompt": "Made by the tiny Adelaide studio Team Cherry, this atmospheric 2017 indie game sends a silent bug beneath Dirtmouth into the ruined kingdom of Hallownest.",
           "answer": "Hollow Knight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Launched on mobile phones in 2009, this slingshot physics hit lets you fling red, yellow, and black feathered heroes at shaky towers built by green pigs.",
+          "answer": "Angry Birds",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this colorful 2012 endless runner, you dodge oncoming trains and hop across rooftops collecting coins while fleeing a grumpy inspector and his dog.",
+          "answer": "Subway Surfers",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First released by Ubisoft on the Wii in 2009, this upbeat party series challenges players to mirror choreographed moves on screen to pop hits for high scores.",
+          "answer": "Just Dance",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Peashooters, Sunflowers, and Wall-nuts defend your front lawn from brain-hungry undead in this cheeky 2009 tower-defense classic from PopCap.",
+          "answer": "Plants vs. Zombies",
+          "acceptable": [
+            "PvZ"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by Vietnamese developer Dong Nguyen in 2013, this ultra-simple one-tap mobile sensation sent a pixelated flyer threading green pipes before its creator pulled it from app stores in 2014.",
+          "answer": "Flappy Bird",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Released in 2011, this mobile chase game has you swipe to turn, jump, and slide along crumbling jungle ruins while escaping pursuing demonic monkeys.",
+          "answer": "Temple Run",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Honking at gardeners, swiping keys, and ruining a peaceful English village picnic are all on your to-do list as a naughty waterfowl in this 2019 hit from Melbourne studio House House.",
+          "answer": "Untitled Goose Game",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this frantic 2016 couch co-op game, up to four chefs chop, fry, and plate orders before timers expire inside hazard-filled kitchens on moving trucks and pirate ships.",
+          "answer": "Overcooked",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often nicknamed a 2D sandbox cousin to Minecraft, this 2011 adventure lets you tunnel underground, build towns, and battle giant bosses like the Eye of Cthulhu.",
+          "answer": "Terraria",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This acclaimed 2018 indie platformer stars Madeline, an anxious hiker who air-dashes past spikes and collects strawberries while climbing a mystical Canadian mountain.",
+          "answer": "Celeste",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inspired by M.C. Escher's impossible staircases, this serene 2014 mobile puzzle game guides silent princess Ida across shifting optical-illusion towers.",
+          "answer": "Monument Valley",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Starring a charming white-and-blue robotic mascot rescuing crewmates across playful worlds, this 2024 platformer won Game of the Year at The Game Awards.",
+          "answer": "Astro Bot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Beloved by real-world rocket scientists and curious kids alike, this physics simulator tasks you with designing spacecraft to launch cheerful little green astronauts into orbit and beyond.",
+          "answer": "Kerbal Space Program",
+          "acceptable": [
+            "KSP"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 2019 cosmic mystery from Mobius Digital, you explore a tiny handcrafted solar system caught in a 22-minute loop that ends each time its sun goes supernova.",
+          "answer": "Outer Wilds",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created by Finnish developer Arvi Teikari in 2019, this brain-bending puzzle game lets you push glowing word blocks around to rewrite rules like WALL IS STOP and FLAG IS WIN mid-level.",
+          "answer": "Baba Is You",
           "acceptable": []
         }
       ]
@@ -309,6 +630,109 @@
           "difficulty": 5,
           "prompt": "Ringed by eight massive Mako reactors, this circular, two-tiered industrial metropolis is the iconic opening city of 'Final Fantasy VII'.",
           "answer": "Midgar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Located on the star-shaped Planet Popstar, this cheerful realm defended by Kirby is home to friends, Waddle Dees, and the greedy King Dedede.",
+          "answer": "Dream Land",
+          "acceptable": [
+            "Dreamland"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bustling with fashion-savvy, squid-like Inklings battling in neon Turf Wars, this lively Japanese-inspired city serves as the main hub of the original Splatoon.",
+          "answer": "Inkopolis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famously compared by fans to a turtle floating in space, this classic Among Us ship map features rooms like Cafeteria, Electrical, MedBay, and Reactor.",
+          "answer": "The Skeld",
+          "acceptable": [
+            "Skeld"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Split between rival Alliance and Horde factions across continents like Kalimdor and the Eastern Kingdoms, this sprawling fantasy world anchors World of Warcraft.",
+          "answer": "Azeroth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Ruled by seven elemental Archons governing nations such as Mondstadt and Liyue, this anime-styled fantasy realm is the main setting of Genshin Impact.",
+          "answer": "Teyvat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This floating-island realm is defended by heroes brought into the video game from physical toy figures placed on a glowing Portal of Power.",
+          "answer": "Skylands",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carved inside an abandoned Upper Peninsula Michigan salt mine, this sterile testing complex is overseen by the sarcastic AI GLaDOS in the Portal series.",
+          "answer": "Aperture Science",
+          "acceptable": [
+            "Aperture",
+            "Aperture Science Enrichment Center"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Centered around Clock Town and locked in a repeating 72-hour loop beneath a scowling falling moon, this doomed parallel world hosts The Legend of Zelda: Majora's Mask.",
+          "answer": "Termina",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Illustrated in bouncy 1930s rubber-hose cartoon style, this multi-part archipelago sets the stage for two cup-headed brothers battling bosses in Cuphead.",
+          "answer": "Inkwell Isle",
+          "acceptable": [
+            "Inkwell Isles"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Lying silently beneath the fading surface town of Dirtmouth, this fallen subterranean insect kingdom is explored by a wandering vessel in Hollow Knight.",
+          "answer": "Hallownest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Almost entirely covered by alien ocean—and home to both the downed starship Aurora and giant Leviathans—this uncharted world strands players in Subnautica.",
+          "answer": "Planet 4546B",
+          "acceptable": [
+            "4546B"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Spanning twin cities Piltover and Zaun as well as the icy Freljord, this magic-steeped world unites League of Legends and its animated series Arcane.",
+          "answer": "Runeterra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Explored in the original Metroid and Super Metroid, this cavern-filled alien planet contains distinct regions named Crateria, Brinstar, and Norfair.",
+          "answer": "Zebes",
+          "acceptable": [
+            "Planet Zebes"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Featuring medieval towns like Lumbridge and Varrock, this expansive fantasy world has hosted Jagex's long-running MMORPG RuneScape since January 2001.",
+          "answer": "Gielinor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This letter-and-number sci-fi designation names the overgrown, Earth-like planet explored by miniature captains and leafy helpers amid giant everyday relics like classic handheld consoles in the Pikmin series.",
+          "answer": "PNF-404",
           "acceptable": []
         }
       ]
@@ -393,6 +817,493 @@
           "acceptable": [
             "Hanafuda cards"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sporting a spiked green shell, fiery red hair, and a knack for kidnapping Princess Peach, this fire-breathing King of the Koopas is Mario's most persistent foe.",
+          "answer": "Bowser",
+          "acceptable": [
+            "King Bowser",
+            "King Koopa"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named to sound like a friendly pronoun bringing families together, this sleek 2006 console used motion-sensing remotes so kids and grandparents could bowl right in the living room.",
+          "answer": "Wii",
+          "acceptable": [
+            "Nintendo Wii"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite lending her name to the iconic fantasy series that debuted in 1986, she isn't the green-tunic adventurer you normally control—she's the wise bearer of the Triforce of Wisdom.",
+          "answer": "Princess Zelda",
+          "acceptable": [
+            "Zelda"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With yellow overalls, a purple cap, and a sharp zigzag mustache, this greedy rival to Mario debuted as the final boss of Super Mario Land 2 in 1992 before starring in his own treasure hunts.",
+          "answer": "Wario",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for its processor's bit count—double the 32 bits of rival consoles—this 1996 system introduced a three-pronged controller with a central analog stick.",
+          "answer": "Nintendo 64",
+          "acceptable": [
+            "N64"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stranded explorer Captain Olimar plucks tiny red, yellow, and blue plant-like helpers from the soil to haul spaceship parts and fight insects in this 2001 strategy series.",
+          "answer": "Pikmin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this celebrated 1998 Nintendo 64 epic, playing melodies on an ancient blue clay wind instrument lets a young Hylian hero leap seven years into the future and back again.",
+          "answer": "Ocarina of Time",
+          "acceptable": [
+            "The Legend of Zelda: Ocarina of Time"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bounty hunter and pilot of the Blue Falcon in the futuristic F-Zero racing series, he won legions of Smash Bros. fans by yelling the name of his flaming Falcon Punch.",
+          "answer": "Captain Falcon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shaped like a compact indigo lunchbox with a built-in carrying handle and tiny 8-centimeter discs, this 2001 Nintendo console launched alongside Luigi's Mansion.",
+          "answer": "GameCube",
+          "acceptable": [
+            "Nintendo GameCube"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Manufactured by Mattel in 1989 and showcased in the movie The Wizard, this wearable gray NES arm controller tracked hand movements with ultrasonic sensors—far better in ads than in practice.",
+          "answer": "Power Glove",
+          "acceptable": [
+            "Nintendo Power Glove"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known in Japan as Mother 2, this offbeat 1994 Super NES RPG traded castles and swords for baseball bats, yo-yos, and a suburban kid named Ness fighting an alien invasion.",
+          "answer": "EarthBound",
+          "acceptable": [
+            "Mother 2"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Before serving from 2002 to 2015 as Nintendo's first president outside the founding Yamauchi family, this beloved coder honed his craft at HAL Laboratory on classics like Balloon Fight and later hosted Iwata Asks.",
+          "answer": "Satoru Iwata",
+          "acceptable": [
+            "Iwata"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Short for Family Computer, this red-and-white 1983 Japanese hit was redesigned into the boxy gray Nintendo Entertainment System when it launched in North America two years later.",
+          "answer": "Famicom",
+          "acceptable": [
+            "Family Computer",
+            "Nintendo Famicom"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bundled with early North American NES systems in 1985, this tiny motorized robot toy worked with only two cartridges—Gyromite and Stack-Up—by responding to flashes on the TV screen.",
+          "answer": "R.O.B.",
+          "acceptable": [
+            "ROB",
+            "Robotic Operating Buddy"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Originally introduced in North America as Toadstool, this pink-gowned monarch rules the Mushroom Kingdom in Super Mario games.",
+          "answer": "Princess Peach",
+          "acceptable": [
+            "Peach",
+            "Princess Toadstool",
+            "Princess Peach Toadstool"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PLAYING CARDS & DICE",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Not counting jokers, a standard deck of playing cards contains this exact number of cards.",
+          "answer": "52",
+          "acceptable": [
+            "Fifty-two",
+            "52 cards"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this classic kids' card game, if an opponent doesn't hold the rank you asked for, they tell you to draw from the \"pond.\"",
+          "answer": "Go Fish",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaped like a tiny three-leaf clover, it is one of the two black suits in a standard deck of playing cards.",
+          "answer": "Clubs",
+          "acceptable": [
+            "Club"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "On a standard six-sided die, the dots on any two opposite faces always add up to this number.",
+          "answer": "Seven",
+          "acceptable": [
+            "7"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Derived from the Italian word for \"sword\" and drawn like a pointed black pike or leaf, it is the suit paired with clubs as black.",
+          "answer": "Spades",
+          "acceptable": [
+            "Spade"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this luck-based two-player card game, flipping identical ranks triggers a tiebreaker where players lay three cards face down and turn over a fourth to claim the whole pile.",
+          "answer": "War",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this fast shedding card game that helped inspire a famous modern color-matching deck, playing any card of its title rank lets you switch the active suit.",
+          "answer": "Crazy Eights",
+          "acceptable": [
+            "Crazy 8s"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rolling a pair of ones on two six-sided dice is famously known by this reptile-inspired two-word nickname.",
+          "answer": "Snake eyes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Played by a single person, this classic card game—famously included on early home computers—has you stack alternating red and black cards in descending columns.",
+          "answer": "Solitaire",
+          "acceptable": [
+            "Klondike",
+            "Klondike Solitaire",
+            "Patience"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The small spots on the faces of dice, as well as the suit symbols counted on numbered playing cards, are officially called these.",
+          "answer": "Pips",
+          "acceptable": [
+            "Pip"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To set up this Victorian matching game with a standard deck, you remove one queen so that one card is left permanently unpaired at the end.",
+          "answer": "Old Maid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Played around a table with one fewer piece of silverware in the center than there are players, this frantic game becomes a grab race as soon as someone collects four of a kind.",
+          "answer": "Spoons",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rolling double sixes on a pair of dice for a total of 12 earns this freight-train nickname.",
+          "answer": "Boxcars",
+          "acceptable": [
+            "Boxcar",
+            "Midnight"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Because the jacks of spades and hearts are illustrated strictly in profile in a standard deck, they share this pirate-sounding nickname.",
+          "answer": "One-eyed jacks",
+          "acceptable": [
+            "One-eyed jack"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In the trick-taking game Hearts, capturing all 13 hearts plus the 13-point queen of spades pulls off this cosmic feat that puts 26 penalty points on every opponent instead of you.",
+          "answer": "Shooting the moon",
+          "acceptable": [
+            "Shoot the moon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cutting a deck into two halves, flexing the edges, and letting the corners flutter together so the cards interleave is known as this type of shuffle.",
+          "answer": "Riffle shuffle",
+          "acceptable": [
+            "Riffle",
+            "Dovetail shuffle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Players hide rolled dice beneath cups and make rising bids on the total matching faces across the whole table—or call out a bluff—in this game popularized by pirate movies.",
+          "answer": "Liar's Dice",
+          "acceptable": [
+            "Perudo",
+            "Dudo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tracked by moving tiny pegs along a wooden board, this centuries-old card game rewards pairs, runs, and combinations that add up to 15.",
+          "answer": "Cribbage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A 20-sided die used in tabletop role-playing games like Dungeons & Dragons has the geometric name of this regular solid built from equilateral triangles.",
+          "answer": "Icosahedron",
+          "acceptable": [
+            "Regular icosahedron"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because a properly shuffled standard deck has roughly 8 × 10⁶⁷ possible arrangements—far more than atoms on Earth—mathematicians express that huge count with this compact number-and-exclamation-mark notation.",
+          "answer": "52 factorial",
+          "acceptable": [
+            "52!",
+            "Factorial 52"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This 18th-century English author wrote such respected rulebooks on whist and other parlor games that his surname became part of an idiom meaning \"strictly by the rules.\"",
+          "answer": "Edmond Hoyle",
+          "acceptable": [
+            "Hoyle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Look closely at the four monarchs in a standard Anglo-American deck: this one stands alone as the only king completely without a mustache, with a sword positioned behind his head.",
+          "answer": "King of hearts",
+          "acceptable": [
+            "The king of hearts"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sharing its name with a 19th-century slang word for a swindle, this lively parlor game uses three dice at tables of four as players race to roll the current round number.",
+          "answer": "Bunco",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popular in the American Midwest, this trick-taking card game uses a standard 24-card deck of nines through aces and ranks the trump jack—the right bower—as its highest card.",
+          "answer": "Euchre",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this speedy card game, players watch a central discard pile and race to smack it with their hand whenever the face card between a 10 and a queen appears.",
+          "answer": "Slapjack",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "POKEMON TRAINERS",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Leaving Pallet Town with a stubborn Pikachu, this longtime star of the Pokémon anime finally won the World Coronation Series after 25 years of adventures.",
+          "answer": "Ash Ketchum",
+          "acceptable": [
+            "Ash"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Serving as Pewter City's Rock-type Gym Leader with his giant Onix, he also acts as the cooking expert and big-brother figure of the early Pokémon anime trio.",
+          "answer": "Brock",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sported with long, sweeping reddish-pink hair, this Team Rocket member partners with James and a talking Meowth to open their classic motto with \"Prepare for trouble!\"",
+          "answer": "Jessie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Professor Oak's smug grandson and childhood rival to the anime's hero, he rides from town to town in a chauffeur-driven red convertible trailed by cheering fans.",
+          "answer": "Gary Oak",
+          "acceptable": [
+            "Gary"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The silent protagonist of the very first Generation I games, he later awaits challengers as a legendary secret battle atop the snowy peak of Mount Silver.",
+          "answer": "Red",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Pulling double duty as the shadowy boss of Team Rocket and the final Viridian City Gym Leader, this suited villain is frequently pictured petting a Persian.",
+          "answer": "Giovanni",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wearing a sponsor-covered cape and striking his signature \"Charizard pose,\" this famously directionally challenged Champion leads the Galar region in Sword and Shield.",
+          "answer": "Leon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Feared by players for her powerhouse Garchomp and dramatic piano battle intro, this blonde Sinnoh Champion also loves studying ancient mythology.",
+          "answer": "Cynthia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This battle-eager student council president serves as your main rival in Scarlet and Violet and already holds Paldea's prestigious Champion Rank.",
+          "answer": "Nemona",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Wearing a hexagonal pendant from her grandmother that turns out to be the dormant Terapagos, this shy student leads the Pokémon Horizons anime alongside Roy.",
+          "answer": "Liko",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as \"the Lightning American,\" this Electric-type Gym Leader defends Vermilion City behind a tricky trash-can switch puzzle alongside his Raichu.",
+          "answer": "Lt. Surge",
+          "acceptable": [
+            "Lieutenant Surge",
+            "Surge"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Psychic-type Gym Leader of Saffron City commands Alakazam and is famous for displaying telekinetic powers, including bending spoons with her mind.",
+          "answer": "Sabrina",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Calling himself a Dragon Master with a caped outfit and Dragonite aces, he heads Generation I's Elite Four before becoming Champion of Johto in Generation II.",
+          "answer": "Lance",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Awarding the Plain Badge in Goldenrod City, this Normal-type Gym Leader became infamous among players for her relentless, Rollout-using Miltank.",
+          "answer": "Whitney",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Raised among Pokémon and positioned as Team Plasma's figurehead in Black and White, this green-haired trainer goes by a single-letter name and can understand Pokémon speech.",
+          "answer": "N",
+          "acceptable": [
+            "Natural Harmonia Gropius"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "An avid collector of rare rocks and fossils whose father heads the Devon Corporation, this Steel-type specialist reigns as the Hoenn Champion in Ruby and Sapphire.",
+          "answer": "Steven Stone",
+          "acceptable": [
+            "Steven"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Streaming live from Levincia with Magnemite-shaped hair ornaments, this peppy Paldea Electric-type Gym Leader hosts a \"Whosawhatsit\" guessing game starring her Bellibolt.",
+          "answer": "Iono",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This weary, overworked businessman pulls double duty in Scarlet and Violet as Medali's Normal-type Gym Leader and a Flying-type member of Paldea's Elite Four.",
+          "answer": "Larry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introducing himself as \"your boy\" while leading Alola's street gang Team Skull, this Bug-type boss sends out his fierce Golisopod in battle.",
+          "answer": "Guzma",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Found early on Route 30 in Johto, this meme-famous trainer constantly calls your Pokégear to brag that his Rattata is \"in the top percentage of Rattata.\"",
+          "answer": "Youngster Joey",
+          "acceptable": [
+            "Joey"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This red-haired Generation II Johto rival starts his journey by stealing a starter from Professor Elm and is revealed in a special event to be Giovanni's son.",
+          "answer": "Silver",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Fuchsia City's ninja-trained Poison-type Gym Leader earns a promotion to Johto's Elite Four by Generation II, passing his gym to his daughter Janine.",
+          "answer": "Koga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This quiz-loving Fire-type Gym Leader normally rules Cinnabar Island, until a volcanic eruption forces him to relocate his gym into the Seafoam Islands.",
+          "answer": "Blaine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Posing as a cheerful blonde Ginkgo Guild merchant studying ancient ruins, he reveals himself as the secret final boss of Pokémon Legends: Arceus, battling alongside Giratina.",
+          "answer": "Volo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Usually holding a red rose while reciting Team Rocket's motto, this blue-haired Pokémon anime villain teams up with Jessie and Meowth to catch Pikachu.",
+          "answer": "James",
+          "acceptable": []
         }
       ]
     },
@@ -471,6 +1382,135 @@
           "prompt": "Named after a cartoon predator who hangs in midair before plummeting, this brief grace window lets platformer players still jump for a few frames after leaving a ledge.",
           "answer": "Coyote time",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before tiny thumbpads took over home controllers, arcade cabinets featured this upright lever topped with a round ball so players could steer characters in eight directions.",
+          "answer": "Joystick",
+          "acceptable": [
+            "Joysticks",
+            "A joystick"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At classic 1980s arcades, claiming the top spot on this ranked leaderboard earned you the bragging rights to enter your three initials for everyone else to see.",
+          "answer": "High score",
+          "acceptable": [
+            "High scores",
+            "Top score"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Picking up a glowing shield, speed boots, or a temporary invincibility star is an example of this helpful pickup scattered across video game levels.",
+          "answer": "Power-up",
+          "acceptable": [
+            "Power-ups",
+            "Power up",
+            "Powerup"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named after a springtime hunt, this hidden joke, secret room, or playful nod to another series is tucked away by developers for curious players to find.",
+          "answer": "Easter egg",
+          "acceptable": [
+            "Easter eggs",
+            "An Easter egg"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a sluggish internet connection makes characters freeze, teleport, or respond a full second after you press a button, gamers blame this three-letter nuisance.",
+          "answer": "Lag",
+          "acceptable": [
+            "Latency"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This competitive style of play challenges gamers to finish a title as fast as humanly possible, often using clever glitches and timed down to the millisecond at charity marathons.",
+          "answer": "Speedrun",
+          "acceptable": [
+            "Speedrunning",
+            "Speed run"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Debuting in Tomb Raider in 1996, this acrobatic British archaeologist solved trap-filled temple puzzles across the globe and became one of gaming's biggest stars.",
+          "answer": "Lara Croft",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pausing player control to advance the story, this non-interactive cinematic clip plays out between levels much like a scene from an animated movie.",
+          "answer": "Cutscene",
+          "acceptable": [
+            "Cutscenes",
+            "Cut-scene",
+            "Cut scene"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This invisible geometric outline wrapped around a character or projectile lets a game's code calculate whether a sword swing or flying shell actually made contact.",
+          "answer": "Hitbox",
+          "acceptable": [
+            "Hitboxes",
+            "Hit box"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after a 1980 ASCII dungeon crawler, this genre drops players into freshly randomized levels where a single defeat typically wipes progress and sends you back to square one.",
+          "answer": "Roguelike",
+          "acceptable": [
+            "Roguelikes",
+            "Rogue-like"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after a stretchy office supply, this sneaky AI trick in racing games speeds up trailing cars and slows down frontrunners so every finish stays dramatically close.",
+          "answer": "Rubber-banding",
+          "acceptable": [
+            "Rubber banding",
+            "Rubberbanding"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Suddenly flashing a prompt like Press X! mid-cinematic so you can dodge a tumbling boulder triggers this reflex test, commonly shortened to the three-letter acronym QTE.",
+          "answer": "Quick-time event",
+          "acceptable": [
+            "QTE",
+            "Quick time event",
+            "Quick-time events"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hailed as the Father of Video Games, this German-born engineer built the 1960s Brown Box prototype behind the first home console—and later co-created the four-color electronic memory toy Simon.",
+          "answer": "Ralph Baer",
+          "acceptable": [
+            "Ralph H. Baer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This entrepreneur co-founded Atari in 1972 and later launched Chuck E. Cheese's Pizza Time Theatre in 1977 to pair family dining with arcade games.",
+          "answer": "Nolan Bushnell",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Microsoft entered the home console market in 2001 with this black-and-green gaming system, later followed by the 360 and Series X.",
+          "answer": "Xbox",
+          "acceptable": [
+            "The Xbox"
+          ]
         }
       ]
     }

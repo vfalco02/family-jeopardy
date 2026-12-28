@@ -88,6 +88,154 @@
             "cassowary",
             "a cassowary"
           ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Fearless enough to raid buzzing beehives and stand up to much larger predators, this stocky member of the weasel family relies on thick, loose skin that resists both fangs and stings.",
+          "answer": "A honey badger",
+          "acceptable": [
+            "Honey badger",
+            "Ratel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for the spiky quill-like feathers behind its head that resemble old-fashioned pens, this long-legged African bird of prey kills venomous snakes by stomping them with powerful kicks.",
+          "answer": "A secretary bird",
+          "acceptable": [
+            "Secretary bird",
+            "Secretarybird"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Made famous by nature documentaries, males of the 'superb' species of this Australian songbird can mimic not only other birds but also chainsaws, car alarms, and clicking camera shutters.",
+          "answer": "A lyrebird",
+          "acceptable": [
+            "Lyrebird",
+            "Superb lyrebird",
+            "A superb lyrebird"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tipping the scales at up to nine pounds, this nocturnal New Zealand native—nicknamed the 'owl parrot'—is the world's heaviest and only flightless species of parrot.",
+          "answer": "A kakapo",
+          "acceptable": [
+            "Kakapo",
+            "Kākāpō",
+            "A kākāpō"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Covered in thousands of stiff, hollow spines—and sharing its species with a speedy blue video game mascot—this small mammal curls into a prickly ball when scared.",
+          "answer": "A hedgehog",
+          "acceptable": [
+            "Hedgehog"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Using its big, bushy tail for balance while leaping from branch to branch, this backyard rodent buries hundreds of acorns each fall to eat over winter.",
+          "answer": "A squirrel",
+          "acceptable": [
+            "Squirrel",
+            "A tree squirrel",
+            "Tree squirrel",
+            "A gray squirrel",
+            "Gray squirrel"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Found from Canada to the Andes, the largest wild cat in North America can't roar—it chirps, purrs, and screams—and goes by dozens of names, including cougar and puma.",
+          "answer": "A mountain lion",
+          "acceptable": [
+            "Mountain lion",
+            "A cougar",
+            "Cougar",
+            "A puma",
+            "Puma",
+            "A panther",
+            "Panther"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bred for thousands of years in the Andes Mountains, this smaller, fuzzier cousin of the llama is raised mainly for its super-soft, hypoallergenic fleece rather than carrying heavy packs.",
+          "answer": "An alpaca",
+          "acceptable": [
+            "Alpaca"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike most monkeys that live high in trees, this dog-snouted African primate spends most of its time on the ground traveling in large troops.",
+          "answer": "A baboon",
+          "acceptable": [
+            "Baboon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "About the size of a hamster, this nocturnal Australian marsupial spreads a furry skin membrane between its wrists and ankles to soar up to 150 feet between eucalyptus trees.",
+          "answer": "A sugar glider",
+          "acceptable": [
+            "Sugar glider"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Clashing at speeds up to 20 miles per hour on Rocky Mountain slopes, rams of this species absorb the impact with thick double-layered skulls and massive spiraled horns.",
+          "answer": "A bighorn sheep",
+          "acceptable": [
+            "Bighorn sheep"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the \"canary of the sea\" for its chirps and whistles, this all-white Arctic whale also has unfused neck vertebrae that let it nod and turn its head.",
+          "answer": "A beluga whale",
+          "acceptable": [
+            "Beluga whale",
+            "A beluga",
+            "Beluga"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Living farther north than any other nonhuman primate, these thick-furred monkeys famously warm up by soaking in steaming volcanic hot springs in Nagano, Japan.",
+          "answer": "A Japanese macaque",
+          "acceptable": [
+            "Japanese macaque",
+            "A snow monkey",
+            "Snow monkey",
+            "A macaque",
+            "Macaque"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Instead of building a nest for eggs, the male satin species of this Australian bird constructs an ornate twig arch and decorates its lawn with blue berries, feathers, and bottle caps to impress a mate.",
+          "answer": "A bowerbird",
+          "acceptable": [
+            "Bowerbird",
+            "A satin bowerbird",
+            "Satin bowerbird"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Despite its \"whale\" nickname, this black-and-white ocean apex predator with a tall dorsal fin is actually the largest member of the dolphin family.",
+          "answer": "An orca",
+          "acceptable": [
+            "Orca",
+            "The orca",
+            "A killer whale",
+            "Killer whale",
+            "The killer whale"
+          ]
         }
       ]
     },
@@ -173,6 +321,147 @@
           "prompt": "Derived from the Greek word for 'cut into'—a nod to insects' segmented bodies—this branch of zoology is the scientific study of insects.",
           "answer": "Entomology",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After weeks of nonstop leaf-munching, this wiggly young insect builds a protective chrysalis around itself before emerging as a winged butterfly.",
+          "answer": "A caterpillar",
+          "acceptable": [
+            "Caterpillar"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A master of backyard camouflage, this slender plant-eater looks almost identical to a brown or green twig—and some species even sway gently like a breeze-blown branch.",
+          "answer": "A walking stick",
+          "acceptable": [
+            "Walking stick",
+            "Stick insect",
+            "A stick insect",
+            "Stick bug",
+            "A stick bug"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike fast, venomous centipedes with one pair of legs per body segment, this gentle plant-decomposer sports two pairs per segment and curls into a protective spiral when startled.",
+          "answer": "A millipede",
+          "acceptable": [
+            "Millipede",
+            "Millipedes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Acting like a tiny chemical cannon, this armored bug mixes liquids inside its abdomen to blast attackers with a noxious spray heated to about 212 degrees Fahrenheit.",
+          "answer": "A bombardier beetle",
+          "acceptable": [
+            "Bombardier beetle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "These tiny, soft-bodied garden pests suck sugary sap from plants and leak a sweet goo called honeydew, which some ant colonies eagerly 'milk' and protect like livestock.",
+          "answer": "An aphid",
+          "acceptable": [
+            "Aphid",
+            "Aphids"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Native to South American rainforests, this chunky tarantula outweighs every other spider on Earth—holding the world record by mass and body length, though it rarely actually catches birds.",
+          "answer": "A Goliath birdeater",
+          "acceptable": [
+            "Goliath birdeater",
+            "Goliath bird-eater",
+            "Goliath birdeater tarantula"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Actually a land-living crustacean related to shrimp and lobsters rather than an insect, this armored backyard critter rolls into a tight little ball when startled.",
+          "answer": "A pill bug",
+          "acceptable": [
+            "Pill bug",
+            "Roly-poly",
+            "A roly-poly",
+            "Woodlouse",
+            "A woodlouse"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "True to its Greek order name Ephemeroptera, meaning 'short-lived wings,' adults of this delicate aquatic insect lack working mouthparts and live only a few hours to a couple of days just to mate.",
+          "answer": "A mayfly",
+          "acceptable": [
+            "Mayfly"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Called a 'doodlebug' as a larva, this lacewing relative digs cone-shaped traps in dry sand and lurks at the bottom with sickle-like jaws to ambush crawling insects.",
+          "answer": "An antlion",
+          "acceptable": [
+            "Antlion"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Compressing pads of a springy protein called resilin like tiny catapults, this wingless, bloodsucking insect can launch itself more than 100 times its own body length.",
+          "answer": "A flea",
+          "acceptable": [
+            "Flea",
+            "The flea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Using surface tension and long legs covered in microscopic wax-coated hairs, this slender bug skates across the tops of calm ponds without sinking.",
+          "answer": "A water strider",
+          "acceptable": [
+            "Water strider",
+            "Pond skater",
+            "Water skater"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a mighty hero of myth, this giant rainforest beetle—one of the longest on Earth—features horned males whose wing covers turn from olive-yellow to black in high humidity.",
+          "answer": "A Hercules beetle",
+          "acceptable": [
+            "Hercules beetle",
+            "The Hercules beetle"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Using special abdominal organs called spinnerets, this predatory arachnid produces silk strong enough to build orb webs and wrap up trapped insects.",
+          "answer": "A spider",
+          "acceptable": [
+            "Spider",
+            "Spiders"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "With no legs, eyes, or bones, this segmented soil crawler breathes through its moist skin and churns garden dirt into rich compost.",
+          "answer": "An earthworm",
+          "acceptable": [
+            "Earthworm",
+            "A worm",
+            "Worm"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sporting long sweeping antennae and a flattened oval body built for squeezing into tiny cracks, this nocturnal insect has scurried across Earth since before the dinosaurs.",
+          "answer": "A cockroach",
+          "acceptable": [
+            "Cockroach",
+            "A roach",
+            "Roach"
+          ]
         }
       ]
     },
@@ -260,6 +549,116 @@
             "Jurassic",
             "Jurassic period",
             "The Jurassic period"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Built like a prehistoric armored tank, this heavy plant-eater wore bony plates along its back and swung a massive, knob-shaped bone club at the end of its tail.",
+          "answer": "Ankylosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Stunning fossil discoveries in northeastern China proved that many meat-eating dinosaurs—not just their bird descendants—wore warm, fluffy coats of these on their skin.",
+          "answer": "Feathers",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Coming right after the Jurassic, this final and longest period of the Age of Dinosaurs was when superstars like T. rex and Triceratops walked the Earth.",
+          "answer": "The Cretaceous",
+          "acceptable": [
+            "Cretaceous",
+            "Cretaceous period"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "One of the longest known dinosaurs, this slender Jurassic plant-eater stretched roughly 85 feet nose-to-tail, finishing in an ultra-thin tip that some scientists think cracked like a whip.",
+          "answer": "Diplodocus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Millions of years before T. rex ruled North America, this slightly smaller three-fingered hunter with two small crests above its eyes was the top predator of the Jurassic.",
+          "answer": "Allosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Representing the gentle giants opposite the meat-eating theropods, this plant-eating group included the largest land animals ever known, with tiny heads, long necks, and pillar-like legs.",
+          "answer": "Sauropods",
+          "acceptable": [
+            "A sauropod",
+            "Sauropod"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Paleontologists think this duck-billed dinosaur pushed air through the long, hollow, backward-curving crest on top of its head like a trombone to belt out booming low calls.",
+          "answer": "Parasaurolophus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During this first of the three periods in the Age of Dinosaurs, Earth's land was still joined in one supercontinent called Pangaea when the earliest true dinosaurs appeared.",
+          "answer": "The Triassic",
+          "acceptable": [
+            "Triassic",
+            "Triassic period"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Its name literally means 'thick-headed lizard,' fitting for a two-legged dinosaur whose solid domed skull roof grew up to 10 inches thick for display or bumping rivals.",
+          "answer": "Pachycephalosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named in 1825 for fossil teeth that looked remarkably like a modern tropical lizard's, this bulky plant-eater sported a sharp, cone-shaped spike on each thumb.",
+          "answer": "Iguanodon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Buried beneath Mexico's Yucatán Peninsula and the nearby ocean floor, this massive circular scar more than 100 miles wide marks ground zero for the dino-killing impact.",
+          "answer": "The Chicxulub crater",
+          "acceptable": [
+            "Chicxulub crater",
+            "Chicxulub"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Much like modern birds that swallow grit to aid digestion, some long-necked dinosaurs gulped down these smooth 'stomach stones' to help grind up tough leaves and twigs.",
+          "answer": "Gastroliths",
+          "acceptable": [
+            "A gastrolith",
+            "Gastrolith",
+            "Stomach stones"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Described by scientist William Buckland in 1824 from fossils found in Oxfordshire, England, this hefty Jurassic predator holds the honor of being the very first dinosaur ever given a scientific name.",
+          "answer": "Megalosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unearthed from fine Bavarian limestone in 1861, this famous crow-sized fossil mixed dinosaur traits like sharp teeth and a long bony tail with bird-like wings and flight feathers.",
+          "answer": "Archaeopteryx",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "With massive jaws and sharp, serrated teeth built for hunting prey and eating meat, Tyrannosaurus rex is classified as this kind of animal.",
+          "answer": "A carnivore",
+          "acceptable": [
+            "Carnivore",
+            "Carnivores",
+            "The carnivore"
           ]
         }
       ]
@@ -370,6 +769,149 @@
           "prompt": "Thought to have vanished alongside the dinosaurs 66 million years ago, this lobe-finned 'living fossil' fish stunned scientists when a live specimen turned up off South Africa in 1938.",
           "answer": "A coelacanth",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made a movie star by Finding Nemo, this bright orange-and-white swimmer wears a special slimy coating that lets it hide safely among stinging sea anemone tentacles.",
+          "answer": "A clownfish",
+          "acceptable": [
+            "Clownfish",
+            "Anemonefish",
+            "A clown fish"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its wide, T-shaped head sets its eyes far apart for nearly 360-degree vision while packing extra electric sensors that help it detect hidden stingrays beneath the sand.",
+          "answer": "A hammerhead shark",
+          "acceptable": [
+            "Hammerhead shark",
+            "Hammerhead",
+            "A hammerhead"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Waiting patiently in pitch-black ocean depths, the female of this spooky ambush hunter dangles a glowing, bacteria-filled lure right in front of her toothy jaws to attract a snack.",
+          "answer": "An anglerfish",
+          "acceptable": [
+            "Anglerfish",
+            "Angler fish",
+            "A deep-sea anglerfish"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When threatened, this slow-swimming fish gulps down water to inflate into a round, prickly balloon—and many species pack a potent defensive toxin inside.",
+          "answer": "A pufferfish",
+          "acceptable": [
+            "Pufferfish",
+            "Blowfish",
+            "A blowfish",
+            "Puffer fish"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A close cousin of octopuses and squids, this color-shifting camouflage artist pumps blue-green blood with three hearts and peers out at the world through unusual W-shaped pupils.",
+          "answer": "A cuttlefish",
+          "acceptable": [
+            "Cuttlefish"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Though it resembles a glowing blue jellyfish trailing stinging tentacles, this drifter is actually a siphonophore—a living colony of tiny specialized organisms working together as one.",
+          "answer": "A Portuguese man o' war",
+          "acceptable": [
+            "Portuguese man o' war",
+            "Man o' war",
+            "Portuguese man-of-war"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often called a 'living fossil,' this striped, spiral-shelled ocean swimmer uses gas and liquid inside its shell's sealed chambers to float upward or sink smoothly like a miniature submarine.",
+          "answer": "A nautilus",
+          "acceptable": [
+            "Nautilus",
+            "Chambered nautilus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cruising slowly through frigid North Atlantic and Arctic waters, this giant sleeper shark holds the title of longest-living known vertebrate, with a 2016 study estimating lifespans of at least 272 years.",
+          "answer": "A Greenland shark",
+          "acceptable": [
+            "Greenland shark"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Native to the Galápagos Islands, this algae-grazing reptile is the world's only seagoing lizard—and it sneezes out excess salt filtered from seawater through glands near its nose.",
+          "answer": "A marine iguana",
+          "acceptable": [
+            "Marine iguana",
+            "Galápagos marine iguana",
+            "Galapagos marine iguana"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Reaching verified lengths of roughly 26 to 36 feet, this silvery, ribbon-shaped deep-sea dweller is the world's longest bony fish and may have inspired ancient sea-serpent tales.",
+          "answer": "An oarfish",
+          "acceptable": [
+            "Oarfish",
+            "Giant oarfish",
+            "A giant oarfish"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "When threatened, this jawless, eel-like deep-sea scavenger unleashes buckets of thick defensive slime—then ties its flexible body into a knot to squeegee the goo off its own gills.",
+          "answer": "A hagfish",
+          "acceptable": [
+            "Hagfish"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This crusty ocean hitchhiker cements itself headfirst onto rocks, docks, or whales and sweeps feathery legs through the water to catch food, revealing it is actually a cousin of crabs and lobsters.",
+          "answer": "A barnacle",
+          "acceptable": [
+            "barnacle",
+            "barnacles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Up to 20 feet long with rows of serrated triangular teeth, this gray-and-white ocean apex predator sometimes leaps completely out of the water when ambushing seals.",
+          "answer": "A great white shark",
+          "acceptable": [
+            "Great white shark",
+            "A white shark",
+            "White shark"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Equipped with one heavy crusher claw and one sharper pincer claw, this ten-legged seafloor crustacean looks dark mottled brown alive—but turns bright red when cooked.",
+          "answer": "A lobster",
+          "acceptable": [
+            "Lobster",
+            "An American lobster",
+            "American lobster"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famous for breaching high out of the waves, this giant baleen whale traps schools of fish inside rising spirals called bubble nets—and sings complex underwater songs.",
+          "answer": "A humpback whale",
+          "acceptable": [
+            "Humpback whale",
+            "A humpback",
+            "Humpback"
+          ]
         }
       ]
     },
@@ -455,6 +997,656 @@
           "answer": "Hoarfrost",
           "acceptable": [
             "Hoar frost"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This giant chunk of freshwater ice breaks off a glacier and floats in the ocean, with about 90 percent of its bulk hidden below the surface.",
+          "answer": "An iceberg",
+          "acceptable": [
+            "Iceberg"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Raindrops that freeze into tiny, clear ice pellets before hitting the ground fall as this bouncy form of winter precipitation.",
+          "answer": "Sleet",
+          "acceptable": [
+            "Ice pellets"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known for its piercing yellow eyes and pale, camouflaged feathers, this large Arctic bird of prey hunts during the daytime instead of only at night.",
+          "answer": "A snowy owl",
+          "acceptable": [
+            "Snowy owl"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A sudden, roaring rush of snow, ice, and rock tumbling rapidly down a steep mountainside goes by this dramatic name.",
+          "answer": "An avalanche",
+          "acceptable": [
+            "Avalanche",
+            "A snowslide",
+            "Snowslide"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Winter drivers watch out for this thin, transparent sheet of frozen water on roads that blends right in with the dark asphalt underneath.",
+          "answer": "Black ice",
+          "acceptable": [
+            "Clear ice"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This northern relative of rabbits turns white in winter for camouflage and relies on oversized, furry hind feet to walk across deep drifts without sinking.",
+          "answer": "A snowshoe hare",
+          "acceptable": [
+            "Snowshoe hare"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Weather forecasters report this \"feels like\" temperature to measure how quickly moving winter air pulls heat away from exposed skin.",
+          "answer": "Wind chill",
+          "acceptable": [
+            "Wind chill factor",
+            "Wind chill index"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In dry, frigid air, snow and ice can vanish straight into water vapor without ever melting into a puddle—a phase change known by this term.",
+          "answer": "Sublimation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Meteorologists get thrilled by this rare winter storm phenomenon, when bright sky flashes and booming rumbles happen during heavy falling flakes instead of rain.",
+          "answer": "Thundersnow",
+          "acceptable": [
+            "Thunder snow",
+            "Winter thunderstorm"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed for tagging along beside our star, this bright, colorful spot of light glows when sunlight bends through flat, six-sided ice crystals drifting in cold air.",
+          "answer": "A sun dog",
+          "acceptable": [
+            "Sun dog",
+            "Sundog",
+            "Parhelion",
+            "Mock sun"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Freshly fallen snow bounces back roughly 80 to 90 percent of incoming sunlight—a measure of surface reflectivity known by this Latin-rooted science term.",
+          "answer": "Albedo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often mistaken for tiny hail, these soft, crumbly white pellets form when supercooled cloud droplets freeze onto a falling snowflake, taking this German-borrowed name meaning \"pearl barley.\"",
+          "answer": "Graupel",
+          "acceptable": [
+            "Soft hail",
+            "Snow pellets"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed an \"ice finger of death,\" this hollow underwater icicle grows beneath Antarctic sea ice as super-salty, frigid brine sinks and freezes seawater around it.",
+          "answer": "A brinicle",
+          "acceptable": [
+            "Brinicle",
+            "Ice stalactite"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike deciduous trees such as oaks and maples that shed their leaves each autumn, this group of trees—including pines, spruces, and firs—keeps its foliage all year long.",
+          "answer": "Evergreens",
+          "acceptable": [
+            "Evergreen",
+            "An evergreen",
+            "Evergreen trees",
+            "An evergreen tree",
+            "Conifers",
+            "Conifer",
+            "A conifer"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Occurring around December 21 in the Northern Hemisphere, when Earth's axis tilts farthest away from the Sun, this astronomical milestone brings the shortest day and longest night of the year.",
+          "answer": "The winter solstice",
+          "acceptable": [
+            "Winter solstice",
+            "December solstice",
+            "The December solstice"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "BIOMES & HABITATS",
+      "tier": 2,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Scientists generally classify any arid region receiving less than 10 inches of precipitation a year—such as the Sahara or the Mojave—as this dry biome.",
+          "answer": "A desert",
+          "acceptable": [
+            "Desert",
+            "Deserts",
+            "The desert"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Home to more than half of Earth's land plants and animals, this steamy biome beneath layered, towering treetops gets drenched with downpours almost every day.",
+          "answer": "A rainforest",
+          "acceptable": [
+            "Rainforest",
+            "Rain forest",
+            "A rain forest",
+            "A tropical rainforest",
+            "Tropical rainforest"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Fed by an underground spring or well, this lush green pocket of date palms and fresh water offers life-saving relief amid scorching sand dunes.",
+          "answer": "An oasis",
+          "acceptable": [
+            "Oasis",
+            "An oases",
+            "The oasis"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Giraffes, zebras, and acacia trees dot this warm tropical grassland with scattered trees, stretching famously across East Africa.",
+          "answer": "A savanna",
+          "acceptable": [
+            "Savanna",
+            "Savannah",
+            "A savannah",
+            "The savanna"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike grassy wetlands, this waterlogged habitat—home to alligators and bald cypress trees—is dominated by woody trees and shrubs.",
+          "answer": "A swamp",
+          "acceptable": [
+            "Swamp",
+            "Swamps",
+            "The swamp"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Near the poles and high atop peaks, this treeless, frigid biome supports only hardy mosses, lichens, and low shrubs above permanently frozen subsoil.",
+          "answer": "The tundra",
+          "acceptable": [
+            "Tundra",
+            "A tundra",
+            "Arctic tundra"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cattails, reeds, and soft-stemmed grasses—rather than woody trees—crowd this soggy wetland habitat frequented by herons, turtles, and muskrats.",
+          "answer": "A marsh",
+          "acceptable": [
+            "Marsh",
+            "Marshes",
+            "The marsh"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When ocean water retreats twice a day, these rocky shoreline pockets stay flooded, sheltering sea stars, anemones, and scuttling barnacles.",
+          "answer": "A tide pool",
+          "acceptable": [
+            "Tide pool",
+            "A tidepool",
+            "Tidepool",
+            "A rock pool",
+            "Rock pool"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "High above the woodland floor, overlapping treetops weave together into this leafy roof that captures most of the sunlight and hosts monkeys and macaws.",
+          "answer": "A canopy",
+          "acceptable": [
+            "Canopy",
+            "The canopy",
+            "Forest canopy",
+            "The forest canopy",
+            "A forest canopy",
+            "Rainforest canopy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Millions of bison once thundered across this wide, mostly flat North American temperate grassland carpeted with deep-rooted wildflowers and tall grasses.",
+          "answer": "A prairie",
+          "acceptable": [
+            "Prairie",
+            "The prairie",
+            "Prairies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called the boreal forest, this vast northern belt of cone-bearing evergreens such as spruce and fir spans Canada, Scandinavia, and Siberia.",
+          "answer": "The taiga",
+          "acceptable": [
+            "Taiga",
+            "A taiga",
+            "Boreal forest",
+            "The boreal forest",
+            "A boreal forest"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Acting as a rich nursery for young fish and shellfish, this partially enclosed coastal habitat is where freshwater rivers mix with salty ocean tides.",
+          "answer": "An estuary",
+          "acceptable": [
+            "Estuary",
+            "The estuary",
+            "Estuaries"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Giant brown algae that can shoot up as much as two feet a day build this towering underwater coastal habitat loved by California sea otters.",
+          "answer": "A kelp forest",
+          "acceptable": [
+            "Kelp forest",
+            "Kelp forests",
+            "A kelp bed",
+            "Kelp beds"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Thick mats of spongy peat moss turn this freshwater wetland so acidic and nutrient-poor that carnivorous plants trap insects there to survive.",
+          "answer": "A bog",
+          "acceptable": [
+            "Bog",
+            "A peat bog",
+            "Peat bog",
+            "Bogs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Salt-tolerant trees propped up on tangled arching roots form this coastal tropical habitat that shelters young fish and buffers shorelines from storm waves.",
+          "answer": "A mangrove",
+          "acceptable": [
+            "Mangrove",
+            "Mangroves",
+            "A mangrove forest",
+            "Mangrove forest",
+            "A mangrove swamp",
+            "Mangrove swamp"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Common in coastal California and Mediterranean-style climates, this dry, woody shrubland features tough, oily bushes built to endure hot summers and rebound from wildfires.",
+          "answer": "Chaparral",
+          "acceptable": [
+            "The chaparral",
+            "A chaparral",
+            "Mediterranean scrub"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cooler and drier than tropical grasslands, this vast, treeless, semi-arid plain sweeps across Eurasia through Kazakhstan and Mongolia.",
+          "answer": "A steppe",
+          "acceptable": [
+            "Steppe",
+            "The steppe",
+            "Steppes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Borrowing its name from a Choctaw word for \"small stream,\" this slow-moving, marshy lowland waterway winds through the Mississippi River delta and Louisiana.",
+          "answer": "A bayou",
+          "acceptable": [
+            "Bayou",
+            "The bayou",
+            "Bayous"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Climbers ascending tall peaks or trekking far north eventually pass this ecological boundary beyond which biting winds and short growing seasons prevent tall woody growth.",
+          "answer": "The tree line",
+          "acceptable": [
+            "Tree line",
+            "The treeline",
+            "Treeline",
+            "The timberline",
+            "Timberline"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sweeping across Argentina and Uruguay, these fertile, nearly treeless South American lowland plains are the storied home of horseback riders called gauchos.",
+          "answer": "The Pampas",
+          "acceptable": [
+            "Pampas",
+            "The Pampa",
+            "Pampa"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Powered by Earth's internal heat instead of sunlight, these mineral-spewing seafloor cracks sustain giant tube worms through chemosynthesis.",
+          "answer": "Hydrothermal vents",
+          "acceptable": [
+            "Hydrothermal vent",
+            "A hydrothermal vent",
+            "Black smokers",
+            "Deep-sea vents",
+            "Deep sea vents"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching from roughly 4,000 to 6,000 meters below the ocean's surface, this pitch-black, near-freezing layer endures crushing water pressure hundreds of times stronger than at sea level.",
+          "answer": "The abyssal zone",
+          "acceptable": [
+            "Abyssal zone",
+            "The abyssopelagic zone",
+            "Abyssopelagic zone",
+            "The abyss"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formed when limestone bedrock collapses on Mexico's Yucatán Peninsula, this crystal-clear, water-filled sinkhole opens directly into hidden underground rivers.",
+          "answer": "A cenote",
+          "acceptable": [
+            "Cenote",
+            "Cenotes",
+            "The cenote"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Perched high on tropical mountainsides, this misty woodland stays almost constantly wrapped in low-hanging fog, dripping moisture onto moss-draped orchids and ferns.",
+          "answer": "A cloud forest",
+          "acceptable": [
+            "Cloud forest",
+            "Cloud forests",
+            "A fog forest",
+            "Fog forest",
+            "Tropical montane cloud forest"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named using a Latin-derived word for spring, this seasonal woodland depression fills with rain and snowmelt and usually dries up by late summer, staying fish-free so wood frogs and fairy shrimp can safely breed.",
+          "answer": "A vernal pool",
+          "acceptable": [
+            "Vernal pool",
+            "Vernal pools",
+            "The vernal pool"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ICE AGE & FOSSILS",
+      "tier": 2,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This shaggy Ice Age relative of the elephant roamed frozen grasslands with a thick coat of fur and sweeping curved tusks that could grow up to 14 feet long.",
+          "answer": "A woolly mammoth",
+          "acceptable": [
+            "Woolly mammoth",
+            "Woolly mammoths"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famous from the movie Jurassic Park, this golden fossilized tree resin can trap and preserve ancient insects, spiders, and leaves for millions of years.",
+          "answer": "Amber",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Despite its popular nickname calling it a 'tiger,' this Ice Age ambush predator with twin dagger-like upper fangs belonged to its own extinct branch of the feline family.",
+          "answer": "A saber-toothed cat",
+          "acceptable": [
+            "Saber-toothed cat",
+            "Saber-toothed tiger",
+            "A saber-toothed tiger",
+            "Sabertooth cat",
+            "Sabertooth tiger",
+            "Smilodon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Giving a famous national park in Arizona its name, this stone-like fossil forms when minerals slowly replace the cells of fallen ancient trees over millions of years.",
+          "answer": "Petrified wood",
+          "acceptable": [
+            "Fossilized wood"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bubbling asphalt pools right in the heart of Los Angeles trapped and preserved thousands of Ice Age animals, turning this landmark into a world-famous fossil site.",
+          "answer": "The La Brea Tar Pits",
+          "acceptable": [
+            "La Brea Tar Pits",
+            "Rancho La Brea"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Weighing roughly as much as a modern elephant and reaching 20 feet long, this heavily clawed Ice Age plant-eater could rear up on its tail to pull down high branches, unlike its tiny, slow-moving tree-hanging cousins today.",
+          "answer": "A giant ground sloth",
+          "acceptable": [
+            "Giant ground sloth",
+            "Giant sloth",
+            "A giant sloth",
+            "Megatherium"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often confused with the mammoth, this slightly stockier Ice Age elephant relative had bumpy, cone-shaped teeth built for crunching twigs and leaves instead of flat grass-grinding molars.",
+          "answer": "A mastodon",
+          "acceptable": [
+            "Mastodon",
+            "Mastodons"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named after a rocky valley in Germany, these stocky, big-brained ancient human relatives lived through chilly Ice Age Europe until they disappeared about 40,000 years ago.",
+          "answer": "Neanderthals",
+          "acceptable": [
+            "A Neanderthal",
+            "Neanderthal",
+            "Homo neanderthalensis"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Related to modern squids and octopuses, this extinct ocean creature swam inside a ribbed, spiral-shaped shell that is now one of the most recognizable fossils on Earth.",
+          "answer": "An ammonite",
+          "acceptable": [
+            "Ammonite",
+            "Ammonites"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Because giant ice sheets locked up so much ocean water and lowered sea levels, this broad strip of dry land once linked Asia and North America, letting people and wildlife walk between continents.",
+          "answer": "The Bering Land Bridge",
+          "acceptable": [
+            "Bering Land Bridge",
+            "Beringia"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Scientists use this polite, Greek-rooted term for fossilized animal poop, which reveals priceless clues about what prehistoric creatures ate.",
+          "answer": "Coprolite",
+          "acceptable": [
+            "Coprolites"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stretching from about 2.6 million to 11,700 years ago, this geological epoch is the formal scientific name for Earth's most recent major Ice Age.",
+          "answer": "The Pleistocene",
+          "acceptable": [
+            "Pleistocene",
+            "Pleistocene epoch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Larger and heavier than today's gray wolf, this extinct pack hunter is the single most common mammal found in the La Brea Tar Pits, with remains of more than 3,600 individuals recovered.",
+          "answer": "A dire wolf",
+          "acceptable": [
+            "Dire wolf",
+            "Dire wolves"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "By measuring how much of a radioactive isotope remains inside old wood, charcoal, or bones, scientists use this method to pin down ages going back roughly 50,000 years.",
+          "answer": "Carbon dating",
+          "acceptable": [
+            "Radiocarbon dating",
+            "Carbon-14 dating"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unearthed in Ethiopia in 1974, this 3.2-million-year-old early human ancestor skeleton got her famous nickname from a Beatles song playing on repeat at the dig camp.",
+          "answer": "Lucy",
+          "acceptable": [
+            "AL 288-1"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built like an armadillo the size of a small car, this armored South American Ice Age mammal protected itself beneath a heavy, domed shell fused from hundreds of bony plates.",
+          "answer": "A glyptodon",
+          "acceptable": [
+            "Glyptodon",
+            "Glyptodont"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At age 12 along England's Jurassic Coast, this pioneering fossil hunter unearthed the first complete ichthyosaur skeleton and is widely linked to the tongue twister 'She sells seashells by the seashore.'",
+          "answer": "Mary Anning",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Discovered in France in 1940 by four teenagers following a dog named Robot into a tree hole, this underground gallery showcases vivid 17,000-year-old paintings of horses, bulls, and deer.",
+          "answer": "Lascaux Cave",
+          "acceptable": [
+            "Lascaux",
+            "The Lascaux Caves"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rather than preserving bones, teeth, or shells, this category of fossil captures evidence of a prehistoric creature's behavior—such as footprints, burrows, nests, or bite marks.",
+          "answer": "A trace fossil",
+          "acceptable": [
+            "Trace fossil",
+            "Trace fossils",
+            "Ichnofossil"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the 'fishapod,' this 375-million-year-old fossil from Arctic Canada combined scales and gills with a movable neck and sturdy wrist-like fin bones built for propping up in shallow water.",
+          "answer": "Tiktaalik",
+          "acceptable": [
+            "Tiktaalik roseae"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built layer by layer from sticky mats of oxygen-making cyanobacteria, these banded, mound-shaped rock structures are among the oldest fossils on Earth, dating back about 3.5 billion years.",
+          "answer": "Stromatolites",
+          "acceptable": [
+            "A stromatolite",
+            "Stromatolite"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because certain widespread extinct species lived for only a short slice of geologic time, geologists rely on this kind of fossil like a bookmark to match the ages of rock layers worldwide.",
+          "answer": "An index fossil",
+          "acceptable": [
+            "Index fossil",
+            "Index fossils",
+            "Guide fossil"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "About 252 million years ago, massive Siberian volcanoes helped trigger this worst mass extinction in Earth's history, wiping out roughly 70% of land vertebrate species and over 80% of marine species.",
+          "answer": "The Great Dying",
+          "acceptable": [
+            "The Permian extinction",
+            "Permian extinction",
+            "Permian-Triassic extinction",
+            "End-Permian extinction"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Plymouth Rock and several mismatched boulders in New York's Central Park are examples of this geological feature: a rock dragged far from its home bedrock by moving ice sheets and dropped when they melted.",
+          "answer": "A glacial erratic",
+          "acceptable": [
+            "Glacial erratic",
+            "Glacial erratics",
+            "Erratic"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made of ivory, this extra-long, curved pair of front teeth helped Ice Age woolly mammoths sweep aside snow to find grass underneath.",
+          "answer": "Tusks",
+          "acceptable": [
+            "Tusk",
+            "A tusk",
+            "Mammoth tusks",
+            "Ivory tusks"
           ]
         }
       ]

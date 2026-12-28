@@ -74,6 +74,122 @@
           "prompt": "Created by René Goscinny and Albert Uderzo in 1959, this winged-helmeted Gaul sips magic potion brewed by Getafix to outwit Julius Caesar's legions.",
           "answer": "Asterix",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created by Dav Pilkey before \"Dog Man,\" this bald, cape-wearing hero is really hypnotized principal Mr. Krupp whenever George and Harold snap their fingers.",
+          "answer": "Captain Underpants",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Introduced by Belgian cartoonist Peyo in 1958, these tiny blue villagers live in mushroom houses under a bearded red-capped leader while dodging Gargamel.",
+          "answer": "The Smurfs",
+          "acceptable": [
+            "Smurfs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "King T'Challa defends the high-tech African nation of Wakanda wearing a suit woven from vibranium as this Marvel superhero.",
+          "answer": "Black Panther",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Written and illustrated by Hajime Isayama, this smash-hit manga puts Eren Yeager and Mikasa Ackerman behind three massive concentric walls built to keep out giant humanoids.",
+          "answer": "Attack on Titan",
+          "acceptable": [
+            "Shingeki no Kyojin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famous for his \"Excelsior!\" catchphrase and movie cameos, this prolific Marvel editor and writer co-created the Fantastic Four, the X-Men, and Iron Man.",
+          "answer": "Stan Lee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Belgian artist Morris in 1946, this lanky Wild West cowboy—said to shoot faster than his shadow—rides his talking horse Jolly Jumper and collars the Dalton brothers.",
+          "answer": "Lucky Luke",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Natsuki Takaya's beloved shojo manga, kind-hearted teen Tohru Honda moves in with the Sohma family and discovers that hugged relatives turn into Chinese zodiac animals.",
+          "answer": "Fruits Basket",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Yoshihiro Togashi's hit adventure manga follows young Gon Freecss as he attempts a grueling licensing exam alongside his new friend Killua in hopes of finding his missing father.",
+          "answer": "Hunter x Hunter",
+          "acceptable": [
+            "Hunter × Hunter"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In comics terminology, this architectural-sounding word names the blank white space separating two adjacent panels, where readers mentally connect the action.",
+          "answer": "Gutter",
+          "acceptable": [
+            "The gutter"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Presented each summer at San Diego Comic-Con since 1988, this top prize in American comics honors the creator of \"The Spirit\" and pioneer of the graphic novel.",
+          "answer": "Eisner Award",
+          "acceptable": [
+            "Eisner Awards",
+            "Will Eisner Comic Industry Award",
+            "Will Eisner Award",
+            "The Eisners"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created by Finnish artist Tove Jansson, these round, pale, hippo-like trolls starred in storybooks and a 1954 London \"Evening News\" comic strip alongside their traveler friend Snufkin.",
+          "answer": "Moomins",
+          "acceptable": [
+            "The Moomins",
+            "Moomintrolls"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Revered as the \"God of Manga,\" this pioneering Japanese creator brought cinematic storytelling to post-WWII comics and introduced iconic characters like Astro Boy and Kimba the White Lion.",
+          "answer": "Osamu Tezuka",
+          "acceptable": [
+            "Tezuka Osamu",
+            "Tezuka"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched by Shueisha in 1968, this powerhouse Japanese manga magazine originally serialized hits like \"Dragon Ball,\" \"Naruto,\" and \"One Piece.\"",
+          "answer": "Shonen Jump",
+          "acceptable": [
+            "Weekly Shonen Jump",
+            "Weekly Shōnen Jump",
+            "Shōnen Jump"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by the artist known as ONE, this comedic manga stars Saitama, a bald, caped hero who grows bored because he ends fights with a single blow.",
+          "answer": "One-Punch Man",
+          "acceptable": [
+            "One Punch Man",
+            "OPM"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Drawn by Charles M. Schulz in a yellow shirt with a black zigzag stripe, this Peanuts kid never manages to kick the football Lucy holds for him.",
+          "answer": "Charlie Brown",
+          "acceptable": []
         }
       ]
     },
@@ -161,6 +277,326 @@
           "acceptable": [
             "Fortress of Solitude"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Packed with gadgets, armor, and rocket boosters, this sleek black crime-fighting car helps Batman race through the night on patrol.",
+          "answer": "The Batmobile",
+          "acceptable": [
+            "Batmobile"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often nicknamed the 'City of Tomorrow,' this sunny fictional city is home to the Daily Planet newspaper and Clark Kent.",
+          "answer": "Metropolis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nick Fury assembled this team of 'Earth's Mightiest Heroes,' whose first movie lineup featured Thor, Hulk, Black Widow, and Hawkeye.",
+          "answer": "The Avengers",
+          "acceptable": [
+            "Avengers"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When Gotham City needs Batman's help at night, Police Commissioner Gordon flips on this massive rooftop spotlight to shine an emblem onto the clouds.",
+          "answer": "The Bat-Signal",
+          "acceptable": [
+            "Bat-Signal",
+            "Batsignal",
+            "Bat Signal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Located in Westchester County, New York, this sprawling estate doubles as a boarding school for young mutants and the secret base of the X-Men.",
+          "answer": "The X-Mansion",
+          "acceptable": [
+            "X-Mansion",
+            "Xavier Institute",
+            "Xavier's School for Gifted Youngsters"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced in 2011 in Marvel's Earth-1610 universe, this Brooklyn teenager stars in the 'Spider-Verse' animated movies with added bio-electric and camouflage powers.",
+          "answer": "Miles Morales",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 2005 Disney movie, the teenage son of superhero parents attends a flying boarding school where students are sorted into 'Heroes' and 'Sidekicks.'",
+          "answer": "Sky High",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting on the 1973 'Super Friends' cartoon and modeled after Cincinnati's Union Terminal, this gleaming white dome serves as DC's premier hero team's public headquarters.",
+          "answer": "The Hall of Justice",
+          "acceptable": [
+            "Hall of Justice"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Billionaire Oliver Queen debuted in *More Fun Comics* #73 in 1941 and later became famous for patrolling Star City with a boxing-glove trick projectile under this emerald-clad superhero name.",
+          "answer": "Green Arrow",
+          "acceptable": [
+            "The Green Arrow"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "For more than 75 years Bob Kane received sole official credit for Batman, until DC Comics reached a 2015 agreement honoring this writer—who devised the cowl, cape, Bruce Wayne identity, and Gotham City—as co-creator.",
+          "answer": "Bill Finger",
+          "acceptable": [
+            "William Finger"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Harvard-trained psychologist created Wonder Woman in 1941 and developed a systolic blood pressure test that helped inspire the modern lie detector.",
+          "answer": "William Moulton Marston",
+          "acceptable": [
+            "Marston",
+            "Charles Moulton"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sent from Krypton to watch over her baby cousin Kal-El, Kara Zor-El was delayed in deep space for years and arrived on Earth still a teen to become this caped hero.",
+          "answer": "Supergirl",
+          "acceptable": [
+            "Kara Danvers"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Clark Kent for Superman or Peter Parker for Spider-Man, this two-word term describes the ordinary civilian life a superhero keeps hidden from the world.",
+          "answer": "Secret identity",
+          "acceptable": [
+            "Alter ego"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Strapped around Batman's waist, this gadget-packed accessory holds his Batarangs, grappling hook, and smoke pellets.",
+          "answer": "Utility belt",
+          "acceptable": [
+            "Batman's utility belt"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Batman first swung onto newsstands in issue #27 of this 1939 anthology series, whose two-word title gave DC Comics its famous initials.",
+          "answer": "Detective Comics",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ANIME SPOTLIGHT",
+      "tier": 2,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In the Pokémon anime, this electric yellow mouse refuses to stay inside a Poké Ball and prefers riding on Ash Ketchum's shoulder.",
+          "answer": "Pikachu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Raised on Earth after arriving from space as a baby, this spiky-haired Saiyan hero from \"Dragon Ball\" loves huge meals and blasts foes with the Kamehameha wave.",
+          "answer": "Goku",
+          "acceptable": [
+            "Son Goku",
+            "Kakarot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Two young sisters, Satsuki and Mei, move to the Japanese countryside and befriend the giant grinning forest spirit who gives this 1988 animated film its title.",
+          "answer": "My Neighbor Totoro",
+          "acceptable": [
+            "Totoro"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Founded in 1985 by Hayao Miyazaki, Isao Takahata, and Toshio Suzuki, this beloved Japanese animation house uses the silhouette of a plump forest spirit as its logo.",
+          "answer": "Studio Ghibli",
+          "acceptable": [
+            "Ghibli"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adopted by the spy Twilight and the assassin Yor in \"Spy x Family,\" this pink-haired young girl hides a secret power of her own: she can read minds.",
+          "answer": "Anya Forger",
+          "acceptable": [
+            "Anya"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In \"Demon Slayer,\" Tanjiro searches for a cure for this younger sister, who shrinks down to ride safely inside a wooden box on his back during daylight.",
+          "answer": "Nezuko Kamado",
+          "acceptable": [
+            "Nezuko"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the Symbol of Peace in \"My Hero Academia,\" this towering hero with two upward tufts of blond hair passes his signature quirk on to Izuku Midoriya.",
+          "answer": "All Might",
+          "acceptable": [
+            "Toshinori Yagi"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First launched as a manga before becoming a hit anime and card game, this franchise follows Yugi Mutou as his Millennium Puzzle summons monsters like Blue-Eyes White Dragon.",
+          "answer": "Yu-Gi-Oh!",
+          "acceptable": [
+            "Yu-Gi-Oh",
+            "Yugioh"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Starting as keychain virtual pets before spawning a 1999 TV anime starring Tai and his orange partner Agumon, this franchise's name is short for \"digital monsters.\"",
+          "answer": "Digimon",
+          "acceptable": [
+            "Digimon Adventure",
+            "Digimon: Digital Monsters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "An icon in Japan for decades, this earless blue robotic cat from the 22nd century pulls futuristic gadgets out of his four-dimensional pocket to help a clumsy boy named Nobita.",
+          "answer": "Doraemon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Osamu Tezuka and known in Japan as \"Mighty Atom,\" this jet-booted robot youngster helped ignite Japan's weekly TV anime boom in 1963.",
+          "answer": "Astro Boy",
+          "acceptable": [
+            "Mighty Atom",
+            "Tetsuwan Atom"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Loosely adapted from a novel by Diana Wynne Jones, this 2004 animated fantasy follows a cursed hat maker named Sophie, a talking fire demon named Calcifer, and a walking mechanical dwelling.",
+          "answer": "Howl's Moving Castle",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Haruichi Furudate's high-energy sports manga and anime centers on Shoyo Hinata, a short but high-jumping middle blocker competing for Karasuno High's volleyball team.",
+          "answer": "Haikyu!!",
+          "acceptable": [
+            "Haikyu",
+            "Haikyuu",
+            "Haikyuu!!"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Searching for the Philosopher's Stone after a forbidden ritual goes terribly wrong, brothers Edward and Alphonse Elric anchor this acclaimed Hiromu Arakawa saga.",
+          "answer": "Fullmetal Alchemist",
+          "acceptable": [
+            "Fullmetal Alchemist: Brotherhood"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Directed by Makoto Shinkai, this blockbuster 2016 anime movie follows a Tokyo high school boy and a rural shrine maiden who inexplicably begin swapping bodies.",
+          "answer": "Your Name",
+          "acceptable": [
+            "Kimi no Na wa",
+            "Kimi no Na wa."
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Adapted in 1967 from the Japanese series \"Mach GoGoGo,\" this early anime hit in American living rooms starred a young driver behind the wheel of the gadget-packed Mach 5.",
+          "answer": "Speed Racer",
+          "acceptable": [
+            "Mach GoGoGo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A modern Tokyo schoolgirl falls through a shrine well into feudal Japan and teams up with the silver-haired half-demon dog who gives this Rumiko Takahashi adventure its title.",
+          "answer": "Inuyasha",
+          "acceptable": [
+            "InuYasha"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by the manga team CLAMP, this magical girl classic stars an elementary schooler retrieving escaped Clow Cards alongside her tiny winged guardian, Kero.",
+          "answer": "Cardcaptor Sakura",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Debuting in 1979, this landmark sci-fi anime traded cartoon super-robots for realistic piloted war machines and sparked a massive plastic model-kit hobby.",
+          "answer": "Mobile Suit Gundam",
+          "acceptable": [
+            "Gundam"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This acclaimed Japanese film composer has written the soaring scores for nearly all of Hayao Miyazaki's features, from \"Nausicaä\" and \"Princess Mononoke\" to \"The Boy and the Heron.\"",
+          "answer": "Joe Hisaishi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Premiering in Japan in 1965 as \"Jungle Emperor,\" Japan's first color TV anime followed a brave white lion cub decades before a famously similar Disney blockbuster.",
+          "answer": "Kimba the White Lion",
+          "acceptable": [
+            "Jungle Emperor",
+            "Jungle Emperor Leo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally meaning \"young boy\" in Japanese, this popular manga and anime category aimed at youth readers fills in the title of the anthology \"Weekly ____ Jump.\"",
+          "answer": "Shonen",
+          "acceptable": [
+            "Shōnen",
+            "Shounen"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Borrowed from Japanese slang meaning \"short\" or \"small,\" this playful anime drawing style shrinks characters into tiny bodies with stubby limbs and oversized heads.",
+          "answer": "Chibi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded in 1948 and represented by a swashbuckling cat mascot named Pero from \"Puss 'n Boots,\" this veteran Japanese studio produced TV hits like \"Dragon Ball,\" \"Sailor Moon,\" and \"One Piece.\"",
+          "answer": "Toei Animation",
+          "acceptable": [
+            "Toei"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In a beloved 2008 Studio Ghibli film, a magical goldfish escapes her underwater wizard father because she wants to become a human girl named this.",
+          "answer": "Ponyo",
+          "acceptable": []
         }
       ]
     },
@@ -246,6 +682,125 @@
           "answer": "Starro",
           "acceptable": [
             "Starro the Conqueror"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Home to Wayne Manor and the glowing Bat-Signal in the night sky, this moody urban sprawl is watched over by Bruce Wayne.",
+          "answer": "Gotham City",
+          "acceptable": [
+            "Gotham"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Armed with a bullwhip, sharp claws, and a weakness for rare jewels, Selina Kyle prowls rooftops as this clever antiheroine.",
+          "answer": "Catwoman",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First appearing in 1955 wearing a tiny red cape, this loyal white dog from Krypton fights beside Superman with heat vision and flight.",
+          "answer": "Krypto",
+          "acceptable": [
+            "Krypto the Superdog"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Clad in a green suit covered in black question marks, Edward Nygma leaves clever puzzles and brainteasers at every crime scene.",
+          "answer": "The Riddler",
+          "acceptable": [
+            "Riddler",
+            "Edward Nygma",
+            "Edward Nashton"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When young Billy Batson shouts this six-letter magic word, a lightning bolt turns him into an adult champion gifted with powers from six mythological figures.",
+          "answer": "Shazam",
+          "acceptable": [
+            "Captain Marvel"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Reporting fearlessly for the Daily Planet, this ace journalist is famous for cracking front-page scoops—and marrying Clark Kent.",
+          "answer": "Lois Lane",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A dry-witted former British intelligence agent, this fiercely loyal butler keeps Wayne Manor running and patches up Batman after late-night patrols.",
+          "answer": "Alfred Pennyworth",
+          "acceptable": [
+            "Alfred"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First assembling in 1960's \"The Brave and the Bold\" #28, this flagship DC team unites heavyweights including Superman, Wonder Woman, Aquaman, and The Flash.",
+          "answer": "Justice League",
+          "acceptable": [
+            "The Justice League",
+            "Justice League of America",
+            "JLA"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Forged by Hephaestus from the Golden Girdle of Gaea, Wonder Woman's unbreakable golden rope compels anyone bound inside it to speak honestly.",
+          "answer": "Lasso of Truth",
+          "acceptable": [
+            "The Lasso of Truth",
+            "Magic Lasso",
+            "Lasso of Hestia"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Outgrowing his sidekick days as the original Robin, Dick Grayson adopted this blue-and-black superhero identity to watch over the industrial city of Blüdhaven.",
+          "answer": "Nightwing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This green-skinned, hyper-intelligent alien foe is notorious for shrinking entire cities into glass bottles, including Krypton's capital of Kandor.",
+          "answer": "Brainiac",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also known as J'onn J'onzz, this green-skinned, shape-shifting telepath is one of the last survivors of the Red Planet and shares a striking weakness to fire.",
+          "answer": "Martian Manhunter",
+          "acceptable": [
+            "J'onn J'onzz"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hailing from the Fifth Dimension, this mischievous floating imp pesters Superman every 90 days and can be banished by tricking him into saying or spelling his name backward.",
+          "answer": "Mister Mxyzptlk",
+          "acceptable": [
+            "Mr. Mxyzptlk",
+            "Mxyzptlk"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Performing onstage in a top hat and tuxedo, this DC sorceress casts real magic by speaking words backward, such as shouting \"pots\" to halt a foe.",
+          "answer": "Zatanna",
+          "acceptable": [
+            "Zatanna Zatara"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formalized in DC comics in 1994, this extradimensional energy field supplies the superhuman velocity and time-travel feats of Barry Allen and Wally West.",
+          "answer": "Speed Force",
+          "acceptable": [
+            "The Speed Force"
           ]
         }
       ]
@@ -335,6 +890,298 @@
           "difficulty": 5,
           "prompt": "Introduced in 'Giant-Size X-Men' No. 1 in 1975 as a sentient island that traps the original team, this living landmass was reborn in 2019 as a sovereign mutant nation.",
           "answer": "Krakoa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Forged from enchanted uru metal, this mystical hammer wielded by Thor can only be lifted by someone deemed worthy.",
+          "answer": "Mjolnir",
+          "acceptable": [
+            "Mjölnir"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Edited by the loud, cigar-chomping J. Jonah Jameson, this New York tabloid newspaper regularly buys Peter Parker's photos of Spider-Man.",
+          "answer": "The Daily Bugle",
+          "acceptable": [
+            "Daily Bugle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created in 1991, this upbeat Marvel heroine with a bushy tail famously defeated Thanos off-panel in 2005 with help from her furry woodland friends.",
+          "answer": "Squirrel Girl",
+          "acceptable": [
+            "Doreen Green"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 2019's 'Captain Marvel,' Nick Fury gets scratched by this cute orange tabby belonging to Mar-Vell who turns out to be a dangerous alien Flerken.",
+          "answer": "Goose",
+          "acceptable": [
+            "Goose the Cat"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Debuting in 1939's 'Marvel Comics #1,' this winged-ankle prince of Atlantis is also famous by the title the Sub-Mariner.",
+          "answer": "Namor",
+          "acceptable": [
+            "Namor McKenzie"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In a 1983 'Thor' comic, this horse-headed alien warrior of the Korbinite race proved worthy of lifting Thor's hammer and later received his own weapon, Stormbreaker.",
+          "answer": "Beta Ray Bill",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Kept warm by volcanoes beneath the ice of Antarctica, this hidden prehistoric region of Marvel Comics is home to living dinosaurs and the protector Ka-Zar.",
+          "answer": "The Savage Land",
+          "acceptable": [
+            "Savage Land"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Weighing around 1,000 pounds, this giant bulldog with a tuning fork on his forehead can teleport the Inhumans' royal family across space.",
+          "answer": "Lockjaw",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Steve Gerber and Val Mayerik in 1973's *Adventure into Fear* #19, this wisecracking, cigar-chomping talking waterfowl got stranded on Earth far from his home planet.",
+          "answer": "Howard the Duck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Conceived as a cross-promotion with Casablanca Records and debuting in *The Uncanny X-Men* #130 in 1980, this mutant disco singer—real name Alison Blaire—converts sound into bright beams of light.",
+          "answer": "Dazzler",
+          "acceptable": [
+            "The Dazzler"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First named in 2019's *West Coast Avengers* #7, this adorable four-legged baby marine predator—created by Kelly Thompson and adopted by Gwenpool—later starred in his own digital comic series drawn by Gurihiru.",
+          "answer": "Jeff the Land Shark",
+          "acceptable": [
+            "Jeff"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 2014, this Pakistani-American teenager from Jersey City—famous for shouting \"embiggen!\" as she grows and stretches—became the first Muslim character to headline a solo Marvel comic.",
+          "answer": "Kamala Khan",
+          "acceptable": [
+            "Ms. Marvel"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In the Marvel Cinematic Universe, this red-skinned synthezoid Avenger was powered by the yellow Mind Stone embedded in his forehead and gained the ability to phase through walls.",
+          "answer": "Vision",
+          "acceptable": [
+            "The Vision"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Armed with a retro cassette player full of classic pop hits and jet-powered boots, Peter Quill leads the Guardians of the Galaxy under this cosmic codename.",
+          "answer": "Star-Lord",
+          "acceptable": [
+            "Star Lord"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched into orbit during the 1960s Space Race, this telepathic Russian canine became the security chief of Knowhere and a loyal Guardians of the Galaxy ally.",
+          "answer": "Cosmo the Spacedog",
+          "acceptable": [
+            "Cosmo",
+            "Cosmo the Space Dog"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SUNDAY FUNNIES",
+      "tier": 2,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A cartoon-loving sixth grader holds the detention record at P.S. 38 in this Lincoln Peirce comic strip launched in 1991 and later adapted into bestselling books.",
+          "answer": "Big Nate",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sporting a blond cowlick and a slingshot tucked in his back pocket, this mischievous youngster endlessly tries the patience of his neighbor Mr. Wilson.",
+          "answer": "Dennis the Menace",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Gulping down a single can of spinach gives this squinting, anchor-tattooed sailor the strength to rescue Olive Oyl from the hulking Bluto.",
+          "answer": "Popeye",
+          "acceptable": [
+            "Popeye the Sailor",
+            "Popeye the Sailor Man"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created by Brad Anderson, this enormous, slobbery Great Dane constantly crashes through furniture and turns the Winslow household upside down.",
+          "answer": "Marmaduke",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Framed inside Bil Keane's signature circular panel, this gentle strip follows parents Bil and Thel and kids Billy, Dolly, Jeffy, and PJ—plus the invisible scapegoat \"Not Me.\"",
+          "answer": "The Family Circus",
+          "acceptable": [
+            "Family Circus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this long-running domestic strip, Dagwood Bumstead is famous for afternoon naps, towering sandwiches, and colliding with the mailman Mr. Beasley.",
+          "answer": "Blondie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by Mort Walker, this famously lazy U.S. Army private spends most of his time dodging work at Camp Swampy under the glare of Sgt. Snorkel.",
+          "answer": "Beetle Bailey",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Debuting in 1973—five years before another famous orange comic cat—George Gately's tough tabby loves raiding fish markets and tipping over trash cans.",
+          "answer": "Heathcliff",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Debuting in newspapers in 1924 with bright red curls and blank white circles for eyes, this resilient heroine finds a home with billionaire Oliver \"Daddy\" Warbucks and her dog Sandy.",
+          "answer": "Little Orphan Annie",
+          "acceptable": [
+            "Orphan Annie",
+            "Annie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stephan Pastis fills this sharp-witted strip with a sarcastic Rat, a sweet Pig, and a pack of hungry, poorly spelling crocodiles chanting \"Zeeba Zeeba Eata.\"",
+          "answer": "Pearls Before Swine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bill Amend's domestic strip stars tech-obsessed youngest son Jason, who keeps a pet iguana named Quincy and delights in annoying his older sister Paige.",
+          "answer": "FoxTrot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dik Browne created this bearded, red-haired Viking who wears a horned helmet, raids England for a living, and answers to his practical wife Helga.",
+          "answer": "Hägar the Horrible",
+          "acceptable": [
+            "Hagar the Horrible",
+            "Hagar"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Co-created by Jerry Scott and Jim Borgman, this relatable strip follows sleepy teenager Jeremy Duncan as he mortifies his parents Walt and Connie.",
+          "answer": "Zits",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Scott Adams's cubicle-life strip skewers the Pointy-Haired Boss and office jargon alongside a scheming, glasses-wearing white dog named Dogbert.",
+          "answer": "Dilbert",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Chester Gould in 1931, this square-jawed detective in a yellow trench coat and fedora famously debuted his 2-Way Wrist Radio in 1946.",
+          "answer": "Dick Tracy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Patrick McDonnell's gentle, animal-friendly strip centers on a cheerful dog named Earl and a pink-nosed cat named Mooch, who loves to say \"Yesh.\"",
+          "answer": "Mutts",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ernie Bushmiller's classic strip—later given an acclaimed modern reboot by Olivia Jaimes—stars a spiky-haired girl in a red skirt alongside her pal Sluggo and Aunt Fritzi.",
+          "answer": "Nancy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Darby Conley pairs human Rob Wilco with a sweet, gullible dog named Satchel and an arrogant, one-fanged Siamese cat named Bucky Katt in this sharp-tongued strip.",
+          "answer": "Get Fuzzy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Johnny Hart set this prehistoric comic strip in a desert where cavemen roll around on stone unicycles, dodge giant clams, and invent everyday ideas.",
+          "answer": "B.C.",
+          "acceptable": [
+            "BC"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Appearing in Joseph Pulitzer's \"New York World\" in 1895, Richard F. Outcault's bald, nightshirt-wearing boy helped inspire a famous color-named phrase for sensational reporting.",
+          "answer": "The Yellow Kid",
+          "acceptable": [
+            "Yellow Kid"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "George Herriman's poetic, surreal early strip revolved around a brick-throwing mouse named Ignatz, an endlessly devoted feline, and a badge-wearing police dog.",
+          "answer": "Krazy Kat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched in 1897 by Rudolph Dirks, this strip starring twin pranksters Hans and Fritz holds the Guinness World Record as the oldest syndicated comic strip still distributed.",
+          "answer": "The Katzenjammer Kids",
+          "acceptable": [
+            "Katzenjammer Kids"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Set by Walt Kelly in Georgia's Okefenokee Swamp, this witty strip starred an opossum who popularized the 1970 Earth Day line \"We have met the enemy and he is us.\"",
+          "answer": "Pogo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting in the \"New York Herald\" in 1905, Winsor McCay's full-page dream strip followed a boy summoned by King Morpheus, always ending with him tumbling out of bed.",
+          "answer": "Little Nemo in Slumberland",
+          "acceptable": [
+            "Little Nemo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Running from 1950 to 2000, this classic Charles M. Schulz comic strip followed the everyday woes of Charlie Brown, Lucy, Linus, and a daydreaming beagle named Snoopy.",
+          "answer": "Peanuts",
           "acceptable": []
         }
       ]

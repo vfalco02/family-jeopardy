@@ -117,6 +117,122 @@
           "prompt": "This traditional Mexican morning dish simmers fried corn tortilla quarters in red or green salsa, then tops them with crema, cheese, and eggs.",
           "answer": "Chilaquiles",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chewy on the outside and dense inside, this ring-shaped breakfast bread gets its signature shiny crust from a quick bath in boiling water before baking.",
+          "answer": "Bagel",
+          "acceptable": [
+            "Bagels"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Creamy and tangy, this dairy breakfast staple is made by fermenting milk with friendly live bacteria and is often layered with berries in a parfait.",
+          "answer": "Yogurt",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Folded neatly in half around fillings like ham, cheese, or veggies, this fluffy skillet egg dish takes its name from French.",
+          "answer": "Omelet",
+          "acceptable": [
+            "Omelette",
+            "Omelets",
+            "Omelettes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cooked razor-thin on a wide flat griddle, these delicate French breakfast rounds are folded or rolled around fillings like strawberries, jam, or hazelnut spread.",
+          "answer": "Crêpe",
+          "acceptable": [
+            "Crepe",
+            "Crepes",
+            "Crêpes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famous for trademarked \"nooks and crannies\" that catch melted butter and jam, this round, flat yeast bread was popularized in New York City in 1894 by British immigrant Samuel Bath Thomas.",
+          "answer": "English muffin",
+          "acceptable": [
+            "English muffins"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tall, tender, and flaky in the American South, this savory buttermilk quick bread is famously split open and smothered in peppery white sausage gravy.",
+          "answer": "Biscuit",
+          "acceptable": [
+            "Buttermilk biscuit",
+            "Biscuits",
+            "Buttermilk biscuits"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A beloved staple of the American South, this warm morning porridge is simmered from coarsely ground hominy or corn and often served with butter, cheese, or shrimp.",
+          "answer": "Grits",
+          "acceptable": [
+            "Hominy grits"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often cut into triangles and served with jam and clotted cream, this lightly sweetened, crumbly British quick bread is a classic star of breakfast and afternoon tea.",
+          "answer": "Scone",
+          "acceptable": [
+            "Scones"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike an omelet, this hearty Italian egg dish is never folded; packed with veggies and cheese, it starts on the stovetop and puffs to finish in the oven.",
+          "answer": "Frittata",
+          "acceptable": [
+            "Frittatas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Literally \"rancher's eggs\" in Spanish, this Mexican breakfast classic crowns lightly fried corn tortillas with fried eggs and warm tomato salsa.",
+          "answer": "Huevos rancheros",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after France's Lorraine region in its most famous version, this savory baked tart fills a pastry crust with eggs, cream, cheese, and add-ins like bacon or spinach.",
+          "answer": "Quiche",
+          "acceptable": [
+            "Quiches"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Traditionally layered onto a bagel with cream cheese, red onion, and capers, this silky cured salmon takes its name from the Yiddish word for salmon.",
+          "answer": "Lox",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Simmered slowly until rice breaks down into a velvety porridge, this comforting savory breakfast eaten across East Asia is often topped with ginger, scallions, or a soft egg.",
+          "answer": "Congee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Developed around 1900 by Swiss physician Maximilian Bircher-Benner as a raw apple-and-oat dish for his patients, this unbaked cereal is the softer European cousin of granola.",
+          "answer": "Muesli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Made from a fermented batter of rice and lentils, this crisp, lacy South Indian breakfast crepe is traditionally served with coconut chutney and sambar.",
+          "answer": "Dosa",
+          "acceptable": [
+            "Dosas"
+          ]
         }
       ]
     },
@@ -188,6 +304,127 @@
           "difficulty": 5,
           "prompt": "Treated like a fruit in spring pies and British crumbles, this tart crimson stalk is technically a vegetable whose green leaves are toxic to eat.",
           "answer": "Rhubarb",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Botanically a true berry, this curved yellow fruit grows in hanging clusters called \"hands\" on a giant leafy herb rather than a tree.",
+          "answer": "Banana",
+          "acceptable": [
+            "Bananas"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bucking the usual fruit trend, an average one of these bright red summer favorites wears roughly 200 tiny seeds right on the outside of its skin.",
+          "answer": "Strawberry",
+          "acceptable": [
+            "Strawberries"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This humble, starchy underground tuber is the main ingredient behind both crispy French fries and fluffy mashed mounds beside gravy.",
+          "answer": "Potato",
+          "acceptable": [
+            "Potatoes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Carved into glowing jack-o'-lanterns every October, this oversized orange winter squash is botanically a fruit and can weigh over 1,000 pounds in giant-grower contests.",
+          "answer": "Pumpkin",
+          "acceptable": [
+            "Pumpkins"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Made of roughly 95 to 96 percent water, this cool, crunchy green gourd is the main veggie soaked in salty brine to make dill pickles.",
+          "answer": "Cucumber",
+          "acceptable": [
+            "Cucumbers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cartoon sailor Popeye gulped cans of this dark green leafy vegetable for instant super-strength, and it really is rich in vitamins and iron.",
+          "answer": "Spinach",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originally marketed as the \"Chinese gooseberry,\" this fuzzy brown oval with emerald-green flesh shares its modern name with a flightless bird from New Zealand.",
+          "answer": "Kiwifruit",
+          "acceptable": [
+            "Kiwi",
+            "Kiwis",
+            "Kiwi fruit"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Packed with hundreds of ruby-red, jewel-like edible seeds called arils, this tough-rinded fruit gets its name from Medieval Latin words meaning \"seeded apple.\"",
+          "answer": "Pomegranate",
+          "acceptable": [
+            "Pomegranates"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Growing densely in spirals along a tall thick stalk, these miniature cabbage-like green veggies are named for the capital city of Belgium.",
+          "answer": "Brussels sprout",
+          "acceptable": [
+            "Brussels sprouts",
+            "Brussel sprout",
+            "Brussel sprouts"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Diners scrape the tender bases off the overlapping leaves before reaching the prize \"heart\" of this cultivated thistle, which is actually an unopened flower bud.",
+          "answer": "Artichoke",
+          "acceptable": [
+            "Globe artichoke",
+            "Artichokes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also known as pitaya, this vibrant hot-pink tropical delicacy with green flame-like scales actually grows on a climbing cactus.",
+          "answer": "Dragon fruit",
+          "acceptable": [
+            "Dragonfruit",
+            "Pitaya",
+            "Pitahaya"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popular across the American South, this ridged green pod vegetable releases a sticky, silky juice that naturally thickens a hearty pot of gumbo.",
+          "answer": "Okra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the \"king of fruits\" in Southeast Asia, this massive, spiky giant hides sweet custard-like flesh along with a smell so intense it is banned on many subways and hotels.",
+          "answer": "Durian",
+          "acceptable": [
+            "Durians"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From Cantonese words meaning \"golden orange,\" this bite-sized citrus fruit flips the usual rule because you eat it whole: the peel is sweet while the flesh is tart.",
+          "answer": "Kumquat",
+          "acceptable": [
+            "Kumquats"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Shaped like a pale green spaceship with leafy antennae, this crunchy swollen stem growing above ground gets its name from German words meaning \"cabbage turnip.\"",
+          "answer": "Kohlrabi",
           "acceptable": []
         }
       ]
@@ -266,6 +503,121 @@
           "prompt": "Grated fresh into eggnog and cream sauces, this warm spice shares its tropical evergreen seed with mace, which forms the lacy red coating around it.",
           "answer": "Nutmeg",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Whether shaped as a simple straight dowel or fitted with spinning handles, this wooden or marble cylinder flattens balls of dough into pie crusts and cutout cookies.",
+          "answer": "Rolling pin",
+          "acceptable": [
+            "A rolling pin"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After boiling spaghetti, you tip the pot into this bowl-shaped kitchen tool full of holes so the steaming water drains away while the pasta stays behind.",
+          "answer": "Colander",
+          "acceptable": [
+            "A colander"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chemically known as sodium chloride, this essential white mineral seasons almost every dish and traces to the same Latin root as the English word \"salary.\"",
+          "answer": "Salt",
+          "acceptable": [
+            "Table salt",
+            "Sodium chloride"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bakers dust this warm, fragrant spice onto snickerdoodles and applesauce, even though it is actually shaved from the dried inner bark of a tropical tree.",
+          "answer": "Cinnamon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before letting bread dough rise, bakers repeatedly press, fold, and turn it with the heels of their hands to perform this action, developing stretchy gluten.",
+          "answer": "Knead",
+          "acceptable": [
+            "Kneading"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When a recipe calls for this colorful, fragrant outer layer of lemon, orange, or lime peel — skipping the bitter white pith underneath — it wants a bright punch of citrus oil.",
+          "answer": "Zest",
+          "acceptable": [
+            "Citrus zest"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Used for thousands of years to crush peppercorns, herbs, and spices by hand, this ancient two-piece kitchen set pairs a sturdy bowl with a heavy club-shaped grinder.",
+          "answer": "Mortar and pestle",
+          "acceptable": [
+            "Pestle and mortar"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Knobby and tan on the outside, this zesty underground stem (technically a rhizome) is grated into stir-fries, steeped in tea, and baked into snapping holiday cookies.",
+          "answer": "Ginger",
+          "acceptable": [
+            "Ginger root"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This heavy, thick-walled cast-iron pot with a tight-fitting lid got its name after English inventor Abraham Darby adapted a sand-casting technique from the Netherlands in the early 1700s.",
+          "answer": "Dutch oven",
+          "acceptable": [
+            "A Dutch oven"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Identified in 1908 by Japanese chemist Kikunae Ikeda, this \"fifth basic taste\" found in mushrooms, soy sauce, and ripe tomatoes translates roughly to \"pleasant savory taste.\"",
+          "answer": "Umami",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the \"queen of spices,\" these aromatic green seed pods used in Indian curries and Scandinavian buns rank behind only saffron and vanilla among the world's priciest spices by weight.",
+          "answer": "Cardamom",
+          "acceptable": [
+            "Green cardamom"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Not to be confused with the stringed musical instrument of nearly the same name, this razor-sharp tabletop slicer shaves potatoes and cucumbers into paper-thin, uniform disks.",
+          "answer": "Mandoline",
+          "acceptable": [
+            "Mandolin",
+            "Mandoline slicer",
+            "Mandolin slicer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Pronounced \"roo,\" this classic cooked paste of equal parts flour and fat — usually butter or oil — is stirred into liquids to thicken gravies, chowders, and gumbo.",
+          "answer": "Roux",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for an 18th-century French duke, this classic aromatic trio of finely diced onions, carrots, and celery forms the savory flavor base of countless soups and stews.",
+          "answer": "Mirepoix",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Usually made of lightweight carbon steel with a rounded bottom and sloping sides, this versatile Chinese cooking vessel heats quickly for high-temperature stir-frying, steaming, and deep-frying.",
+          "answer": "Wok",
+          "acceptable": [
+            "A wok"
+          ]
         }
       ]
     },
@@ -385,6 +737,120 @@
             "baba ganoush",
             "baba ghanouj"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First patented as a roasted paste in 1884 and popularized as a health food in the 1890s, this creamy or crunchy legume spread pairs with celery and raisins for \"ants on a log.\"",
+          "answer": "Peanut butter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Literally meaning \"sauce\" in Spanish, this vibrant chunky dip of chopped tomatoes, onions, lime juice, and cilantro is a tortilla chip's best friend.",
+          "answer": "Salsa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1953, Ore-Ida brothers Nephi and Golden Grigg invented these crispy, bite-sized potato cylinders to stop wasting leftover slivers from their French-fry machines.",
+          "answer": "Tater tots",
+          "acceptable": [
+            "Tater tot",
+            "Tots"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "These cozy party bites wrap miniature hot dogs or little sausages inside flaky triangles of crescent dough before baking until golden.",
+          "answer": "Pigs in a blanket",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Fun to peel apart into neat ribbons, this stretched, tubular mozzarella lunchbox snack pulls cleanly because its proteins line up in long parallel strands.",
+          "answer": "String cheese",
+          "acceptable": [
+            "Mozzarella string cheese"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Toast a folded flour or corn tortilla stuffed with melted cheese in a skillet to whip up this snack whose name comes from the Spanish word for cheese.",
+          "answer": "Quesadilla",
+          "acceptable": [
+            "Quesadillas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Served conveniently on a wooden stick, this county-fair favorite dips a frankfurter into thick yellow cornmeal batter and deep-fries it golden brown.",
+          "answer": "Corn dog",
+          "acceptable": [
+            "Corn dogs",
+            "Corndog",
+            "Corndogs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Baked or toasted until golden and crisp, these crunchy triangular dippers are sliced from flat, pocketed Middle Eastern bread.",
+          "answer": "Pita chips",
+          "acceptable": [
+            "Pita chip"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pronounced \"broo-SKEH-tah\" rather than \"broo-SHEH-tah,\" this classic Italian appetizer tops grilled, garlic-rubbed slices of crusty bread with diced tomatoes, basil, and olive oil.",
+          "answer": "Bruschetta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born in rural Quebec in the late 1950s, this delightfully messy Canadian comfort snack smothers a pile of French fries in squeaky cheese curds and hot brown gravy.",
+          "answer": "Poutine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Folded into a golden, crispy triangle or pyramid, this beloved South Asian street snack packs a flaky fried pastry shell with spiced potatoes and peas.",
+          "answer": "Samosa",
+          "acceptable": [
+            "Samosas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Though modern jars are mostly olives, this rich, briny southern French spread blended with anchovies gets its name from the Provençal word for \"caper.\"",
+          "answer": "Tapenade",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cooked in cast-iron griddles dotted with round half-sphere pockets, these sizzling, golf-ball-sized Japanese street snacks hide a tender chunk of octopus inside a savory batter.",
+          "answer": "Takoyaki",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Pronounced \"kroo-dih-TAY,\" this fancy French term simply describes a party platter of raw veggie sticks and florets served with a creamy dip.",
+          "answer": "Crudités",
+          "acceptable": [
+            "Crudites",
+            "Crudité",
+            "Crudite"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Grilled, baked, or fried from precooked cornmeal, this round patty is a beloved staple in both Colombia and Venezuela; in Disney's \"Encanto,\" Julieta Madrigal heals injuries with a cheesy version of it.",
+          "answer": "Arepa",
+          "acceptable": [
+            "Arepas",
+            "An arepa",
+            "Arepa con queso",
+            "Arepas con queso"
+          ]
         }
       ]
     },
@@ -465,6 +931,516 @@
           "difficulty": 5,
           "prompt": "With a crisp meringue shell, pillowy center, and fresh fruit topping, this airy dessert claimed by both Australia and New Zealand honors a famous Russian ballerina.",
           "answer": "Pavlova",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ruth Wakefield intentionally created this chewy brown-sugar classic at Massachusetts' Toll House Inn in 1938 by chopping a Nestlé semi-sweet bar into pieces that kept their shape as they baked.",
+          "answer": "Chocolate chip cookie",
+          "acceptable": [
+            "Chocolate chip cookies",
+            "Toll House cookie",
+            "Toll House cookies"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Whether glazed, jelly-filled, or frosted with rainbow sprinkles, this fried ring of sweet dough is a bakery-box staple and a famous cartoon favorite of Homer Simpson.",
+          "answer": "Doughnut",
+          "acceptable": [
+            "Donut",
+            "Doughnuts",
+            "Donuts"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built on a buttery graham-cracker crumb crust in its iconic New York style, this rich, velvety baked dessert gets its tang from a creamy spreadable dairy rather than flour.",
+          "answer": "Cheesecake",
+          "acceptable": [
+            "New York cheesecake"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Churned with less air and typically less butterfat than traditional American scoops, this dense, silky Italian frozen dessert is served slightly warmer so its flavors pop.",
+          "answer": "Gelato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Puffy, squishy, and famously toasted golden over campfires, this treat takes its name from a bog-loving plant whose sticky root sap originally whipped up the candy.",
+          "answer": "Marshmallow",
+          "acceptable": [
+            "Marshmallows"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Do not confuse this pastel French almond sandwich cookie — crisp domed shells hugging ganache or jam — with its shaggy coconut cousin spelled with an extra \"o.\"",
+          "answer": "Macaron",
+          "acceptable": [
+            "Macarons",
+            "French macaron",
+            "French macarons"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crunchy fried Sicilian pastry tubes piped full of sweet ricotta and dotted with mini chocolate chips or pistachios, these treats carry a plural name even when you order just one.",
+          "answer": "Cannoli",
+          "acceptable": [
+            "Cannolo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Boiled from sugar, butter, and milk and beaten as it cools into dense, melt-in-your-mouth squares, this boardwalk classic doubles as a polite exclamation when something goes wrong.",
+          "answer": "Fudge",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Layering dozens of tissue-thin phyllo sheets with chopped pistachios or walnuts and soaking them in honey syrup, this diamond-cut pastry is treasured across Greece and the Middle East.",
+          "answer": "Baklava",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Its French name literally means \"burnt cream,\" describing the glossy, glassy shell of caramelized sugar you crack with your spoon atop a chilled vanilla custard.",
+          "answer": "Crème brûlée",
+          "acceptable": [
+            "Creme brulee",
+            "Crème brulee",
+            "Creme brûlée"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pounded from sticky sweet rice into a soft, stretchy dough, this chewy Japanese treat often wraps around sweet red bean paste or bite-sized scoops of frozen cream.",
+          "answer": "Mochi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the Italian word for \"drowned,\" this effortless two-ingredient dessert pours a piping-hot shot of espresso right over a cold scoop of vanilla gelato.",
+          "answer": "Affogato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Baked hollow from light French choux pastry dough, these dainty cream puffs are piped full of whipped cream or custard and often drizzled with warm chocolate sauce.",
+          "answer": "Profiterole",
+          "acceptable": [
+            "Profiteroles",
+            "Cream puff",
+            "Cream puffs"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Also called a Napoleon, this layered French pastry — whose name translates to \"a thousand leaves\" — stacks crisp sheets of puff pastry with rich vanilla pastry cream.",
+          "answer": "Mille-feuille",
+          "acceptable": [
+            "Napoleon",
+            "Mille feuille",
+            "Millefeuille"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At classic 1950s diners, this thick, frosty drink is blended from milk, flavored syrup, and scoops of ice cream, often topped with whipped cream and a cherry.",
+          "answer": "Milkshake",
+          "acceptable": [
+            "A milkshake",
+            "Shake",
+            "A shake"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PICNIC & BBQ",
+      "tier": 2,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Served in a split bun and topped with ketchup, mustard, or relish, this ballpark and cookout favorite can be boiled, steamed, or grilled.",
+          "answer": "Hot dog",
+          "acceptable": [
+            "Hot dogs",
+            "Frankfurter",
+            "Frank",
+            "Wiener"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Squeezed onto burgers and fries at almost every summer cookout, this thick red sauce takes its name from a Hokkien Chinese term for fermented fish brine.",
+          "answer": "Ketchup",
+          "acceptable": [
+            "Catsup",
+            "Tomato ketchup"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "From a Dutch word meaning 'cabbage salad,' this crunchy, creamy side dish is a classic pairing with pulled pork and fried chicken.",
+          "answer": "Coleslaw",
+          "acceptable": [
+            "Slaw"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First called an 'Epsicle' after 11-year-old Frank Epperson accidentally left a powdered drink with a stirring stick outside overnight in 1905, this frozen treat cools down a sunny picnic.",
+          "answer": "Popsicle",
+          "acceptable": [
+            "Ice pop",
+            "Freeze pop",
+            "Popsicles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Despite its name, this iconic grilled ground-beef patty tucked inside a round bun doesn't contain any ham.",
+          "answer": "Hamburger",
+          "acceptable": [
+            "Burger",
+            "Hamburgers",
+            "Burgers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Boiled spuds, mayonnaise, mustard, celery, and sometimes hard-boiled eggs come together in this chilled picnic staple.",
+          "answer": "Potato salad",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "At a Southern cookout, this chilled brewed beverage is often served 'sweet,' with sugar dissolved in while it is still steaming hot.",
+          "answer": "Iced tea",
+          "acceptable": [
+            "Sweet tea"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whether ordered 'baby back' or 'St. Louis-style,' these saucy, bone-in pork cuts are meant to be eaten with your fingers and a giant stack of napkins.",
+          "answer": "Ribs",
+          "acceptable": [
+            "Pork ribs",
+            "BBQ ribs",
+            "Barbecue ribs",
+            "Spare ribs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Slow-cooked over smoke for hours until it shreds easily with two forks, this tender barbecue meat is piled high on buns across the Carolinas.",
+          "answer": "Pulled pork",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Slow-simmered in the oven with molasses, brown sugar, and smoky pork, these sweet-and-savory legumes are a cookout staple.",
+          "answer": "Baked beans",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hard-boiled, halved, and piped with a creamy mix of mashed yolks, mayo, and mustard, this picnic finger food gets its 'wicked' name from an 18th-century culinary term for spicy or zesty.",
+          "answer": "Deviled eggs",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Texas barbecue, this tough cut of beef from the cow's chest is smoked low and slow until it develops a dark, peppery outer crust called 'bark.'",
+          "answer": "Brisket",
+          "acceptable": [
+            "Beef brisket"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ground from tiny seeds blended with vinegar, the bright yellow ballpark variety of this tangy condiment gets its vivid color from turmeric.",
+          "answer": "Mustard",
+          "acceptable": [
+            "Yellow mustard"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Legend says cooks tossed these deep-fried cornmeal balls to quiet barking hounds, giving them their canine name at Southern fish fries and cookouts.",
+          "answer": "Hushpuppies",
+          "acceptable": [
+            "Hush puppies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Coming from Turkish words meaning 'skewer' and 'roast meat,' this grilled dish threads chunks of meat and vegetables onto metal or soaked wooden sticks.",
+          "answer": "Shish kebab",
+          "acceptable": [
+            "Kebab",
+            "Kebob",
+            "Shish kebob"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike wet sauces or marinades, this powdered mix of salt, sugar, paprika, and spices is massaged straight onto raw meat before smoking.",
+          "answer": "Dry rub",
+          "acceptable": [
+            "Rub",
+            "BBQ rub",
+            "Barbecue rub"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Kids' picnic plates often feature this playful snack built from crisp celery stalks filled with peanut butter and dotted with raisins.",
+          "answer": "Ants on a log",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Its name traces back to a Malay word meaning 'striped,' though today this red-and-white checkered cotton fabric is the iconic look of a picnic blanket.",
+          "answer": "Gingham",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Prized for smoking pork and ribs across the American South, this hardwood tree shares the genus Carya with the pecan tree.",
+          "answer": "Hickory",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Layered with vanilla custard, slices of a curved yellow fruit, whipped topping, and vanilla wafer cookies, this chilled dessert wraps up many Southern cookouts.",
+          "answer": "Banana pudding",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Served alongside Argentina's 'asado' grilled meats, this bright green uncooked sauce blends flat-leaf parsley, garlic, oregano, chili flakes, olive oil, and red wine vinegar.",
+          "answer": "Chimichurri",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally translating to 'grilled bird' in Japanese, this street-food and picnic favorite cooks skewered bite-sized pieces of chicken over charcoal.",
+          "answer": "Yakitori",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The English word 'barbecue' traces back to this Spanish term borrowed from a Taíno word for a raised wooden framework used to slow-cook meat over fire.",
+          "answer": "Barbacoa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Grilled at summer cookouts and sold from street carts, this Mexican cob snack is coated in mayo, chili powder, lime juice, and crumbly cotija cheese.",
+          "answer": "Elote",
+          "acceptable": [
+            "Mexican street corn"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Pitmasters prize this pink band just beneath the crust of slow-smoked meat, formed when nitric oxide gas keeps a muscle protein called myoglobin from turning brown.",
+          "answer": "Smoke ring",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "PIZZA & PASTA",
+      "tier": 2,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Curling slightly at the edges with crispy spice, these thinly sliced red sausage rounds are the most popular pizza topping in the United States.",
+          "answer": "Pepperoni",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Garfield the cat's favorite meal stacks wide flat pasta sheets with layers of meat sauce, ricotta, and melted cheese in a deep baking pan.",
+          "answer": "Lasagna",
+          "acceptable": [
+            "Lasagne"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Elbow-shaped pasta tossed in a creamy melted cheddar sauce makes up this classic comfort-food side dish.",
+          "answer": "Macaroni and cheese",
+          "acceptable": [
+            "Mac and cheese",
+            "Mac 'n' cheese",
+            "Mac n cheese"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaped like tiny square pillows, this stuffed pasta hides pockets of cheese, spinach, or meat sealed between two thin sheets of dough.",
+          "answer": "Ravioli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mixed with breadcrumbs, herbs, and egg, these rolled spheres of ground beef or pork sit right on top of a plate of spaghetti and red sauce.",
+          "answer": "Meatballs",
+          "acceptable": [
+            "Meatball"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named from the Italian word for 'quills' or 'feathers,' these short cylindrical pasta tubes are cut at a sharp diagonal angle.",
+          "answer": "Penne",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Kids often call this pinched pasta shape 'bow-tie,' though its Italian name literally translates to 'butterflies.'",
+          "answer": "Farfalle",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hailing from Genoa, Italy, this bright green pasta sauce traditionally combines fresh basil, pine nuts, olive oil, garlic, and hard aged cheese.",
+          "answer": "Pesto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Invented in Naples, this folded-over pocket of pizza dough sealed into a half-moon shape lets you eat melted cheese and fillings without a plate.",
+          "answer": "Calzone",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born in Rome around 1908, this rich pasta dish tosses flat noodle ribbons with butter and finely grated aged cheese.",
+          "answer": "Fettuccine Alfredo",
+          "acceptable": [
+            "Alfredo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Legend says Neapolitan pizzaiolo Raffaele Esposito named this red, white, and green classic pizza in 1889 to honor a visiting Italian queen.",
+          "answer": "Margherita",
+          "acceptable": [
+            "Pizza Margherita"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Instead of standard semolina pasta dough, these soft little Italian dough pillows are usually made from mashed potatoes mixed with flour and egg.",
+          "answer": "Gnocchi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Its Italian name literally means 'recooked' because this mild, creamy white cheese is produced by reheating leftover whey from other cheesemaking.",
+          "answer": "Ricotta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking its name from the Italian word for 'barley,' this tiny grain-shaped pasta looks so much like rice that it often surprises diners in soups and salads.",
+          "answer": "Orzo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Despite its tropical name, this controversial ham-and-pineapple pizza style was invented in Chatham, Ontario, Canada, in 1962 by Sam Panopoulos.",
+          "answer": "Hawaiian",
+          "acceptable": [
+            "Hawaiian pizza"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cut straight across instead of on a slant, these wide tubular pastas have ridges on the outside—their Italian name comes from a word meaning 'lined' or 'grooved.'",
+          "answer": "Rigatoni",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Bakers slide raw pies into a blistering-hot oven and pull finished ones back out using this flat, paddle-like shovel with a long handle.",
+          "answer": "Pizza peel",
+          "acceptable": [
+            "Peel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A traditional Roman recipe for this silky pasta sauce skips the cream, relying instead on egg yolks, black pepper, cured pork jowl, and Pecorino Romano.",
+          "answer": "Carbonara",
+          "acceptable": [
+            "Spaghetti alla carbonara",
+            "Pasta alla carbonara"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally baked in rectangular blue-steel automotive drip pans from local factories, this thick Midwestern pizza features crispy caramelized cheese edges.",
+          "answer": "Detroit-style",
+          "acceptable": [
+            "Detroit style",
+            "Detroit-style pizza"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Even though its Italian name means 'sailor-style,' this bright red dipping and pasta sauce contains no seafood—just tomatoes, garlic, olive oil, and herbs.",
+          "answer": "Marinara",
+          "acceptable": [
+            "Marinara sauce"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Popular in Italy's southern Puglia region, this cupped pasta shape gets its name from Italian words meaning 'little ears.'",
+          "answer": "Orecchiette",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rolled up into a baked pizza-dough log rather than folded into a half-moon pocket, this Italian-American specialty was invented near Philadelphia in 1950 and shares its name with a volcanic island.",
+          "answer": "Stromboli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Graded with twin zeroes in Italy to mark its ultra-fine refinement, this powdery soft wheat flour gives Neapolitan pizza its chewy, blistered crust.",
+          "answer": "Tipo 00",
+          "acceptable": [
+            "00 flour",
+            "Double zero flour",
+            "Tipo 00 flour",
+            "Double-zero flour"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Shaped like thick spaghetti with a hollow center like a tiny drinking straw, this Roman pasta takes its name from an Italian word meaning 'hole.'",
+          "answer": "Bucatini",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Translating simply to 'cheese and pepper,' this minimalist Roman pasta dish achieves a glossy sauce using only Pecorino Romano, black pepper, and starchy pasta water.",
+          "answer": "Cacio e pepe",
           "acceptable": []
         }
       ]

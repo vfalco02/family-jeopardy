@@ -1,6 +1,462 @@
 {
   "categories": [
     {
+      "title": "FOLK HEROES & TALES",
+      "tier": 2,
+      "topic": "myth",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Taking from the rich to give to the poor, this legendary English archer roamed Sherwood Forest alongside his Merry Men.",
+          "answer": "Robin Hood",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Teamed up with Babe the Blue Ox, this gigantic American lumberjack is credited in tall tales with carving out the Grand Canyon and filling Minnesota's 10,000 lakes with his footprints.",
+          "answer": "Paul Bunyan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "\"Slow and steady wins the race\" is the timeless moral of this classic Aesop's fable about an overconfident sprinter and a patient shell-bearer.",
+          "answer": "The Tortoise and the Hare",
+          "acceptable": [
+            "Tortoise and the Hare"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wearing a tin pot for a hat in American folklore, this barefoot pioneer wandered the early frontier planting orchards across Pennsylvania, Ohio, and beyond.",
+          "answer": "Johnny Appleseed",
+          "acceptable": [
+            "John Chapman"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "To spare her aging father in an ancient Chinese ballad, this brave heroine disguised herself as a soldier and fought in the army for years.",
+          "answer": "Mulan",
+          "acceptable": [
+            "Hua Mulan",
+            "Fa Mulan"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Racing a steam-powered drill through a mountain tunnel while swinging heavy steel hammers, this African American folk hero won the showdown before collapsing beside his tools.",
+          "answer": "John Henry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ordered by a cruel Austrian bailiff to shoot an apple off his young son's head, this sharpshooting Swiss folk hero pulled off the feat with a crossbow.",
+          "answer": "William Tell",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Across seven perilous voyages recounted in \"One Thousand and One Nights,\" this adventurous mariner from Baghdad encounters a giant bird called a Roc and a towering one-eyed giant.",
+          "answer": "Sinbad the Sailor",
+          "acceptable": [
+            "Sinbad",
+            "Sindbad"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Raising fake alarms about a nonexistent predator backfires badly on a bored young shepherd in this classic Aesop's fable warning against lying.",
+          "answer": "The Boy Who Cried Wolf",
+          "acceptable": [
+            "Boy Who Cried Wolf"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Raised by coyotes in Texas tall tales, this larger-than-life cowboy cracked a rattlesnake like a whip and even lassoed a roaring tornado.",
+          "answer": "Pecos Bill",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "To keep a vengeful ruler from executing her at dawn, this clever storyteller saved her own life by ending her tales on cliffhangers for 1,001 nights straight.",
+          "answer": "Scheherazade",
+          "acceptable": [
+            "Shahrazad",
+            "Shahrzad"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Irish legend says this quick-witted giant built the Giant's Causeway across the sea to face a Scottish rival named Benandonner, then fooled him by disguising himself as a baby.",
+          "answer": "Finn MacCool",
+          "acceptable": [
+            "Fionn mac Cumhaill",
+            "Finn McCool"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "As told in the medieval \"Golden Legend,\" this armored knight rescued a princess of Silene in Libya by defeating a deadly dragon, later becoming England's patron saint.",
+          "answer": "Saint George",
+          "acceptable": [
+            "St. George",
+            "George of Lydda"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sailing to Denmark to rid King Hrothgar's mead hall of the monster Grendel, this fearless Geatish hero headlines the oldest surviving long epic poem in Old English.",
+          "answer": "Beowulf",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In a classic Japanese folktale, a kind fisherman who saves a sea turtle visits the undersea Dragon Palace, then opens a forbidden box called a tamatebako and ages centuries in an instant.",
+          "answer": "Urashima Tarō",
+          "acceptable": [
+            "Urashima Taro"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Celebrated for centuries by West African griots as the \"Lion of Mali,\" this heroic founder of the Mali Empire inspired a great medieval folk epic.",
+          "answer": "Sundiata Keita",
+          "acceptable": [
+            "Sundiata",
+            "Soundiata",
+            "Soundiata Keita",
+            "Mari Djata"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "According to centuries-old maritime folklore, this cursed ghost ship from the Netherlands can never make port and is doomed to sail the oceans forever.",
+          "answer": "The Flying Dutchman",
+          "acceptable": [
+            "Flying Dutchman"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 16th-century Jewish folklore, Rabbi Loew shaped this clay protector in Prague and brought it to life by writing the Hebrew word for \"truth\" on its forehead.",
+          "answer": "The Golem",
+          "acceptable": [
+            "Golem",
+            "The Golem of Prague",
+            "Golem of Prague"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In a classic Middle Eastern folk tale famously added to \"One Thousand and One Nights,\" this poor woodcutter unlocks a thieves' treasure cave with the password \"Open Sesame.\"",
+          "answer": "Ali Baba",
+          "acceptable": [
+            "Ali Baba and the Forty Thieves"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Washington Irving's 1819 story set in New York's Catskill Mountains, this villager falls asleep after meeting strange bearded men playing ninepins and wakes up 20 years later with a foot-long beard.",
+          "answer": "Rip Van Winkle",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In a famous German legend set in 1284, this brightly dressed musician rid a town of rats with his flute—and led 130 children away when the townspeople broke their promise to pay him.",
+          "answer": "The Pied Piper of Hamelin",
+          "acceptable": [
+            "Pied Piper of Hamelin",
+            "The Pied Piper",
+            "Pied Piper"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In American nautical tall tales, this giant sailor captained the colossal ship Courser, whose masts were hinged to clear the moon and whose soaped-up hull scraped the Cliffs of Dover white.",
+          "answer": "Old Stormalong",
+          "acceptable": [
+            "Alfred Bulltop Stormalong",
+            "Stormalong",
+            "Captain Stormalong"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the \"King of the Wild Frontier,\" this coonskin-cap-wearing American folk hero and frontiersman fought at the Alamo in 1836.",
+          "answer": "Davy Crockett",
+          "acceptable": [
+            "David Crockett"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leaping right out of the oven, this spiced cookie taunts his pursuers, \"Run, run, as fast as you can!\" before getting tricked by a sly fox.",
+          "answer": "The Gingerbread Man",
+          "acceptable": [
+            "Gingerbread Man"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Staying at the throttle to slow the Cannonball Express in a 1900 Mississippi train crash, this brave locomotive engineer saved his passengers and became a railroad folk hero.",
+          "answer": "Casey Jones",
+          "acceptable": [
+            "John Luther Jones"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "LEGENDARY TREASURES",
+      "tier": 2,
+      "topic": "myth",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Irish folklore says a sneaky leprechaun hides this shiny metal-filled kettle right where a rainbow touches the ground.",
+          "answer": "A pot of gold",
+          "acceptable": [
+            "Pot of gold",
+            "Leprechaun's pot of gold",
+            "A kettle of gold"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In One Thousand and One Nights, a clever young hero rubs this dusty oil vessel and summons a powerful genie eager to grant his wishes.",
+          "answer": "Aladdin's lamp",
+          "acceptable": [
+            "The magic lamp",
+            "Magic lamp",
+            "A magic lamp",
+            "Lamp of Aladdin"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Spanish explorer Juan Ponce de León is forever linked in legend to the hunt for this magical spring whose waters keep drinkers young forever.",
+          "answer": "The Fountain of Youth",
+          "acceptable": [
+            "Fountain of Youth"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Greek myth, Jason and the Argonauts sailed aboard the Argo to retrieve this shimmering ram's wool guarded by a sleepless dragon.",
+          "answer": "The Golden Fleece",
+          "acceptable": [
+            "Golden Fleece"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Arthurian legends send Sir Galahad, Percival, and the Knights of the Round Table across the land searching for this sacred cup from the Last Supper.",
+          "answer": "The Holy Grail",
+          "acceptable": [
+            "Holy Grail",
+            "The Grail"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before inspiring a famous boy wizard's first adventure, medieval alchemists chased this legendary substance said to turn lead into gold and grant long life.",
+          "answer": "The Philosopher's Stone",
+          "acceptable": [
+            "Philosopher's Stone",
+            "The Sorcerer's Stone",
+            "Sorcerer's Stone",
+            "Lapis philosophorum"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "According to the Bible, this gold-covered wooden chest topped with two angels held the stone tablets of the Ten Commandments.",
+          "answer": "The Ark of the Covenant",
+          "acceptable": [
+            "Ark of the Covenant",
+            "The Ark"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Weighing 45.52 carats, this supposedly cursed deep-blue gemstone is a star attraction at the Smithsonian's National Museum of Natural History.",
+          "answer": "The Hope Diamond",
+          "acceptable": [
+            "Hope Diamond"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Visitors lean backward over the battlements of a castle near Cork, Ireland, to kiss this limestone block and earn the \"gift of the gab.\"",
+          "answer": "The Blarney Stone",
+          "acceptable": [
+            "Blarney Stone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Now a familiar Thanksgiving centerpiece, this curved goat's horn from Greek myth magically overflows with endless fruit, grain, and flowers.",
+          "answer": "The Cornucopia",
+          "acceptable": [
+            "Cornucopia",
+            "The Horn of Plenty",
+            "Horn of Plenty",
+            "A cornucopia"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dismantled from Russia's Catherine Palace in 1941, this gilded chamber paneled in tons of fossilized tree resin vanished before the end of World War II.",
+          "answer": "The Amber Room",
+          "acceptable": [
+            "Amber Room"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1540, Spanish explorer Francisco Vázquez de Coronado marched across the American Southwest hunting for the legendary Seven Cities of this gleaming place, only to find Zuni adobe pueblos instead.",
+          "answer": "Cibola",
+          "acceptable": [
+            "The Seven Cities of Cibola",
+            "Seven Cities of Cibola",
+            "Seven Cities of Gold",
+            "The Seven Cities of Gold",
+            "Cíbola"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Guarded by evening nymphs and the dragon Ladon, this gleaming tree-grown fruit was a wedding gift to Hera and the prize of the eleventh labor of Hercules.",
+          "answer": "The Golden Apples of the Hesperides",
+          "acceptable": [
+            "Golden Apples of the Hesperides",
+            "The golden apples",
+            "Golden apples",
+            "Apples of the Hesperides"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tied to 19th-century German immigrant Jacob Waltz, this fabled hidden lode in Arizona's Superstition Mountains has drawn treasure hunters for more than a century.",
+          "answer": "The Lost Dutchman's Gold Mine",
+          "acceptable": [
+            "Lost Dutchman's Gold Mine",
+            "The Lost Dutchman's Mine",
+            "Lost Dutchman's Mine",
+            "Lost Dutchman Mine"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "An 1885 adventure novel by H. Rider Haggard sends Allan Quatermain deep into Africa hunting for these fabled subterranean riches named for a wise biblical monarch.",
+          "answer": "King Solomon's Mines",
+          "acceptable": [
+            "The Mines of King Solomon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 1795, teenager Daniel McGinnis noticed a circular depression on a small Nova Scotia island, sparking over two centuries of digging into this famously flooded treasure shaft.",
+          "answer": "The Oak Island Money Pit",
+          "acceptable": [
+            "Oak Island Money Pit",
+            "The Money Pit",
+            "Money Pit"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popularized in Charles Perrault's fairy tale Hop-o'-My-Thumb, this enchanted footwear carries a traveler roughly 17 to 21 miles in a single giant stride.",
+          "answer": "Seven-league boots",
+          "acceptable": [
+            "Seven league boots"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Forged by the Cyclopes for the ruler of the Greek underworld, this magic headpiece turned its wearer—including the hero Perseus—completely invisible.",
+          "answer": "The Helm of Darkness",
+          "acceptable": [
+            "Helm of Darkness",
+            "The Cap of Invisibility",
+            "Cap of Invisibility",
+            "The Helm of Hades",
+            "Helm of Hades",
+            "The Cap of Hades",
+            "Cap of Hades"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Long used in Scottish and British coronations and linked by legend to Jacob's pillow, this sacred red sandstone block returned to Scotland in 1996 after 700 years in London.",
+          "answer": "The Stone of Scone",
+          "acceptable": [
+            "Stone of Scone",
+            "The Stone of Destiny",
+            "Stone of Destiny",
+            "The Coronation Stone",
+            "Jacob's Pillow"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "One of Japan's Three Imperial Regalia, this legendary blade was pulled by the storm god Susanoo from the fourth tail of the eight-headed serpent Yamata no Orochi.",
+          "answer": "Kusanagi",
+          "acceptable": [
+            "Kusanagi-no-Tsurugi",
+            "The Grass-Cutting Sword",
+            "Grass-Cutting Sword",
+            "Ame-no-Murakumo-no-Tsurugi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Norse myth, eight identical golden copies magically fall every ninth night from this gleaming arm ring belonging to Odin.",
+          "answer": "Draupnir",
+          "acceptable": [
+            "The ring Draupnir"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Forged by the blacksmith hero Ilmarinen in Finland's epic Kalevala, this mysterious magical mill endlessly grinds out flour, salt, and gold.",
+          "answer": "The Sampo",
+          "acceptable": [
+            "Sampo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Virgil's Aeneid, the Sibyl of Cumae tells Aeneas to pluck this gleaming metallic tree branch so the ferryman Charon will carry him into the underworld.",
+          "answer": "The Golden Bough",
+          "acceptable": [
+            "Golden Bough"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In The Song of Roland, Charlemagne's brave paladin tried in vain to shatter this indestructible blade against the rocks of the Pyrenees, carving a legendary mountain gap.",
+          "answer": "Durandal",
+          "acceptable": [
+            "Durendal"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This woven mode of magical transport carries travelers through the skies in tales from \"One Thousand and One Nights.\"",
+          "answer": "A flying carpet",
+          "acceptable": [
+            "Flying carpet",
+            "A magic carpet",
+            "Magic carpet"
+          ]
+        }
+      ]
+    },
+    {
       "title": "MYTHIC CREATURES",
       "tier": 2,
       "topic": "myth",
@@ -89,6 +545,155 @@
           "acceptable": [
             "Simurgh",
             "Simorgh"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Half-human and half-fish, this singing ocean dweller stars in folklore around the world and in Hans Christian Andersen's 1837 fairy tale.",
+          "answer": "A mermaid",
+          "acceptable": [
+            "Mermaid",
+            "Mermaids",
+            "A merman"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "European folklore says a person cursed to become this snarling, beastly shape-shifter transforms beneath a full moon—and is vulnerable to silver.",
+          "answer": "A werewolf",
+          "acceptable": [
+            "Werewolf",
+            "Werewolves",
+            "A lycanthrope",
+            "Lycanthrope"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nicknamed \"Nessie,\" this shy, long-necked legendary creature has drawn hopeful camera-toting visitors to a deep lake in the Scottish Highlands since the 1930s.",
+          "answer": "The Loch Ness Monster",
+          "acceptable": [
+            "Nessie",
+            "Loch Ness Monster"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Polyphemus was the most famous example of this towering, one-eyed giant from Greek myth who trapped Odysseus inside a cave.",
+          "answer": "A cyclops",
+          "acceptable": [
+            "Cyclops",
+            "The Cyclops",
+            "Cyclopes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Norwegian sailors whispered about this gigantic, tentacled sea monster capable of wrapping around masts and dragging whole ships beneath the waves.",
+          "answer": "The Kraken",
+          "acceptable": [
+            "Kraken",
+            "A kraken"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This multi-headed swamp serpent of Greek myth grew two brand-new heads whenever Hercules chopped off a single one.",
+          "answer": "The Hydra",
+          "acceptable": [
+            "Hydra",
+            "The Lernaean Hydra",
+            "Lernaean Hydra",
+            "A hydra"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called the \"Abominable Snowman,\" this towering, shaggy ape-like legend is said to leave giant footprints high in the Himalayas.",
+          "answer": "The Yeti",
+          "acceptable": [
+            "Yeti",
+            "The Abominable Snowman",
+            "Abominable Snowman",
+            "A yeti"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Japanese folklore, this clever trickster fox spirit gains wisdom, shapeshifting magic, and extra tails—up to nine—as it ages.",
+          "answer": "A kitsune",
+          "acceptable": [
+            "Kitsune",
+            "The kitsune",
+            "A fox spirit"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Irish legend, hearing the piercing, mournful wail of this ghostly female spirit means someone in the family is soon to die.",
+          "answer": "A banshee",
+          "acceptable": [
+            "Banshee",
+            "The banshee",
+            "Banshees"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Across many Indigenous North American traditions, this colossal storm-bringing raptor creates booming rumbles with its flapping wings and flashes of light with its eyes.",
+          "answer": "A thunderbird",
+          "acceptable": [
+            "Thunderbird",
+            "The thunderbird",
+            "Thunderbirds"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Part crocodile, part lion, and part hippo, this Egyptian \"Devourer of the Dead\" crouched beside the scales waiting to eat hearts heavier than the feather of Ma'at.",
+          "answer": "Ammit",
+          "acceptable": [
+            "The Ammit",
+            "Ammut",
+            "Ahemait"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Australian Aboriginal folklore, this booming, shadowy swamp and waterhole dweller served as a warning to keep children away from dangerous deep inland waters.",
+          "answer": "The Bunyip",
+          "acceptable": [
+            "Bunyip",
+            "A bunyip"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Chinese myth, this scaled, hooved creature heralds the birth of a great sage and treads so gently that it will not crush a single living blade of grass.",
+          "answer": "The Qilin",
+          "acceptable": [
+            "Qilin",
+            "A qilin",
+            "Kirin",
+            "The Kirin",
+            "Kylin"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Japanese folklore, bowing politely to this mischievous, cucumber-loving river yōkai tricks it into bowing back—spilling the water from the dish on its head that powers its strength.",
+          "answer": "A kappa",
+          "acceptable": [
+            "Kappa"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Greek mythology, sailors plugged their ears with beeswax to resist the enchanting songs of these half-bird, half-woman creatures who lured ships onto rocky shores.",
+          "answer": "A siren",
+          "acceptable": [
+            "Siren",
+            "Sirens"
           ]
         }
       ]

@@ -118,6 +118,117 @@
             "Bremen Town Musicians",
             "Town Musicians of Bremen"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After trading his family's cow for magic beans, a poor boy climbs a giant stalk into the clouds in this classic English tale.",
+          "answer": "Jack and the Beanstalk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This hungry brother and sister leave a trail of breadcrumbs in the woods before discovering a witch's cottage made of candy and gingerbread.",
+          "answer": "Hansel and Gretel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pricking her finger on a spinning wheel's spindle puts a young princess—and her entire castle—into a 100-year slumber in this classic tale.",
+          "answer": "Sleeping Beauty",
+          "acceptable": [
+            "Briar Rose",
+            "Little Briar Rose"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Picked on by the barnyard for looking clumsy and gray, a young cygnet discovers he is actually a graceful white swan at the end of this Danish tale.",
+          "answer": "The Ugly Duckling",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Brothers Grimm tale—subtitled \"Iron Henry\"—opens with a royal daughter accidentally dropping her golden ball into a deep well.",
+          "answer": "The Frog Prince",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Two crafty swindlers convince a vain ruler that their invisible fabric can only be seen by clever people, until a child shouts the truth.",
+          "answer": "The Emperor's New Clothes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born inside the petals of a tulip, this tiny heroine narrowly avoids marrying a toad and a mole before finding a fairy prince her own size.",
+          "answer": "Thumbelina",
+          "acceptable": [
+            "Tommelise"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A clever soldier uses a cloak of invisibility to solve the mystery of why a king's dozen daughters wear out their shoes every single night.",
+          "answer": "The Twelve Dancing Princesses",
+          "acceptable": [
+            "The Worn-Out Dancing Shoes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this dark 1697 French tale, a wealthy nobleman forbids his new wife from unlocking one secret chamber, handing her a tiny key that betrays her curiosity.",
+          "answer": "Bluebeard",
+          "acceptable": [
+            "Blue Beard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A splinter of a troll's evil mirror enters Kai's eye and heart, prompting his loyal friend Gerda to journey north to rescue him in this 1844 tale.",
+          "answer": "The Snow Queen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After a jealous maid steals her identity and her royal marriage, a true princess pours out her secret sorrow to an iron stove in this Brothers Grimm tale.",
+          "answer": "The Goose Girl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Scheherazade saves her own life by leaving a king hanging on cliffhangers at dawn in this medieval Middle Eastern collection, home to Aladdin and Sinbad.",
+          "answer": "One Thousand and One Nights",
+          "acceptable": [
+            "1001 Nights",
+            "Arabian Nights",
+            "The Arabian Nights"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this Norwegian folktale collected by Asbjørnsen and Moe, a trio of horned brothers cross a bridge one by one, persuading a hungry troll underneath to wait for the biggest sibling.",
+          "answer": "The Three Billy Goats Gruff",
+          "acceptable": [
+            "Three Billy Goats Gruff"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 1838 Hans Christian Andersen fairy tale stars a one-legged metal toy who loves a paper ballerina, rides a paper boat down a drain, and gets swallowed by a large fish before miraculously returning home.",
+          "answer": "The Steadfast Tin Soldier",
+          "acceptable": [
+            "Steadfast Tin Soldier",
+            "The Brave Tin Soldier"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this Brothers Grimm tale, tiny midnight visitors secretly stitch fine shoes for a poor cobbler until his wife leaves them miniature clothes in thanks.",
+          "answer": "The Elves and the Shoemaker",
+          "acceptable": [
+            "Elves and the Shoemaker",
+            "The Shoemaker and the Elves"
+          ]
         }
       ]
     },
@@ -234,6 +345,125 @@
           "prompt": "On Dobby's tip in the novels, Harry swallows this slimy aquatic plant to sprout gills and webbed limbs during the Triwizard Tournament's second task.",
           "answer": "Gillyweed",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Represented by a badger and the colors yellow and black, this Hogwarts house prizes hard work, patience, and loyalty.",
+          "answer": "Hufflepuff",
+          "acceptable": [
+            "Hufflepuff House"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Hidden behind the Leaky Cauldron pub in London, this cobbled wizarding shopping street is where Harry buys his first wand and schoolbooks.",
+          "answer": "Diagon Alley",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At London's King's Cross Station, young wizards push their luggage straight through the barrier between tracks 9 and 10 to reach this Hogwarts Express departure spot.",
+          "answer": "Platform Nine and Three-Quarters",
+          "acceptable": [
+            "Platform 9 3/4",
+            "Platform 9¾",
+            "Nine and Three-Quarters",
+            "9 3/4",
+            "9¾"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bearing a sign reading \"Makers of Fine Wands since 382 B.C.,\" this dusty shop is where Harry's holly-and-phoenix-feather wand chooses him.",
+          "answer": "Ollivanders",
+          "acceptable": [
+            "Ollivander's",
+            "Ollivanders Wand Shop"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A dragon challenge, a lake rescue, and a haunted hedge maze make up the perilous magic competition held in \"The Goblet of Fire.\"",
+          "answer": "The Triwizard Tournament",
+          "acceptable": [
+            "Triwizard Tournament"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tossed into a fireplace with a pinch and a flash of green flames, this glittering wizarding substance whisks travelers through a chimney network to their shouted destination.",
+          "answer": "Floo Powder",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called the \"Come and Go Room,\" this hidden seventh-floor Hogwarts chamber only appears when a witch or wizard desperately seeks what it offers.",
+          "answer": "The Room of Requirement",
+          "acceptable": [
+            "Room of Requirement",
+            "Come and Go Room"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Brewing this foul-tasting concoction takes a full month, uses boomslang skin and lacewing flies, and lets the drinker temporarily transform into someone else.",
+          "answer": "Polyjuice Potion",
+          "acceptable": [
+            "Polyjuice"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This crimson-and-gold phoenix lives in Dumbledore's office, carries heavy loads, and heals wounds with his tears.",
+          "answer": "Fawkes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shaped like a tiny hourglass on a gold chain, this Ministry-issued pendant lets Hermione attend multiple classes scheduled at the exact same hour.",
+          "answer": "A Time-Turner",
+          "acceptable": [
+            "Time-Turner",
+            "Time Turner"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Living in dark closets and cabinets, this shape-shifter turns into your worst fear until you banish it by yelling \"Riddikulus!\"",
+          "answer": "A Boggart",
+          "acceptable": [
+            "Boggart"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "These winged, skeletal horses pull the Hogwarts carriages and can only be seen by someone who has witnessed death.",
+          "answer": "Thestrals",
+          "acceptable": [
+            "Thestral",
+            "a Thestral"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Left out of the film adaptations, this chaotic Hogwarts poltergeist loves pelting students with chalk and mostly fears only the Bloody Baron.",
+          "answer": "Peeves",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hermione founded this activist student group to fight for house-elf rights, though Ron loved reading its unfortunate four-letter acronym out loud.",
+          "answer": "S.P.E.W.",
+          "acceptable": [
+            "SPEW",
+            "Society for the Promotion of Elfish Welfare"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named by Ginny Weasley, this tiny, hyperactive owl was gifted to Ron by Sirius Black to replace his runaway rat, Scabbers.",
+          "answer": "Pigwidgeon",
+          "acceptable": []
         }
       ]
     },
@@ -315,6 +545,112 @@
           "prompt": "Eleven-year-old Harriet M. Welsch fills secret composition notebooks with blunt observations of her Manhattan classmates in this classic 1964 Louise Fitzhugh novel.",
           "answer": "Harriet the Spy",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Adopted as a tiny runt by Emily Elizabeth, this giant crimson pup grows bigger than a house in Norman Bridwell's beloved picture-book series.",
+          "answer": "Clifford the Big Red Dog",
+          "acceptable": [
+            "Clifford"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In L. Frank Baum's 1900 novel, a Kansas cyclone whisks this girl and her dog Toto to Oz, where she clicks her silver—not ruby—shoes to return home.",
+          "answer": "Dorothy Gale",
+          "acceptable": [
+            "Dorothy"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In an old house in Paris covered with vines, this smallest of twelve little girls isn't afraid of mice—or even an emergency appendectomy.",
+          "answer": "Madeline",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This clever barn spider weaves words like \"Some Pig\" and \"Radiant\" into her web to save her friend Wilbur in E. B. White's classic novel.",
+          "answer": "Charlotte A. Cavatica",
+          "acceptable": [
+            "Charlotte",
+            "Charlotte the Spider"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This famously literal-minded housekeeper \"dresses\" a chicken in tiny clothes and \"draws\" the drapes with a pencil and paper.",
+          "answer": "Amelia Bedelia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Raised by wolves and mentored by Baloo the bear and Bagheera the panther, this \"man-cub\" battles the tiger Shere Khan in \"The Jungle Book.\"",
+          "answer": "Mowgli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Wearing his wolf suit and making mischief, this boy sails in and out of weeks to become king of the Wild Things—and returns home to find his supper still hot.",
+          "answer": "Max",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Beverly Cleary, this imaginative Portland kid lives on Klickitat Street and constantly tests the patience of her big sister Beezus.",
+          "answer": "Ramona Quimby",
+          "acceptable": [
+            "Ramona"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Armed with a blue roadster and sharp detective instincts, this River Heights teen has been cracking mysteries like \"The Secret of the Old Clock\" since 1930.",
+          "answer": "Nancy Drew",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Antoine de Saint-Exupéry's tiny traveler leaves Asteroid B-612 and a proud rose behind, befriending a wise fox and a stranded pilot in the Sahara.",
+          "answer": "The Little Prince",
+          "acceptable": [
+            "Le Petit Prince"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Donald J. Sobol's fifth-grade sleuth runs a detective agency out of his Idaville garage, solving cases for 25 cents a day plus expenses.",
+          "answer": "Encyclopedia Brown",
+          "acceptable": [
+            "Leroy Brown",
+            "Leroy \"Encyclopedia\" Brown"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This mischievous six-year-old causes playful chaos at New York City's Plaza Hotel alongside her nanny, her pug Weenie, and her turtle Skipperdee.",
+          "answer": "Eloise",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running away with her younger brother Jamie, this perfectionist sixth-grader hides out inside New York's Metropolitan Museum of Art and sleeps in an antique bed.",
+          "answer": "Claudia Kincaid",
+          "acceptable": [
+            "Claudia"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Inspired by a true 19th-century story, this resourceful girl survives alone for 18 years on San Nicolas Island in Scott O'Dell's \"Island of the Blue Dolphins.\"",
+          "answer": "Karana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Orphaned in India and sent to gloomy Misselthwaite Manor in Yorkshire, this prickly 10-year-old—who befriends Dickon Sowerby and her bedridden cousin Colin Craven—is the heroine of Frances Hodgson Burnett's 1911 novel.",
+          "answer": "Mary Lennox",
+          "acceptable": []
         }
       ]
     },
@@ -392,6 +728,712 @@
           "answer": "The Westing Game",
           "acceptable": [
             "Westing Game"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Moving to rainy Forks, Washington, Bella Swan falls for Edward Cullen, a century-old vampire who sparkles in the sunlight.",
+          "answer": "Twilight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Thomas wakes up in a grassy Glade with no memory of his past, surrounded by towering stone walls that shift every night, in this James Dashner bestseller.",
+          "answer": "The Maze Runner",
+          "acceptable": [
+            "Maze Runner"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Best friends Jess Aarons and Leslie Burke swing across a creek to rule an imaginary forest kingdom in Katherine Paterson's heartbreaking classic.",
+          "answer": "Bridge to Terabithia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Teenagers Hazel Grace Lancaster and Augustus Waters bond over the novel \"An Imperial Affliction\" and travel to Amsterdam in this bestselling John Green love story.",
+          "answer": "The Fault in Our Stars",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Narrated by Death, Markus Zusak's World War II novel follows Liesel Meminger as she steals volumes—including from a Nazi bonfire and a mayor's library—in Germany.",
+          "answer": "The Book Thief",
+          "acceptable": [
+            "Book Thief"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Penned under the name Lemony Snicket, this darkly comic 13-book saga warns readers away from the miserable lives of Violet, Klaus, and Sunny Baudelaire.",
+          "answer": "A Series of Unfortunate Events",
+          "acceptable": [
+            "Series of Unfortunate Events"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ten-year-old Winnie Foster stumbles upon a secret forest spring that grants immortality in this thought-provoking Natalie Babbitt classic.",
+          "answer": "Tuck Everlasting",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Eoin Colfer's fantasy saga introduces a 12-year-old Irish genius who kidnaps fairy officer Holly Short to ransom her underground people's gold.",
+          "answer": "Artemis Fowl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Published nationally when Christopher Paolini was 19, this fantasy novel follows a farm boy who hatches a sapphire-blue dragon egg named Saphira.",
+          "answer": "Eragon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Bored boy Milo drives his electric toy car past a mysterious roadside booth into the Lands Beyond, befriending Tock the watchdog in Norton Juster's wordplay classic.",
+          "answer": "The Phantom Tollbooth",
+          "acceptable": [
+            "Phantom Tollbooth"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Brian Jacques's medieval animal fantasy series begins as a humble mouse named Matthias defends a peaceful abbey from a one-eyed rat named Cluny the Scourge.",
+          "answer": "Redwall",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Four lifelong friends stay connected over a summer apart by mailing around a secondhand pair of jeans that magically fits every single one of them.",
+          "answer": "The Sisterhood of the Traveling Pants",
+          "acceptable": [
+            "Sisterhood of the Traveling Pants"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After escaping danger as a toddler, Nobody \"Bod\" Owens grows up lovingly raised by ghosts in an old English cemetery in this Newbery-winning Neil Gaiman novel.",
+          "answer": "The Graveyard Book",
+          "acceptable": [
+            "Graveyard Book"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cassie Logan and her close-knit Black family face injustice in 1930s Mississippi in Mildred D. Taylor's 1977 Newbery Medal-winning novel.",
+          "answer": "Roll of Thunder, Hear My Cry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Cornelia Funke's fantasy adventure, Meggie discovers her bookbinder father Mo can literally read characters right off the page and into real life.",
+          "answer": "Inkheart",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ANIMALS IN BOOKS",
+      "tier": 2,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Adopted by Emily Elizabeth as a tiny puppy, this oversized crimson canine grew around 25 feet tall in Norman Bridwell's classic picture books.",
+          "answer": "Clifford",
+          "acceptable": [
+            "Clifford",
+            "Clifford the Big Red Dog"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In E. B. White's \"Charlotte's Web,\" this runt of the litter is saved by Fern Arable and a clever barn spider who weaves \"Some Pig\" above his pen.",
+          "answer": "Wilbur",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This little black dog accompanies Dorothy Gale from Kansas to the Land of Oz in L. Frank Baum's 1900 novel.",
+          "answer": "Toto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created by Eric Litwin and James Dean, this groovy blue feline refuses to cry when strawberries, blueberries, and mud stain his white shoes.",
+          "answer": "Pete the Cat",
+          "acceptable": [
+            "Pete the Cat",
+            "Pete"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In \"The Lion, the Witch and the Wardrobe,\" this noble golden-maned lion helps four siblings break the White Witch's endless winter.",
+          "answer": "Aslan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Separated from her mother by an owl, this baby fruit bat lands in a bird's nest and tries to sleep upright and eat bugs in Janell Cannon's picture book.",
+          "answer": "Stellaluna",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by Arnold Lobel, these two amphibian best friends star in warm early-reader stories about lost buttons, willpower-testing cookies, and flying kites.",
+          "answer": "Frog and Toad",
+          "acceptable": [
+            "Frog and Toad",
+            "Frog & Toad",
+            "Toad and Frog"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Roald Dahl's clever, suit-wearing title hero outwits three nasty farmers—Boggis, Bunce, and Bean—by tunneling beneath their hills to feed his family.",
+          "answer": "Mr. Fox",
+          "acceptable": [
+            "Mr. Fox",
+            "Fantastic Mr. Fox"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Narrating his own life in Anna Sewell's 1877 novel, this gentle dark horse goes from happy country meadows to pulling cabs on London's harsh streets.",
+          "answer": "Black Beauty",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Vanishing slowly until only its wide grin remains, this striped feline offers cryptic advice to Alice in Lewis Carroll's Wonderland.",
+          "answer": "The Cheshire Cat",
+          "acceptable": [
+            "Cheshire Cat",
+            "The Cheshire Cat"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inspired by a real silverback who spent nearly 27 years in a Tacoma shopping mall, this painting-loving narrator tells his story in Katherine Applegate's 2013 Newbery Medal winner.",
+          "answer": "Ivan",
+          "acceptable": [
+            "Ivan",
+            "The One and Only Ivan"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Kate DiCamillo's beloved Newbery Honor novel, ten-year-old Opal names the scruffy, smiling stray dog she adopts after a Florida grocery store.",
+          "answer": "Winn-Dixie",
+          "acceptable": [
+            "Winn-Dixie",
+            "Because of Winn-Dixie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Jack London's \"The Call of the Wild\" follows this sturdy St. Bernard-Scotch shepherd mix stolen from a California estate and turned into a Yukon sled dog.",
+          "answer": "Buck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Munro Leaf in 1936, this peaceful Spanish bull refuses to fight in the Madrid ring, preferring to sit under a cork tree and smell the flowers.",
+          "answer": "Ferdinand",
+          "acceptable": [
+            "Ferdinand",
+            "Ferdinand the Bull"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dressed in a sharp green suit and a golden crown, this orphaned elephant from Jean de Brunhoff's 1931 French picture book returns home to become king.",
+          "answer": "Babar",
+          "acceptable": [
+            "Babar",
+            "King Babar"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "When Toby Monroe brings this floppy-eared pet home from a \"Dracula\" movie, Chester the cat suspects the creature is draining vegetables white with its fangs.",
+          "answer": "Bunnicula",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In a Rudyard Kipling \"Jungle Book\" tale, this courageous young mongoose protects a family in India from two deadly cobras, Nag and Nagaina.",
+          "answer": "Rikki-Tikki-Tavi",
+          "acceptable": [
+            "Rikki-Tikki-Tavi",
+            "Rikki Tikki Tavi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced in Bernard Waber's 1962 picture book \"The House on East 88th Street,\" this friendly, bathtub-loving crocodile lives with the Primm family in New York City.",
+          "answer": "Lyle",
+          "acceptable": [
+            "Lyle",
+            "Lyle, Lyle, Crocodile",
+            "Lyle the Crocodile"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Wilson Rawls's \"Where the Red Fern Grows,\" this devoted pair of redbone coonhounds helps a boy named Billy hunt raccoons in the Ozarks.",
+          "answer": "Old Dan and Little Ann",
+          "acceptable": [
+            "Old Dan and Little Ann",
+            "Little Ann and Old Dan"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Beverly Cleary's \"The Mouse and the Motorcycle,\" this daring hotel-dwelling rodent zooms down hallways by powering a tiny toy bike with engine noises.",
+          "answer": "Ralph S. Mouse",
+          "acceptable": [
+            "Ralph S. Mouse",
+            "Ralph",
+            "Ralph Mouse"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Before a 1982 animated film slightly altered her surname, this widowed field mouse sought help from lab-enhanced rats in Robert C. O'Brien's 1972 Newbery Medal winner.",
+          "answer": "Mrs. Frisby",
+          "acceptable": [
+            "Mrs. Frisby",
+            "Frisby"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After his smaller brother Fiver envisions doom, this brave, resourceful rabbit leads a band of companions across the English countryside in \"Watership Down.\"",
+          "answer": "Hazel",
+          "acceptable": [
+            "Hazel",
+            "Hazel-rah"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Marguerite Henry's 1947 novel, siblings Paul and Maureen Beebe fall in love with this wild filly born on Assateague Island to a legendary mare called the Phantom.",
+          "answer": "Misty",
+          "acceptable": [
+            "Misty",
+            "Misty of Chincoteague"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After Eragon finds a polished blue stone in the Spine mountains, it hatches into this fierce, telepathic dragon in Christopher Paolini's fantasy series.",
+          "answer": "Saphira",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from a Spanish word for a worn-out nag, this bony, loyal horse carries an idealistic knight as he tilts at windmills in \"Don Quixote.\"",
+          "answer": "Rocinante",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "GRAPHIC NOVELS",
+      "tier": 2,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In Raina Telgemeier's bestselling memoir, a sixth-grader trips after a Girl Scouts meeting and knocks out her two front teeth, sparking years of braces and dental drama.",
+          "answer": "Smile",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pun-loving reptile secret agents Mango and Brash travel through toilets and sewers for S.U.I.T. in John Patrick Green's goofy graphic novel series.",
+          "answer": "InvestiGators",
+          "acceptable": [
+            "InvestiGators",
+            "Investigators"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Following seventh-grader Jordan Banks at a prestigious private school, Jerry Craft's 2019 story made history as the first graphic novel ever to win the Newbery Medal.",
+          "answer": "New Kid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Cece Bell's 2015 Newbery Honor memoir, the deaf author draws herself as a rabbit whose bulky Phonic Ear hearing aid gives her secret listening superpowers.",
+          "answer": "El Deafo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born without a superpower—called a \"Quirk\"—Izuku Midoriya inherits the strength of All Might and enrolls at U.A. High School in this Kohei Horikoshi manga.",
+          "answer": "My Hero Academia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adapted into a 2023 animated film, ND Stevenson's fantasy graphic novel follows a cheeky teen shapeshifter who insists on being Lord Ballister Blackheart's sidekick.",
+          "answer": "Nimona",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Kazu Kibuishi's bestselling series, siblings Emily and Navin enter the alternate world of Alledia, where a glowing pink stone necklace makes Emily a Stonekeeper.",
+          "answer": "Amulet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Loosely inspired by \"Journey to the West,\" Akira Toriyama's blockbuster manga follows monkey-tailed hero Goku searching for seven magical orbs that summon Shenron.",
+          "answer": "Dragon Ball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Belgian cartoonist Hergé, this globe-trotting boy reporter solves mysteries around the world alongside his white wire fox terrier, Snowy.",
+          "answer": "The Adventures of Tintin",
+          "acceptable": [
+            "The Adventures of Tintin",
+            "Tintin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To keep peace between rival nations, a secret agent codenamed Twilight adopts a telepathic girl named Anya and marries Yor—never realizing she's an assassin.",
+          "answer": "Spy × Family",
+          "acceptable": [
+            "Spy x Family",
+            "Spy × Family"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Weaving together three tales—including the Monkey King and a teen named Jin Wang—Gene Luen Yang's 2006 breakthrough won the Printz Award and became a Disney+ series.",
+          "answer": "American Born Chinese",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Depicting Jews as mice and Nazis as cats, Art Spiegelman's memoir of his father's Holocaust survival became the first graphic novel to receive a Pulitzer Prize in 1992.",
+          "answer": "Maus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Victoria Jamieson's 2016 Newbery Honor graphic novel, twelve-year-old Astrid joins junior roller derby camp while her best friend Nicole picks dance camp.",
+          "answer": "Roller Girl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At Miss Qiunzella Thiskwin Penniquiqul Thistle Crumpet's Camp for Hardcore Lady Types, five scouts battle three-eyed foxes, yetis, and supernatural mysteries.",
+          "answer": "Lumberjanes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Co-written by civil rights leader and Congressman John Lewis, the third volume of this trilogy became the first graphic novel ever to win a National Book Award in 2016.",
+          "answer": "March",
+          "acceptable": [
+            "March",
+            "March: Book Three",
+            "March trilogy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Told completely without words, Shaun Tan's sepia-toned graphic novel follows an immigrant leaving his family behind to navigate a surreal, fantastical new city.",
+          "answer": "The Arrival",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Before co-founding Studio Ghibli in 1985, Hayao Miyazaki began this sprawling 1982 eco-fantasy manga set in a post-apocalyptic world of toxic forests and giant insects.",
+          "answer": "Nausicaä of the Valley of the Wind",
+          "acceptable": [
+            "Nausicaä of the Valley of the Wind",
+            "Nausicaa of the Valley of the Wind",
+            "Nausicaä",
+            "Nausicaa"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Bryan Lee O'Malley's pop-culture comic series, a Toronto bass guitarist must defeat Ramona Flowers's seven evil exes in wild, video-game-style battles.",
+          "answer": "Scott Pilgrim",
+          "acceptable": [
+            "Scott Pilgrim",
+            "Scott Pilgrim vs. the World",
+            "Scott Pilgrim's Precious Little Life"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this Dav Pilkey graphic novel series, Li'l Petey, Molly, and Flippy the fish encourage 21 rambunctious baby frogs—including Naomi and Melvin—to write and draw their own mini-comics.",
+          "answer": "Cat Kid Comic Club",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Judd Winick's *The Boy Who Crashed to Earth*, kids D.J. and Gina befriend this title amnesiac boy who falls straight out of the sky wearing only his underwear and battles mutant space robots.",
+          "answer": "Hilo",
+          "acceptable": [
+            "Hilo: The Boy Who Crashed to Earth"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this 2011 Ben Hatke graphic novel, an adventurous girl pushes a mysterious red button, watches a tentacled creature abduct her cautious friend Joseph through a portal, and leaps into an alien world to rescue him.",
+          "answer": "Zita the Spacegirl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Stan Sakai in 1984, this long-running comic series follows a wandering rabbit rōnin swordsman through feudal Japan; its Japanese title translates roughly to \"rabbit bodyguard.\"",
+          "answer": "Usagi Yojimbo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Subtitled *The Invisible Art*, Scott McCloud's pioneering 1993 nonfiction graphic novel uses a cartoon avatar of the author to break down panels, visual symbols, and the mechanics of sequential storytelling.",
+          "answer": "Understanding Comics",
+          "acceptable": [
+            "Understanding Comics: The Invisible Art"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ben Clanton's cheerful graphic novel series stars an ocean-dwelling \"unicorn\" who loves waffles and his skeptical invertebrate best friend.",
+          "answer": "Narwhal and Jelly",
+          "acceptable": [
+            "Narwhal: Unicorn of the Sea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "\"Star Trek\" actor George Takei co-wrote this moving graphic memoir recounting his boyhood behind barbed wire in WWII Japanese American internment camps.",
+          "answer": "They Called Us Enemy",
+          "acceptable": [
+            "They Called Us Enemy"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "POETRY & VERSE",
+      "tier": 2,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This traditional three-line Japanese poem form follows a 5-7-5 syllable pattern and often celebrates nature.",
+          "answer": "A haiku",
+          "acceptable": [
+            "haiku"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often silly or playful, this five-line poem form uses an AABBA rhyme scheme and was popularized by Edward Lear.",
+          "answer": "A limerick",
+          "acceptable": [
+            "limerick"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "\"Cat\" and \"hat\" or \"moon\" and \"June\" are examples of this poetic sound-matching device, often found at the ends of lines.",
+          "answer": "Rhyme",
+          "acceptable": [
+            "rhyming",
+            "end rhyme"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "\"Once upon a midnight dreary,\" this spooky American poet begins \"The Raven,\" whose bird repeats the word \"Nevermore.\"",
+          "answer": "Edgar Allan Poe",
+          "acceptable": [
+            "Poe"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This playful poet and cartoonist wrote and illustrated the kids' favorites \"Where the Sidewalk Ends\" and \"A Light in the Attic.\"",
+          "answer": "Shel Silverstein",
+          "acceptable": [
+            "Silverstein"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "William Shakespeare made this 14-line poetic form famous, writing 154 of them about love, time, and beauty.",
+          "answer": "A sonnet",
+          "acceptable": [
+            "sonnet",
+            "Shakespearean sonnet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In poetry, this grouped set of lines functions much like a paragraph does in a story or essay.",
+          "answer": "A stanza",
+          "acceptable": [
+            "stanza"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In \"The Road Not Taken,\" this New England poet concludes that choosing the path \"less traveled by\" has made \"all the difference.\"",
+          "answer": "Robert Frost",
+          "acceptable": [
+            "Frost"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this playful poem format, the first letter of each line spells out a word or secret message when read from top to bottom.",
+          "answer": "An acrostic",
+          "acceptable": [
+            "acrostic",
+            "acrostic poem"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This creator of Wonderland invented nonsense words like \"chortle\" and \"galumph\" in his poem \"Jabberwocky.\"",
+          "answer": "Lewis Carroll",
+          "acceptable": [
+            "Carroll",
+            "Charles Lutwidge Dodgson"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This celebrated poet and memoirist penned the uplifting anthem \"Still I Rise\" as well as the classic book \"I Know Why the Caged Bird Sings.\"",
+          "answer": "Maya Angelou",
+          "acceptable": [
+            "Angelou"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Championed by Walt Whitman, this open style of poetry does away with regular rhyme schemes and fixed meter.",
+          "answer": "Free verse",
+          "acceptable": [
+            "vers libre"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A leading voice of the Harlem Renaissance, this poet famously pondered a \"dream deferred\"—comparing it to a raisin in the sun—in his 1951 poem \"Harlem.\"",
+          "answer": "Langston Hughes",
+          "acceptable": [
+            "Hughes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This rhythmic meter uses five \"da-DUM\" beats per line, totaling 10 syllables, as heard in \"Shall I compare thee to a summer's day.\"",
+          "answer": "Iambic pentameter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as the \"Belle of Amherst,\" this reclusive Massachusetts poet wrote nearly 1,800 poems, including \"Hope is the thing with feathers.\"",
+          "answer": "Emily Dickinson",
+          "acceptable": [
+            "Dickinson"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 2006, this funny creator of \"The New Kid on the Block\" and \"A Pizza the Size of the Sun\" was named America's first Children's Poet Laureate.",
+          "answer": "Jack Prelutsky",
+          "acceptable": [
+            "Prelutsky"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "\"Listen, my children, and you shall hear / Of the midnight ride of Paul Revere\" was penned by this 19th-century American poet.",
+          "answer": "Henry Wadsworth Longfellow",
+          "acceptable": [
+            "Longfellow"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "William Shakespeare wrote most of his plays in this unrhymed form of iambic pentameter, which closely mirrors the rhythm of spoken English.",
+          "answer": "Blank verse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dylan Thomas's \"Do not go gentle into that good night\" is the best-known English example of this 19-line French poetic form with two repeating lines.",
+          "answer": "A villanelle",
+          "acceptable": [
+            "villanelle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1950, this Chicago poet behind \"Annie Allen\" and \"We Real Cool\" became the first Black author to win a Pulitzer Prize.",
+          "answer": "Gwendolyn Brooks",
+          "acceptable": [
+            "Brooks"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unlike alliteration, this poetic device repeats vowel sounds inside nearby words, as heard in \"the rain in Spain stays mainly in the plain.\"",
+          "answer": "Assonance",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This modernist American poet broke typography rules by playing with spacing, parentheses, and lowercase letters in poems like \"in Just-.\"",
+          "answer": "E. E. Cummings",
+          "acceptable": [
+            "Cummings",
+            "e. e. cummings"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In his 1871 collection *Nonsense Songs, Stories, Botany, and Alphabets*, this whimsical British poet wrote the famous opening lines \"The Owl and the Pussy-cat went to sea / In a beautiful pea-green boat.\"",
+          "answer": "Edward Lear",
+          "acceptable": [
+            "Lear"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "John Keats praised a Grecian urn and Pablo Neruda celebrated his cozy woolen socks in examples of this lyrical poem of praise.",
+          "answer": "An ode",
+          "acceptable": [
+            "Ode"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This 19th-century American poet revised \"Leaves of Grass\" throughout his life and mourned Abraham Lincoln in \"O Captain! My Captain!\"",
+          "answer": "Walt Whitman",
+          "acceptable": [
+            "Whitman"
           ]
         }
       ]

@@ -85,6 +85,628 @@
             "A scrum",
             "Scrummage"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sewn with 108 red double stitches around a cork-and-rubber core, this white ball shares its name with the diamond game played with bats and gloves.",
+          "answer": "Baseball",
+          "acceptable": [
+            "A baseball"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A standard Major League Baseball game is divided into nine of these frames, each giving both teams one turn to bat and one turn in the field.",
+          "answer": "Inning",
+          "acceptable": [
+            "An inning"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In volleyball, a team typically passes, sets, and finishes with this powerful downward slap over the net to win a point.",
+          "answer": "Spike",
+          "acceptable": [
+            "A spike",
+            "Volleyball spike",
+            "Kill"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Played on manicured green grass courts in London, this oldest Grand Slam tennis tournament is famous for players wearing all white and fans eating strawberries and cream.",
+          "answer": "Wimbledon",
+          "acceptable": [
+            "The Championships, Wimbledon",
+            "The Championships"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "More than just hauling a golfer's heavy bag of clubs, this trusted on-course partner helps measure distances, read greens, and pick the right club.",
+          "answer": "Caddy",
+          "acceptable": [
+            "A caddy",
+            "Caddie",
+            "A caddie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In baseball, a batter holds the bat nearly flat and softly taps the ball right in front of home plate—often to advance a runner—in this sneaky offensive play.",
+          "answer": "Bunt",
+          "acceptable": [
+            "A bunt"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Baseball fans stand up, loosen their legs, and traditionally sing \"Take Me Out to the Ball Game\" during this break placed between the top and bottom halves of a lucky frame.",
+          "answer": "Seventh-inning stretch",
+          "acceptable": [
+            "The seventh-inning stretch",
+            "7th-inning stretch",
+            "7th inning stretch"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In ice hockey, a team gets whistled for this frosty violation when a player shoots the puck from behind the center red line all the way past the opponent's goal line without anyone touching it.",
+          "answer": "Icing",
+          "acceptable": [
+            "An icing"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Opened in Boston in 1912, this oldest active Major League Baseball ballpark is famous for its towering left-field wall nicknamed the Green Monster.",
+          "answer": "Fenway Park",
+          "acceptable": [
+            "Fenway"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed \"The Frozen Tundra,\" this storied Green Bay stadium opened in 1957 and is the oldest continually operating home venue in the NFL.",
+          "answer": "Lambeau Field",
+          "acceptable": [
+            "Lambeau"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Watched by more than 100 million viewers each February, the NFL's annual championship game is famous for its big-budget commercials and star-studded halftime show.",
+          "answer": "The Super Bowl",
+          "acceptable": [
+            "Super Bowl"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In bowling, knocking down all ten pins on your first roll is a strike, while clearing all ten using both rolls in the same frame earns this score.",
+          "answer": "A spare",
+          "acceptable": [
+            "spare"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With fewer than two outs and runners on first and second or the bases loaded, this baseball rule calls the batter automatically out on a fair pop-up catchable with ordinary effort so the defense can't let it drop for an easy double or triple play.",
+          "answer": "The infield fly rule",
+          "acceptable": [
+            "infield fly rule",
+            "infield fly",
+            "an infield fly"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Played indoors with six players per side—or on the sand in pairs—this Olympic sport challenges teams to keep the ball off their own floor while hitting it over a high net.",
+          "answer": "Volleyball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First landed in competition in 1882 by a Norwegian skater, this is the only main figure skating jump that takes off facing forward — meaning even its \"triple\" version packs three and a half spins in midair.",
+          "answer": "An axel",
+          "acceptable": [
+            "Axel",
+            "Axel jump",
+            "An axel jump",
+            "Axel Paulsen",
+            "Axel Paulsen jump"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HOOPS & HARDWOOD",
+      "tier": 2,
+      "topic": "sports",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "One of basketball's flashiest plays, this two-point score happens when a player jumps high enough to shove the ball straight down through the metal hoop.",
+          "answer": "A slam dunk",
+          "acceptable": [
+            "Slam dunk",
+            "Dunk",
+            "A dunk"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After being fouled in the act of shooting, a player stands alone at the foul line to attempt one or more of these unguarded one-point shots.",
+          "answer": "A free throw",
+          "acceptable": [
+            "Free throw",
+            "Free throws",
+            "Foul shot",
+            "A foul shot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "If a basketball player holds the ball and takes too many steps without bouncing it on the court, the referee blows the whistle and calls this violation.",
+          "answer": "Traveling",
+          "acceptable": [
+            "Travel",
+            "A travel",
+            "Walk",
+            "Walking"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made of clear tempered glass in pro arenas, this flat rectangular panel sits directly behind the hoop so shooters can gently bank the ball off it and in.",
+          "answer": "The backboard",
+          "acceptable": [
+            "Backboard"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Worth the highest single-shot score in a regular basketball game, this long-distance attempt must be launched from outside the big curved arc painted on the floor.",
+          "answer": "A three-pointer",
+          "acceptable": [
+            "Three-pointer",
+            "3-pointer",
+            "Three-point shot",
+            "A three-point shot",
+            "Three"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a missed shot bounces off the rim or glass, leaping up to snatch the loose ball earns a player one of these stats, classified as offensive or defensive.",
+          "answer": "A rebound",
+          "acceptable": [
+            "Rebound",
+            "Rebounds",
+            "A board",
+            "Board"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Delighting families since the 1920s, this famous touring exhibition team mixes dazzling trick shots, spinning basketballs on fingertips, and slapstick comedy on the court.",
+          "answer": "The Harlem Globetrotters",
+          "acceptable": [
+            "Harlem Globetrotters",
+            "Globetrotters"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this high-flying teamwork play, one teammate lobs a pass high near the rim while another leaps up to grab it in midair and throw it down before touching the floor.",
+          "answer": "An alley-oop",
+          "acceptable": [
+            "Alley-oop",
+            "Alley oop",
+            "Oop"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This dramatic last-second shot leaves the shooter's hands before the game clock hits zero and splashes through the net just after the final horn blasts.",
+          "answer": "A buzzer-beater",
+          "acceptable": [
+            "Buzzer-beater",
+            "Buzzer beater"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as \"King James,\" this superstar from Akron, Ohio, broke the NBA's all-time scoring record in 2023 and shared the court with his son Bronny in a regular-season game in 2024.",
+          "answer": "LeBron James",
+          "acceptable": [
+            "LeBron",
+            "King James"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Added by the NBA in 1954 to stop teams from holding the ball and stalling, this countdown timer gives the offense 24 seconds to take a shot that hits the rim.",
+          "answer": "The shot clock",
+          "acceptable": [
+            "Shot clock",
+            "24-second clock"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This catchy nickname belongs to the college basketball postseason tournaments each spring, where dozens of teams clash in win-or-go-home games and fans fill out millions of brackets.",
+          "answer": "March Madness",
+          "acceptable": [
+            "The NCAA Tournament",
+            "NCAA Tournament"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Wearing number 30 for the Golden State Warriors, this sharpshooting guard known as \"Chef\" shattered the NBA's all-time record for career three-pointers in December 2021.",
+          "answer": "Stephen Curry",
+          "acceptable": [
+            "Steph Curry",
+            "Curry"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A defender gets flagged for this illegal play if they swat an opponent's shot away after the ball has peaked and already started dropping downward toward the hoop.",
+          "answer": "Goaltending",
+          "acceptable": [
+            "Goal tending",
+            "Goal-tending"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After finishing her Iowa college career as NCAA Division I basketball's all-time leading scorer, she went first overall to the Indiana Fever and won 2024 WNBA Rookie of the Year.",
+          "answer": "Caitlin Clark",
+          "acceptable": [
+            "Clark"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In December 1891, this Canadian-born gym teacher invented basketball in Springfield, Massachusetts, using a soccer ball, two nailed-up peach baskets, and 13 original rules.",
+          "answer": "James Naismith",
+          "acceptable": [
+            "Naismith",
+            "Dr. James Naismith"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Virtually unblockable because of his 7-foot-2 frame and sweeping right arm, this graceful signature shot powered Kareem Abdul-Jabbar to more than 38,000 career NBA points.",
+          "answer": "The skyhook",
+          "acceptable": [
+            "Skyhook",
+            "Sky hook",
+            "The sky hook"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this classic two-player offensive move, one teammate sets a solid screen to stop a defender, then spins toward the basket waiting for a quick bounce pass.",
+          "answer": "A pick-and-roll",
+          "acceptable": [
+            "Pick-and-roll",
+            "Pick and roll",
+            "Screen and roll",
+            "Ball screen"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Instantly recognized by their green-and-white uniforms, crisscross wooden parquet floor, and mascot Lucky the Leprechaun, this franchise holds the NBA record with 18 championships.",
+          "answer": "The Boston Celtics",
+          "acceptable": [
+            "Boston Celtics",
+            "Celtics"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "On March 2, 1962, in Hershey, Pennsylvania, this towering Philadelphia Warriors center set the still-unbroken NBA record by erupting for 100 points in a single game against the Knicks.",
+          "answer": "Wilt Chamberlain",
+          "acceptable": [
+            "Chamberlain",
+            "Wilt the Stilt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Standing just 5 feet 3 inches tall, this lightning-quick guard who starred for a decade with the Charlotte Hornets remains the shortest player in NBA history.",
+          "answer": "Muggsy Bogues",
+          "acceptable": [
+            "Bogues",
+            "Tyrone Bogues"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Retired in 2025 after 20 seasons with the Phoenix Mercury, she is the WNBA's all-time leading scorer with 10,646 points and won an unmatched six Olympic basketball gold medals.",
+          "answer": "Diana Taurasi",
+          "acceptable": [
+            "Taurasi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On July 30, 2002, this Los Angeles Sparks center stole a pass, raced down the floor on a fast break, and threw down the very first slam dunk in WNBA history.",
+          "answer": "Lisa Leslie",
+          "acceptable": [
+            "Leslie"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Hall of Fame forward famously tossed his free throws underhand—a style nicknamed the \"granny shot\"—and sank an astonishing 90 percent of them across his NBA career.",
+          "answer": "Rick Barry",
+          "acceptable": [
+            "Barry"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Popularized in the NBA by Manu Ginóbili and James Harden, this sneaky driving move takes a step one direction and the very next step the opposite way to glide right past a defender.",
+          "answer": "The Eurostep",
+          "acceptable": [
+            "Eurostep",
+            "Euro step",
+            "The Euro step"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SOCCER FEVER",
+      "tier": 2,
+      "topic": "sports",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "On a soccer field, this is the only player allowed to touch the ball with their hands during normal play inside their own penalty box.",
+          "answer": "Goalkeeper",
+          "acceptable": [
+            "Goalie",
+            "Keeper",
+            "A goalkeeper",
+            "A goalie",
+            "A keeper"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In a standard outdoor soccer match, this is the exact number of players each team starts with on the field.",
+          "answer": "Eleven",
+          "acceptable": [
+            "11",
+            "Eleven players",
+            "11 players"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A referee holds up this brightly colored rectangle to warn a player for a foul; getting two in the same game means you are sent off.",
+          "answer": "Yellow card",
+          "acceptable": [
+            "A yellow card",
+            "Caution"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Players tuck these protective pads inside their tall soccer socks to keep their lower legs safe from kicks and tackles.",
+          "answer": "Shin guards",
+          "acceptable": [
+            "Shinguards",
+            "Shin pads"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Without counting stoppage time or extra time, a regulation professional soccer game consists of two 45-minute halves that add up to this length of time.",
+          "answer": "90 minutes",
+          "acceptable": [
+            "90",
+            "Ninety minutes",
+            "Ninety"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a single player scores three goals in one soccer match, fans celebrate the feat with this headwear-inspired term.",
+          "answer": "Hat trick",
+          "acceptable": [
+            "A hat trick",
+            "Hat-trick",
+            "A hat-trick"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When the defending team last touches the ball before it crosses their own goal line without scoring, play restarts with this set piece taken from the edge of the field.",
+          "answer": "Corner kick",
+          "acceptable": [
+            "A corner kick",
+            "Corner",
+            "A corner"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Argentine superstar spent 17 senior seasons winning trophies with FC Barcelona before moving to Inter Miami and captaining his country to the 2022 World Cup title.",
+          "answer": "Lionel Messi",
+          "acceptable": [
+            "Messi",
+            "Leo Messi"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often called \"boots\" in Britain, these studded soccer shoes give players extra grip so they don't slip on wet grass or turf.",
+          "answer": "Cleats",
+          "acceptable": [
+            "Soccer cleats",
+            "Boots",
+            "Football boots",
+            "Studs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a knockout tournament match stays tied after extra time, players take turns firing from the 12-yard spot to decide the winner in this tense tiebreaker.",
+          "answer": "Shootout",
+          "acceptable": [
+            "Penalty shootout",
+            "A penalty shootout",
+            "A shootout",
+            "Penalty kicks",
+            "PKs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "An assistant referee raises a flag for this infraction when an attacker in the opponent's half is closer to the goal line than both the ball and the second-to-last opponent when a teammate passes, and then gets involved in the play.",
+          "answer": "Offside",
+          "acceptable": [
+            "The offside rule",
+            "Offside trap",
+            "Offsides"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To legally restart play with this maneuver after the ball crosses a sideline, a player must keep both feet on the ground and heave the ball from behind and over the head with both hands.",
+          "answer": "Throw-in",
+          "acceptable": [
+            "A throw-in",
+            "Throw in"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rocking bright pink hair at the 2019 Women's World Cup, this U.S. co-captain won both the Golden Boot as top scorer and the Golden Ball as the tournament's best player.",
+          "answer": "Megan Rapinoe",
+          "acceptable": [
+            "Rapinoe"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Because the soccer game clock never pauses during play, referees display extra minutes on an electronic board at the end of each half to make up for delays in this added period.",
+          "answer": "Stoppage time",
+          "acceptable": [
+            "Injury time",
+            "Added time"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known by the initials and jersey number \"CR7,\" this Portuguese forward became the first male player to score in five different World Cup tournaments in 2022.",
+          "answer": "Cristiano Ronaldo",
+          "acceptable": [
+            "Ronaldo",
+            "CR7"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Players leap completely into the air and launch the ball backward over their own heads in this acrobatic move named for its pedaling leg motion.",
+          "answer": "Bicycle kick",
+          "acceptable": [
+            "A bicycle kick",
+            "Overhead kick",
+            "An overhead kick",
+            "Chilena"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Headquartered in Zurich, Switzerland, this four-letter organization governs international soccer and runs both the men's and women's World Cups.",
+          "answer": "FIFA",
+          "acceptable": [
+            "Fédération Internationale de Football Association",
+            "Federation Internationale de Football Association"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In soccer, this laundry-inspired two-word phrase credits a goalkeeper and defense with keeping the opposing team from scoring a single goal all match.",
+          "answer": "Clean sheet",
+          "acceptable": [
+            "A clean sheet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting at the 2018 men's World Cup, this three-letter acronym stands for the off-field officiating team that reviews game-changing goals, penalties, and mistaken identities on video replays.",
+          "answer": "VAR",
+          "acceptable": [
+            "Video Assistant Referee",
+            "Video assistant referee"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for the Czechoslovak star who stunned West Germany with it in the 1976 European Championship final, this daring penalty is softly chipped straight down the middle as the goalie dives aside.",
+          "answer": "Panenka",
+          "acceptable": [
+            "A Panenka",
+            "The Panenka",
+            "Panenka penalty",
+            "Chip penalty"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In one unforgettable 1986 World Cup quarterfinal against England, this Argentine great scored both the infamous \"Hand of God\" goal and the dazzling solo run dubbed the \"Goal of the Century.\"",
+          "answer": "Diego Maradona",
+          "acceptable": [
+            "Maradona"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known by a single first name, this Brazilian forward scored a Women's World Cup-record 17 career goals and became the first player of any gender to score in five different World Cups.",
+          "answer": "Marta",
+          "acceptable": [
+            "Marta Vieira da Silva"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Scoring three goals in one soccer match is a hat trick, while netting exactly two goals in a single game earns this 'pair' term borrowed from old British hunting slang.",
+          "answer": "A brace",
+          "acceptable": [
+            "brace"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Watched by hundreds of millions worldwide, this fierce two-word name is given to every competitive soccer match between Spanish powerhouses Real Madrid and FC Barcelona.",
+          "answer": "El Clásico",
+          "acceptable": [
+            "El Clasico",
+            "Clasico",
+            "Clásico",
+            "the Clasico"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Launched by France Football magazine in 1956, this prestigious annual trophy now honoring the world's best soccer players takes its French name from its gleaming golden sphere.",
+          "answer": "The Ballon d'Or",
+          "acceptable": [
+            "Ballon d'Or",
+            "Ballon dOr",
+            "The Ballon dOr"
+          ]
         }
       ]
     },
@@ -204,6 +826,127 @@
           "acceptable": [
             "The caber toss",
             "Tossing the caber"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Riding ocean waves while standing on a board, this beach sport made its Olympic debut at the Tokyo 2020 Games held in 2021.",
+          "answer": "Surfing",
+          "acceptable": [
+            "Surf"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Athletes pull off tricks like ollies and kickflips on a wooden deck with four wheels in this X Games favorite that joined the Olympics in Tokyo.",
+          "answer": "Skateboarding",
+          "acceptable": [
+            "Skateboard",
+            "Street skateboarding"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this classic gym-class team game, players try to tag opponents with soft thrown balls—or catch a throw in midair to eliminate the thrower.",
+          "answer": "Dodgeball",
+          "acceptable": [
+            "Dodge ball"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often nicknamed \"chess on ice,\" this Winter Olympic sport has teammates sweeping frantically with brooms in front of a heavy polished granite stone to guide it into the target \"house.\"",
+          "answer": "Curling",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Competitors spin on the uneven bars, leap over the vault, and stick landings on a roughly four-inch-wide balance beam in this athletic Olympic sport.",
+          "answer": "Gymnastics",
+          "acceptable": [
+            "Artistic gymnastics"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Combining jumps like the Axel and Lutz with choreography set to music, athletes glide across the ice on bladed boots in this graceful Winter Olympic sport.",
+          "answer": "Figure skating",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Meaning \"ten contests\" in Greek, this grueling two-day track-and-field event tests athletes across disciplines ranging from the 100-meter dash to the 1,500-meter run.",
+          "answer": "Decathlon",
+          "acceptable": [
+            "The decathlon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Every July, cyclists pedal roughly 2,200 miles over three weeks across mountains and flatlands chasing the iconic yellow jersey in this legendary race.",
+          "answer": "Tour de France",
+          "acceptable": [
+            "The Tour de France"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Made famous to movie fans by Jamaica's underdog 1988 team in \"Cool Runnings,\" crews of two or four sprint and dive into this streamlined vehicle to hurtle down an icy chute.",
+          "answer": "Bobsled",
+          "acceptable": [
+            "Bobsleigh",
+            "A bobsled",
+            "A bobsleigh"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Balancing steady breathing with blazing endurance, this unusual Winter Olympic event pairs cross-country skiing with target shooting using a small-bore rifle.",
+          "answer": "Biathlon",
+          "acceptable": [
+            "The biathlon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After overcoming childhood polio and wearing a leg brace until age 12, this sprinter became the first American woman to win three track-and-field gold medals at a single Olympics in Rome in 1960.",
+          "answer": "Wilma Rudolph",
+          "acceptable": [
+            "Rudolph"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Featuring steeply banked oval surfaces so riders don't slide down on tight curves, this specialized cycling track hosts Olympic events like the sprint and keirin.",
+          "answer": "Velodrome",
+          "acceptable": [
+            "A velodrome"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Alaska's famous sled-dog race to Nome each March, the trail symbolically measures 1,049 miles, with those final two digits honoring the 49th U.S. state.",
+          "answer": "The Iditarod",
+          "acceptable": [
+            "Iditarod",
+            "Iditarod Trail Sled Dog Race",
+            "the Iditarod Trail Sled Dog Race"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often compared to ballet on horseback, this Olympic equestrian event takes its name from a French verb meaning 'to train' and judges horses and riders on precise, graceful movements.",
+          "answer": "Dressage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Facing forward without pulling an oar, this teammate steers a competitive rowing shell and calls out the crew's stroke rate; the job's name comes from Middle English words meaning 'small boat servant.'",
+          "answer": "A coxswain",
+          "acceptable": [
+            "coxswain",
+            "cox",
+            "a cox"
           ]
         }
       ]

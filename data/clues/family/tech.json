@@ -95,6 +95,154 @@
           "acceptable": [
             "A phishing scam"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Usually underlined or colored blue on a webpage, clicking this highlighted text jumps your screen straight to another page.",
+          "answer": "A hyperlink",
+          "acceptable": [
+            "Hyperlink",
+            "Link",
+            "A link"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chrome, Safari, and Firefox are all popular examples of this software program used to open and view sites online.",
+          "answer": "A web browser",
+          "acceptable": [
+            "Web browser",
+            "Browser",
+            "A browser",
+            "Internet browser"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sharing its name with a strip of paper tucked inside a novel, clicking the star icon in your browser saves a favorite website as this.",
+          "answer": "A bookmark",
+          "acceptable": [
+            "Bookmark",
+            "Favorite",
+            "A favorite",
+            "Web bookmark"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often pairing a funny photo with bold caption text, this viral piece of internet humor spreads rapidly as people remix and share it.",
+          "answer": "A meme",
+          "acceptable": [
+            "Meme",
+            "Internet meme",
+            "An internet meme"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Instead of downloading an entire movie before pressing play, Netflix and Spotify use this method to deliver video and music continuously.",
+          "answer": "Streaming",
+          "acceptable": [
+            "Media streaming",
+            "Live streaming",
+            "Video streaming"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Short for \"Uniform Resource Locator,\" this unique web address starting with \"https://\" tells your browser exactly where to find a page.",
+          "answer": "A URL",
+          "acceptable": [
+            "URL",
+            "Uniform Resource Locator",
+            "Web address",
+            "A web address"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Introduced by CompuServe in 1987, this image format popular for looping animations has a three-letter acronym whose creator insisted it sounds like a brand of peanut butter.",
+          "answer": "A GIF",
+          "acceptable": [
+            "GIF",
+            "Graphics Interchange Format",
+            "Animated GIF"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Abbreviated 2FA, this extra layer of account security requires both your password and a second proof of identity, such as a texted code.",
+          "answer": "Two-factor authentication",
+          "acceptable": [
+            "2FA",
+            "Two-step verification",
+            "Multi-factor authentication",
+            "MFA"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "When you click a broken link or mistype a web address, servers often send back this three-digit HTTP status code followed by \"Not Found.\"",
+          "answer": "A 404 error",
+          "acceptable": [
+            "404",
+            "404 error",
+            "HTTP 404",
+            "Error 404",
+            "404 Not Found"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after cartoon dog Mr. Peabody's time-travel device, this Internet Archive tool lets you browse saved snapshots of old websites.",
+          "answer": "The Wayback Machine",
+          "acceptable": [
+            "Wayback Machine",
+            "Internet Archive's Wayback Machine"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In email, this three-letter field—rooted in old-fashioned sheets of paper—sends a copy of a message without letting other recipients see who else received it.",
+          "answer": "BCC",
+          "acceptable": [
+            "Blind carbon copy",
+            "Bcc"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "While working at the CERN physics lab in 1989, this British computer scientist proposed the World Wide Web so researchers could easily share documents.",
+          "answer": "Tim Berners-Lee",
+          "acceptable": [
+            "Sir Tim Berners-Lee",
+            "Berners-Lee"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Instead of sending an email or video in one unbroken flow, the internet slices data into numbered chunks, routes them separately, and reassembles them using this method.",
+          "answer": "Packet switching",
+          "acceptable": [
+            "Packet-switching",
+            "Data packet switching"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Short for \"modulator-demodulator,\" this home networking box converts digital signals from computers to travel over phone or cable lines.",
+          "answer": "A modem",
+          "acceptable": [
+            "Modem"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Websites lure curious readers with over-the-top headlines like \"You Won't Believe #7!\"—a sneaky tactic known by this catchy compound word.",
+          "answer": "Clickbait",
+          "acceptable": [
+            "Click bait"
+          ]
         }
       ]
     },
@@ -192,6 +340,866 @@
             "maglev",
             "maglev train",
             "magnetic levitation train"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mounted on four small wheels and steering trucks, this wooden deck lets riders push off the sidewalk and pop tricks like ollies.",
+          "answer": "A skateboard",
+          "acceptable": [
+            "Skateboard"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A roaring burner warms the gas inside this colorful fabric craft so it rises into the sky while passengers ride in a wicker basket below.",
+          "answer": "A hot air balloon",
+          "acceptable": [
+            "Hot air balloon",
+            "Hot-air balloon",
+            "Balloon",
+            "A balloon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Powered by wind instead of an engine, this watercraft catches breezes in large sheets of canvas or nylon raised along its tall mast.",
+          "answer": "A sailboat",
+          "acceptable": [
+            "Sailboat",
+            "Sailing boat",
+            "Sailing ship"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike a canoeist gripping a single-bladed paddle, the seated paddler in this narrow closed-deck boat uses a paddle with blades on both ends.",
+          "answer": "A kayak",
+          "acceptable": [
+            "Kayak"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Small but mighty, this sturdy harbor vessel nudges and pulls giant cruise ships and barges safely in and out of busy docks.",
+          "answer": "A tugboat",
+          "acceptable": [
+            "Tugboat",
+            "Tug",
+            "A tug"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Disney parks are famous for this elevated train that glides along a single concrete beam instead of a pair of parallel steel bars.",
+          "answer": "A monorail",
+          "acceptable": [
+            "Monorail",
+            "A monorail train"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often spotted floating over big football games for Goodyear, this soft helium-filled airship steers with propellers and tail fins.",
+          "answer": "A blimp",
+          "acceptable": [
+            "Blimp",
+            "Dirigible",
+            "A dirigible"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed a floating airbase, this massive warship launches fighter jets off its flat deck using steam—or, on the USS Gerald R. Ford, electromagnetic—catapults.",
+          "answer": "An aircraft carrier",
+          "acceptable": [
+            "Aircraft carrier",
+            "Carrier",
+            "A carrier"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Located on a car's dashboard near the speedometer, this gauge tracks the total number of miles or kilometers the vehicle has traveled.",
+          "answer": "An odometer",
+          "acceptable": [
+            "Odometer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Opened in May 1994, this 31-mile rail tunnel—nearly 24 miles of it underwater—lets Eurostar trains race between England and France.",
+          "answer": "The Chunnel",
+          "acceptable": [
+            "Chunnel",
+            "Channel Tunnel",
+            "The Channel Tunnel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inaugurated just before the 1964 Tokyo Olympics, Japan's sleek high-speed \"bullet train\" network carries a Japanese name meaning \"new trunk line.\"",
+          "answer": "The Shinkansen",
+          "acceptable": [
+            "Shinkansen",
+            "Bullet train",
+            "A bullet train",
+            "Japanese bullet train"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Retired in 2003, this sleek supersonic airliner regularly crossed the Atlantic between New York and London in around three and a half hours.",
+          "answer": "The Concorde",
+          "acceptable": [
+            "Concorde",
+            "A Concorde"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking its name from Tamil words for \"tied logs,\" this speedy watercraft stays extra stable on choppy waves thanks to its two parallel hulls.",
+          "answer": "A catamaran",
+          "acceptable": [
+            "Catamaran"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching 5,772 miles from Moscow to Vladivostok across eight time zones, this Russian route is the longest continuous rail line in the world.",
+          "answer": "The Trans-Siberian Railway",
+          "acceptable": [
+            "Trans-Siberian Railway",
+            "Trans-Siberian Railroad",
+            "Trans-Siberian"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Climbing steep mountainsides, this railway links two cars with a single cable so the descending car helps counterbalance and pull up the rising one.",
+          "answer": "A funicular",
+          "acceptable": [
+            "Funicular",
+            "Funicular railway",
+            "An incline railway",
+            "Incline railway"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CAMERAS & SNAPSHOTS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Named the Oxford Dictionaries Word of the Year in 2013, this casual photo is snapped at arm's length using a phone's front-facing camera.",
+          "answer": "Selfie",
+          "acceptable": [
+            "A selfie"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pinching outward with two fingers on a smartphone screen activates this feature that makes faraway objects look much closer in a photo.",
+          "answer": "Zoom",
+          "acceptable": [
+            "Zooming",
+            "Optical zoom",
+            "Digital zoom"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Getting its name from Greek roots meaning \"three feet,\" this steady stand keeps a camera completely still so long photos don't turn out blurry.",
+          "answer": "Tripod",
+          "acceptable": [
+            "A tripod"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made of carefully curved glass or plastic, this clear circular piece at the front of a camera bends incoming light to focus a crisp image.",
+          "answer": "Lens",
+          "acceptable": [
+            "A lens",
+            "Camera lens"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Opening and closing in a tiny fraction of a second, this mechanical or electronic gate controls how long light hits a camera's sensor—and inspired the classic \"click\" sound of taking a picture.",
+          "answer": "Shutter",
+          "acceptable": [
+            "A shutter",
+            "Camera shutter"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Photo apps like Instagram popularized tapping one of these digital presets to instantly turn a regular picture black-and-white, warm-toned, or vintage.",
+          "answer": "Filter",
+          "acceptable": [
+            "A filter",
+            "Photo filter",
+            "Camera filter"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First demonstrated by Edwin Land in 1947, this famous instant-photography brand let families snap a picture and watch a paper print develop right before their eyes in about a minute.",
+          "answer": "Polaroid",
+          "acceptable": [
+            "Polaroid camera",
+            "A Polaroid",
+            "Instant camera",
+            "An instant camera"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Taking a flash photo straight at someone's face in a dark room often causes this spooky glowing-pupil effect when light bounces off blood vessels at the back of the eye.",
+          "answer": "Red-eye",
+          "acceptable": [
+            "Red eye",
+            "Red-eye effect"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Slowly sweeping your phone sideways from left to right stitches multiple images together into this extra-wide landscape shot.",
+          "answer": "Panorama",
+          "acceptable": [
+            "A panorama",
+            "Panoramic photo",
+            "Pano"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Traditional film photographers developed prints in this light-tight workspace often lit only by a dim red safelight that wouldn't fog light-sensitive paper.",
+          "answer": "Darkroom",
+          "acceptable": [
+            "A darkroom",
+            "A dark room"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking their name from an eager news photographer in the 1960 Italian film \"La Dolce Vita,\" these relentless photographers trail celebrities trying to snap candid shots.",
+          "answer": "Paparazzi",
+          "acceptable": [
+            "Paparazzo",
+            "The paparazzi"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "George Eastman invented this punchy five-letter camera brand name starting and ending with his favorite letter, K, and launched it in 1888 with the slogan \"You press the button, we do the rest.\"",
+          "answer": "Kodak",
+          "acceptable": [
+            "Eastman Kodak"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Measured in f-stops like f/2.8 or f/16, this adjustable circular opening inside a camera lens narrows or widens much like the pupil of your eye to control how much light enters.",
+          "answer": "Aperture",
+          "acceptable": [
+            "An aperture"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Represented by a tiny flower icon on many cameras, this close-up shooting mode captures life-size or larger details of miniature subjects like dewdrops, snowflakes, or insect eyes.",
+          "answer": "Macro",
+          "acceptable": [
+            "Macro photography",
+            "Macro lens",
+            "Macro mode"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "By snapping one still photo every few seconds or minutes and playing the sequence back at normal video speed, this technique makes blooming flowers and drifting clouds race across the screen.",
+          "answer": "Time-lapse",
+          "acceptable": [
+            "Time lapse",
+            "A time-lapse",
+            "Timelapse"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Keeping a camera's shutter open for several seconds turns moving car headlights into glowing ribbons of light and rushing waterfalls into silky mist in this dreamy photographic technique.",
+          "answer": "Long exposure",
+          "acceptable": [
+            "Long-exposure",
+            "Long exposure photography"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Surfer Nick Woodman founded this rugged action-camera company in 2002 after strapping a 35mm camera to his wrist to capture close-up shots of his waves.",
+          "answer": "GoPro",
+          "acceptable": [
+            "GoPro camera"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Its Latin name literally means \"dark room\"; centuries before film existed, this simple pinhole box projected an upside-down live image of the outside world onto an opposite wall.",
+          "answer": "Camera obscura",
+          "acceptable": [
+            "A camera obscura"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Borrowed from a Japanese word meaning \"blur\" or \"haze,\" this dreamy photography effect turns out-of-focus background fairy lights into soft, glowing circles.",
+          "answer": "Bokeh",
+          "acceptable": [
+            "Bokeh effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Publicly unveiled in France in 1839, this earliest commercially successful photo process captured crisp, mirror-like one-of-a-kind images onto polished silver-plated copper sheets.",
+          "answer": "Daguerreotype",
+          "acceptable": [
+            "A daguerreotype"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Many smartphone cameras offer a tic-tac-toe grid overlay to help apply this composition guideline, placing a subject off-center near intersecting lines instead of dead middle.",
+          "answer": "Rule of thirds",
+          "acceptable": [
+            "The rule of thirds"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1878, this pioneering photographer lined up a row of tripwire-triggered cameras to prove that a galloping horse really does lift all four hooves off the ground at once.",
+          "answer": "Eadweard Muybridge",
+          "acceptable": [
+            "Muybridge"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This playful slang verb describes jumping into the background of someone else's snapshot at the last second—often pulling a silly face to crash the shot.",
+          "answer": "Photobomb",
+          "acceptable": [
+            "Photobombing",
+            "A photobomb",
+            "To photobomb"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "On a traditional camera, you press your eye right up to this small window to preview and frame your picture before pressing the button.",
+          "answer": "Viewfinder",
+          "acceptable": [
+            "A viewfinder"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This warm reddish-brown tone used to give old photos an antique look—and chemically preserve silver prints—takes its name from the ancient Greek word for the cuttlefish.",
+          "answer": "Sepia",
+          "acceptable": [
+            "Sepia tone",
+            "A sepia tone",
+            "Sepia toning"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "GADGETS & GIZMOS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Using glowing wire coils, this kitchen gadget warms slices of bread until a spring pops them back up.",
+          "answer": "A toaster",
+          "acceptable": [
+            "Toaster",
+            "Pop-up toaster",
+            "A pop-up toaster"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "With spinning blades at the bottom of a tall jar, this countertop appliance whips fruit and ice into smoothies.",
+          "answer": "A blender",
+          "acceptable": [
+            "Blender"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Called a torch in Britain, this portable battery-powered lamp comes in handy during camping trips and power outages.",
+          "answer": "A flashlight",
+          "acceptable": [
+            "Flashlight",
+            "Torch",
+            "A torch"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Worn on your wrist, this tiny computer tracks your daily steps, checks your heart rate, and displays text notifications.",
+          "answer": "A smartwatch",
+          "acceptable": [
+            "Smartwatch",
+            "Smart watch",
+            "A smart watch"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Piloted remotely from the ground, this hovering gadget with spinning rotors is popular for shooting swooping aerial videos.",
+          "answer": "A drone",
+          "acceptable": [
+            "Drone",
+            "Quadcopter",
+            "A quadcopter",
+            "UAV",
+            "Unmanned aerial vehicle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Camp counselors use this handheld two-way radio with a side button you hold down while speaking, often ending messages with \"over.\"",
+          "answer": "A walkie-talkie",
+          "acceptable": [
+            "Walkie-talkie",
+            "Walkie talkie",
+            "Two-way radio",
+            "A two-way radio"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Track coaches click a button on top of this handheld timer to measure a sprinter's race down to fractions of a second.",
+          "answer": "A stopwatch",
+          "acceptable": [
+            "Stopwatch",
+            "Stop watch",
+            "A stop watch"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Instead of spreading ink across paper, this workshop machine melts thin layers of plastic filament to build solid figurines and parts.",
+          "answer": "A 3D printer",
+          "acceptable": [
+            "3D printer",
+            "Three-dimensional printer",
+            "A three-dimensional printer"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Treasure hunters sweep this long-handled gadget over sand and grass, listening for a beep that signals buried coins or jewelry.",
+          "answer": "A metal detector",
+          "acceptable": [
+            "Metal detector"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inspired in 1943 when Edwin Land's young daughter asked why she couldn't see her photo right away, this type of device ejects self-developing prints.",
+          "answer": "An instant camera",
+          "acceptable": [
+            "Instant camera",
+            "Polaroid",
+            "A Polaroid",
+            "Polaroid camera",
+            "A Polaroid camera"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Introduced by Sony in 1979, this pocket-sized portable cassette player changed music by letting listeners bring songs anywhere with headphones.",
+          "answer": "The Walkman",
+          "acceptable": [
+            "Walkman",
+            "Sony Walkman",
+            "The Sony Walkman"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A lightbulb in the base heats glowing liquid and rising, sinking blobs of colored wax inside this groovy 1960s bedroom fixture.",
+          "answer": "A lava lamp",
+          "acceptable": [
+            "Lava lamp",
+            "Astro lamp",
+            "An astro lamp"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Scientists listen for rapid clicks from this handheld instrument when checking for invisible ionizing radiation nearby.",
+          "answer": "A Geiger counter",
+          "acceptable": [
+            "Geiger counter",
+            "Geiger-Müller counter",
+            "Geiger-Muller counter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Kindle screens stay readable in bright sunlight thanks to this display technology made of millions of tiny capsules holding black and white pigment particles.",
+          "answer": "E-ink",
+          "acceptable": [
+            "Electronic ink",
+            "E-paper",
+            "Electronic paper",
+            "E Ink"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built around a rapidly spinning wheel inside pivoted rings, this stabilizing gizmo helps keep spacecraft, ships, and smartphones oriented.",
+          "answer": "A gyroscope",
+          "acceptable": [
+            "Gyroscope",
+            "Gyro",
+            "A gyro"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Before pocket calculators took over in the 1970s, engineers—and Apollo astronauts as backup—moved marked scales past each other on this handheld tool to multiply and divide.",
+          "answer": "A slide rule",
+          "acceptable": [
+            "Slide rule",
+            "Slipstick",
+            "A slipstick"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from Greek roots meaning \"wheel of life,\" this spinning cylinder with vertical slits turns a strip of still drawings into moving animation.",
+          "answer": "A zoetrope",
+          "acceptable": [
+            "Zoetrope",
+            "Wheel of life",
+            "Daedalum"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Point this button-covered handheld gadget at your TV to pause a movie, adjust the volume, or flip between channels without getting off the couch.",
+          "answer": "A remote control",
+          "acceptable": [
+            "Remote control",
+            "A remote",
+            "Remote",
+            "TV remote",
+            "A TV remote"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1897, cutler Karl Elsener patented the Officer's and Sports Knife—adding a corkscrew and second blade on the path to today's iconic, red-handled pocket multitool.",
+          "answer": "A Swiss Army knife",
+          "acceptable": [
+            "Swiss Army knife",
+            "A Victorinox knife",
+            "Victorinox knife"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A science-museum favorite popularized by artist Bill Parker from Tesla's inert gas discharge tubes, this glass sphere sends glowing tendrils of ionized gas dancing toward your fingertip.",
+          "answer": "A plasma globe",
+          "acceptable": [
+            "Plasma globe",
+            "A plasma ball",
+            "Plasma ball",
+            "Plasma lamp",
+            "A plasma lamp"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First designed by clockmaker George Graham around 1704, this gear-driven mechanical model of the orbiting planets was later named for Charles Boyle, the 4th Earl who commissioned a copy.",
+          "answer": "An orrery",
+          "acceptable": [
+            "Orrery"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Independently discovered in 1745–46 and named for a Dutch university town, this foil-lined glass container was the earliest electrical capacitor, used to store static charges.",
+          "answer": "A Leyden jar",
+          "acceptable": [
+            "Leyden jar",
+            "A Leiden jar",
+            "Leiden jar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Used by medieval astronomers and navigators to measure star altitudes and tell time, this intricate brass disk takes its name from Greek roots meaning \"star-taker.\"",
+          "answer": "An astrolabe",
+          "acceptable": [
+            "Astrolabe"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named in 1967 by English actor Simon Prebble after a famous physicist, this clicking desk gizmo suspends identical metal spheres—usually five—in a row to show conservation of momentum and energy.",
+          "answer": "A Newton's cradle",
+          "acceptable": [
+            "Newton's cradle",
+            "Newtons cradle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after an American cartoonist, this delightfully overcomplicated chain-reaction contraption uses dominoes, pulleys, and rolling balls to perform a tiny task like flipping a light switch.",
+          "answer": "A Rube Goldberg machine",
+          "acceptable": [
+            "Rube Goldberg machine",
+            "A Rube Goldberg contraption",
+            "Rube Goldberg contraption",
+            "A Rube Goldberg device"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ROBOTS & AI",
+      "tier": 2,
+      "topic": "tech",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Made by iRobot, this disc-shaped helper rolls across living room floors on its own, bumping gently off furniture as it vacuums up crumbs.",
+          "answer": "A Roomba",
+          "acceptable": [
+            "Roomba",
+            "Robot vacuum",
+            "A robot vacuum",
+            "Robotic vacuum"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leading the heroic Autobots against the Decepticons, this noble Transformers leader changes into a red-and-blue semi truck.",
+          "answer": "Optimus Prime",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Debuting exclusively on the iPhone 4S in October 2011, this built-in Apple voice assistant answers questions and sets timers on command.",
+          "answer": "Siri",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rolling across the desert planet Jakku in \"The Force Awakens,\" this orange-and-white Star Wars droid balances a dome head atop a spinning sphere.",
+          "answer": "BB-8",
+          "acceptable": [
+            "BB8"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched by OpenAI in late 2022, this popular conversational chatbot writes essays, explains homework, and answers questions in natural sentences.",
+          "answer": "ChatGPT",
+          "acceptable": [
+            "Chat GPT"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originally spelled with an \"-ey\" in \"The Jetsons,\" this wisecracking metal maid kept George and Jane's futuristic sky-high apartment spotless.",
+          "answer": "Rosie",
+          "acceptable": [
+            "Rosie the Robot",
+            "Rosey",
+            "Rosey the Robot"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Painted bright yellow, this agile four-legged robot from Boston Dynamics climbs stairs, opens doors, and even dances in viral videos.",
+          "answer": "Spot",
+          "acceptable": [
+            "Boston Dynamics Spot"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for IBM's first CEO, this question-answering AI famously defeated champions Ken Jennings and Brad Rutter on \"Jeopardy!\" in 2011.",
+          "answer": "Watson",
+          "acceptable": [
+            "IBM Watson"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Coming from Greek roots meaning \"man-like,\" this term describes a robot designed to resemble a human—and also names a popular mobile operating system.",
+          "answer": "An android",
+          "acceptable": [
+            "Android"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by DeepMind, this AI stunned the strategy-game world in 2016 by defeating champion Lee Sedol four games to one at an ancient black-and-white stone board game.",
+          "answer": "AlphaGo",
+          "acceptable": [
+            "DeepMind AlphaGo",
+            "Google DeepMind's AlphaGo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In his 1942 story \"Runaround,\" this science-fiction writer introduced the Three Laws of Robotics—starting with the rule that a robot may not injure a human.",
+          "answer": "Isaac Asimov",
+          "acceptable": [
+            "Asimov"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "\"I'm sorry, Dave. I'm afraid I can't do that,\" calmly replies this red-eyed computer aboard the Discovery One in \"2001: A Space Odyssey.\"",
+          "answer": "HAL 9000",
+          "acceptable": [
+            "HAL",
+            "Hal 9000"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Retired from public performances in 2022, this white space-suited humanoid built by Honda could climb stairs, hop on one foot, and kick a soccer ball.",
+          "answer": "ASIMO",
+          "acceptable": [
+            "Honda ASIMO",
+            "Asimo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Blending the name of a machine-learning technique with a word for phony, this term describes AI-generated video or audio that mimics a real person.",
+          "answer": "A deepfake",
+          "acceptable": [
+            "Deepfake",
+            "Deepfakes",
+            "Deep fake"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The word \"robot\" entered English from this 1920 Czech sci-fi play by Karel Čapek—best known by its three-initial title for a fictional factory of artificial workers.",
+          "answer": "R.U.R.",
+          "acceptable": [
+            "RUR",
+            "Rossum's Universal Robots"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Modeled loosely on interconnected brain cells passing signals in layers, this machine-learning architecture powers modern image recognition and chatbots.",
+          "answer": "A neural network",
+          "acceptable": [
+            "Neural network",
+            "Artificial neural network",
+            "Neural net",
+            "ANN"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created at MIT in 1966 by Joseph Weizenbaum, this early chatbot mimicked a talk therapist by turning users' typed statements into questions.",
+          "answer": "ELIZA",
+          "acceptable": [
+            "Eliza"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unveiled in 1770 by Wolfgang von Kempelen, this famous chess-playing \"automaton\" amazed audiences—including Benjamin Franklin—before its secret came out: a human master hidden inside.",
+          "answer": "The Mechanical Turk",
+          "acceptable": [
+            "Mechanical Turk",
+            "The Turk",
+            "Turk"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In May 1997, this IBM supercomputer won a six-game match 3½ to 2½ against Garry Kasparov, becoming the first computer to beat a reigning world chess champion under tournament conditions.",
+          "answer": "Deep Blue",
+          "acceptable": [
+            "IBM Deep Blue"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Launched inside Amazon's Echo smart speaker in 2014, this cloud-based voice assistant wakes up when called by name to play music, set timers, or answer trivia.",
+          "answer": "Alexa",
+          "acceptable": [
+            "Amazon Alexa"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Popping up on websites to answer customer questions or hold typed conversations, this general type of AI program gets its name from blending a word for casual talk with a shortened word for a mechanical worker.",
+          "answer": "A chatbot",
+          "acceptable": [
+            "Chatbot",
+            "Chatbots",
+            "Chat bot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Fluent in over six million forms of communication, this shiny gold protocol droid from *Star Wars* is R2-D2's anxious best friend.",
+          "answer": "C-3PO",
+          "acceptable": [
+            "C3PO",
+            "Threepio"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Disney-Pixar's *WALL-E*, this sleek, egg-shaped white robot flies down to Earth searching for signs of plant life.",
+          "answer": "EVE",
+          "acceptable": [
+            "E.V.E.",
+            "Extraterrestrial Vegetation Evaluator"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by Tony Stark and Bruce Banner as a peacekeeping program, this metallic villainous AI goes rogue and tries to destroy humanity in a 2015 *Avengers* film.",
+          "answer": "Ultron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First introduced in a 1942 sci-fi short story, these famous rules begin with the command that a robot may not injure a human being or allow one to come to harm.",
+          "answer": "The Three Laws of Robotics",
+          "acceptable": [
+            "Three Laws of Robotics",
+            "Asimov's Three Laws",
+            "Asimov's Three Laws of Robotics",
+            "The Laws of Robotics",
+            "Laws of Robotics"
           ]
         }
       ]

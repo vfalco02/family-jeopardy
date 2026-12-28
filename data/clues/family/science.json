@@ -91,6 +91,131 @@
             "The stirrup",
             "Stirrup"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Wrapping around your chest like a bony suit of armor, these curved arches protect your heart and lungs from bumps and falls.",
+          "answer": "The rib cage",
+          "acceptable": [
+            "Ribs",
+            "Rib cage",
+            "The ribs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mostly water mixed with food-softening enzymes, this mouth liquid starts breaking down a crunchy pretzel the very second you take a bite.",
+          "answer": "Saliva",
+          "acceptable": [
+            "Spit"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Not even identical twins share the same version of this unique swirl, loop, and arch pattern across the skin on the tip of each digit.",
+          "answer": "A fingerprint",
+          "acceptable": [
+            "Fingerprints",
+            "Fingerprint"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When you're born, this flexible central column holds 33 individual bones called vertebrae—some of which fuse as you grow—while shielding the main bundle of nerves running down your back.",
+          "answer": "The spine",
+          "acceptable": [
+            "The backbone",
+            "The vertebral column",
+            "Spine",
+            "Backbone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tucked on either side of your lower back, this pair of bean-shaped organs filters waste and extra water out of your blood to make urine.",
+          "answer": "The kidneys",
+          "acceptable": [
+            "Kidneys"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tiny muscles beside each hair follicle yank upright when you're chilly or spooked, raising these bumpy little dots all across your arms.",
+          "answer": "Goosebumps",
+          "acceptable": [
+            "Goose bumps",
+            "Goose pimples",
+            "Gooseflesh"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Whether yours is brown, blue, hazel, or green, this ring-shaped eye muscle widens and narrows the pupil to control how much light gets inside.",
+          "answer": "The iris",
+          "acceptable": [
+            "Iris"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tiny, leaf-shaped flap of tissue flips shut every time you swallow so pizza and milk go down your esophagus instead of your windpipe.",
+          "answer": "The epiglottis",
+          "acceptable": [
+            "Epiglottis"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bumping the ulnar nerve where it runs past the elbow end of this long upper-arm bone sends out that tingly \"funny bone\" zap—fitting its punny name.",
+          "answer": "The humerus",
+          "acceptable": [
+            "Humerus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dangling from the back of your soft palate like a miniature punching bag, this teardrop-shaped bit of tissue helps keep food from sneaking up toward your nose when you swallow.",
+          "answer": "The uvula",
+          "acceptable": [
+            "Uvula"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Made by specialized skin cells, this natural dark pigment colors your eyes, hair, and skin—and helps shield you from the Sun's ultraviolet rays.",
+          "answer": "Melanin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tucked behind your stomach, this double-duty organ makes digestive juices for your food and releases insulin to keep blood sugar balanced.",
+          "answer": "The pancreas",
+          "acceptable": [
+            "Pancreas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "You see it in the mirror every morning: this anatomical name belongs to the vertical groove sitting right between the bottom of your nose and the middle of your upper lip.",
+          "answer": "The philtrum",
+          "acceptable": [
+            "Philtrum"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Shaped like a miniature horseshoe above your voice box, this U-shaped throat bone is the only bone in the human body that doesn't form a direct joint with any other bone.",
+          "answer": "The hyoid bone",
+          "acceptable": [
+            "Hyoid",
+            "Hyoid bone"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Thanks to these wave-like muscle squeezes lining your esophagus, you can swallow water and food even while hanging upside down—or floating in zero gravity.",
+          "answer": "Peristalsis",
+          "acceptable": []
         }
       ]
     },
@@ -173,6 +298,143 @@
           "acceptable": [
             "Bristlecone pine",
             "Great Basin bristlecone pine"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Celebrated for fiery red and orange autumn leaves and spinning winged seeds, this tree yields the sap boiled down into sweet pancake syrup.",
+          "answer": "A maple",
+          "acceptable": [
+            "Maple",
+            "Maple tree",
+            "A maple tree",
+            "Sugar maple",
+            "A sugar maple"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its name comes from French words meaning \"lion's tooth\" for its jagged leaves, though kids know this sunny yellow lawn flower best as a fluffy puffball for wishes.",
+          "answer": "A dandelion",
+          "acceptable": [
+            "Dandelion",
+            "Dandelions"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Snap open a thick, spiky leaf of this popular succulent houseplant and you will find a cool, soothing gel famously dabbed onto minor sunburns.",
+          "answer": "Aloe vera",
+          "acceptable": [
+            "Aloe",
+            "An aloe plant",
+            "Aloe plant"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The classic camping warning \"leaves of three, let it be\" steers hikers away from this vine coated in urushiol, an oil that triggers an intensely itchy rash.",
+          "answer": "Poison ivy",
+          "acceptable": [
+            "Eastern poison ivy",
+            "Western poison ivy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Through this cooling process, moisture pulled upward through a plant exits into the atmosphere as invisible vapor via microscopic leaf pores.",
+          "answer": "Transpiration",
+          "acceptable": [
+            "Plant transpiration"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rarely blooming in botanical gardens, this towering Sumatran plant gives off the stench of rotting meat to lure carrion beetles and flesh flies as pollinators.",
+          "answer": "A corpse flower",
+          "acceptable": [
+            "Corpse flower",
+            "The corpse flower",
+            "Titan arum",
+            "A titan arum",
+            "Amorphophallus titanum"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting at the 1876 Centennial Exposition in Philadelphia and later promoted to curb soil loss, this runaway Asian vine earned the nickname \"the vine that ate the South.\"",
+          "answer": "Kudzu",
+          "acceptable": [
+            "Kudzu vine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This outward push of water inside plant cells against their rigid walls keeps stems upright and celery crisp; lose it, and the whole plant droops.",
+          "answer": "Turgor pressure",
+          "acceptable": [
+            "Turgor"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often nicknamed an \"air plant,\" this type of plant — including many orchids and Spanish moss — perches on branches for support without parasitizing its host.",
+          "answer": "An epiphyte",
+          "acceptable": [
+            "Epiphyte",
+            "Air plant",
+            "An air plant"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Instead of producing seeds inside flowers or cones, ferns and mosses reproduce with these tiny, dust-like reproductive cells carried away by wind or water.",
+          "answer": "A spore",
+          "acceptable": [
+            "Spore",
+            "Spores"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Though often mistaken for a root, this thick horizontal underground stem—the part we eat in ginger and turmeric—sends new shoots upward and roots downward along its length.",
+          "answer": "A rhizome",
+          "acceptable": [
+            "Rhizome",
+            "Rhizomes"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Topped with a bumpy little cap, this smooth nut drops from oak trees each autumn as both a favorite squirrel snack and the way new oak trees sprout.",
+          "answer": "An acorn",
+          "acceptable": [
+            "acorn",
+            "acorns"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "While xylem carries water upward from a plant's roots, this partner tissue transports sugars made in the leaves to the rest of the plant.",
+          "answer": "Phloem",
+          "acceptable": [
+            "phloem tissue"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set a houseplant beside a sunny window and its stems gradually bend toward the rays because of this growth response, from Greek words meaning 'light' and 'turning.'",
+          "answer": "Phototropism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Attached to stems and branches, these flat, usually green plant parts soak up sunlight and carbon dioxide to make food—and often turn red, orange, or gold before dropping in autumn.",
+          "answer": "Leaves",
+          "acceptable": [
+            "A leaf",
+            "Leaf",
+            "The leaves"
           ]
         }
       ]
@@ -297,6 +559,144 @@
           "acceptable": [
             "Caldera"
           ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Accounting for most of Earth's volume, this thick, intensely hot layer of mostly solid rock sits between the thin outer surface and the metallic core.",
+          "answer": "The mantle",
+          "acceptable": [
+            "Mantle",
+            "Earth's mantle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crack open one of these ordinary, bumpy round stones and you might discover a hollow hidden chamber lined with sparkling quartz or amethyst crystals.",
+          "answer": "A geode",
+          "acceptable": [
+            "Geode",
+            "Geodes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This dark, fine-grained volcanic rock makes up most of the ocean floor as well as the roughly 40,000 hexagonal columns of Northern Ireland's Giant's Causeway.",
+          "answer": "Basalt",
+          "acceptable": [
+            "Basalt rock"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Where two colliding crustal plates meet, this process forces the denser oceanic plate downward beneath the lighter plate and back into Earth's hot interior.",
+          "answer": "Subduction",
+          "acceptable": [
+            "Subduction zone"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This underground layer of permeable rock, gravel, or sand holds and supplies freshwater to wells and natural springs.",
+          "answer": "An aquifer",
+          "acceptable": [
+            "Aquifer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A signature feature of Norway's rugged coastline, this deep, steep-walled sea inlet was carved out by an ancient glacier and later flooded by the ocean.",
+          "answer": "A fjord",
+          "acceptable": [
+            "Fjord",
+            "Fiord",
+            "A fiord"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Over millions of years, rushing rivers like the Colorado can carve this deep valley with steep, rocky walls; Arizona has a famous \"Grand\" one over a mile deep.",
+          "answer": "A canyon",
+          "acceptable": [
+            "Canyon",
+            "Canyons",
+            "The canyon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "At the very center of Earth sits this solid ball made mostly of iron and nickel, kept from melting despite blazing heat by crushing pressure from the layers above.",
+          "answer": "The inner core",
+          "acceptable": [
+            "Inner core",
+            "Earth's inner core",
+            "An inner core"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often speckled pink, white, gray, and black, this tough rock forms as magma cools slowly underground and is the stone carved into Mount Rushmore and many kitchen countertops.",
+          "answer": "Granite",
+          "acceptable": [
+            "Granite rock"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking its name from the Latin word for \"fire,\" this is one of the three main types of rock, formed whenever molten magma or lava cools and hardens.",
+          "answer": "Igneous rock",
+          "acceptable": [
+            "Igneous",
+            "Igneous rocks",
+            "An igneous rock"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named after the triangle-shaped fourth letter of the Greek alphabet, this fan-like landform builds up where a river slows down and drops sediment into a lake or ocean.",
+          "answer": "A delta",
+          "acceptable": [
+            "Delta",
+            "Deltas",
+            "A river delta",
+            "River delta",
+            "The delta"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Making up roughly 60 percent of Earth's crust, this huge group of aluminum silicate minerals—not quartz—is actually the most abundant mineral family in our planet's crust.",
+          "answer": "Feldspar",
+          "acceptable": [
+            "Feldspars",
+            "The feldspar group",
+            "Feldspar minerals"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for the U-shaped wooden piece of a harness yoke used on draft animals, this curved body of water forms when a winding river cuts off one of its own looping bends.",
+          "answer": "An oxbow lake",
+          "acceptable": [
+            "Oxbow lake",
+            "The oxbow lake",
+            "Oxbow",
+            "An oxbow"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Intense heat and squeezing pressure deep underground bake older rocks into this third major rock type, alongside igneous and sedimentary.",
+          "answer": "Metamorphic rock",
+          "acceptable": [
+            "Metamorphic",
+            "Metamorphic rocks"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Smooth and moldable when wet, this fine-grained earth material has been shaped and baked in kilns to make bricks and pottery for thousands of years.",
+          "answer": "Clay",
+          "acceptable": []
         }
       ]
     },
@@ -385,6 +785,583 @@
             "A cumulonimbus",
             "A cumulonimbus cloud"
           ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often perched atop a barn roof and shaped like a rooster, this classic spinning pointer pivots to show which direction incoming breezes blow from.",
+          "answer": "A weather vane",
+          "acceptable": [
+            "Weather vane",
+            "Wind vane",
+            "A wind vane"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Invented in 1643 by Evangelista Torricelli, this weather instrument tracks atmospheric air pressure — and a sharp drop usually warns a storm is approaching.",
+          "answer": "A barometer",
+          "acceptable": [
+            "Barometer",
+            "Mercury barometer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed \"mares' tails,\" these thin, wispy, feathery formations float above about 20,000 feet and are composed entirely of microscopic ice crystals.",
+          "answer": "Cirrus clouds",
+          "acceptable": [
+            "Cirrus",
+            "Cirrus cloud"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Meteorologists report this specific temperature to which air must cool before invisible water vapor starts condensing into droplets on grass and windshields.",
+          "answer": "The dew point",
+          "acceptable": [
+            "Dew point",
+            "Dewpoint"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined by Australian scientists in 1964 from Greek roots for \"stone\" and \"fluid of the gods,\" this word names the earthy scent released when rain hits dry soil.",
+          "answer": "Petrichor",
+          "acceptable": [
+            "Petrichor scent"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking its name from the Arabic word for \"blowing,\" this towering wall of desert dust is kicked up by a storm's plunging downdraft across places like Sudan and Arizona.",
+          "answer": "A haboob",
+          "acceptable": [
+            "Haboob",
+            "Haboob dust storm"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When water droplets inside a cloud merge and grow too heavy to stay floating in the sky, they fall to Earth as this most familiar kind of precipitation.",
+          "answer": "Rain",
+          "acceptable": [
+            "Rainfall",
+            "Raindrops"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The opposite of a drought, this happens when heavy storms or rapid snowmelt send so much water spilling over riverbanks that dry land gets submerged.",
+          "answer": "A flood",
+          "acceptable": [
+            "Flood",
+            "Floods",
+            "Flooding",
+            "The flood"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Resembling puffy white cotton balls with flat bottoms drifting across a sunny sky, these fair-weather clouds take their name from the Latin word for \"heap\" or \"pile.\"",
+          "answer": "Cumulus clouds",
+          "acceptable": [
+            "Cumulus",
+            "Cumulus cloud",
+            "A cumulus cloud"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite a job title that sounds like someone who studies shooting stars, this scientist actually tracks Earth's atmosphere and uses radar and satellites to forecast the weather.",
+          "answer": "A meteorologist",
+          "acceptable": [
+            "Meteorologist",
+            "Meteorologists"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Resembling a tornado spinning over a lake or ocean, this whirling column of air and mist is especially common over the warm shallows near the Florida Keys.",
+          "answer": "A waterspout",
+          "acceptable": [
+            "Waterspout",
+            "Waterspouts",
+            "The waterspout"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During a major hurricane, this dangerous wall of seawater shoved ashore by ferocious winds often causes more destruction and rising coastal water than the winds themselves.",
+          "answer": "A storm surge",
+          "acceptable": [
+            "Storm surge",
+            "Storm surges",
+            "The storm surge"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "On a weather map, these smooth, curving lines connect locations sharing the exact same atmospheric pressure; when they pack tightly together, expect strong winds.",
+          "answer": "Isobars",
+          "acceptable": [
+            "Isobar",
+            "An isobar",
+            "Isobar lines"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named from a Spanish word meaning \"straight,\" this fast-moving, widespread windstorm stretches at least 240 miles and blasts intense gusts of at least 58 mph—and sometimes hurricane force—forward instead of in a spin.",
+          "answer": "A derecho",
+          "acceptable": [
+            "Derecho",
+            "Derechos",
+            "The derecho"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Set out in an open yard, this marked tube collects falling raindrops so you can measure how many inches of rain fell.",
+          "answer": "A rain gauge",
+          "acceptable": [
+            "Rain gauge"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SOUND SCIENCE",
+      "tier": 2,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Shout inside a canyon or an empty gymnasium and you'll hear this delayed repeat of your own voice bouncing back off a hard surface.",
+          "answer": "An echo",
+          "acceptable": [
+            "Echo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pluck a rubber band or hum with two fingers pressed lightly against your throat to feel this rapid back-and-forth motion that makes every sound.",
+          "answer": "Vibration",
+          "acceptable": [
+            "Vibrations",
+            "A vibration"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A mouse's squeak has a high one and a tuba's blast has a low one—this word describes how high or low a sound seems to our ears.",
+          "answer": "Pitch",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Tapping the plus button on a TV remote raises this sound property, which describes how loud or soft a noise is.",
+          "answer": "Volume",
+          "acceptable": [
+            "Loudness"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Astronauts floating in space need radios to talk because sound waves cannot travel through this completely empty, airless environment.",
+          "answer": "A vacuum",
+          "acceptable": [
+            "Vacuum"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shaped like a two-pronged metal \"U,\" this simple acoustic tool rings at one exact, steady musical note when tapped against a surface.",
+          "answer": "A tuning fork",
+          "acceptable": [
+            "Tuning fork"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a fighter jet breaks past the speed of sound, compressed air waves pile up and reach the ground as this startling, thunder-like crack.",
+          "answer": "A sonic boom",
+          "acceptable": [
+            "Sonic boom"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Too high-frequency for most adult human ears to hear, this pet-training tool sends out sharp bursts that pups detect loud and clear.",
+          "answer": "A dog whistle",
+          "acceptable": [
+            "Dog whistle",
+            "Silent whistle",
+            "Galton's whistle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cheerleaders and lifeguards shout into this cone-shaped device that funnels sound waves forward so their voices carry much farther.",
+          "answer": "A megaphone",
+          "acceptable": [
+            "Megaphone",
+            "Bullhorn",
+            "A bullhorn"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a 19th-century German physicist, this standard unit measures sound frequency in complete cycles or vibrations per second.",
+          "answer": "Hertz",
+          "acceptable": [
+            "Hz"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sound waves pitched above human hearing power this safe medical imaging scan, which doctors famously use to peek at a baby before birth.",
+          "answer": "Ultrasound",
+          "acceptable": [
+            "Sonogram",
+            "Ultrasonography",
+            "A sonogram"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "That classic downward \"nyooow!\" pitch change as a speeding ambulance siren zooms past you is caused by this wave phenomenon.",
+          "answer": "The Doppler effect",
+          "acceptable": [
+            "Doppler effect",
+            "Doppler shift"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike ripples bobbing up and down across a pond, sound travels through air as this type of wave, pushing particles back and forth along the same path it moves.",
+          "answer": "A longitudinal wave",
+          "acceptable": [
+            "Longitudinal wave",
+            "Compression wave",
+            "A compression wave"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named from the Greek word for \"snail,\" this spiral, fluid-filled organ in the inner ear turns sound vibrations into nerve signals for the brain.",
+          "answer": "The cochlea",
+          "acceptable": [
+            "Cochlea"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pushing a friend on a swing at just the right moment—or shattering a wineglass with a perfectly matched opera note—works thanks to this amplification effect.",
+          "answer": "Resonance",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Too low to hear, these rumbles below 20 vibrations per second let elephants communicate across miles and help scientists track distant volcanic blasts.",
+          "answer": "Infrasound",
+          "acceptable": [
+            "Infrasonic waves"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Blending every audible frequency together at roughly equal intensity creates this steady, static-like hiss that many people run overnight to help them sleep.",
+          "answer": "White noise",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pilots and engineers use this numbered term—honoring an Austrian physicist—to describe flying at exactly the speed of sound.",
+          "answer": "Mach 1",
+          "acceptable": [
+            "Mach one"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Even when a piano and a violin play the same note at the same loudness, you can tell them apart thanks to this distinctive \"color\" or quality of sound.",
+          "answer": "Timbre",
+          "acceptable": [
+            "Tone color",
+            "Tone quality"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Lined with wedges that absorb more than 99.9 percent of sound waves, this eerily quiet test room is so echo-free that visitors often hear their own blood rushing and stomach gurgling.",
+          "answer": "An anechoic chamber",
+          "acceptable": [
+            "Anechoic chamber",
+            "Anechoic room"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Found under curved domes like St. Paul's Cathedral or low tiled arches in Grand Central Terminal, this acoustic marvel lets a quiet message hug the wall and travel cleanly to someone far away.",
+          "answer": "A whispering gallery",
+          "acceptable": [
+            "Whispering gallery"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A plucked guitar string tied at both ends locks into this seemingly frozen vibration pattern, featuring still points called nodes and widest-swinging spots called antinodes.",
+          "answer": "A standing wave",
+          "acceptable": [
+            "Standing wave",
+            "Stationary wave"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Your own voice sounds deeper to you than on a recording because you normally hear it both through the air and through this pathway—straight through skull vibrations into your inner ear.",
+          "answer": "Bone conduction",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "When two slightly out-of-tune guitar strings ring together, their overlapping waves alternate between loud and soft, producing these rhythmic, throbbing fluctuations.",
+          "answer": "Beats",
+          "acceptable": [
+            "Beat frequency",
+            "Acoustic beats"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Measured in hertz, this property counts how many vibrations a sound wave makes each second—more of them create a higher pitch.",
+          "answer": "Frequency",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "SPARKS & MAGNETS",
+      "tier": 2,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Shuffle across a carpet in socks and zap your sibling's elbow, and you've just unleashed this buildup of electric charge.",
+          "answer": "Static electricity",
+          "acceptable": [
+            "Static",
+            "Static charge"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "From flashlights to video game controllers, this portable power pack turns stored chemical energy into electricity.",
+          "answer": "A battery",
+          "acceptable": [
+            "Battery"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Rubber, glass, and plastic serve as this protective type of material, blocking electric current from leaking out of wires and shocking you.",
+          "answer": "An insulator",
+          "acceptable": [
+            "Insulator",
+            "An electrical insulator"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "For a lamp to turn on, electricity must travel all the way around this closed loop from the power source and back again.",
+          "answer": "A circuit",
+          "acceptable": [
+            "Circuit",
+            "An electrical circuit",
+            "A closed circuit"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wrap wire around a nail, hook it up to a power source, and you can build this temporary magnet that switches off the instant the current stops.",
+          "answer": "An electromagnet",
+          "acceptable": [
+            "Electromagnet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This tiny safety device in older homes and cars hides a thin metal strip that melts to stop the flow whenever too much electric current rushes through.",
+          "answer": "A fuse",
+          "acceptable": [
+            "Fuse"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often compared to water pressure in a garden hose, this electrical push—measured in volts—drives current through a wire.",
+          "answer": "Voltage",
+          "acceptable": [
+            "Electric potential",
+            "Potential difference"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Mounted high atop skyscrapers and barns, this tall metal spike safely guides massive bolts from storm clouds straight down into the ground.",
+          "answer": "A lightning rod",
+          "acceptable": [
+            "Lightning rod",
+            "Lightning conductor"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Found in holiday strands, traffic signals, and glowing gaming keyboards, this cool-running, energy-saving semiconductor light is known by a three-letter acronym.",
+          "answer": "An LED",
+          "acceptable": [
+            "LED",
+            "Light-emitting diode",
+            "A light-emitting diode"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "On older, inexpensive holiday light strands, one dead bulb could knock out the whole string because every light sat along this single-path layout.",
+          "answer": "A series circuit",
+          "acceptable": [
+            "Series circuit",
+            "Series"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike a cell's steady one-way flow, the wall-outlet electricity in North America completes 60 back-and-forth cycles every second in this form, abbreviated AC.",
+          "answer": "Alternating current",
+          "acceptable": [
+            "AC",
+            "AC power"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also known as lodestone, this naturally magnetic dark iron-oxide mineral helped ancient sailors discover navigation long before modern factories existed.",
+          "answer": "Magnetite",
+          "acceptable": [
+            "Lodestone",
+            "Loadstone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Invented in 1891 to explore wireless power, this towering transformer blasts crackling arcs of high-voltage electricity through the air—and modern ones can even play music.",
+          "answer": "A Tesla coil",
+          "acceptable": [
+            "Tesla coil"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cooled to ultra-frigid temperatures, this exotic material drops its electrical resistance to zero and can even make a small magnet float right above it.",
+          "answer": "A superconductor",
+          "acceptable": [
+            "Superconductor"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a German physicist, this core rule of circuits ties voltage, current, and resistance together in the equation V = IR.",
+          "answer": "Ohm's law",
+          "acceptable": [
+            "V = IR"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Earth's swirling liquid outer core generates this giant invisible shield extending far into space, deflecting charged particles streaming from the Sun.",
+          "answer": "The magnetosphere",
+          "acceptable": [
+            "Magnetosphere",
+            "Earth's magnetic field"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Place a hand on the shiny metal dome of this classic science-museum machine and static charge spreads over you, sending every strand of your hair straight into the air.",
+          "answer": "A Van de Graaff generator",
+          "acceptable": [
+            "Van de Graaff generator",
+            "Van de Graaff"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This tightly wound corkscrew coil of wire creates a strong, uniform magnetic field inside when current flows through, powering doorbells and pinball flippers.",
+          "answer": "A solenoid",
+          "acceptable": [
+            "Solenoid"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Drop a strong magnet down a copper pipe and it glides in eerie slow motion, braked by these swirling loops of induced electric current inside the metal.",
+          "answer": "Eddy currents",
+          "acceptable": [
+            "Eddy current",
+            "Foucault currents"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Heat a magnet past this critical threshold—named for French physicist Pierre Curie, who discovered it in 1895—and jiggling atoms scramble its alignment so permanent magnetism vanishes.",
+          "answer": "The Curie temperature",
+          "acceptable": [
+            "Curie temperature",
+            "Curie point"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented by NASA engineer Stephen Papell in 1963 to steer rocket fuel in zero gravity, this glossy black liquid full of tiny magnetic nanoparticles sprouts alien-looking spikes near a magnet.",
+          "answer": "A ferrofluid",
+          "acceptable": [
+            "Ferrofluid"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Click-style grill igniters spark without batteries by sharply squeezing a tiny crystal to create electricity, using this effect whose name comes from the Greek for \"to press.\"",
+          "answer": "Piezoelectricity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Flipping this simple device breaks or completes an electrical circuit to turn a room's lights off or on.",
+          "answer": "A switch",
+          "acceptable": [
+            "Switch",
+            "A light switch",
+            "Light switch"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Curved into the shape of a U, this classic type of magnet puts its north and south poles side by side at one end.",
+          "answer": "A horseshoe magnet",
+          "acceptable": [
+            "Horseshoe magnet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Element number 60, this rare-earth metal is alloyed with iron and boron to make the strongest permanent magnets used in earbuds and tiny motors.",
+          "answer": "Neodymium",
+          "acceptable": [
+            "Neodymium magnet",
+            "Neodymium magnets"
+          ]
         }
       ]
     },
@@ -469,6 +1446,142 @@
           "acceptable": [
             "myelin sheath",
             "the myelin sheath"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "More than 600 of these stretchy skeletal tissues pull on your framework to let you sprint, jump, wave hello, and flash a smile.",
+          "answer": "Muscles",
+          "acceptable": [
+            "Muscle",
+            "Skeletal muscles",
+            "Skeletal muscle"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This strong, flexible muscular organ in your mouth is covered in tiny bumpy papillae that help you sense flavors, swallow snacks, and form words.",
+          "answer": "The tongue",
+          "acceptable": [
+            "Tongue"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Roughly 1.2 to 1.5 gallons of this red liquid circulates through the average adult, hauling fuel to cells and carrying away waste.",
+          "answer": "Blood",
+          "acceptable": [
+            "Human blood"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite a name referencing its narrow width, this coiled digestive tube stretches roughly 20 feet long in adults and absorbs most nutrients from food.",
+          "answer": "The small intestine",
+          "acceptable": [
+            "Small intestine",
+            "Small bowel",
+            "The small bowel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Whenever you scrape your knee, these tiny cell fragments rush to the wound and clump together into a clot to stop the bleeding.",
+          "answer": "Platelets",
+          "acceptable": [
+            "Platelet",
+            "Thrombocytes"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Whacking your elbow actually zings the ulnar nerve, sparking a weird, tingly zap known by this famously misleading nickname.",
+          "answer": "The funny bone",
+          "acceptable": [
+            "Funny bone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This iron-rich protein packed inside red cells latches onto fresh oxygen in the chest and gives arterial blood its bright scarlet color.",
+          "answer": "Hemoglobin",
+          "acceptable": [
+            "Haemoglobin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from the Greek word for seahorse because of its curved shape, this deep cerebral region converts short-term experiences into lasting long-term memories.",
+          "answer": "The hippocampus",
+          "acceptable": [
+            "Hippocampus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "It looks like a black dot in the center of the colored part of your eye, but it is actually an opening that widens in the dark and shrinks in bright light.",
+          "answer": "The pupil",
+          "acceptable": [
+            "Pupil",
+            "Pupils",
+            "The pupils"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After you swallow a bite of food, smooth muscles inside this roughly 10-to-13-inch tube squeeze the bite downward from your throat into your stomach.",
+          "answer": "The esophagus",
+          "acceptable": [
+            "Esophagus",
+            "The food pipe",
+            "Food pipe",
+            "Oesophagus",
+            "The oesophagus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Your hair, fingernails, and toenails are all made of this same tough, fibrous protein that also forms bird feathers and rhinoceros horns.",
+          "answer": "Keratin",
+          "acceptable": [
+            "Keratin protein"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often mixed up with tendons, which attach muscle to bone, these tough, slightly stretchy bands of tissue connect one bone directly to another to keep your joints stable.",
+          "answer": "Ligaments",
+          "acceptable": [
+            "Ligament",
+            "A ligament",
+            "The ligaments"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Resembling tiny clusters of grapes at the ends of airways deep inside your lungs, these hundreds of millions of microscopic air sacs are where oxygen crosses into your bloodstream.",
+          "answer": "Alveoli",
+          "acceptable": [
+            "Alveolus",
+            "An alveolus",
+            "The alveoli"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From Latin roots meaning \"one's own\" and \"to grasp,\" this \"sixth sense\" uses sensors in your muscles and joints so you can touch your nose with your eyes closed.",
+          "answer": "Proprioception",
+          "acceptable": [
+            "Proprioceptive sense"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Patrolling your bloodstream like tiny bodyguards, these cells track down and fight off invading germs and viruses.",
+          "answer": "White blood cells",
+          "acceptable": [
+            "White blood cell",
+            "Leukocytes"
           ]
         }
       ]

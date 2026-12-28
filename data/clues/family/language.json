@@ -83,6 +83,128 @@
             "The green-eyed monster",
             "A green-eyed monster"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "If you say a spelling test was \"a piece of cake,\" you mean it was this.",
+          "answer": "Easy",
+          "acceptable": [
+            "very easy",
+            "simple",
+            "super easy"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At bedtime, if Mom tells you it's time to \"hit the hay,\" she means it's time to do this.",
+          "answer": "Go to sleep",
+          "acceptable": [
+            "go to bed",
+            "sleep"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "If someone has \"butterflies in their stomach\" right before a school play or big soccer game, they are feeling this emotion.",
+          "answer": "Nervous",
+          "acceptable": [
+            "anxious",
+            "nervousness",
+            "excited and nervous"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Borrowed from the days of pulling back on carriage reins, this three-word idiom tells an eager person to slow down and wait a moment.",
+          "answer": "Hold your horses",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When you finish two separate chores at the exact same time, a classic saying claims you \"killed two birds with one\" of these.",
+          "answer": "Stone",
+          "acceptable": [
+            "a stone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "If you stay up late finishing a science project, an old lamp-era idiom says you are \"burning the midnight\" version of this fuel.",
+          "answer": "Oil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Urging someone to get straight to the main point instead of stalling, a common saying tells them not to \"beat around\" this leafy plant.",
+          "answer": "The bush",
+          "acceptable": [
+            "bush"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often linked to wounded soldiers enduring pain without anesthesia, this three-word idiom means to bravely face an unpleasant task.",
+          "answer": "Bite the bullet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When you pay an outrageously huge price for concert tickets or a new phone, this body-part idiom says it cost you these two things.",
+          "answer": "An arm and a leg",
+          "acceptable": [
+            "arm and a leg"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inspired by hunting hounds howling beneath a trunk after their quarry slipped away, this five-word idiom means following a false lead or blaming the wrong person.",
+          "answer": "Barking up the wrong tree",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Coined after playwright John Dennis complained in 1709 that a rival theater used his noisy storm-effect machine in Macbeth, this three-word idiom means overshadowing someone's big moment.",
+          "answer": "Steal someone's thunder",
+          "acceptable": [
+            "stealing someone's thunder",
+            "steal their thunder",
+            "steal your thunder",
+            "steal his thunder",
+            "steal her thunder",
+            "steal my thunder",
+            "steal thunder",
+            "stealing thunder"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rooted in early 20th-century carnival midway games that handed out rolled tobacco prizes to adult winners, this four-word saying tells someone they nearly succeeded—but fell just short.",
+          "answer": "Close, but no cigar",
+          "acceptable": [
+            "close but no cigar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for rare sacred animals of historic Siam that were forbidden to work and extraordinarily costly to keep, this two-word idiom describes a burdensome gift—and also names a popular holiday gift-swap game.",
+          "answer": "White elephant",
+          "acceptable": [
+            "a white elephant"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often linked to British Admiral Horatio Nelson holding a spyglass to his sightless eye during the 1801 Battle of Copenhagen to ignore a retreat signal, this four-word idiom means deliberately pretending not to notice something.",
+          "answer": "Turn a blind eye",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Mentioned in Romeo and Juliet and originally describing a 16th-century horse race where riders followed a leader's erratic course, this three-word idiom means a frantic, hopeless pursuit of something nearly impossible to find.",
+          "answer": "Wild goose chase",
+          "acceptable": [
+            "a wild goose chase"
+          ]
         }
       ]
     },
@@ -163,6 +285,128 @@
             "La libreria",
             "Una librería",
             "Una libreria"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When you're thirsty at a restaurant, you ask for a glass of this clear liquid in Spanish by saying 'un vaso de ____.'",
+          "answer": "Agua",
+          "acceptable": [
+            "El agua"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "If a Spanish speaker points to a purring household pet and says 'el gato,' they are naming this animal.",
+          "answer": "Cat",
+          "acceptable": [
+            "A cat",
+            "The cat"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Literally translating to 'good days,' this cheerful two-word Spanish greeting is how you say 'good morning.'",
+          "answer": "Buenos días",
+          "acceptable": [
+            "Buenos dias"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This five-letter Spanish word for 'cheese' also names the warm, melted dip you scoop up with tortilla chips.",
+          "answer": "Queso",
+          "acceptable": [
+            "El queso"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Spanish, this one-syllable number equals the total count of fingers on both of your hands.",
+          "answer": "Diez",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before blowing out the candles on a cake, Spanish speakers wish the guest of honor 'happy birthday' with this two-word phrase.",
+          "answer": "Feliz cumpleaños",
+          "acceptable": [
+            "Feliz cumpleanos"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Spanish, the fluttering noun 'la mariposa' names this colorful winged insect that emerges from a chrysalis.",
+          "answer": "Butterfly",
+          "acceptable": [
+            "A butterfly",
+            "The butterfly"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "New York City's famous nickname translates to 'La Gran ____' because this Spanish word means 'apple.'",
+          "answer": "Manzana",
+          "acceptable": [
+            "La manzana"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Found in sunny destination names like 'Playa del Carmen,' the Spanish word 'playa' means this sandy stretch along the ocean.",
+          "answer": "Beach",
+          "acceptable": [
+            "A beach",
+            "The beach"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Watch out for this false friend: the Spanish noun 'éxito' looks like a doorway out of a building, yet it actually means this opposite of failure.",
+          "answer": "Success",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Formed from the Spanish words for 'stop' ('parar') and 'waters' ('aguas'), this compound word is how you say 'umbrella.'",
+          "answer": "Paraguas",
+          "acceptable": [
+            "El paraguas",
+            "Un paraguas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Descending from Latin roots meaning 'first spring,' this Spanish name for the season between winter and summer also names a veggie-packed pasta dish.",
+          "answer": "Primavera",
+          "acceptable": [
+            "La primavera"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sharing its name with a famous Lamborghini supercar, this Spanish word for 'bat' contains all five vowels—A, E, I, O, and U—once each.",
+          "answer": "Murciélago",
+          "acceptable": [
+            "Murcielago",
+            "El murciélago",
+            "El murcielago"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Used to mean 'hopefully' or 'I wish,' this common Spanish expression traces its history back to an Arabic phrase meaning 'if God wills.'",
+          "answer": "Ojalá",
+          "acceptable": [
+            "Ojala"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally translating to 'over the table,' this single charming Spanish word describes relaxing and chatting with family after a meal is finished.",
+          "answer": "Sobremesa",
+          "acceptable": [
+            "La sobremesa"
           ]
         }
       ]
@@ -255,6 +499,115 @@
             "Mnemonic device",
             "A mnemonic device"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "You drop the opening W when pronouncing this five-letter verb meaning to put words down on paper with a pen or pencil.",
+          "answer": "Write",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The H makes no sound at all in this spooky five-letter word for a haunting spirit.",
+          "answer": "Ghost",
+          "acceptable": [
+            "A ghost"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The middle T goes completely unheard in this six-letter verb meaning to pay close attention with your ears.",
+          "answer": "Listen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This handy cutting tool keeps its first C silent—and stays plural even when you're only holding one pair.",
+          "answer": "Scissors",
+          "acceptable": [
+            "A pair of scissors",
+            "Pair of scissors"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Starting with a silent G, this five-letter word names a tiny, bearded, pointy-hatted folklore creature often turned into a garden statue.",
+          "answer": "Gnome",
+          "acceptable": [
+            "A gnome",
+            "Garden gnome"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Don't sound out the final N when naming this crisp, colorful season that comes right after summer.",
+          "answer": "Autumn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "There is a silent B hiding in the middle of this word for the skilled worker who fixes leaky sinks and clogs in household pipes.",
+          "answer": "Plumber",
+          "acceptable": [
+            "A plumber"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Starting with a silent P, this famous prehistoric flying reptile—not technically a dinosaur—has a Greek-rooted name meaning 'wing finger.'",
+          "answer": "Pterodactyl",
+          "acceptable": [
+            "A pterodactyl",
+            "Pterodactylus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pronounced without its final S, this French-borrowed noun describes scattered rubble, wreckage, or trash left behind after a storm.",
+          "answer": "Debris",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Featuring a silent T, this word for a home loan comes from Old French roots that literally translate to 'death pledge.'",
+          "answer": "Mortgage",
+          "acceptable": [
+            "A mortgage"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Leaving both its P and its S silent, this word names an organized group of people in service, as in the Peace ____ or the U.S. Marine ____.",
+          "answer": "Corps",
+          "acceptable": [
+            "A corps"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Hold on to your blade—this five-letter medieval weapon hides a silent W right after its opening S.",
+          "answer": "Sword",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Pronounced like \"vittles,\" this old-fashioned word for food supplies carries a silent C added by 16th-century scholars eager to show off its Latin roots.",
+          "answer": "Victuals",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The letter B stays completely quiet in this 5-letter word meaning to feel unsure or question whether something is true.",
+          "answer": "Doubt",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Renaissance scholars added a silent \"C\" to this legal verb meaning to formally charge someone with a crime, making it resemble its Latin ancestor even though it is still pronounced like \"in-dite.\"",
+          "answer": "Indict",
+          "acceptable": [
+            "To indict"
+          ]
         }
       ]
     },
@@ -329,6 +682,288 @@
           "prompt": "Often striped with alternating dark and light mineral bands, this metamorphic rock is pronounced just like a compliment for a kind person.",
           "answer": "Gneiss",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "It sounds just like the dark part of the day when the stars come out, and it names an armor-wearing medieval warrior.",
+          "answer": "Knight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "It sounds just like a blooming tulip or daisy, and it's the powdery white baking ingredient you mix into cookie dough.",
+          "answer": "Flour",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "It sounds just like a huge salty ocean, and it's the verb for what you do with your eyes when you open them.",
+          "answer": "See",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "It sounds just like the wagging furry part on the back of a puppy, and it's another word for a fictional story.",
+          "answer": "Tale",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "It sounds just like a pointed wooden post driven into the ground, and it's a juicy sizzling cut of beef on the grill.",
+          "answer": "Steak",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "It sounds just like how many pounds something measures on a scale, and it's what you do patiently in a long rollercoaster line.",
+          "answer": "Wait",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "It sounds just like a galloping, neighing barnyard animal, and it describes a raspy, scratchy voice after cheering too loudly at a game.",
+          "answer": "Hoarse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "It sounds just like the past participle of tossing a baseball, and it's the grand royal chair where a king or queen sits.",
+          "answer": "Throne",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "It shares its pronunciation with a one-penny coin and the past tense of mailing a letter, and it names a distinct smell or aroma.",
+          "answer": "Scent",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "It sounds just like the tiny kernel you plant in soil to grow a sunflower, and it's a verb meaning to formally surrender land or power.",
+          "answer": "Cede",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "It sounds just like an actor's onstage signal, and it's a five-letter word—a \"Q\" followed by four silent letters—meaning a waiting line.",
+          "answer": "Queue",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "It sounds just like the head administrator who runs a school, and it's the spelling ending in \"-le\" meaning a fundamental rule or moral belief.",
+          "answer": "Principle",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "It shares its exact pronunciation with a brand-new toy and the past tense of \"know,\" and this silent-G word names a large African antelope also called a wildebeest.",
+          "answer": "Gnu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "It sounds just like the past tense of what a teacher did in class, and this four-letter adjective means pulled tightly with no slack, like a stretched rope.",
+          "answer": "Taut",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "It sounds just like the tiny metal object that unlocks your front door, and this four-letter word names a stone wharf or platform where ships dock to unload cargo.",
+          "answer": "Quay",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "PARLEZ-VOUS FRENCH?",
+      "tier": 2,
+      "topic": "language",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This polite five-letter French word is what you say to thank someone for holding the door open.",
+          "answer": "Merci",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Combining the French words for \"good\" and \"day,\" this cheerful greeting means \"hello.\"",
+          "answer": "Bonjour",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This short French word, pronounced just like \"wee,\" is how you say \"yes.\"",
+          "answer": "Oui",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Literally translating as \"good appetite,\" this two-word French phrase is wished to diners right before they dig into a meal.",
+          "answer": "Bon appétit",
+          "acceptable": [
+            "bon appetit"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This two-word French farewell literally translates as \"until we see each other again.\"",
+          "answer": "Au revoir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Magicians and chefs love exclaiming this French word—from \"vois là,\" meaning \"see there\"—when revealing a trick or a finished dish.",
+          "answer": "Voilà",
+          "acceptable": [
+            "voila"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "If you count to three in French, you start with \"un,\" then \"deux,\" and finish with this number.",
+          "answer": "Trois",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Borrowed directly from the French word for \"again,\" this shout from a cheering audience begs a band for one more song at the end of a concert.",
+          "answer": "Encore",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This long, crusty French loaf shares its name with the French word for a \"stick\" or \"wand.\"",
+          "answer": "Baguette",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "From the French for \"already seen,\" this eerie two-word phrase describes the feeling that you have lived through the exact same moment before.",
+          "answer": "Déjà vu",
+          "acceptable": [
+            "deja vu"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This flaky French pastry wrapped around dark chocolate bars has a three-word name that translates as \"bread with chocolate\" or \"chocolate bread.\"",
+          "answer": "Pain au chocolat",
+          "acceptable": [
+            "chocolatine"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Coming from the French verb \"camoufler,\" meaning \"to disguise,\" this word names patterns that help animals and soldiers blend into their surroundings.",
+          "answer": "Camouflage",
+          "acceptable": [
+            "camo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Seen at the bottom of party invitations, R.S.V.P. stands for \"Répondez s'il vous plaît,\" which means this polite two-word request in English.",
+          "answer": "Please reply",
+          "acceptable": [
+            "please respond",
+            "respond please",
+            "reply please"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Literally translating as \"bottom of the bag\" in French, this hyphenated term describes a dead-end street that curves into a circle.",
+          "answer": "Cul-de-sac",
+          "acceptable": [
+            "cul de sac"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This two-word French phrase literally means \"false step,\" and in English it describes an embarrassing social blunder.",
+          "answer": "Faux pas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Literally translating from French as \"head to head,\" this hyphenated phrase describes a private conversation between just two people.",
+          "answer": "Tête-à-tête",
+          "acceptable": [
+            "tete-a-tete",
+            "tete a tete"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The French word \"crayon\" actually means \"pencil,\" while the related French word \"craie\" names this dusty classroom tool used on a blackboard.",
+          "answer": "Chalk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Used today for a fragrant bowl of dried flower petals and spices, this French word literally means \"rotten pot,\" after an old term for a mixed stew.",
+          "answer": "Potpourri",
+          "acceptable": [
+            "pot pourri"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally a French command meaning \"present yourselves,\" this word now describes a planned meeting at a set time and place.",
+          "answer": "Rendezvous",
+          "acceptable": [
+            "rendez-vous"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The international radio distress call \"mayday\" comes from the French \"m'aider,\" short for \"venez m'aider,\" which means this.",
+          "answer": "Help me",
+          "acceptable": [
+            "come help me",
+            "come and help me"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally translating from French as \"outside the work,\" this culinary term refers to small bite-sized appetizers served before a main meal.",
+          "answer": "Hors d'oeuvre",
+          "acceptable": [
+            "hors d'oeuvres",
+            "hors doeuvre",
+            "hors doeuvres"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally meaning \"white card\" in French, this two-word expression describes giving someone complete freedom and unlimited authority to act.",
+          "answer": "Carte blanche",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tracing back to the Old French \"couvre-feu,\" literally \"cover the fire\"—a medieval rule to put out flames at night—this word now names the deadline to be home.",
+          "answer": "Curfew",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This lively New Orleans celebration gets its two-word French name from literally meaning \"Fat Tuesday.\"",
+          "answer": "Mardi Gras",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the French verb meaning \"to untie,\" this literary term names the final untangling and resolution of a story's plot after its climax.",
+          "answer": "Dénouement",
+          "acceptable": [
+            "Denouement",
+            "The denouement",
+            "The dénouement"
+          ]
         }
       ]
     },
@@ -408,6 +1043,301 @@
           "difficulty": 5,
           "prompt": "Formed by a 1964 union in East Africa, this nation's name blends the openings of the two merged states—Tanganyika and Zanzibar.",
           "answer": "Tanzania",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Blending 'hungry' and 'angry,' this playful word describes getting cranky simply because you need a snack.",
+          "answer": "Hangry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Combining 'stay' and 'vacation,' this word means taking time off work or school to relax right at home instead of traveling.",
+          "answer": "Staycation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This blend of 'friend' and 'enemy' describes someone who acts friendly toward you even though you are secretly rivals.",
+          "answer": "Frenemy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The offspring of a male lion and a female tiger—and the largest of all living cats—gets its name from this animal portmanteau.",
+          "answer": "Liger",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Combining 'video' and 'blog,' this four-letter word names an online channel or entry where a creator records videos of their life or reviews.",
+          "answer": "Vlog",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shortening and blending 'situation' and 'comedy,' this TV term describes funny half-hour shows centered on families or groups of friends.",
+          "answer": "Sitcom",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Popular at comic conventions, this hobby blends 'costume' and 'play' as fans dress up and act as favorite anime, video game, or movie characters.",
+          "answer": "Cosplay",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A show-stopping feast combines three birds—a turkey, a duck, and a chicken, stuffed one inside another—into this triple portmanteau.",
+          "answer": "Turducken",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Blended from 'malicious' and 'software,' this umbrella term covers computer viruses and other programs designed to harm devices.",
+          "answer": "Malware",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally built like a motorized bicycle, this two-wheeled vehicle combines the words 'motor' and 'pedal.'",
+          "answer": "Moped",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popularized by Disney Imagineers for lifelike theme park pirates and dinosaurs, this technology blends 'animate' and 'electronics.'",
+          "answer": "Animatronics",
+          "acceptable": [
+            "Animatronic",
+            "Audio-Animatronics"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This sweet, easy-to-peel hybrid citrus fruit takes its name from blending 'tangerine' and 'pomelo.'",
+          "answer": "Tangelo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined in 1947 by mathematician John Tukey from 'binary' and 'digit,' this tiny three-letter word names the basic unit of digital information.",
+          "answer": "Bit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented by Lewis Carroll in 'Jabberwocky,' this bouncy verb meaning to move clumsily and excitedly is generally traced to blending 'gallop' and 'triumph.'",
+          "answer": "Galumph",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This seven-letter union takes its blended name from three neighboring European countries—one famed for waffles, one for tulips, and one a tiny grand duchy—whose exiled governments signed its 1944 customs pact in London.",
+          "answer": "Benelux",
+          "acceptable": [
+            "Benelux Union",
+            "The Benelux"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RHYME TIME",
+      "tier": 2,
+      "topic": "language",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A rosy-colored bathroom basin where you wash your hands and brush your teeth.",
+          "answer": "Pink sink",
+          "acceptable": [
+            "a pink sink"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "An enormous oink-making farm animal.",
+          "answer": "Big pig",
+          "acceptable": [
+            "a big pig"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A boiling-warm metal vessel used to cook soup on the stove.",
+          "answer": "Hot pot",
+          "acceptable": [
+            "a hot pot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A crimson mattress and wooden frame where you go to sleep.",
+          "answer": "Red bed",
+          "acceptable": [
+            "a red bed"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A rain-soaked puppy, kitten, or hamster.",
+          "answer": "Wet pet",
+          "acceptable": [
+            "a wet pet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A buzzing honey-maker that costs you zero dollars.",
+          "answer": "Free bee",
+          "acceptable": [
+            "freebie",
+            "a free bee"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Letters delivered slowly by a shell-wearing garden mollusk.",
+          "answer": "Snail mail",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A bashful, timid winged insect that buzzes around kitchen fruit.",
+          "answer": "Shy fly",
+          "acceptable": [
+            "a shy fly"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A wealthy, money-loaded Halloween broom-rider.",
+          "answer": "Rich witch",
+          "acceptable": [
+            "a rich witch"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "An ocean amusement area reserved for great whites and hammerheads.",
+          "answer": "Shark park",
+          "acceptable": [
+            "a shark park"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A grumpy, bad-tempered striped house cat.",
+          "answer": "Crabby tabby",
+          "acceptable": [
+            "a crabby tabby"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A cheerful, upbeat herding dog of the same breed as Lassie.",
+          "answer": "Jolly collie",
+          "acceptable": [
+            "a jolly collie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A wheeled pull-along cart built for a fire-breathing fairy-tale beast.",
+          "answer": "Dragon wagon",
+          "acceptable": [
+            "a dragon wagon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A sleepy, unmotivated white-and-yellow garden flower.",
+          "answer": "Lazy daisy",
+          "acceptable": [
+            "a lazy daisy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A curly-haired dog sculpted entirely out of pasta.",
+          "answer": "Noodle poodle",
+          "acceptable": [
+            "a noodle poodle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Over-the-top emotional theater starring a woolly South American pack animal.",
+          "answer": "Llama drama",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A playful river mammal who shapes clay vases on a spinning wheel.",
+          "answer": "Otter potter",
+          "acceptable": [
+            "an otter potter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tiny scraps of party-throwing paper made out of long Italian pasta.",
+          "answer": "Spaghetti confetti",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "An unusually weird six-stringed rock instrument.",
+          "answer": "Bizarre guitar",
+          "acceptable": [
+            "a bizarre guitar"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A wand-waving sorcerer who conjures howling winter snowstorms.",
+          "answer": "Blizzard wizard",
+          "acceptable": [
+            "a blizzard wizard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A high-ranking military officer who happens to be a small lizard-like amphibian.",
+          "answer": "Salamander commander",
+          "acceptable": [
+            "a salamander commander"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "An underwater naval missile dressed up in a sharp black-tie formal suit.",
+          "answer": "Tuxedo torpedo",
+          "acceptable": [
+            "a tuxedo torpedo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A loyal best friend joining you on a hike through a deep rocky gorge.",
+          "answer": "Canyon companion",
+          "acceptable": [
+            "a canyon companion"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A green summer squash famous for pulling off impossible escape acts.",
+          "answer": "Zucchini Houdini",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A glass-slipper-wearing fairy-tale princess made of stretchy white pizza cheese.",
+          "answer": "Cinderella mozzarella",
           "acceptable": []
         }
       ]

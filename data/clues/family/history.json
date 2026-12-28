@@ -84,6 +84,580 @@
           "prompt": "Notorious in the 1600s as the \"wickedest city on Earth,\" this bustling Jamaican pirate hub largely slipped underwater during a catastrophic 1692 earthquake.",
           "answer": "Port Royal",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In pirate legends, captured prisoners were blindfolded and forced off a wooden board jutting over the ocean, a punishment known by this three-word phrase.",
+          "answer": "Walking the plank",
+          "acceptable": [
+            "Walk the plank"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dropped straight to the seabed on a heavy chain, this hooked iron device keeps a pirate ship from drifting away.",
+          "answer": "An anchor",
+          "acceptable": [
+            "Anchor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alongside silver pieces, pirates eagerly plundered these Spanish gold coins, whose name comes from being worth twice a single gold escudo.",
+          "answer": "Doubloons",
+          "acceptable": [
+            "A doubloon",
+            "Spanish doubloons",
+            "Doubloon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Pirates favored fighting on cramped ship decks with this short, slightly curved slashing sword instead of a long rapier.",
+          "answer": "A cutlass",
+          "acceptable": [
+            "Cutlass"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When furious sailors banded together to overthrow their captain and seize command of a ship, they committed this crime at sea.",
+          "answer": "Mutiny",
+          "acceptable": [
+            "A mutiny"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In sailor superstition, anyone lost at sea ended up at this mythical resting place on the ocean floor.",
+          "answer": "Davy Jones's locker",
+          "acceptable": [
+            "Davy Jones' locker",
+            "Davy Jones locker"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sailors sang these rhythmic work songs together to keep everyone pulling ropes and raising anchors in time.",
+          "answer": "Sea shanties",
+          "acceptable": [
+            "A sea shanty",
+            "Shanties",
+            "Shanty",
+            "Sea shanty"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pirates stalked treasure-laden fleets crossing this historic region bordering the Caribbean Sea along the northern coast of South America.",
+          "answer": "The Spanish Main",
+          "acceptable": [
+            "Spanish Main"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born in Ireland, this fierce female pirate teamed up with Mary Read and Calico Jack Rackham to raid ships across the Caribbean in 1720.",
+          "answer": "Anne Bonny",
+          "acceptable": [
+            "Bonny",
+            "Anne Bonney"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally hired by English backers to hunt down pirates in the Indian Ocean, this Scottish sailor was later convicted of piracy himself and executed in London in 1701.",
+          "answer": "Captain Kidd",
+          "acceptable": [
+            "William Kidd",
+            "Kidd"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Issued by a monarch or government, this official document authorized armed ships to capture enemy vessels legally without being treated as pirates.",
+          "answer": "A letter of marque",
+          "acceptable": [
+            "Letter of marque",
+            "Letters of marque"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This fearless Chinese pirate commander led the massive Red Flag Fleet off southern China in the early 1800s and later negotiated a full pardon while keeping her fortune.",
+          "answer": "Ching Shih",
+          "acceptable": [
+            "Zheng Yi Sao",
+            "Shih Yang",
+            "Madame Ching"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Capturing over 400 ships between 1719 and 1722—more than any other pirate of the Golden Age—this Welsh captain commanded the Royal Fortune.",
+          "answer": "Bartholomew Roberts",
+          "acceptable": [
+            "Black Bart",
+            "John Roberts"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Welsh buccaneer led a daring 1671 jungle raid on Panama City, was later knighted by King Charles II, and served as Lieutenant Governor of Jamaica.",
+          "answer": "Henry Morgan",
+          "acceptable": [
+            "Sir Henry Morgan",
+            "Morgan"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before modern binoculars, pirates and sailors peered through one of these small, collapsible handheld telescopes to spot distant ships.",
+          "answer": "A spyglass",
+          "acceptable": [
+            "Spyglass"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CHARTING THE GLOBE",
+      "tier": 2,
+      "topic": "history",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This imaginary line wraps around the middle of Earth, dividing the globe into the Northern and Southern Hemispheres.",
+          "answer": "The Equator",
+          "acceptable": [
+            "Equator"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Situated at 90 degrees north latitude, this icy point marks the very top of a standard globe.",
+          "answer": "The North Pole",
+          "acceptable": [
+            "North Pole"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike a flat sheet of paper, this three-dimensional sphere models Earth's continents and oceans with far less distortion.",
+          "answer": "A globe",
+          "acceptable": [
+            "Globe"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Leading the 1519 expedition that became the first to sail all the way around Earth, this Portuguese explorer died in the Philippines before the journey ended.",
+          "answer": "Ferdinand Magellan",
+          "acceptable": [
+            "Magellan"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "President Thomas Jefferson sent this famous duo on the Corps of Discovery to chart the western wilderness all the way to the Pacific Ocean.",
+          "answer": "Lewis and Clark",
+          "acceptable": [
+            "Meriwether Lewis and William Clark",
+            "Clark and Lewis"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Passing right through Greenwich, England, this north-south line represents zero degrees longitude.",
+          "answer": "The Prime Meridian",
+          "acceptable": [
+            "Prime Meridian",
+            "Greenwich Meridian"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In December 1911, this Norwegian explorer beat Robert Falcon Scott in the race to become the first person to reach the South Pole.",
+          "answer": "Roald Amundsen",
+          "acceptable": [
+            "Amundsen"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A Lemhi Shoshone woman who carried her infant son along the trail, she served as a crucial guide and interpreter for the 1804–1806 Corps of Discovery.",
+          "answer": "Sacagawea",
+          "acceptable": [
+            "Sakakawea",
+            "Sacajawea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "For centuries, European explorers braved Arctic ice searching for this elusive sea shortcut linking the Atlantic and Pacific Oceans.",
+          "answer": "The Northwest Passage",
+          "acceptable": [
+            "Northwest Passage"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1498, this Portuguese navigator became the first European to reach India by sailing around the southern tip of Africa.",
+          "answer": "Vasco da Gama",
+          "acceptable": [
+            "da Gama"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crossing this zigzagging line near 180 degrees longitude in the Pacific lets travelers jump forward or backward by an entire calendar day.",
+          "answer": "The International Date Line",
+          "acceptable": [
+            "International Date Line"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Aboard the HMS Endeavour from 1768 to 1771, this British Royal Navy explorer charted New Zealand and the eastern coast of Australia.",
+          "answer": "James Cook",
+          "acceptable": [
+            "Captain James Cook",
+            "Captain Cook",
+            "Cook"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by a Flemish cartographer in 1569 for sailors, this famous flat map keeps lines of constant compass bearing straight while making Greenland look nearly as huge as Africa.",
+          "answer": "The Mercator projection",
+          "acceptable": [
+            "Mercator projection",
+            "Mercator map",
+            "Mercator"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Peering through small mirrors on this handheld arc-shaped instrument, navigators measured the angle between the sun or stars and the horizon.",
+          "answer": "A sextant",
+          "acceptable": [
+            "Sextant"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Both North and South America take their name from this Italian navigator, who argued that the lands reached across the Atlantic were a separate continent.",
+          "answer": "Amerigo Vespucci",
+          "acceptable": [
+            "Vespucci"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Setting out from Tangier in 1325, this Moroccan scholar spent nearly 30 years traveling over 70,000 miles across Africa, the Middle East, India, and China.",
+          "answer": "Ibn Battuta",
+          "acceptable": [
+            "Abu Abdullah Muhammad ibn Battuta"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Alongside Robert Peary on the famed 1909 Arctic expedition, this skilled African American explorer played a vital role in the sledging push toward the top of the world.",
+          "answer": "Matthew Henson",
+          "acceptable": [
+            "Henson"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To solve the dangerous problem of finding longitude at sea, this self-taught English clockmaker spent decades inventing the marine chronometer.",
+          "answer": "John Harrison",
+          "acceptable": [
+            "Harrison"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After his ship Endurance was crushed by Antarctic pack ice in 1915, this Irish-born explorer led every member of his ship's crew safely home.",
+          "answer": "Ernest Shackleton",
+          "acceptable": [
+            "Shackleton",
+            "Sir Ernest Shackleton"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After Magellan was killed in the Philippines, this Basque navigator sailing for Spain took command of the Victoria and completed the first trip around Earth in 1522.",
+          "answer": "Juan Sebastián Elcano",
+          "acceptable": [
+            "Elcano",
+            "Juan Sebastian Elcano"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the 1950s, this pioneering American geologist mapped the Atlantic seafloor by hand, uncovering the Mid-Atlantic Ridge and providing key evidence for continental drift.",
+          "answer": "Marie Tharp",
+          "acceptable": [
+            "Tharp"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A decade before Vasco da Gama reached India, this Portuguese explorer rounded Africa's southern tip in 1488 and originally called it the Cape of Storms.",
+          "answer": "Bartolomeu Dias",
+          "acceptable": [
+            "Dias"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Measured in degrees north or south of the Equator, this geographic coordinate uses imaginary east-west lines running flat across the globe like rungs on a ladder.",
+          "answer": "Latitude",
+          "acceptable": [
+            "Lines of latitude",
+            "Line of latitude"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Running from the North Pole to the South Pole, these imaginary lines measure how far east or west a place is from the Prime Meridian.",
+          "answer": "Longitude",
+          "acceptable": [
+            "Lines of longitude",
+            "Longitude lines",
+            "Meridians"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Found on the icy continent of Antarctica, this frigid spot sits directly opposite the North Pole at the very bottom of a standard globe.",
+          "answer": "The South Pole",
+          "acceptable": [
+            "South Pole"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WILD WEST DAYS",
+      "tier": 2,
+      "topic": "history",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Cowboys spin this looped rope overhead to catch cattle or wild horses out on the open range.",
+          "answer": "A lasso",
+          "acceptable": [
+            "Lasso",
+            "A lariat",
+            "Lariat"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before railroads reached every frontier town, passengers and strongboxes bounced along dusty trails inside this horse-drawn carriage.",
+          "answer": "A stagecoach",
+          "acceptable": [
+            "Stagecoach"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A classic sight in desert movies, this dried-out bush snaps off at the base and rolls across the prairie in the wind to scatter its seeds.",
+          "answer": "Tumbleweed",
+          "acceptable": [
+            "A tumbleweed",
+            "Tumbleweeds"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Fastened to the heels of leather cowboy boots, these small spiked metal wheels helped riders signal their horses.",
+          "answer": "Spurs",
+          "acceptable": [
+            "A spur",
+            "Cowboy spurs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In classic Western tales, dusty cowboys pushed through swinging batwing doors to step inside this lively frontier hangout.",
+          "answer": "A saloon",
+          "acceptable": [
+            "Saloon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Operating for just 18 months starting in April 1860, this relay of fast horseback riders carried mail from Missouri to California in about 10 days.",
+          "answer": "The Pony Express",
+          "acceptable": [
+            "Pony Express"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Invented by rancher Charles Goodnight in 1866, this rolling camp kitchen kept hungry cowboys fed with beans, coffee, and biscuits on long cattle drives.",
+          "answer": "A chuckwagon",
+          "acceptable": [
+            "Chuckwagon",
+            "Chuck wagon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Once the silver or gold ran out in a booming mining camp, residents packed up and left behind this deserted settlement.",
+          "answer": "A ghost town",
+          "acceptable": [
+            "Ghost town"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Starting in Independence, Missouri, covered wagons rolled roughly 2,000 miles west along this route, later turned into a classic educational computer game.",
+          "answer": "The Oregon Trail",
+          "acceptable": [
+            "Oregon Trail"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Roaming wild across the American West, this hardy horse descends from animals first brought to the Americas by Spanish explorers.",
+          "answer": "A mustang",
+          "acceptable": [
+            "Mustang",
+            "Mustangs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as Little Sure Shot, this sharpshooter dazzled crowds in Buffalo Bill's Wild West show by hitting tossed coins and playing cards in midair.",
+          "answer": "Annie Oakley",
+          "acceptable": [
+            "Phoebe Ann Mosey",
+            "Oakley"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "On October 26, 1881, a famous 30-second shootout between local lawmen and cowboy outlaws erupted near this livery in Tombstone, Arizona.",
+          "answer": "The O.K. Corral",
+          "acceptable": [
+            "OK Corral",
+            "O.K. Corral"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Derived from a Spanish word meaning 'roundup,' this competitive sporting event features contests like barrel racing and steer wrestling.",
+          "answer": "A rodeo",
+          "acceptable": [
+            "Rodeo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Signed in 1862, this federal law granted 160 acres of public land to settlers willing to live on and farm it for five years.",
+          "answer": "The Homestead Act",
+          "acceptable": [
+            "Homestead Act",
+            "Homestead Act of 1862"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Alongside tailor Jacob Davis, this Bavarian-born merchant earned an 1873 patent for copper-riveted denim pants built for hard-working miners.",
+          "answer": "Levi Strauss",
+          "acceptable": [
+            "Strauss"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born into slavery, this pioneering Deputy U.S. Marshal patrolled Indian Territory and is credited with more than 3,000 arrests without ever being wounded in the line of duty.",
+          "answer": "Bass Reeves",
+          "acceptable": [
+            "Reeves"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born Henry McCarty, this young outlaw became one of the Old West's most wanted fugitives during New Mexico's Lincoln County War.",
+          "answer": "Billy the Kid",
+          "acceptable": [
+            "William H. Bonney"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Patented by Joseph Glidden in 1874, this twisted, sharp-pronged fencing helped bring an end to open-range cattle grazing on the Great Plains.",
+          "answer": "Barbed wire",
+          "acceptable": [
+            "Barb wire"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "With timber scarce on the treeless Great Plains, homesteaders stacked thick slabs of prairie grass and tangled roots to build this earthy dwelling.",
+          "answer": "A sod house",
+          "acceptable": [
+            "Sod house",
+            "Soddy",
+            "A soddy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After the Civil War, cowboys drove millions of Texas longhorn cattle north to Kansas railroad towns along this legendary dusty route.",
+          "answer": "The Chisholm Trail",
+          "acceptable": [
+            "Chisholm Trail"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Standing over six feet tall and fearless in Montana blizzards, this trailblazing pioneer became the first African American woman to hold a U.S. star route mail contract.",
+          "answer": "Stagecoach Mary",
+          "acceptable": [
+            "Mary Fields"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On May 10, 1869, a ceremonial golden spike linked the Union Pacific and Central Pacific railroads at this high point in Utah Territory.",
+          "answer": "Promontory Summit",
+          "acceptable": [
+            "Promontory",
+            "Promontory Point"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A renowned leader and medicine man of the Chiricahua Apache, he resisted forced removal across the Southwest for decades before surrendering in 1886.",
+          "answer": "Geronimo",
+          "acceptable": [
+            "Goyaałé",
+            "Goyaale"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nestled in what is now South Dakota's Black Hills, this rowdy gold-mining boomtown was where Wild Bill Hickok met his fate in 1876 while holding the 'dead man's hand.'",
+          "answer": "Deadwood",
+          "acceptable": [
+            "Deadwood, South Dakota"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Despite its name, this wide-brimmed cowboy hat holds less than a single gallon of water; its nickname likely comes from Spanish words meaning 'braid' or 'so handsome.'",
+          "answer": "A ten-gallon hat",
+          "acceptable": [
+            "Ten-gallon hat"
+          ]
         }
       ]
     }

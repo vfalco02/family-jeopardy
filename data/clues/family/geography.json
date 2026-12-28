@@ -73,6 +73,106 @@
           "prompt": "Sitting right on the Mid-Atlantic Ridge, this volcanic Nordic island nation generates virtually all of its electricity from geothermal and hydroelectric power.",
           "answer": "Iceland",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaped like a giant boot kicking across the Mediterranean, this sunny European country is the birthplace of pizza, pasta, and gelato.",
+          "answer": "Italy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Home to more than 1.4 billion people, this South Asian nation is famous for Bollywood movies, spicy curries, and giving the world the game of chess.",
+          "answer": "India",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famous for pretzels, storybook castles, and high-speed highways called the Autobahn, this central European nation has Berlin as its capital.",
+          "answer": "Germany",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Occupying most of the Iberian Peninsula, this European nation celebrates the annual La Tomatina tomato fight and shares its language with much of the Americas.",
+          "answer": "Spain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spread along a busy bay on the eastern coast of Honshu, this neon-lit metropolis became Japan's capital in the 1800s and hosted the Summer Olympics in 1964 and 2021.",
+          "answer": "Tokyo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spanning an astonishing 11 time zones across both Europe and Asia, it is the largest country in the world by land area.",
+          "answer": "Russia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stretching across northern China and southern Mongolia, this cold, rocky Asian desert is famous for rich discoveries of dinosaur eggs and Velociraptor fossils.",
+          "answer": "The Gobi Desert",
+          "acceptable": [
+            "Gobi Desert",
+            "Gobi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Covering less than a fifth of a square mile inside Rome, this walled city-state ruled by the Pope is the smallest independent country in the world.",
+          "answer": "The Vatican",
+          "acceptable": [
+            "Vatican City",
+            "Vatican City State",
+            "Vatican"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Central America's eco-tourism leader, this Spanish-speaking nation abolished its permanent army in the late 1940s and is famous for sloths, volcanoes, and the motto \"pura vida.\"",
+          "answer": "Costa Rica",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Home to more than three million saunas and the Arctic town of Rovaniemi—hailed as Santa Claus's official hometown—this Nordic country borders Sweden, Norway, and Russia.",
+          "answer": "Finland",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tucked along the French Riviera on the Mediterranean coast, this tiny principality is the world's second-smallest independent country and hosts a famous Formula 1 Grand Prix on its streets.",
+          "answer": "Monaco",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running roughly 4,300 miles down the western edge of South America, this range is the longest continental mountain chain on Earth.",
+          "answer": "The Andes",
+          "acceptable": [
+            "Andes",
+            "Andes Mountains"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching from the Caspian Sea to China, this Central Asian nation is the largest landlocked country in the world and contains the historic Baikonur Cosmodrome spaceport.",
+          "answer": "Kazakhstan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This landlocked South American country splits duties between two capitals, Sucre and La Paz, and is home to Salar de Uyuni, the world's largest salt flat—which turns into a giant natural mirror when wet.",
+          "answer": "Bolivia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famed for its deep coastal fjords, midnight sun, and Oslo capital, this country occupies the western side of the Scandinavian Peninsula.",
+          "answer": "Norway",
+          "acceptable": []
         }
       ]
     },
@@ -152,6 +252,106 @@
           "prompt": "Divided diagonally into yellow and orange, this Himalayan kingdom's flag features Druk, a white dragon clutching jewels in its claws.",
           "answer": "Bhutan",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Scandinavian country's flag displays a bright golden-yellow cross off-center against a sky-blue background.",
+          "answer": "Sweden",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chosen to represent blue skies stretching over golden fields of wheat, this Eastern European nation's flag consists of two equal horizontal stripes.",
+          "answer": "Ukraine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A smiling golden \"Sun of May\" beams from the middle white stripe between two sky-blue stripes on this South American nation's flag.",
+          "answer": "Argentina",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Flanked by two horizontal blue stripes reminiscent of a prayer shawl, a blue six-pointed Star of David sits at the center of this white national flag.",
+          "answer": "Israel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bright red with a white crescent moon and a five-pointed star, this flag flies over a nation spanning both Europe and Asia.",
+          "answer": "Turkey",
+          "acceptable": [
+            "Türkiye",
+            "Turkiye",
+            "Republic of Turkey",
+            "Republic of Türkiye"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "One of the oldest tricolor flags still in use, its three horizontal bands of red, white, and blue evolved from a 16th-century orange, white, and blue banner flown by Dutch rebels.",
+          "answer": "The Netherlands",
+          "acceptable": [
+            "Netherlands",
+            "Holland"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known locally as the Dannebrog, this red flag with a white Nordic cross is recognized by Guinness World Records as the oldest continuously used national flag.",
+          "answer": "Denmark",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Southeast Asian nation's flag follows a unique rule: in peacetime the blue stripe goes on top, while in wartime it is flipped upside down so the red stripe sits on top.",
+          "answer": "The Philippines",
+          "acceptable": [
+            "Philippines"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Between two bright red horizontal bars, a bold green cedar tree stands proudly in the center of this Middle Eastern country's white stripe.",
+          "answer": "Lebanon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Between vertical bands of deep blue and a golden center panel, this Caribbean island nation's flag displays a broken black trident head.",
+          "answer": "Barbados",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike Japan's white background, this South Asian country places its slightly off-center red circle on a field of dark green.",
+          "answer": "Bangladesh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often mistaken from afar for the U.S. flag, its 14 red-and-white stripes sit alongside a blue rectangle holding a yellow crescent moon and a 14-pointed star.",
+          "answer": "Malaysia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Featuring a distinctive nine-point serrated edge separating white from maroon, this Middle Eastern nation's 11:28 banner is the widest sovereign national flag in proportion to its height.",
+          "answer": "Qatar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "One of the very few flags to show a map of its own territory, this Mediterranean island's white banner features a copper-colored silhouette above two crossed green olive branches.",
+          "answer": "Cyprus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Radiating diagonally from the bottom-left corner, five vivid bands of blue, yellow, red, white, and green give this Indian Ocean island nation a starburst-like flag.",
+          "answer": "Seychelles",
+          "acceptable": []
         }
       ]
     },
@@ -227,6 +427,116 @@
           "difficulty": 5,
           "prompt": "This New England state is the only one in the country that shares a border with just one other U.S. state — New Hampshire.",
           "answer": "Maine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sitting along the Potomac River between Maryland and Virginia, this federal district is not part of any state and houses the White House and U.S. Capitol.",
+          "answer": "Washington, D.C.",
+          "acceptable": [
+            "Washington DC",
+            "Washington D.C.",
+            "D.C.",
+            "DC",
+            "District of Columbia"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Flowing more than 2,300 miles from Lake Itasca in Minnesota southward past St. Louis and New Orleans, this mighty waterway nearly splits the contiguous U.S. in two.",
+          "answer": "The Mississippi River",
+          "acceptable": [
+            "Mississippi River",
+            "The Mississippi"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shaped like a giant mitten on the map, this Midwest state borders four of the five Great Lakes and is famous for Detroit's auto industry.",
+          "answer": "Michigan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the \"Grand Canyon State,\" this sunny Southwest state is home to towering saguaro cactuses and the city of Phoenix.",
+          "answer": "Arizona",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nicknamed the \"Windy City,\" this Illinois metropolis is famous for deep-dish pizza, Wrigley Field, and the towering Willis Tower.",
+          "answer": "Chicago",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shaped a bit like a boot along the southern coast, this state is called the \"Pelican State\" and is known for jazz, bayous, and Mardi Gras in New Orleans.",
+          "answer": "Louisiana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "It is the only one of the five Great Lakes located entirely within the borders of the United States.",
+          "answer": "Lake Michigan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Marked by a popular monument in the American Southwest, this spot is the only point in the United States where four states meet at once.",
+          "answer": "The Four Corners",
+          "acceptable": [
+            "Four Corners",
+            "Four Corners Monument"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as \"Big Sky Country,\" this large northern state shares a long border with Canada and is home to Glacier National Park.",
+          "answer": "Montana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stretching roughly 2,000 miles from Canada's Newfoundland down into Alabama, this ancient eastern range includes the Blue Ridge and Great Smoky Mountains.",
+          "answer": "The Appalachian Mountains",
+          "acceptable": [
+            "Appalachian Mountains",
+            "Appalachians",
+            "The Appalachians"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Despite its name, it is not actually an island; it is the smallest U.S. state, spanning about 1,545 square miles in total area in New England.",
+          "answer": "Rhode Island",
+          "acceptable": [
+            "State of Rhode Island"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In December 1787, this tiny Mid-Atlantic state became the first to ratify the U.S. Constitution, earning the nickname \"The First State\" while ranking second-smallest by area.",
+          "answer": "Delaware",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching along Maryland and Virginia before meeting the Atlantic, it is the largest estuary in the United States and is famous for blue crabs and oysters.",
+          "answer": "Chesapeake Bay",
+          "acceptable": [
+            "The Chesapeake Bay"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nearly a perfect rectangle on the map, this Rocky Mountain state has the smallest population in the U.S.—fewer than 600,000 residents.",
+          "answer": "Wyoming",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "With Boise as its capital, this Rocky Mountain 'Gem State' grows roughly one-third of all the potatoes produced in the United States.",
+          "answer": "Idaho",
           "acceptable": []
         }
       ]
@@ -347,6 +657,534 @@
           "prompt": "Dubbed the 'Galápagos of the Indian Ocean,' this remote Yemeni island is home to bizarre umbrella-shaped dragon's blood trees.",
           "answer": "Socotra",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the \"Island of Enchantment,\" this sunny Caribbean island is a U.S. territory whose capital is San Juan.",
+          "answer": "Puerto Rico",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Almost completely enclosed by Europe, Africa, and Asia, this warm sea gave its name to a region famous for olives, ancient sailors, and coastal beaches.",
+          "answer": "The Mediterranean Sea",
+          "acceptable": [
+            "Mediterranean Sea",
+            "Mediterranean"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Framed by islands like Jamaica, Cuba, and the Bahamas, this tropical sea south of the U.S. is famous for turquoise waters, coral reefs, and golden-age pirates.",
+          "answer": "The Caribbean Sea",
+          "acceptable": [
+            "Caribbean Sea",
+            "Caribbean"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sitting just off the toe of Italy's boot, this largest Mediterranean island is home to Mount Etna, Europe's most active volcano.",
+          "answer": "Sicily",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Forming a rough shape between Miami, San Juan, and a tiny British island territory, this stretch of Atlantic ocean inspired decades of legends about vanishing ships and planes.",
+          "answer": "The Bermuda Triangle",
+          "acceptable": [
+            "Bermuda Triangle",
+            "Devil's Triangle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separating northeast Africa from the Arabian Peninsula, this long, warm, extra-salty sea between Egypt and Saudi Arabia is famous for colorful coral reefs.",
+          "answer": "The Red Sea",
+          "acceptable": [
+            "Red Sea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The largest of the Greek islands, this Mediterranean spot was home to the ancient Minoan civilization and the mythical Minotaur's labyrinth.",
+          "answer": "Crete",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Located inside a swirling gyre in the North Atlantic, it is the only sea on Earth with no land boundaries, defined instead by four ocean currents and floating golden seaweed.",
+          "answer": "The Sargasso Sea",
+          "acceptable": [
+            "Sargasso Sea"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Scattered across the Indian Ocean southwest of Sri Lanka, this chain of about 1,200 coral islands is the lowest-lying country on Earth, averaging about 5 feet above sea level.",
+          "answer": "The Maldives",
+          "acceptable": [
+            "Maldives"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "More than 150 million people live on this Indonesian island—home to Jakarta and fertile volcanic soil—making it the most populous island on Earth.",
+          "answer": "Java",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The second-largest island in the Caribbean, this landmass is shared by two independent nations: Haiti and the Dominican Republic.",
+          "answer": "Hispaniola",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after Jules Verne's submarine captain, this remote spot in the South Pacific sits 1,670 miles from the nearest land—so far that astronauts on the ISS passing overhead are often the closest humans.",
+          "answer": "Point Nemo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Located in the South Atlantic roughly 1,750 miles from South Africa and about 1,500 miles from Saint Helena, this volcanic island group with no airport is widely called the world's most remote inhabited archipelago; its only town is Edinburgh of the Seven Seas.",
+          "answer": "Tristan da Cunha",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nassau is the capital of this nation of roughly 700 islands and cays located in the Atlantic Ocean southeast of Florida.",
+          "answer": "The Bahamas",
+          "acceptable": [
+            "Bahamas"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This South Pacific nation of more than 300 islands is famous for its coral reefs, rugby sevens team, and bottled artesian water.",
+          "answer": "Fiji",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ACROSS AFRICA",
+      "tier": 2,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Carved with the body of a resting lion and the head of a human pharaoh, this giant limestone statue has guarded the Giza plateau for more than 4,000 years.",
+          "answer": "The Great Sphinx",
+          "acceptable": [
+            "Sphinx",
+            "Great Sphinx",
+            "Great Sphinx of Giza",
+            "The Sphinx"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famed for wildlife safaris across the Maasai Mara, this East African nation straddles the equator and shares its name with the continent's second-tallest mountain.",
+          "answer": "Kenya",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Separated from Spain by only about nine miles of sea at its narrowest point, this North African kingdom is celebrated for vibrant tilework, mint tea, and cities like Marrakech.",
+          "answer": "Morocco",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known locally as Mosi-oa-Tunya, meaning The Smoke That Thunders, this colossal waterfall plunges along the border between Zambia and Zimbabwe.",
+          "answer": "Victoria Falls",
+          "acceptable": [
+            "Mosi-oa-Tunya"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Standing where the Nile fans out into its broad green delta, this bustling capital is the largest city in the Arab world and sits right beside Giza's ancient pyramids.",
+          "answer": "Cairo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching across northern Tanzania into southern Kenya, this sweeping grassy plain hosts roughly two million migrating wildebeests, zebras, and gazelles every year.",
+          "answer": "The Serengeti",
+          "acceptable": [
+            "Serengeti",
+            "Serengeti Plain",
+            "Serengeti National Park"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Home to more than 200 million people and the thriving Nollywood film industry, this West African nation is the most populous country on the continent.",
+          "answer": "Nigeria",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Towering above Cape Town with a strikingly flat summit often draped in a tablecloth of clouds, this South African landmark invites visitors up by trail or rotating cable car.",
+          "answer": "Table Mountain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Covering much of Botswana along with parts of Namibia and South Africa, this vast semi-arid sandy savanna shelters meerkats and desert-adapted lions.",
+          "answer": "The Kalahari Desert",
+          "acceptable": [
+            "Kalahari",
+            "Kalahari Desert",
+            "The Kalahari"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking its name from a Maasai phrase meaning cool water, this East African capital is the only major city on Earth with a full-fledged wildlife national park right beside its skyline.",
+          "answer": "Nairobi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Near Africa's southwestern corner, this rocky South African headland isn't actually the continent's southernmost tip—that title belongs to a point farther east—but sailors long rounded it en route to Asia.",
+          "answer": "Cape of Good Hope",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stretching roughly 1,500 to 1,600 miles across three northwestern African nations, this rugged range forms a barrier between Mediterranean coasts and the arid desert to the south.",
+          "answer": "The Atlas Mountains",
+          "acceptable": [
+            "Atlas Mountains",
+            "Atlas Range",
+            "The Atlas Range"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bordered by Tanzania, Uganda, and Kenya, this sprawling freshwater basin is Africa's largest lake by area and the largest tropical lake on Earth.",
+          "answer": "Lake Victoria",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crossing the equator twice as it curves through Central Africa's rainforest, this mighty waterway reaches depths past 720 feet, making it the world's deepest measured river.",
+          "answer": "The Congo River",
+          "acceptable": [
+            "Congo River",
+            "Congo",
+            "The Congo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Having resisted colonization during the Scramble for Africa, this eastern African country follows its own 13-month calendar and is widely celebrated as the birthplace of coffee.",
+          "answer": "Ethiopia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Once a wealthy crossroads of gold, salt, and priceless scholarly manuscripts near Mali's desert edge, this historic city lent its name to an English idiom for the middle of nowhere.",
+          "answer": "Timbuktu",
+          "acceptable": [
+            "Tombouctou"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rather than emptying into any ocean, this lush inland fan of rivers and marshes in northern Botswana spreads directly into dry sands, drawing herds of elephants and hippos.",
+          "answer": "The Okavango Delta",
+          "acceptable": [
+            "Okavango Delta",
+            "Okavango",
+            "The Okavango"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stretching along southern Africa's Atlantic coast and arid for at least 55 million years, this towering-dune expanse is widely considered the oldest desert on the planet.",
+          "answer": "The Namib Desert",
+          "acceptable": [
+            "Namib Desert",
+            "Namib",
+            "The Namib"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the Spice Islands for its fragrant clove harvests, this Indian Ocean archipelago off Tanzania includes historic Stone Town, the 1946 birthplace of rock legend Freddie Mercury.",
+          "answer": "Zanzibar",
+          "acceptable": [
+            "Zanzibar archipelago"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching more than 400 miles between Burundi, Tanzania, Zambia, and the Democratic Republic of the Congo, this narrow rift basin is the longest freshwater lake on Earth.",
+          "answer": "Lake Tanganyika",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running roughly 4,000 miles from Lebanon down to Mozambique and lined with deep lakes and volcanoes in East Africa, this colossal geological trench is slowly tearing the continent apart.",
+          "answer": "The Great Rift Valley",
+          "acceptable": [
+            "Great Rift Valley",
+            "East African Rift",
+            "Rift Valley"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Completely surrounded by South Africa, this mountainous Kingdom in the Sky is the only independent nation on Earth lying entirely above 1,000 meters in elevation.",
+          "answer": "Lesotho",
+          "acceptable": [
+            "Kingdom of Lesotho"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Located roughly 500 miles east of Madagascar's coast in the Indian Ocean, this volcanic island nation was famously the only known native home of the flightless dodo bird.",
+          "answer": "Mauritius",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Spanning more than 900,000 square miles across North Africa, this Mediterranean nation became Africa's largest country by land area when South Sudan separated from Sudan in 2011.",
+          "answer": "Algeria",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Stretching roughly 4,130 miles, this iconic African river flows north through Egypt and empties into the Mediterranean Sea.",
+          "answer": "The Nile River",
+          "acceptable": [
+            "Nile River",
+            "Nile",
+            "The Nile"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WONDERS & LANDMARKS",
+      "tier": 2,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 2,
+          "prompt": "Constructed for Pharaoh Khufu around 4,500 years ago, it is the only one of the Seven Wonders of the Ancient World still standing.",
+          "answer": "The Great Pyramid of Giza",
+          "acceptable": [
+            "Great Pyramid of Giza",
+            "Great Pyramid",
+            "Pyramid of Khufu",
+            "Pyramid of Cheops"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Towering 29,031.7 feet above sea level in the Himalayas, this peak straddles the border between Nepal and Tibet.",
+          "answer": "Mount Everest",
+          "acceptable": [
+            "Everest",
+            "Mt. Everest",
+            "Chomolungma",
+            "Sagarmatha"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spanning the border between New York and Ontario, this mighty trio of waterfalls includes the giant Horseshoe Falls.",
+          "answer": "Niagara Falls",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing 98 feet tall without its pedestal atop Corcovado Mountain, this Art Deco statue watches over Rio de Janeiro with outstretched arms.",
+          "answer": "Christ the Redeemer",
+          "acceptable": [
+            "Cristo Redentor"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stretching more than 1,400 miles off Australia's northeast coast, it is the world's largest coral reef system and is even visible from low Earth orbit.",
+          "answer": "The Great Barrier Reef",
+          "acceptable": [
+            "Great Barrier Reef"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also known as Ayers Rock, this colossal red sandstone monolith in Australia's Outback is sacred to the local Anangu people.",
+          "answer": "Uluru",
+          "acceptable": [
+            "Ayers Rock"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built in the 12th century as a Hindu temple before becoming a Buddhist site, this vast complex in Cambodia is featured on that country's national flag.",
+          "answer": "Angkor Wat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Perched on a hill above Granada, Spain, this dazzling Moorish palace and fortress complex takes its name from Arabic words meaning \"the red one.\"",
+          "answer": "The Alhambra",
+          "acceptable": [
+            "Alhambra"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built in Bavaria by King Ludwig II of Germany, this fairytale hilltop palace helped inspire the design of Disney's Sleeping Beauty Castle.",
+          "answer": "Neuschwanstein Castle",
+          "acceptable": [
+            "Neuschwanstein"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originally built as a Byzantine cathedral in 537 A.D. with a revolutionary dome, this landmark in Istanbul later served as a mosque and a museum before becoming a mosque again.",
+          "answer": "Hagia Sophia",
+          "acceptable": [
+            "The Hagia Sophia",
+            "Ayasofya"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Reaching a total height of 3,212 feet—with a longest single drop of 2,648 feet—this cascade plunging from Venezuela's flat-topped Auyán-tepui is the world's highest uninterrupted waterfall.",
+          "answer": "Angel Falls",
+          "acceptable": [
+            "Salto Ángel",
+            "Salto Angel",
+            "Kerepakupai Merú"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Irish legend credits the mythic warrior Finn McCool with building this Northern Ireland coastal formation of about 40,000 interlocking basalt columns.",
+          "answer": "Giant's Causeway",
+          "acceptable": [
+            "The Giant's Causeway",
+            "Giants Causeway"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built from volcanic stone on Indonesia's island of Java in the 9th century, this world's largest Buddhist temple rises nine platforms high and houses 504 Buddha statues.",
+          "answer": "Borobudur",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Standing in Mali, the world's largest mud-brick building is this mosque whose exterior sprouts protruding palm-wood beams used during an annual community replastering festival.",
+          "answer": "The Great Mosque of Djenné",
+          "acceptable": [
+            "Great Mosque of Djenné",
+            "Great Mosque of Djenne",
+            "The Great Mosque of Djenne"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often mistaken as the name of the entire clock tower beside London's Houses of Parliament, this famous nickname officially belongs to the giant bell weighing over 13 tons inside the Elizabeth Tower.",
+          "answer": "Big Ben",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the 'White Heron Castle' for its gleaming white plaster walls and sweeping roofs, this hilltop feudal fortress in Hyōgo Prefecture is Japan's largest and best-preserved original castle.",
+          "answer": "Himeji Castle",
+          "acceptable": [
+            "Himeji-jo",
+            "Himeji-jō"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing 553 meters above Toronto since opening in 1976, this Canadian communications landmark added a nerve-testing glass floor 342 meters up in 1994.",
+          "answer": "The CN Tower",
+          "acceptable": [
+            "CN Tower",
+            "Canadian National Tower"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rising 4,478 meters above Zermatt on the Swiss-Italian border, this pyramid-shaped Alpine peak inspired Disneyland's pioneering 1959 tubular-steel bobsled coaster.",
+          "answer": "The Matterhorn",
+          "acceptable": [
+            "Matterhorn"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Completed in 1931 in New York City, this 102-story Art Deco skyscraper was famously scaled by King Kong.",
+          "answer": "The Empire State Building",
+          "acceptable": [
+            "Empire State Building"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Located at 1600 Pennsylvania Avenue in Washington, D.C., this mansion has been the official home of every U.S. president since John Adams.",
+          "answer": "The White House",
+          "acceptable": [
+            "White House"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known for the glass pyramid in its courtyard, this Paris museum displays the Mona Lisa and the Venus de Milo.",
+          "answer": "The Louvre",
+          "acceptable": [
+            "Louvre",
+            "The Louvre Museum",
+            "Louvre Museum"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crowds gather outside the gates of this London royal residence to watch the red-coated King's Guard perform the Changing of the Guard.",
+          "answer": "Buckingham Palace",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built in central Beijing during the Ming dynasty, this walled complex of nearly 1,000 buildings served as the Chinese imperial palace for almost 500 years.",
+          "answer": "The Forbidden City",
+          "acceptable": [
+            "Forbidden City"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rising 630 feet beside the Mississippi River in St. Louis, this stainless-steel monument celebrates America's westward expansion.",
+          "answer": "The Gateway Arch",
+          "acceptable": [
+            "Gateway Arch",
+            "St. Louis Arch",
+            "The St. Louis Arch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rising on a rocky hilltop above Athens, this ancient Greek citadel is crowned by the ruins of the Parthenon and the Erechtheion.",
+          "answer": "The Acropolis",
+          "acceptable": [
+            "Acropolis",
+            "Acropolis of Athens",
+            "The Acropolis of Athens"
+          ]
         }
       ]
     }

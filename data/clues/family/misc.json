@@ -1,0 +1,639 @@
+{
+  "categories": [
+    {
+      "title": "HOLIDAY TRADITIONS",
+      "tier": 1,
+      "topic": "misc",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Every Halloween, families carve grinning or spooky faces into hollowed-out pumpkins and light them from inside to make these glowing decorations.",
+          "answer": "Jack-o'-lantern",
+          "acceptable": [
+            "Jack o' lantern",
+            "Jack-o-lantern",
+            "Jack o lantern",
+            "A jack-o'-lantern"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "During Hanukkah, children spin this four-sided top marked with Hebrew letters to play for chocolate coins called gelt.",
+          "answer": "Dreidel",
+          "acceptable": [
+            "A dreidel"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "On Christmas Eve, children hang this oversized sock by the fireplace in hopes that Santa will fill it with small gifts and treats.",
+          "answer": "Christmas stocking",
+          "acceptable": [
+            "Stocking",
+            "Stockings",
+            "Christmas stockings",
+            "A Christmas stocking"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Every Fourth of July, communities across the United States celebrate Independence Day after dark with booming, colorful bursts of these in the sky.",
+          "answer": "Fireworks",
+          "acceptable": [
+            "Firework"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "According to springtime holiday lore, this furry hopping visitor leaves baskets of candy and hides colorful eggs for children to find on Easter morning.",
+          "answer": "Easter Bunny",
+          "acceptable": [
+            "The Easter Bunny",
+            "Easter Rabbit"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After the Thanksgiving turkey is eaten, two people tug on opposite ends of this Y-shaped bone, and whoever snaps off the larger piece makes a wish.",
+          "answer": "Wishbone",
+          "acceptable": [
+            "The wishbone",
+            "A wishbone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every December 31 in New York's Times Square, crowds count down the final 60 seconds of the year as a glowing crystal sphere descends a pole during this tradition.",
+          "answer": "The ball drop",
+          "acceptable": [
+            "Ball drop",
+            "Times Square ball drop",
+            "New Year's Eve ball drop"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "To wish kids good fortune for the Lunar New Year, parents and grandparents hand out these brightly colored paper packets stuffed with cash.",
+          "answer": "Red envelopes",
+          "acceptable": [
+            "Red envelope",
+            "Hongbao",
+            "Lai see",
+            "Lucky money envelopes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every February 2 in Pennsylvania, crowds watch this famous furry forecaster emerge from his burrow to see if he spots his shadow and predicts six more weeks of winter.",
+          "answer": "Punxsutawney Phil",
+          "acceptable": [
+            "Phil",
+            "Groundhog Phil"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every Valentine's Day, these chalky, pastel-colored sugar candies circulate with tiny stamped messages like 'BE MINE' and 'TRUE LOVE.'",
+          "answer": "Conversation hearts",
+          "acceptable": [
+            "Candy hearts",
+            "Sweethearts",
+            "Sweetheart candies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To celebrate May Day and the return of spring, dancers weave colorful hanging ribbons around this tall wooden pillar.",
+          "answer": "Maypole",
+          "acceptable": [
+            "A maypole",
+            "May pole"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During Día de los Muertos, families lay trails of bright orange petals from these fragrant flowers—known in Mexico as 'cempasúchil'—to guide spirits back home.",
+          "answer": "Marigolds",
+          "acceptable": [
+            "Marigold",
+            "Cempasúchil",
+            "Cempasuchil",
+            "Mexican marigolds"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Legend says St. Patrick used this three-leafed green plant as a teaching symbol in Ireland, inspiring people worldwide to wear it every March 17.",
+          "answer": "Shamrock",
+          "acceptable": [
+            "A shamrock",
+            "Three-leaf clover"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At the center of a Passover table sits this special ceremonial platter holding six symbolic foods, including bitter herbs, a roasted egg, and sweet charoset.",
+          "answer": "Seder plate",
+          "acceptable": [
+            "A seder plate",
+            "Passover seder plate",
+            "Seder platter"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During Diwali, the Festival of Lights, families line doorways and windowsills with rows of these tiny, traditional clay oil lamps symbolizing light over darkness.",
+          "answer": "Diyas",
+          "acceptable": [
+            "Diya",
+            "Clay oil lamps",
+            "Oil lamps"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "During the weeklong celebration of Kwanzaa, families light one candle each evening in this seven-branched wooden candleholder representing the seven principles.",
+          "answer": "Kinara",
+          "acceptable": [
+            "A kinara"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Based on a 1788 poem by Scotland's Robert Burns, this nostalgic tune is traditionally sung just after midnight on New Year's Eve to remember old friends.",
+          "answer": "Auld Lang Syne",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A tiny plastic baby is tucked inside this ring-shaped Mardi Gras pastry; whoever finds it in their slice is crowned royalty for the day and buys next year's dessert.",
+          "answer": "King cake",
+          "acceptable": [
+            "A king cake",
+            "Mardi Gras king cake"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "During the joyful Jewish holiday of Purim, families bake and share these three-cornered pocket cookies filled with jam, chocolate, or poppy seeds.",
+          "answer": "Hamantaschen",
+          "acceptable": [
+            "Hamantasch",
+            "Hamentaschen"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "During the month of Ramadan, fasting Muslims gather just after sunset for this celebratory meal, traditionally started with sweet dates and water.",
+          "answer": "Iftar",
+          "acceptable": [
+            "Iftar meal"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Thanks to a wildly popular 1974 marketing campaign, millions of families in Japan pre-order a festive holiday bucket from this American fast-food chain for Christmas dinner.",
+          "answer": "KFC",
+          "acceptable": [
+            "Kentucky Fried Chicken"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To welcome guests and good fortune during Diwali, families create these intricate, temporary artworks on entrance floors using colored sand, rice, or flower petals.",
+          "answer": "Rangoli",
+          "acceptable": [
+            "A rangoli"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "As the midnight clock strikes in Spain on New Year's Eve, people race to finish this classic good-luck fruit tradition—one piece per chime—representing every month of the coming year.",
+          "answer": "Twelve grapes",
+          "acceptable": [
+            "12 grapes",
+            "Las doce uvas de la suerte",
+            "Lucky grapes",
+            "Twelve lucky grapes"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Icelandic Christmas folklore, these 13 mischievous brothers visit kids on the 13 nights before Christmas, leaving treats in windowsill shoes—or a rotting potato for naughty kids.",
+          "answer": "Yule Lads",
+          "acceptable": [
+            "The Yule Lads",
+            "Jólasveinar",
+            "Jólasveinarnir",
+            "Jolasveinar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ukrainian families celebrate Easter by crafting these intricately patterned eggs using a wax-resist dyeing method with melted beeswax and layered color baths.",
+          "answer": "Pysanky",
+          "acceptable": [
+            "Pysanka",
+            "Ukrainian Easter eggs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "IN THE TOY BOX",
+      "tier": 2,
+      "topic": "misc",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Invented in 1943 after a naval engineer accidentally knocked a tension spring off a shelf, this coiled toy can \"walk\" down stairs.",
+          "answer": "Slinky",
+          "acceptable": [
+            "The Slinky"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Originally sold in the 1930s as a wallpaper cleaner to wipe away coal soot, this squishy modeling compound now comes in bright yellow cans.",
+          "answer": "Play-Doh",
+          "acceptable": [
+            "Play Doh"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created in 1974 by a Hungarian architecture professor, this twisty 3-by-3 puzzle is solved when each of its six faces is one solid color.",
+          "answer": "Rubik's Cube",
+          "acceptable": [
+            "Rubiks Cube"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched by Mattel in 1968 to compete with Matchbox, these speedy die-cast miniature cars zoom around signature bright orange tracks.",
+          "answer": "Hot Wheels",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Turning this red-framed toy's two white knobs draws lines on its gray screen; flipping it over and shaking clears the picture.",
+          "answer": "Etch A Sketch",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When this Hasbro classic hit shelves in 1952, kids had to supply their own real vegetable to stick the plastic eyes, nose, and mustache into.",
+          "answer": "Mr. Potato Head",
+          "acceptable": [
+            "Potato Head",
+            "Mister Potato Head"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known today for blasters shooting soft orange-tipped darts, this toy brand debuted in 1969 with a spongy polyurethane indoor ball borrowing its name from racing slang for padded car bumpers.",
+          "answer": "Nerf",
+          "acceptable": [
+            "Nerf ball",
+            "Nerf blaster"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This spinning plastic flying disc got its name after Yale college students started tossing empty metal pie tins from a Connecticut bakery.",
+          "answer": "Frisbee",
+          "acceptable": [
+            "Frisbee disc"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Aerospace engineer Lonnie Johnson got the idea for this pressurized water blaster in 1982 after testing a homemade heat-pump nozzle at his bathroom sink.",
+          "answer": "Super Soaker",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inside this black billiard-style novelty toy floats a 20-sided die displaying answers like \"Outlook good\" and \"Reply hazy, try again.\"",
+          "answer": "Magic 8 Ball",
+          "acceptable": [
+            "Magic Eight Ball"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First released in Japan in 1996, this egg-shaped handheld digital pet demanded constant feeding, playing, and cleanup just to stay alive.",
+          "answer": "Tamagotchi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Launched by Kellytoy in 2017, these super-soft, marshmallow-like plush collectibles each include a unique name and short bio on their tag.",
+          "answer": "Squishmallows",
+          "acceptable": [
+            "Squishmallow"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sold in small plastic eggs, this stretchy, bouncing pink silicone toy became famous for lifting ink comics straight off newspaper pages.",
+          "answer": "Silly Putty",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "These notched miniature wooden cabin-building pieces were invented in 1916 by John Lloyd Wright, the son of a famed American architect.",
+          "answer": "Lincoln Logs",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "When Kenner introduced this tiny working toy kitchen appliance in 1963, it baked mini cakes using the heat of two incandescent light bulbs.",
+          "answer": "Easy-Bake Oven",
+          "acceptable": [
+            "Easy Bake Oven"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This beloved plush animal owes its name to a 1902 Mississippi hunting trip during which President Theodore Roosevelt refused to shoot a tied-up cub.",
+          "answer": "Teddy bear",
+          "acceptable": [
+            "Teddy bears"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sparking frantic 1983 holiday shopping crowds, these soft-sculpted dolls created by Xavier Roberts came with official birth certificates and adoption papers.",
+          "answer": "Cabbage Patch Kids",
+          "acceptable": [
+            "Cabbage Patch Kid",
+            "Cabbage Patch doll",
+            "Cabbage Patch dolls"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First sold in 1967, this glowing board toy lets artists poke translucent colored plastic pegs through black paper to make illuminated pictures.",
+          "answer": "Lite-Brite",
+          "acceptable": [
+            "Lite Brite"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched by Tiger Electronics in 1998, this chattering robotic creature spoke its own language and was briefly banned from NSA headquarters in 1999 over spying fears.",
+          "answer": "Furby",
+          "acceptable": [
+            "Furbies"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Developed in 1965 by British engineer Denys Fisher, this drawing toy uses interlocking toothed plastic gears to trace curves called hypotrochoids.",
+          "answer": "Spirograph",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Patented in 1915 by cartoonist Johnny Gruelle, this red-yarn-haired cloth doll is famous for having a heart marked \"I Love You\" tucked inside or printed on her chest.",
+          "answer": "Raggedy Ann",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A.C. Gilbert launched this metal girder-building toy in 1913 after watching workers assemble steel towers for overhead railroad power lines.",
+          "answer": "Erector Set",
+          "acceptable": [
+            "Erector Sets",
+            "Mysto Erector"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced at the 1939 New York World's Fair, this binocular-like gadget displays seven pairs of tiny 3D color photos mounted on a cardboard reel.",
+          "answer": "View-Master",
+          "acceptable": [
+            "View Master"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1958, Wham-O co-founders Richard Knerr and Arthur \"Spud\" Melin turned colorful plastic tubing into this spinning ring toy meant to twirl around your waist.",
+          "answer": "Hula hoop",
+          "acceptable": [
+            "A Hula Hoop",
+            "Hula-Hoop",
+            "A hula hoop"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Featuring a spring inside a vertical pole, footrests near the bottom, and handlebars at the top, this bouncy classic lets riders hop straight up and down along the sidewalk.",
+          "answer": "Pogo stick",
+          "acceptable": [
+            "A pogo stick"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "THEME PARK THRILLS",
+      "tier": 2,
+      "topic": "misc",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This gravity-powered thrill ride sends linked passenger cars racing up steep hills, around banked curves, and down heart-pounding drops.",
+          "answer": "Roller coaster",
+          "acceptable": [
+            "Coaster"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Passengers ride in gondolas hanging along the rim of this giant upright spinning circle, whose original 264-foot version debuted at Chicago's 1893 World's Fair.",
+          "answer": "Ferris wheel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Opening in Anaheim, California, on July 17, 1955, this original \"Happiest Place on Earth\" was the first park designed by Walt Disney.",
+          "answer": "Disneyland",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often accompanied by cheerful organ music, this gently rotating ride features painted wooden horses that rise and fall as the platform spins.",
+          "answer": "Carousel",
+          "acceptable": [
+            "Merry-go-round",
+            "Merry go round"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "On this classic water ride, guests drift along a narrow trough inside a hollowed-out boat shaped like a tree trunk before plunging down a splashy drop.",
+          "answer": "Log flume",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cinderella Castle rises at the center of this flagship Walt Disney World park in Florida, which welcomed its first guests in 1971.",
+          "answer": "Magic Kingdom",
+          "acceptable": [
+            "The Magic Kingdom"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Board a slow-moving \"Doom Buggy\" to glide past 999 \"happy haunts\" inside this classic spooky Disney dark ride.",
+          "answer": "Haunted Mansion",
+          "acceptable": [
+            "The Haunted Mansion"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Drawing electricity from an overhead wire grid or energized floor, these small rubber-ringed vehicles are built specifically so drivers can safely crash into each other.",
+          "answer": "Bumper cars",
+          "acceptable": [
+            "Dodgem cars",
+            "Dodgems"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Operating major movie-themed resorts in Hollywood and Orlando, this brand brings guests into lands like The Wizarding World of Harry Potter.",
+          "answer": "Universal Studios",
+          "acceptable": [
+            "Universal",
+            "Universal Destinations & Experiences",
+            "Universal Parks"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named after the banners of six governments that ruled over Texas, this major amusement park chain operates thrill parks across North America.",
+          "answer": "Six Flags",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Anchored by the giant silver sphere Spaceship Earth, this Florida Disney park takes its name from the acronym for \"Experimental Prototype Community of Tomorrow.\"",
+          "answer": "EPCOT",
+          "acceptable": [
+            "Epcot Center"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This iconic indoor Disney coaster blasts riders through near-total darkness filled with glowing stars, galaxies, and swooping sound effects.",
+          "answer": "Space Mountain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stretching out onto a Lake Erie peninsula in Sandusky, Ohio, this historic park has earned the nickname \"Roller Coaster Capital of the World.\"",
+          "answer": "Cedar Point",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Guests wear AR visors on Mario Kart: Bowser's Challenge and punch floating Question Blocks at this video-game land in Universal's Japan, Hollywood, and Epic Universe parks.",
+          "answer": "Super Nintendo World",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Invented in Minnesota by Herbert Sellner in 1926, this dizzying flat ride uses an undulating platform to send seven passenger cars into unpredictable spins.",
+          "answer": "Tilt-A-Whirl",
+          "acceptable": [
+            "Tilt a Whirl"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Coaster enthusiasts use this single-word term for the floaty, weightless feeling experienced when a train zooms over the crest of a hill.",
+          "answer": "Airtime",
+          "acceptable": [
+            "Air time",
+            "Negative G-force",
+            "Negative G"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Vertical loops, corkscrews, and barrel rolls all count as this track element that turns riders completely upside down.",
+          "answer": "Inversion",
+          "acceptable": [
+            "Inversions"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Designed with whimsical art by Mary Blair for the 1964 New York World's Fair, this peaceful boat ride features singing dolls dressed in global attire.",
+          "answer": "It's a Small World",
+          "acceptable": [
+            "Small World"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This famed Brooklyn waterfront amusement district boasts the 1927 wooden Cyclone coaster alongside classic boardwalk food.",
+          "answer": "Coney Island",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tucked near the Great Smoky Mountains in Pigeon Forge, Tennessee, this beloved theme park takes its name from a co-owner and country music legend who grew up nearby.",
+          "answer": "Dollywood",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting at Disneyland in 1959 with a lurking Abominable Snowman inside a Swiss peak, this landmark attraction was the world's first tubular steel roller coaster.",
+          "answer": "Matterhorn Bobsleds",
+          "acceptable": [
+            "The Matterhorn",
+            "Matterhorn"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Opened in Copenhagen in 1843, this charming Danish park is one of the oldest operating amusement parks on Earth and directly inspired Walt Disney.",
+          "answer": "Tivoli Gardens",
+          "acceptable": [
+            "Tivoli"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Towering 456 feet over Six Flags Great Adventure in New Jersey until closing in 2024 and coming down in 2025, it reigned as the world's tallest roller coaster for 19 years.",
+          "answer": "Kingda Ka",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded in Pennsylvania in 1906 as a riverside picnic ground for chocolate factory workers, this park today features rides like Candymonium and Reese's Cupfusion.",
+          "answer": "Hersheypark",
+          "acceptable": [
+            "Hershey Park"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Before adding its Ghost Town in 1940 and later thrill coasters, this Buena Park, California, attraction began in the 1920s as a roadside fruit stand and fried-chicken restaurant.",
+          "answer": "Knott's Berry Farm",
+          "acceptable": [
+            "Knotts Berry Farm"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -90,6 +90,141 @@
           "prompt": "Jutting into the Atlantic on Florida's Space Coast, this historic cape gave its name to the launch site where Explorer 1 and America's first Mercury rockets lifted off.",
           "answer": "Cape Canaveral",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created in 1958, this four-letter U.S. government agency builds Mars rovers, launches probes, and runs America's human spaceflight missions.",
+          "answer": "NASA",
+          "acceptable": [
+            "National Aeronautics and Space Administration"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Astronomers use this word for any object that orbits a planet—from the natural Moon overhead to the man-made machines beaming down GPS signals and weather maps.",
+          "answer": "A satellite",
+          "acceptable": [
+            "Satellite",
+            "Satellites",
+            "Artificial satellite"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Flying 135 missions with airplane-like wings and an iconic orange external fuel tank, this reusable fleet included Discovery, Atlantis, and Endeavour.",
+          "answer": "The Space Shuttle",
+          "acceptable": [
+            "Space Shuttle",
+            "Space Shuttles"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Before any human left our atmosphere, this stray Moscow dog blasted off aboard Sputnik 2 in 1957 to become the first animal to orbit Earth.",
+          "answer": "Laika",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built from ultra-tough tiles or special coatings, this protective bottom layer keeps a returning spacecraft from burning up as it dives back through Earth's atmosphere.",
+          "answer": "A heat shield",
+          "acceptable": [
+            "Heat shield",
+            "Heat shields"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "To break completely free from Earth's pull without firing any more engine burns, an unpowered object leaving our surface needs to reach this speed of roughly 25,000 miles per hour.",
+          "answer": "Escape velocity",
+          "acceptable": [
+            "Escape speed"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hailed as the father of modern rocketry, this American physicist launched the world's first liquid-fueled rocket from a relative's farm in Auburn, Massachusetts, in 1926.",
+          "answer": "Robert Goddard",
+          "acceptable": [
+            "Goddard",
+            "Robert H. Goddard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To save massive amounts of fuel on deep-space trips, probes use this clever \"slingshot\" maneuver, whipping closely past a moving planet to borrow some of its orbital speed.",
+          "answer": "A gravity assist",
+          "acceptable": [
+            "Gravity assist",
+            "Slingshot effect",
+            "Gravitational slingshot",
+            "Gravity slingshot",
+            "Gravitational assist"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mission announcers tick backward to zero during this tense pre-launch ritual that ends with \"liftoff!\"",
+          "answer": "A countdown",
+          "acceptable": [
+            "Countdown",
+            "A launch countdown",
+            "Launch countdown"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Scientists can't drive a Jeep on Mars, so they send this wheeled robotic explorer to roll across the dusty surface, snap photos, and test rocks.",
+          "answer": "A rover",
+          "acceptable": [
+            "Rover",
+            "A Mars rover",
+            "Mars rover"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "NASA's tiny Mars helicopter made history as the first aircraft to achieve powered, controlled flight on another planet, completing 72 flights before retiring in 2024.",
+          "answer": "Ingenuity",
+          "acceptable": [
+            "The Ingenuity helicopter",
+            "Mars Helicopter Ingenuity"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after a Russian word meaning both \"peace\" and \"world,\" this modular space station orbited Earth from 1986 until it broke up over the South Pacific in 2001.",
+          "answer": "Mir",
+          "acceptable": [
+            "Mir space station"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "About a minute or two after liftoff, rockets often throttle down to survive this milestone of peak aerodynamic stress, caused by soaring speed colliding with still-thick air.",
+          "answer": "Max Q",
+          "acceptable": [
+            "Maximum dynamic pressure",
+            "Max-Q"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing 363 feet tall with three liquid-fueled stages, this towering NASA rocket launched every Apollo mission bound for the Moon between 1968 and 1972.",
+          "answer": "Saturn V",
+          "acceptable": [
+            "Saturn 5",
+            "the Saturn V",
+            "the Saturn 5"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Founded by Elon Musk in 2002, this private aerospace company builds reusable Falcon 9 rockets that land themselves back on Earth.",
+          "answer": "SpaceX",
+          "acceptable": [
+            "Space X"
+          ]
         }
       ]
     },
@@ -164,6 +299,141 @@
           "prompt": "Covered in a smooth, crack-lined shell of ice, this moon of Jupiter likely hides a vast liquid saltwater ocean beneath its frozen crust.",
           "answer": "Europa",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Held together by gravity, this colossal collection of billions of stars, gas, and dust often takes a spiral, oval, or patchy shape.",
+          "answer": "A galaxy",
+          "acceptable": [
+            "Galaxy",
+            "Galaxies"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Earth follows one of these curved, repeating paths around the Sun once a year, while the Moon traces a smaller one around Earth roughly once a month.",
+          "answer": "An orbit",
+          "acceptable": [
+            "Orbit",
+            "Orbits"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pointed at Jupiter's moons by Galileo in 1610, this stargazing tool uses curved mirrors or lenses to gather light and make distant space objects look much closer.",
+          "answer": "A telescope",
+          "acceptable": [
+            "Telescope",
+            "Telescopes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike an astronaut who climbs into a rocket, this type of scientist usually stays right here on Earth, studying stars, planets, and distant light through observatories and computers.",
+          "answer": "An astronomer",
+          "acceptable": [
+            "Astronomer",
+            "Astronomers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sitting right at the tip of the Little Dipper's handle, this famous guiding beacon stays nearly directly above Earth's top pole all night long.",
+          "answer": "The North Star",
+          "acceptable": [
+            "North Star",
+            "Polaris"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Launched into orbit in 1990 and named for the scientist who showed the universe is expanding, this iconic observatory has captured more than a million observations of deep space.",
+          "answer": "The Hubble Space Telescope",
+          "acceptable": [
+            "Hubble",
+            "Hubble Space Telescope",
+            "Hubble Telescope"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Clocking in at about 186,000 miles per second, this ultimate cosmic limit is so quick that something traveling at it could lap Earth nearly seven and a half times in one second.",
+          "answer": "The speed of light",
+          "acceptable": [
+            "Speed of light",
+            "c"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Much like Luke Skywalker's home world Tatooine with its twin suns, this real-life setup consists of two stars locked together and circling around a shared center of balance.",
+          "answer": "A binary star",
+          "acceptable": [
+            "Binary star",
+            "Binary star system",
+            "Binary stars",
+            "A binary system"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pronounced a lot like a mischievous Tim Burton movie ghost, this huge, bright red supergiant star forms Orion's shoulder and could hold hundreds of millions of Suns inside it.",
+          "answer": "Betelgeuse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Astrophysicists really do use this goofy, pasta-inspired name for what happens if an object plunges into a black hole and gets stretched long and skinny by uneven gravity.",
+          "answer": "Spaghettification",
+          "acceptable": [
+            "The noodle effect"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Billions of years from now, when a medium-sized star like our Sun runs low on core hydrogen fuel, it will swell into this gigantic, cooler, reddish phase of its life.",
+          "answer": "A red giant",
+          "acceptable": [
+            "Red giant",
+            "Red giant star"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Fueled by a supermassive black hole swallowing swirling gas, this blindingly bright core of a faraway ancient galaxy can outshine a trillion ordinary stars combined.",
+          "answer": "A quasar",
+          "acceptable": [
+            "Quasar",
+            "Quasars",
+            "Quasi-stellar object"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often nicknamed a \"failed star,\" this mysterious space object is far heavier than Jupiter yet still too lightweight to spark steady hydrogen fusion in its core.",
+          "answer": "A brown dwarf",
+          "acceptable": [
+            "Brown dwarf",
+            "Brown dwarfs",
+            "Failed star"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This cozy-sounding name describes our neighborhood of more than 80 galaxies bound together by gravity, led by the two giants Andromeda and the Milky Way.",
+          "answer": "The Local Group",
+          "acceptable": [
+            "Local Group"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This cosmic neighborhood consists of our Sun and everything bound to it by gravity, including eight planets, hundreds of moons, dwarf planets, and asteroids.",
+          "answer": "The solar system",
+          "acceptable": [
+            "solar system",
+            "our solar system"
+          ]
         }
       ]
     },
@@ -243,6 +513,562 @@
           "prompt": "Discovered in 1801 between Mars and Jupiter, this largest object in the asteroid belt is the only recognized dwarf planet in the inner solar system.",
           "answer": "Ceres",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Churning inside Jupiter's striped clouds for centuries, this massive, rusty-colored swirling storm is wider than the entire planet Earth.",
+          "answer": "The Great Red Spot",
+          "acceptable": [
+            "Great Red Spot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Because Earth spins at a tilt of about 23.5 degrees as it travels around the Sun, different parts of the globe lean toward or away from sunlight, creating these four yearly cycles.",
+          "answer": "The seasons",
+          "acceptable": [
+            "Seasons",
+            "Four seasons"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike rocky inner worlds such as Mars or Mercury, Jupiter and Saturn earn this two-word label because they are mostly enormous balls of hydrogen and helium.",
+          "answer": "A gas giant",
+          "acceptable": [
+            "Gas giant",
+            "Gas giants",
+            "Gas giant planet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The Moon's gentle tug on Earth's oceans is the main reason coastal beaches experience the daily rise and fall of water levels called these.",
+          "answer": "Tides",
+          "acceptable": [
+            "Ocean tides",
+            "The tides",
+            "High and low tides"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Earth actually needs about 365 and a quarter days to circle the Sun, so calendars tack an extra day onto February every four years to create this.",
+          "answer": "A leap year",
+          "acceptable": [
+            "Leap year"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by tangled magnetic fields poking through the Sun's surface, these temporarily cooler, darker patches grow common and then scarce on a roughly 11-year cycle.",
+          "answer": "Sunspots",
+          "acceptable": [
+            "Sunspot"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Borrowing from a fairy-tale girl who liked her porridge \"just right,\" this nickname marks the band around a star where temperatures allow liquid water on a planet's surface.",
+          "answer": "The Goldilocks zone",
+          "acceptable": [
+            "Goldilocks zone",
+            "The habitable zone",
+            "Habitable zone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Visible as a glowing, pearly white crown only during a total solar eclipse, this outermost layer of the Sun's atmosphere is shockingly hotter than the surface below it.",
+          "answer": "The corona",
+          "acceptable": [
+            "Corona",
+            "Solar corona"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running more than 2,500 miles across Mars—roughly coast to coast across the United States—this colossal canyon system completely dwarfs Arizona's Grand Canyon.",
+          "answer": "Valles Marineris",
+          "acceptable": [
+            "Mariner Valley"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This sudden, bright burst of energy and radiation erupts from the Sun and can temporarily scramble radio signals back on Earth.",
+          "answer": "A solar flare",
+          "acceptable": [
+            "Solar flare",
+            "Solar flares"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike Jupiter and Saturn, Uranus and Neptune belong to this chillier planet class because most of their mass consists of heavier elements like water, ammonia, and methane.",
+          "answer": "An ice giant",
+          "acceptable": [
+            "Ice giant",
+            "Ice giants"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Because its spin takes the exact same 27.3 days as one trip around Earth, the Moon experiences this gravitational effect, keeping the same face pointed toward us.",
+          "answer": "Tidal locking",
+          "acceptable": [
+            "Synchronous rotation",
+            "Tidally locked"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike most planets, Venus and Uranus spin backward from east to west—so on Venus the Sun rises in the west—a quirk known by this two-word term.",
+          "answer": "Retrograde rotation",
+          "acceptable": [
+            "Retrograde",
+            "Retrograde spin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In August 2012, Voyager 1 exited this giant protective bubble blown by the solar wind around our planets, becoming the first spacecraft to enter interstellar space.",
+          "answer": "The heliosphere",
+          "acceptable": [
+            "Heliosphere"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Its name means \"near the Sun\" in Greek, and Earth surprisingly reaches this closest point in its elliptical orbit every January—at about 91.4 million miles away.",
+          "answer": "Perihelion",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ASTRONAUT LIFE",
+      "tier": 2,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "On July 20, 1969, this Apollo 11 commander became the first human to step onto the Moon, speaking of \"one giant leap for mankind.\"",
+          "answer": "Neil Armstrong",
+          "acceptable": [
+            "Armstrong"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Regular bread creates dangerous floating crumbs in orbit, so astronauts wrap their space sandwiches and tacos in these flat round staples instead.",
+          "answer": "Tortillas",
+          "acceptable": [
+            "A tortilla",
+            "Tortilla",
+            "Flour tortillas"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "To avoid bumping into instruments all night in orbit, astronauts zip themselves inside these cozy bed replacements strapped upright to the cabin walls.",
+          "answer": "Sleeping bags",
+          "acceptable": [
+            "A sleeping bag",
+            "Sleeping bag"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Inside an orbiting spacecraft, astronauts float in this nearly weightless condition because they and their station are constantly falling around Earth together.",
+          "answer": "Microgravity",
+          "acceptable": [
+            "Zero gravity",
+            "Zero-G",
+            "Weightlessness"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created by General Foods in 1957, this bright orange powdered drink mix blasted to fame after it flew aboard the 1962 Friendship 7 Mercury mission.",
+          "answer": "Tang",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Upward fluid shifts in space leave astronauts feeling congested, dulling their sense of smell, so bottles of this fiery liquid condiment—like Tabasco or Sriracha—are prized in orbit.",
+          "answer": "Hot sauce",
+          "acceptable": [
+            "Pepper sauce",
+            "Spicy sauce"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "During a spacewalk outside the hull, astronauts clip themselves to the spacecraft with this safety line so they can never drift off into orbit.",
+          "answer": "Tether",
+          "acceptable": [
+            "A tether",
+            "Safety tether"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Astronauts spend roughly 2 to 2.5 hours every day doing this vital routine on treadmills and resistance rigs to stop their bones and muscles from weakening in orbit.",
+          "answer": "Exercise",
+          "acceptable": [
+            "Working out",
+            "Exercising",
+            "Physical exercise"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1961 he became the first American in space, and ten years later on Apollo 14 he smacked two golf balls across the Moon with a makeshift six-iron.",
+          "answer": "Alan Shepard",
+          "acceptable": [
+            "Shepard"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A physician and engineer who flew aboard Space Shuttle Endeavour in 1992, she became the first African American woman in space.",
+          "answer": "Mae Jemison",
+          "acceptable": [
+            "Jemison",
+            "Dr. Mae Jemison"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This dome-shaped observatory on the space station features seven panoramic windows facing Earth and serves as a favorite crew spot for photography and robotics control.",
+          "answer": "The Cupola",
+          "acceptable": [
+            "Cupola"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This colorful nickname belongs to NASA's reduced-gravity training plane, which dives in roller-coaster arcs to give flyers about 20 to 30 seconds of weightlessness at a time.",
+          "answer": "The Vomit Comet",
+          "acceptable": [
+            "Vomit Comet"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Canadian space station commander went viral in 2013 by floating with his guitar in orbit to record a cover of David Bowie's \"Space Oddity.\"",
+          "answer": "Chris Hadfield",
+          "acceptable": [
+            "Hadfield"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Operated by astronauts from inside the space station, this roughly 17-meter robotic crane built by the Canadian Space Agency grabs visiting cargo ships and assists spacewalkers.",
+          "answer": "Canadarm2",
+          "acceptable": [
+            "Canadarm",
+            "The Canadarm",
+            "Canadarm 2"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At this giant indoor swimming pool in Houston, astronauts wear weighted suits underwater around a full-size station mockup to rehearse spacewalks.",
+          "answer": "Neutral Buoyancy Laboratory",
+          "acceptable": [
+            "NBL",
+            "The Neutral Buoyancy Laboratory",
+            "The NBL"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The first woman to command the space station twice, this biochemist also holds the U.S. record for cumulative time in space, reaching 695 days across NASA and Axiom Space flights.",
+          "answer": "Peggy Whitson",
+          "acceptable": [
+            "Whitson"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Short for \"capsule communicator,\" this Mission Control specialist—traditionally a fellow astronaut—serves as the sole voice speaking directly to the crew in flight.",
+          "answer": "CAPCOM",
+          "acceptable": [
+            "Capsule Communicator"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Apollo 17 commander became the last human to leave footprints on the Moon in December 1972, tracing his daughter's initials into the lunar dust.",
+          "answer": "Eugene Cernan",
+          "acceptable": [
+            "Gene Cernan",
+            "Cernan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined by writer Frank White in 1987, this psychological shift strikes astronauts who gaze back at Earth and suddenly see it as one fragile, borderless world.",
+          "answer": "The Overview Effect",
+          "acceptable": [
+            "Overview Effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Set 100 kilometers—about 62 miles—above sea level, this internationally recognized boundary marks the altitude where aeronautics ends and outer space begins.",
+          "answer": "The Kármán line",
+          "acceptable": [
+            "Kármán line",
+            "Karman line",
+            "The Karman line"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Meaning \"Heavenly Palace\" in Mandarin, this modular Chinese space station in low Earth orbit has hosted rotating astronaut crews—called taikonauts—since 2021.",
+          "answer": "Tiangong",
+          "acceptable": [
+            "Tiangong space station"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched by NASA in 1973, this very first American space station hosted three crews before re-entering Earth's atmosphere and breaking up over Western Australia in 1979.",
+          "answer": "Skylab",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "During 1965's Gemini 3 mission, this future Apollo moonwalker famously smuggled a corned beef sandwich on rye into orbit, sparking a debate over floating breadcrumbs.",
+          "answer": "John Young",
+          "acceptable": [
+            "Young"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before heading outside for a spacewalk, astronauts step into this sealed two-door chamber so the spacecraft's breathable cabin air doesn't escape into the vacuum of space.",
+          "answer": "An airlock",
+          "acceptable": [
+            "airlock",
+            "air lock",
+            "the airlock"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In weightlessness, these salty drops don't roll down an astronaut's cheeks; instead, they gather into a wobbly liquid bubble around the eyes.",
+          "answer": "Tears",
+          "acceptable": [
+            "A tear"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MOONS & COMETS",
+      "tier": 2,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Returning to the inner solar system roughly every 75 to 76 years, this most famous periodic comet is next due to swing near Earth in 2061.",
+          "answer": "Halley's Comet",
+          "acceptable": [
+            "Halley",
+            "1P/Halley",
+            "Comet Halley"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This bright lunar phase occurs when Earth sits between the Sun and the Moon, lighting up the entire near side facing us.",
+          "answer": "A full moon",
+          "acceptable": [
+            "Full moon",
+            "The full moon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This extra-bright, slightly larger-looking full moon happens when the Moon reaches the closest point to Earth along its oval orbit.",
+          "answer": "A supermoon",
+          "acceptable": [
+            "Supermoon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Always pointing away from the Sun rather than behind its path, this glowing streak forms as sunlight and solar wind sweep gas and dust off a comet.",
+          "answer": "A comet's tail",
+          "acceptable": [
+            "Comet tail",
+            "A comet tail",
+            "Its tail",
+            "The tail",
+            "Tail"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named for the Greek word for \"fear,\" this larger of Mars's two potato-shaped moons spirals slowly inward and may shatter into a ring millions of years from now.",
+          "answer": "Phobos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Saturn's largest moon, it is the only moon in the solar system wrapped in a thick atmosphere and dotted with lakes and rivers of liquid methane.",
+          "answer": "Titan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The most volcanically active world in our solar system, this sulfur-yellow moon of Jupiter looks a bit like a pepperoni pizza from space.",
+          "answer": "Io",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Smaller and farther out than its sibling Phobos, this second moon of Mars takes a name meaning \"dread\" or \"terror\" in Greek mythology.",
+          "answer": "Deimos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Astronomer Fred Whipple coined this chilly two-word nickname for a comet's core, picturing a fragile lump of frozen gases packed with rock and dust.",
+          "answer": "Dirty snowball",
+          "acceptable": [
+            "A dirty snowball"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bright cracks nicknamed \"tiger stripes\" near this icy Saturn moon's south pole shoot giant geysers of water vapor into space from a hidden ocean.",
+          "answer": "Enceladus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Neptune's biggest moon, it is the only large moon in the solar system that orbits backward—opposite its planet's spin—suggesting it was captured from deep space.",
+          "answer": "Triton",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Torn into more than 20 glittering fragments by Jupiter's gravity, this doomed comet slammed into the gas giant in July 1994, leaving Earth-sized dark scars.",
+          "answer": "Comet Shoemaker-Levy 9",
+          "acceptable": [
+            "Shoemaker-Levy 9",
+            "Shoemaker-Levy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A colossal impact crater named Herschel gives this small icy moon of Saturn an uncanny resemblance to the Death Star from \"Star Wars.\"",
+          "answer": "Mimas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for the two amateur astronomers who spotted it in 1995, this dazzling comet stayed visible to the naked eye for a record-setting 18 months around 1997.",
+          "answer": "Comet Hale-Bopp",
+          "acceptable": [
+            "Hale-Bopp"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Thought to surround our solar system like a giant icy shell thousands of astronomical units out, this distant reservoir is the source of long-period comets.",
+          "answer": "The Oort Cloud",
+          "acceptable": [
+            "Oort Cloud"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "As a comet nears the Sun and its ices turn straight into gas, this hazy glowing atmosphere blossoms around the tiny solid nucleus and can grow wider than Earth.",
+          "answer": "The coma",
+          "acceptable": [
+            "Coma"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stretching beyond Neptune's orbit like a chilly cosmic donut, this disc-shaped zone supplies most short-period comets that circle the Sun in under 200 years.",
+          "answer": "The Kuiper Belt",
+          "acceptable": [
+            "Kuiper Belt"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The outermost of Jupiter's four Galilean moons, this ancient, heavily cratered icy world is home to the giant multi-ring impact basin Valhalla.",
+          "answer": "Callisto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This two-toned moon of Saturn pairs a coal-black leading side with a snow-bright back side, split by a towering equatorial ridge that makes it resemble a walnut.",
+          "answer": "Iapetus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In November 2014, this robotic probe became the first spacecraft to land on a comet—though its harpoons failed, sending it bouncing twice across 67P before stopping.",
+          "answer": "Philae",
+          "acceptable": [
+            "The Philae lander",
+            "Philae lander"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after the Renaissance painter who depicted Halley's Comet as the Star of Bethlehem, this 1986 European probe snapped the first close-up images of a comet's nucleus.",
+          "answer": "Giotto",
+          "acceptable": [
+            "The Giotto spacecraft",
+            "Giotto spacecraft"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Each August, skywatchers spot this favorite annual meteor shower as Earth plows through the dusty debris trail left behind by Comet Swift-Tuttle.",
+          "answer": "The Perseids",
+          "acceptable": [
+            "Perseids",
+            "Perseid meteor shower",
+            "The Perseid meteor shower"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Uranus's patchwork moon hosts Verona Rupes, the tallest known cliff in the solar system, where a jumper in weak gravity would fall for roughly 12 minutes.",
+          "answer": "Miranda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shaped like a curved sliver—or a flaky French pastry—this lunar phase appears right before or right after a new moon.",
+          "answer": "A crescent moon",
+          "acceptable": [
+            "Crescent moon",
+            "A crescent"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Io, Europa, Ganymede, and Callisto share this collective name honoring the Italian astronomer who spotted them in 1610.",
+          "answer": "The Galilean moons",
+          "acceptable": [
+            "Galilean moons",
+            "Galilean satellites",
+            "The Galilean satellites"
+          ]
         }
       ]
     }

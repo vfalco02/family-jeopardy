@@ -135,6 +135,578 @@
           "acceptable": [
             "Sitar"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pressing any of this large instrument's 88 black and white keys launches a felt hammer to strike a tuned string inside.",
+          "answer": "A piano",
+          "acceptable": [
+            "Piano"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Small enough to slip into a pocket, this blues and folk favorite produces notes whether you blow out or breathe in.",
+          "answer": "A harmonica",
+          "acceptable": [
+            "Harmonica",
+            "Mouth organ"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Struck with a small metal rod for a bright, sparkling \"ding,\" this percussion instrument consists of a steel bar bent into a three-sided shape.",
+          "answer": "A triangle",
+          "acceptable": [
+            "Triangle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike trumpets or French horns that rely on valves, this booming brass instrument changes notes with a long sliding U-shaped tube.",
+          "answer": "A trombone",
+          "acceptable": [
+            "Trombone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often heard twinkling in bluegrass and country tunes, this stringed instrument features a round, drum-like body covered by a tight head.",
+          "answer": "A banjo",
+          "acceptable": [
+            "Banjo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Musicians tap this bright percussion instrument's rows of wooden bars with mallets; its name comes from Greek words meaning \"wood sound.\"",
+          "answer": "A xylophone",
+          "acceptable": [
+            "Xylophone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Squidward Tentacles on \"SpongeBob SquarePants\" plays this straight, black woodwind instrument fitted with a single reed.",
+          "answer": "A clarinet",
+          "acceptable": [
+            "Clarinet"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Resting upright in the player's lap in an orchestra's back row, this giant coiled brass instrument delivers the lowest pitches in the brass family.",
+          "answer": "A tuba",
+          "acceptable": [
+            "Tuba"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Roughly half the length of a standard flute, this woodwind plays the highest notes in the orchestra and takes its name from the Italian word for \"small.\"",
+          "answer": "A piccolo",
+          "acceptable": [
+            "Piccolo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Traditionally crafted by Indigenous Australians from a hollowed eucalyptus trunk or branch, this deep-voiced wind instrument is famously played using circular breathing.",
+          "answer": "A didgeridoo",
+          "acceptable": [
+            "Didgeridoo",
+            "Didjeridu",
+            "Yidaki"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Before a symphony concert begins, the entire orchestra tunes up to the steady \"A\" note sounded by this slender double-reed woodwind.",
+          "answer": "An oboe",
+          "acceptable": [
+            "Oboe"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popular in the Baroque era, this keyboard forerunner to the piano plucks its strings with tiny plectra instead of striking them with hammers.",
+          "answer": "A harpsichord",
+          "acceptable": [
+            "Harpsichord"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "These massive orchestral drums feature bowl-shaped copper bodies that musicians tune to exact pitches using foot pedals.",
+          "answer": "Timpani",
+          "acceptable": [
+            "Kettledrums",
+            "A kettledrum",
+            "Kettle drums",
+            "Timpano"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Based on traditional African designs, this handheld wooden box instrument produces gentle, music-box chimes when you pluck its row of flat metal tines with your thumbs.",
+          "answer": "A kalimba",
+          "acceptable": [
+            "Kalimba",
+            "Thumb piano",
+            "A thumb piano"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Played with hard mallets on tuned steel or aluminum bars, this twinkling percussion instrument has a German name translating literally to \"play of bells.\"",
+          "answer": "A glockenspiel",
+          "acceptable": [
+            "Glockenspiel",
+            "Orchestra bells"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CLASSICAL COMPOSERS",
+      "tier": 2,
+      "topic": "music",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This Austrian child prodigy began composing at age five and wrote \"Eine kleine Nachtmusik\" as well as the opera \"The Magic Flute.\"",
+          "answer": "Wolfgang Amadeus Mozart",
+          "acceptable": [
+            "Mozart"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "One of the giants of the Baroque era, this German organist and master fathered 20 children and wrote the \"Brandenburg Concertos\" and \"Cello Suites.\"",
+          "answer": "Johann Sebastian Bach",
+          "acceptable": [
+            "Bach",
+            "J.S. Bach",
+            "J. S. Bach"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Every December, stages around the world light up with \"The Nutcracker,\" the magical holiday ballet by this Russian composer.",
+          "answer": "Pyotr Ilyich Tchaikovsky",
+          "acceptable": [
+            "Tchaikovsky",
+            "Peter Ilyich Tchaikovsky",
+            "Pyotr Tchaikovsky"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nicknamed the \"Red Priest\" for his fiery hair, this Italian Baroque violinist and composer is celebrated worldwide for \"The Four Seasons.\"",
+          "answer": "Antonio Vivaldi",
+          "acceptable": [
+            "Vivaldi"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known for sparkling pieces like the \"Minute Waltz,\" this Polish Romantic genius wrote virtually all of his music to feature the piano.",
+          "answer": "Frédéric Chopin",
+          "acceptable": [
+            "Chopin",
+            "Frederic Chopin"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Parents across the globe still hum the gentle \"Lullaby\" by this German Romantic master to help babies drift off to sleep.",
+          "answer": "Johannes Brahms",
+          "acceptable": [
+            "Brahms"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Audiences traditionally rise to their feet during the booming \"Hallelujah\" chorus from this German-born Baroque composer's oratorio \"Messiah.\"",
+          "answer": "George Frideric Handel",
+          "acceptable": [
+            "Handel",
+            "Georg Friedrich Händel",
+            "Georg Friedrich Handel"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shimmering like moonlight on water, the dreamy piano piece \"Clair de Lune\" is a signature work of this French Impressionist composer.",
+          "answer": "Claude Debussy",
+          "acceptable": [
+            "Debussy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite dying at just 31, this prolific Austrian composer penned more than 600 art songs along with the famed \"Unfinished\" Symphony.",
+          "answer": "Franz Schubert",
+          "acceptable": [
+            "Schubert"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Creeping quietly before building to a frantic dash, \"In the Hall of the Mountain King\" from \"Peer Gynt\" was written by this Norwegian composer.",
+          "answer": "Edvard Grieg",
+          "acceptable": [
+            "Grieg"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A graceful swan, hopping kangaroos, and lumbering elephants all star in \"The Carnival of the Animals\" by this French composer.",
+          "answer": "Camille Saint-Saëns",
+          "acceptable": [
+            "Saint-Saëns",
+            "Saint-Saens"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The galloping finale of this Italian composer's \"William Tell Overture\" became unmistakable as the charging theme for \"The Lone Ranger.\"",
+          "answer": "Gioachino Rossini",
+          "acceptable": [
+            "Rossini"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Kids meet the flute as a bird and three French horns as a wolf in this Russian composer's musical fairy tale \"Peter and the Wolf.\"",
+          "answer": "Sergei Prokofiev",
+          "acceptable": [
+            "Prokofiev"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "While serving as conservatory director in New York City in 1893, this Czech composer penned Symphony No. 9, subtitled \"From the New World.\"",
+          "answer": "Antonín Dvořák",
+          "acceptable": [
+            "Dvořák",
+            "Dvorak",
+            "Antonin Dvorak"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dubbed the \"Dean of American Composers,\" he captured wide-open frontier spirit in \"Appalachian Spring\" and \"Fanfare for the Common Man.\"",
+          "answer": "Aaron Copland",
+          "acceptable": [
+            "Copland"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called the \"Father of the Symphony,\" this Austrian composer put a sudden booming chord in his \"Surprise\" Symphony to startle sleepy listeners.",
+          "answer": "Franz Joseph Haydn",
+          "acceptable": [
+            "Haydn",
+            "Joseph Haydn"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The jagged rhythms and fierce sounds of this Russian-born composer's ballet \"The Rite of Spring\" famously set off an uproar at its 1913 Paris premiere.",
+          "answer": "Igor Stravinsky",
+          "acceptable": [
+            "Stravinsky"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This English composer launched listeners across the solar system with \"The Planets,\" opening with the menacing brass of \"Mars, the Bringer of War.\"",
+          "answer": "Gustav Holst",
+          "acceptable": [
+            "Holst"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This dramatic German opera master gave the world both the thunderous \"Ride of the Valkyries\" and the traditional \"Here Comes the Bride\" wedding march.",
+          "answer": "Richard Wagner",
+          "acceptable": [
+            "Wagner"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This French master of orchestration built \"Boléro\" on one repeating snare-drum rhythm that swells steadily across roughly 15 hypnotic minutes.",
+          "answer": "Maurice Ravel",
+          "acceptable": [
+            "Ravel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Showy concerts by this Hungarian piano virtuoso ignited a rock-star-like craze in 1840s Europe, with swooning fans snatching up his discarded gloves and broken piano strings.",
+          "answer": "Franz Liszt",
+          "acceptable": [
+            "Liszt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A master of vivid orchestral color, this Russian composer wrote the blazing-fast \"Flight of the Bumblebee\" as an interlude in \"The Tale of Tsar Saltan.\"",
+          "answer": "Nikolai Rimsky-Korsakov",
+          "acceptable": [
+            "Rimsky-Korsakov"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Every graduation season, rows of capped-and-gowned students march down the aisle to \"Pomp and Circumstance\" March No. 1 by this English composer.",
+          "answer": "Edward Elgar",
+          "acceptable": [
+            "Elgar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "When the Chicago Symphony Orchestra performed her Symphony in E minor in 1933, she became the first Black woman to have a symphony played by a major U.S. orchestra.",
+          "answer": "Florence Price",
+          "acceptable": [
+            "Price"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Born Clara Wieck, this German virtuoso married composer Robert and helped establish the concert tradition of playing entire piano recitals from memory.",
+          "answer": "Clara Schumann",
+          "acceptable": [
+            "Clara Wieck",
+            "Clara Wieck Schumann"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WORLD MUSIC & BEATS",
+      "tier": 2,
+      "topic": "music",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Jamaica is the birthplace of this sunny, laid-back style of music made world-famous by Bob Marley.",
+          "answer": "Reggae",
+          "acceptable": [
+            "Reggae music"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Supergroups like BTS and Blackpink helped turn this catchy, colorful South Korean genre into a global sensation.",
+          "answer": "K-pop",
+          "acceptable": [
+            "Korean pop",
+            "K pop"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dressed in wide-brimmed sombreros and matching embroidered suits, these Mexican ensembles play upbeat tunes on trumpets, guitars, and violins.",
+          "answer": "Mariachi",
+          "acceptable": [
+            "Mariachi music",
+            "Mariachi bands",
+            "A mariachi band"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leaving the drum kit behind, this vocal hip-hop skill uses only your mouth, lips, tongue, and voice to craft percussive grooves.",
+          "answer": "Beatboxing",
+          "acceptable": [
+            "Beatbox",
+            "Human beatboxing"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rhythmic hand-clapping, crisp foot-stomping, and fiery guitar playing drive this passionate music and dance tradition from southern Spain.",
+          "answer": "Flamenco",
+          "acceptable": [
+            "Flamenco music",
+            "Flamenco dance"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Oom-pah brass bands and accordions keep dancers bouncing in two-four time during this cheerful Central European dance popular in Wisconsin.",
+          "answer": "Polka",
+          "acceptable": [
+            "The polka",
+            "Polka music"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "High-energy song-and-dance numbers are a signature hallmark of movies from this huge Mumbai-based Hindi film industry.",
+          "answer": "Bollywood",
+          "acceptable": [
+            "Bollywood music",
+            "Hindi cinema"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alpine herders in Switzerland and Austria famously sent calls echoing across valleys using this singing style that rapidly flips between low and high registers.",
+          "answer": "Yodeling",
+          "acceptable": [
+            "Yodel",
+            "A yodel"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Hawaiian culture, dancers sway gracefully to chants, ukuleles, and gourd drums in this storytelling art form.",
+          "answer": "Hula",
+          "acceptable": [
+            "Hula dancing",
+            "The hula"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Every year in Rio de Janeiro, parade schools fill the streets with booming percussion and sparkling costumes to perform this fast Brazilian rhythm for Carnival.",
+          "answer": "Samba",
+          "acceptable": [
+            "Samba music"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born in the port neighborhoods of Buenos Aires and Montevideo in the late 1800s, this dramatic partner dance music often spotlights the bandoneon.",
+          "answer": "Tango",
+          "acceptable": [
+            "The tango",
+            "Tango music"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originating on Trinidad and Tobago, this upbeat, witty musical style is often backed by steel drums and tells stories about everyday life and news.",
+          "answer": "Calypso",
+          "acceptable": [
+            "Calypso music"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This bouncy Irish folk dance is played in brisk 6/8 time and is a staple of energetic step-dancing competitions.",
+          "answer": "A jig",
+          "acceptable": [
+            "Jig",
+            "Irish jig",
+            "An Irish jig"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Performers in Japan blend thunderous percussion with crisp martial-arts-style choreography in this tradition played on giant barrel-shaped drums.",
+          "answer": "Taiko",
+          "acceptable": [
+            "Taiko drumming",
+            "Taiko drums"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Translating to \"new trend\" in Portuguese, this breezy late-1950s Brazilian blend of samba and cool jazz gave the world \"The Girl from Ipanema.\"",
+          "answer": "Bossa nova",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A wearable stainless-steel rubboard called a frottoir supplies the zippy percussion alongside lively accordions in this Creole dance music from southwestern Louisiana.",
+          "answer": "Zydeco",
+          "acceptable": [
+            "Zydeco music"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "New Zealand's All Blacks rugby team famously performs this intense ceremonial Māori posture dance and chant before taking the field.",
+          "answer": "The haka",
+          "acceptable": [
+            "Haka"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born in late-1950s Jamaica before reggae took over, this upbeat genre pairs choppy off-beat guitar chords with punchy brass horn lines.",
+          "answer": "Ska",
+          "acceptable": [
+            "Ska music"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rooted in West African music, work songs, and gospel, this interactive pattern has a leader sing or play a phrase while the group answers right back.",
+          "answer": "Call and response",
+          "acceptable": [
+            "Call-and-response"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On the Indonesian islands of Java and Bali, this shimmering traditional ensemble centers on tuned bronze gongs, metallophones, and drums.",
+          "answer": "Gamelan",
+          "acceptable": [
+            "Gamelan orchestra"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Soulful, swooping clarinets and brisk fiddles light up wedding celebrations in this traditional folk music of Eastern European Jewish communities.",
+          "answer": "Klezmer",
+          "acceptable": [
+            "Klezmer music"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Practiced in Mongolia and Tuva, this astonishing vocal technique allows a single performer to sing a low drone and a whistling high overtone at the same time.",
+          "answer": "Throat singing",
+          "acceptable": [
+            "Tuvan throat singing",
+            "Mongolian throat singing",
+            "Khoomei"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A signature of West African drumming, this musical technique stacks two or more contrasting beat cycles, such as three evenly spaced beats against two, at the exact same time.",
+          "answer": "Polyrhythm",
+          "acceptable": [
+            "Polyrhythms",
+            "Cross-rhythm"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In classical Indian music, each of these melodic frameworks is linked to a specific mood, season, or even hour of the day.",
+          "answer": "A raga",
+          "acceptable": [
+            "Raga"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Traditionally made from hollow dried gourds filled with seeds or beans, this pair of Latin American percussion shakers is played in both hands.",
+          "answer": "Maracas",
+          "acceptable": [
+            "Maraca",
+            "A maraca"
+          ]
         }
       ]
     }

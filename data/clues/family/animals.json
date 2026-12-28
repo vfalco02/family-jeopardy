@@ -109,6 +109,147 @@
           "prompt": "With velvety dark-brown fur and zebra-striped legs, this elusive rainforest dweller from the Democratic Republic of the Congo is the giraffe's only living relative.",
           "answer": "An okapi",
           "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Native to Madagascar, males of this striped-tail primate coat their tails with scent from wrist glands and wave them at rivals in ritualized \"stink fights.\"",
+          "answer": "Ring-tailed lemur",
+          "acceptable": [
+            "A ring-tailed lemur",
+            "Lemur",
+            "A lemur",
+            "Lemurs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Holding the records for the largest living bird and the biggest egg of any land animal, this two-toed savanna sprinter can't fly—and never actually buries its head in the sand.",
+          "answer": "Ostrich",
+          "acceptable": [
+            "An ostrich",
+            "Ostriches"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known for its eerie \"laughing\" call, this bone-crushing African mammal looks somewhat like a dog but is actually more closely related to cats—and its clans are led by females.",
+          "answer": "Spotted hyena",
+          "acceptable": [
+            "A spotted hyena",
+            "Hyena",
+            "A hyena",
+            "Hyenas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The largest monkey on Earth, this Central African rainforest primate sports a vivid blue-and-red snout that brightens even more when it gets excited.",
+          "answer": "Mandrill",
+          "acceptable": [
+            "A mandrill",
+            "Mandrills"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for the golden crescent marking on its chest, this tree-climbing Southeast Asian mammal is the smallest member of the bear family and packs a nearly 10-inch tongue for lapping up honey.",
+          "answer": "Sun bear",
+          "acceptable": [
+            "A sun bear",
+            "Sun bears"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Classified as a \"lesser ape,\" this tailless canopy acrobat swings hand-over-hand from branch to branch in a move called brachiation and greets the morning at zoos with loud duets.",
+          "answer": "Gibbon",
+          "acceptable": [
+            "A gibbon",
+            "Gibbons"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Also nicknamed the \"bearcat,\" this shaggy, tree-dwelling Southeast Asian mammal has a gripping tail and naturally smells remarkably like warm buttered popcorn.",
+          "answer": "Binturong",
+          "acceptable": [
+            "A binturong",
+            "Bearcat",
+            "A bearcat",
+            "Binturongs"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Looking like a sleek blend of cat and mongoose, this agile climber with a body-length tail is the largest carnivorous mammal on the island of Madagascar.",
+          "answer": "Fossa",
+          "acceptable": [
+            "A fossa",
+            "Fossas"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often spotted roaming zoo pathways freely, the male of this showy bird fans out a train of elongated upper tail coverts dotted with shimmering \"eyespots\" called ocelli.",
+          "answer": "Peacock",
+          "acceptable": [
+            "A peacock",
+            "Peafowl",
+            "Indian peafowl",
+            "A peafowl"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Its Indonesian name translates to \"pig-deer,\" and males of this wild Sulawesi swine grow curved upper canine tusks that pierce straight upward through the skin of their snouts.",
+          "answer": "Babirusa",
+          "acceptable": [
+            "A babirusa",
+            "Babyrousa"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The largest of its flightless kind, males of this species fast for about four months while balancing a single egg on their feet through the freezing Antarctic winter.",
+          "answer": "An emperor penguin",
+          "acceptable": [
+            "emperor penguin",
+            "emperor penguins"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The world's smallest fox species, this pale Sahara Desert dweller uses ears up to six inches long to cool down and listen for prey moving beneath the sand.",
+          "answer": "A fennec fox",
+          "acceptable": [
+            "Fennec fox",
+            "Fennec",
+            "A fennec"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named for the silver-tipped hairs in its brown coat, this massive North American bear has a muscular shoulder hump and long claws for digging.",
+          "answer": "A grizzly bear",
+          "acceptable": [
+            "Grizzly bear"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Seen at the zoo—and as Pumbaa in \"The Lion King\"—this wild African pig sports four curved tusks and often backs into burrows so its tusks face out.",
+          "answer": "A warthog",
+          "acceptable": [
+            "Warthog"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famous for its spine-chilling screeches and Looney Tunes namesake, this Australian island native is the world's largest living carnivorous marsupial.",
+          "answer": "A Tasmanian devil",
+          "acceptable": [
+            "Tasmanian devil"
+          ]
         }
       ]
     },
@@ -198,6 +339,136 @@
           "acceptable": [
             "aye aye"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Cats, seals, and mice rely on these extra-sensitive facial hairs—rooted much deeper than regular fur—to sense air currents and judge if they can squeeze through a tight gap.",
+          "answer": "Whiskers",
+          "acceptable": [
+            "Vibrissae"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Whales, walruses, and seals stay cozy in freezing oceans thanks to this thick layer of insulating fat packed directly beneath their skin.",
+          "answer": "Blubber",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Under ultraviolet black light, this eight-legged desert arachnid—better known for its pincers and venomous tail stinger—glows an eerie neon blue-green.",
+          "answer": "Scorpion",
+          "acceptable": [
+            "A scorpion",
+            "Scorpions"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Instead of teeth, humpback and right whales strain tiny krill from seawater using fringed plates made of keratin—the same tough material as human fingernails—called this.",
+          "answer": "Baleen",
+          "acceptable": [
+            "Whalebone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This clear extra eyelid slides sideways across the eye of sharks, crocodiles, and many birds to shield it underwater or mid-flight.",
+          "answer": "Nictitating membrane",
+          "acceptable": [
+            "A nictitating membrane",
+            "Third eyelid",
+            "Haw"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Penguins, great white sharks, and many deer sport dark backs and pale bellies, a camouflage pattern called this that disguises them from predators above and prey below.",
+          "answer": "Countershading",
+          "acceptable": [
+            "Thayer's law"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Actually a type of South American knifefish, this creature packs specialized battery-like cells across most of its body that can unleash up to 860 volts to stun prey.",
+          "answer": "Electric eel",
+          "acceptable": [
+            "An electric eel",
+            "Volta's electric eel",
+            "Electric eels"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cuttlefish, squid, and octopuses pull off instant color-changing camouflage by flexing tiny muscles around pigment-filled skin sacs known by this Greek-rooted name.",
+          "answer": "Chromatophores",
+          "acceptable": [
+            "Chromatophore",
+            "A chromatophore"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sharks and most bony fish detect faint vibrations and water movement around them through a row of tiny sensory pits running along each flank called this.",
+          "answer": "Lateral line",
+          "acceptable": [
+            "The lateral line",
+            "Lateral line system"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Snakes flick their forked tongues to gather airborne scent particles and deliver them to this specialized odor-detecting structure on the roof of the mouth.",
+          "answer": "Jacobson's organ",
+          "acceptable": [
+            "Vomeronasal organ",
+            "The vomeronasal organ",
+            "The Jacobson's organ"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Not actually a fish at all, this typically five-armed tide-pool creature can regrow lost limbs and even push its stomach outside its mouth to digest a clam.",
+          "answer": "Sea star",
+          "acceptable": [
+            "Starfish",
+            "A starfish",
+            "A sea star"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Acting like an extra hand or anchor, this rear appendage on spider monkeys, opossums, and seahorses takes its two-word name from a Latin root meaning \"to grasp.\"",
+          "answer": "Prehensile tail",
+          "acceptable": [
+            "A prehensile tail"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike permanent horns on cows or goats, these branching bony growths—found on male deer, elk, and moose, plus both male and female reindeer—are shed and regrown each year.",
+          "answer": "Antlers",
+          "acceptable": [
+            "An antler"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In turtles and tortoises, this 8-letter word names the arched upper half of the shell, paired with the flatter plastron underneath; crabs and lobsters have one too.",
+          "answer": "Carapace",
+          "acceptable": [
+            "A carapace"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built from thousands of tiny lenses called ommatidia—up to 30,000 in a dragonfly—this type of eye gives many insects nearly 360-degree vision.",
+          "answer": "A compound eye",
+          "acceptable": [
+            "compound eye",
+            "compound eyes"
+          ]
         }
       ]
     },
@@ -268,6 +539,152 @@
           "prompt": "Its name means 'earth pig' in Afrikaans, though this long-nosed, nocturnal African termite hunter isn't related to pigs at all—its closest kin include elephants and manatees.",
           "answer": "An aardvark",
           "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite the myth, it can't shoot its defenses; instead, this spiky rodent relies on roughly 30,000 loosely attached, barbed quills.",
+          "answer": "A porcupine",
+          "acceptable": [
+            "porcupine",
+            "porcupines",
+            "North American porcupine"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Weighing up to 2,000 pounds, this shaggy, humped grazer became the official national mammal of the United States in 2016.",
+          "answer": "A bison",
+          "acceptable": [
+            "bison",
+            "American bison",
+            "buffalo",
+            "American buffalo",
+            "a buffalo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The nine-banded species of this armored mammal native to the Americas is famous for almost always giving birth to identical quadruplets.",
+          "answer": "An armadillo",
+          "acceptable": [
+            "armadillo",
+            "nine-banded armadillo",
+            "a nine-banded armadillo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed \"the world's happiest animal\" for its permanent smile, this cat-sized marsupial is best known for living on Rottnest Island off Western Australia.",
+          "answer": "A quokka",
+          "acceptable": [
+            "quokka",
+            "quokkas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With long, stilt-like black legs for peering over Brazilian grasslands, this largest wild canid in South America gets about half its diet from plants and fruit.",
+          "answer": "A maned wolf",
+          "acceptable": [
+            "maned wolf",
+            "maned wolves"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The only marsupial native to the United States and Canada, this nocturnal creature has 50 teeth and famously \"plays dead\" when frightened.",
+          "answer": "Opossum",
+          "acceptable": [
+            "An opossum",
+            "Possum",
+            "A possum",
+            "Virginia opossum"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also known by a three-letter name starting with a silent \"G,\" this shaggy African antelope takes part in the Serengeti's Great Migration alongside zebras and gazelles.",
+          "answer": "Wildebeest",
+          "acceptable": [
+            "A wildebeest",
+            "Gnu",
+            "A gnu"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as an ermine when its brown fur turns snow-white in winter, this nimble, slender weasel keeps one dark feature year-round: a black tip on its tail.",
+          "answer": "Stoat",
+          "acceptable": [
+            "A stoat",
+            "Short-tailed weasel",
+            "A short-tailed weasel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "More closely related to sheep and goats than to cattle, this shaggy Arctic mammal forms outward-facing defensive circles around its calves and sheds an ultra-warm underwool called qiviut.",
+          "answer": "Muskox",
+          "acceptable": [
+            "Musk ox",
+            "A muskox",
+            "A musk ox"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Weighing roughly 10 pounds and standing about a foot tall, this miniature African antelope gets its repeating hyphenated name from the whistling alarm call made through its flexible snout.",
+          "answer": "Dik-dik",
+          "acceptable": [
+            "A dik-dik",
+            "Dikdik",
+            "Dik dik"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Western Australia's official mammal emblem, this squirrel-sized striped marsupial lacks a full pouch, stays active strictly by day, and slurps up to 20,000 termites daily.",
+          "answer": "Numbat",
+          "acceptable": [
+            "A numbat",
+            "Banded anteater"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This tiny, striped forest rodent stays busy gathering seeds and acorns by stuffing them into stretchy cheek pouches that puff out like little balloons.",
+          "answer": "A chipmunk",
+          "acceptable": [
+            "Chipmunk",
+            "Chipmunks"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This familiar farm mammal has a four-chambered stomach and spends hours every day chewing its cud.",
+          "answer": "A cow",
+          "acceptable": [
+            "Cow",
+            "A dairy cow",
+            "Cattle"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Because this smart farm animal lacks working sweat glands, it rolls in cool mud to beat the heat and protect its skin from sunburn.",
+          "answer": "A pig",
+          "acceptable": [
+            "Pig",
+            "A domestic pig"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sporting black ear tufts and a short bobbed tail, this wild cat walks easily across deep winter drifts on wide, fur-covered \"snowshoe\" paws.",
+          "answer": "A lynx",
+          "acceptable": [
+            "Lynx"
+          ]
         }
       ]
     },
@@ -388,6 +805,650 @@
           "acceptable": [
             "swift",
             "a swift"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Every autumn, millions of these orange-and-black insects migrate up to 3,000 miles to spend the winter in the mountain forests of Mexico.",
+          "answer": "A monarch butterfly",
+          "acceptable": [
+            "monarch butterfly",
+            "monarch",
+            "a monarch",
+            "monarchs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Flashing on warm summer evenings, this flying beetle lights up its abdomen through bioluminescence to signal potential mates.",
+          "answer": "A firefly",
+          "acceptable": [
+            "firefly",
+            "lightning bug",
+            "a lightning bug",
+            "fireflies"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a worker returns to the hive with good news, this buzzing insect performs a \"waggle dance\" to point nestmates toward nectar-rich flowers.",
+          "answer": "A honeybee",
+          "acceptable": [
+            "honeybee",
+            "honey bee",
+            "honeybees"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The official state bird of seven U.S. states—more than any other species—its males stand out with bright red plumage and a pointed crest.",
+          "answer": "A cardinal",
+          "acceptable": [
+            "cardinal",
+            "northern cardinal",
+            "a northern cardinal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for its copycat talent, this gray songbird can imitate dozens of other birds' calls—and even car alarms—often singing late into the night.",
+          "answer": "A northern mockingbird",
+          "acceptable": [
+            "northern mockingbird",
+            "mockingbird",
+            "a mockingbird"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Only the females of this buzzing, flying insect bite people and animals, because they need the protein in blood to develop their eggs.",
+          "answer": "A mosquito",
+          "acceptable": [
+            "mosquito",
+            "mosquitoes",
+            "mosquitos"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing about four feet tall with an S-shaped neck and a roughly six-foot wingspan, this patient wading bird stalks fish in shallow water.",
+          "answer": "A great blue heron",
+          "acceptable": [
+            "great blue heron",
+            "blue heron",
+            "heron",
+            "a heron"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Thousands of these speckled songbirds twist and swoop in unison at dusk, forming mesmerizing, cloud-like flocks called murmurations.",
+          "answer": "A starling",
+          "acceptable": [
+            "starling",
+            "European starling",
+            "common starling",
+            "starlings"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Engineer Eiji Nakatsu redesigned the nose of Japan's 500 Series Shinkansen bullet train after this diving bird's tapered beak to stop noisy tunnel booms.",
+          "answer": "A kingfisher",
+          "acceptable": [
+            "kingfisher",
+            "kingfishers"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Males of this tropical seabird inflate a bright red throat pouch like a balloon, and the species can stay aloft over the ocean for up to two months nonstop.",
+          "answer": "A frigatebird",
+          "acceptable": [
+            "frigatebird",
+            "frigate bird",
+            "man-o'-war bird"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sporting pale green wings and long flowing tails, the adults of this giant North American moth have no functional mouths and live only about a week.",
+          "answer": "A luna moth",
+          "acceptable": [
+            "luna moth",
+            "luna moths"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Once sacred to the Maya and Aztec, this shimmering green-and-crimson Central American bird sports long male tail streamers and lends its name to Guatemala's currency.",
+          "answer": "A resplendent quetzal",
+          "acceptable": [
+            "resplendent quetzal",
+            "quetzal",
+            "a quetzal"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a German naturalist, this soaring African scavenger collided with a commercial jet at 37,000 feet in 1973—the highest bird flight ever recorded.",
+          "answer": "A Rüppell's vulture",
+          "acceptable": [
+            "Rüppell's vulture",
+            "Ruppell's vulture",
+            "Rüppell's griffon vulture",
+            "Ruppell's griffon vulture"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This crested, bright-blue backyard songbird sometimes imitates a hawk's scream to scare other birds away from a feeder.",
+          "answer": "A blue jay",
+          "acceptable": [
+            "Blue jay"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This graceful, long-necked waterbird is known for lifelong pair bonds, and its fluffy gray chicks are called cygnets.",
+          "answer": "A swan",
+          "acceptable": [
+            "Swan"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DOGS, CATS & PETS",
+      "tier": 2,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Known for its white coat speckled with black or brown spots, this dog breed famously rides along with firefighters and stars in a Disney movie about 101 of them.",
+          "answer": "Dalmatian",
+          "acceptable": [
+            "A Dalmatian",
+            "Dalmatians"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This tiny, mostly nocturnal rodent pet loves spinning on an exercise wheel at night and stuffing snacks into its stretchy cheek pouches.",
+          "answer": "Hamster",
+          "acceptable": [
+            "A hamster",
+            "Hamsters"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often seen sporting fluffy pom-pom haircuts at dog shows, this curly-coated breed comes in standard, miniature, and toy sizes—and its name comes from a German word for splashing in water.",
+          "answer": "Poodle",
+          "acceptable": [
+            "A poodle",
+            "Poodles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Friendly, eager to please, and coming in black, yellow, or chocolate, this popular water-loving dog breed was originally developed in Newfoundland, Canada.",
+          "answer": "Labrador retriever",
+          "acceptable": [
+            "Labrador",
+            "Lab",
+            "A Labrador retriever",
+            "A Labrador"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite its name, this squeaky, tailless rodent pet isn't a pig at all—it actually comes from the Andes Mountains of South America.",
+          "answer": "Guinea pig",
+          "acceptable": [
+            "A guinea pig",
+            "Cavy",
+            "Guinea pigs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Recognized by its striking blue eyes and darker ears, face, paws, and tail, this talkative cat breed takes its name from the historic kingdom now known as Thailand.",
+          "answer": "Siamese",
+          "acceptable": [
+            "A Siamese",
+            "Siamese cat",
+            "A Siamese cat"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This floppy-eared scent hound inspired the comic strip dog Snoopy and is often hired at airports to sniff out forbidden food in luggage.",
+          "answer": "Beagle",
+          "acceptable": [
+            "A beagle",
+            "Beagles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Queen Elizabeth II famously owned more than 30 of these short-legged, big-eared Welsh herding dogs over the course of her lifetime.",
+          "answer": "Corgi",
+          "acceptable": [
+            "A corgi",
+            "Pembroke Welsh corgi",
+            "Welsh corgi",
+            "Corgis"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Native to Australia, this small, colorful pet member of the parrot family is the most widely kept pet parrot species on Earth and can learn dozens of words.",
+          "answer": "Budgerigar",
+          "acceptable": [
+            "Budgie",
+            "Parakeet",
+            "A budgerigar",
+            "A budgie",
+            "A parakeet"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This velvety-soft South American rodent pet keeps its super-dense fur clean by rolling around in fine volcanic dust instead of taking water baths.",
+          "answer": "Chinchilla",
+          "acceptable": [
+            "A chinchilla",
+            "Chinchillas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed the gentle giant of domestic felines, this shaggy-tailed breed is one of the largest house cats and serves as the official state cat of the Pine Tree State.",
+          "answer": "Maine Coon",
+          "acceptable": [
+            "A Maine Coon",
+            "Maine Coon cat"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Widely ranked as the smartest dog breed, this tireless black-and-white herding dog was bred to round up sheep in the hilly countryside between Scotland and England.",
+          "answer": "Border Collie",
+          "acceptable": [
+            "A Border Collie",
+            "Border Collies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Instead of growing its own permanent armor, this popular crustacean pet tucks its soft body into borrowed empty snail shells and upgrades to bigger ones as it grows.",
+          "answer": "Hermit crab",
+          "acceptable": [
+            "A hermit crab",
+            "Hermit crabs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "With oversized bat-like ears and a compact snout, this city-friendly companion ended the Labrador retriever's 31-year streak as America's most popular dog breed in AKC rankings.",
+          "answer": "French bulldog",
+          "acceptable": [
+            "A French bulldog",
+            "Frenchie",
+            "Frenchies"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Almost always female because the coat-color genes ride on the X chromosome, a domestic cat with distinct patches of white, black, and orange fur is known as this.",
+          "answer": "Calico",
+          "acceptable": [
+            "A calico",
+            "Calico cat",
+            "Tortoiseshell and white"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A domesticated cousin of the polecat, this long, slinky pet has a name derived from a Latin word meaning \"little thief\" because it loves to hide shiny toys and socks.",
+          "answer": "Ferret",
+          "acceptable": [
+            "A ferret",
+            "Ferrets"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Though it looks bald, this wrinkled cat breed—which actually began in Toronto in 1966 rather than Egypt—is covered in a warm, suede-like layer of fine peach fuzz.",
+          "answer": "Sphynx",
+          "acceptable": [
+            "A Sphynx",
+            "Sphynx cat",
+            "Canadian Hairless"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called the \"barkless dog\" because of the unusual shape of its larynx, this ancient African hunting hound makes a rising yodel-like sound known as a \"baroo\" instead.",
+          "answer": "Basenji",
+          "acceptable": [
+            "A Basenji",
+            "Basenjis"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This round-faced cat breed from the British Isles is famous for a cartilage mutation that bends its ears forward and down like a tiny owl's.",
+          "answer": "Scottish Fold",
+          "acceptable": [
+            "A Scottish Fold",
+            "Scottish Fold cat"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This tiny toy spaniel got its French name—meaning \"butterfly\"—from the wide, fringed ears that flare out on either side of its head like insect wings.",
+          "answer": "Papillon",
+          "acceptable": [
+            "A Papillon",
+            "Papillons"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bred in Japan from ordinary carp in brilliant patterns of red, white, gold, and black, these pricey backyard-pond fish can live for decades and even recognize the person feeding them.",
+          "answer": "Koi",
+          "acceptable": [
+            "Koi fish",
+            "Nishikigoi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Native to a small self-governing island in the Irish Sea, this sturdy cat breed is famous for a genetic mutation that leaves many of its kittens completely tailless.",
+          "answer": "Manx",
+          "acceptable": [
+            "A Manx",
+            "Manx cat"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a Siberian herding people who relied on it to pull sleds in sub-zero cold, this fluffy white dog has upturned lips—a famous \"smile\"—that keep drool from freezing into icicles on its face.",
+          "answer": "Samoyed",
+          "acceptable": [
+            "A Samoyed",
+            "Sammy",
+            "Samoyeds"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Considered one of the oldest dog breeds, this slender, silky-eared sighthound appears in ancient Egyptian tomb carvings and was once celebrated as the \"Royal Dog of Egypt.\"",
+          "answer": "Saluki",
+          "acceptable": [
+            "A Saluki",
+            "Salukis",
+            "Persian greyhound"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Long before becoming a popular family pet, this small, wrinkly-faced dog with a flat muzzle and tightly curled tail was pampered as a lapdog for ancient Chinese emperors.",
+          "answer": "Pug",
+          "acceptable": [
+            "A pug",
+            "Pugs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "REPTILES & AMPHIBIANS",
+      "tier": 2,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Also called a polliwog, this swimming, gill-breathing baby frog hatches from jelly-covered eggs before growing legs and absorbing its tail.",
+          "answer": "Tadpole",
+          "acceptable": [
+            "A tadpole",
+            "Polliwog",
+            "A polliwog",
+            "Tadpoles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Stretching up to 18 feet long, this hooded serpent of South and Southeast Asia is the world's longest venomous snake.",
+          "answer": "King cobra",
+          "acceptable": [
+            "A king cobra",
+            "King cobras"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Found across the Americas, this pit viper warns predators to back off by buzzing a stack of hollow, interlocking keratin rings at the tip of its tail.",
+          "answer": "Rattlesnake",
+          "acceptable": [
+            "A rattlesnake",
+            "Rattlesnakes"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Compared with its crocodile cousin, this American reptile has a broader, U-shaped snout, and when its jaws shut you usually can't see its lower fourth tooth sticking out.",
+          "answer": "Alligator",
+          "acceptable": [
+            "An alligator",
+            "American alligator",
+            "Alligators"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike land-dwelling tortoises, these ocean-going reptiles have flipper-like limbs, can't pull their heads into their shells, and crawl onto sandy beaches to lay their eggs.",
+          "answer": "Sea turtle",
+          "acceptable": [
+            "A sea turtle",
+            "Sea turtles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for its booming, cow-like mating call that sounds like \"jug-o-rum,\" this chunky green amphibian is the largest frog native to North America.",
+          "answer": "Bullfrog",
+          "acceptable": [
+            "A bullfrog",
+            "American bullfrog",
+            "Bullfrogs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Instead of using venom, this heavy-bodied snake of Central and South America wraps around its prey and squeezes—and unlike most snakes, it gives birth to live young.",
+          "answer": "Boa constrictor",
+          "acceptable": [
+            "A boa constrictor",
+            "Boa",
+            "Boas"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tiny and neon-bright, these rainforest amphibians warn predators of their toxins—and Indigenous hunters historically coated blowgun weapon tips with secretions from a few species.",
+          "answer": "Poison dart frog",
+          "acceptable": [
+            "A poison dart frog",
+            "Dart frog",
+            "Poison arrow frog",
+            "Poison dart frogs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Covered in bead-like black and orange-pink scales, this slow-moving desert lizard of the American Southwest is one of the very few venomous lizards on Earth.",
+          "answer": "Gila monster",
+          "acceptable": [
+            "A Gila monster",
+            "Gila monsters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This North American reptile gets its name from a hinge on its lower shell—the plastron—that lets it pull inside and snap shut like a protective case.",
+          "answer": "Box turtle",
+          "acceptable": [
+            "A box turtle",
+            "Box turtles"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called the water moccasin, this venomous North American pit viper earned its best-known nickname from the bright white lining it flashes when gaping wide in warning.",
+          "answer": "Cottonmouth",
+          "acceptable": [
+            "A cottonmouth",
+            "Water moccasin",
+            "A water moccasin",
+            "Cottonmouths"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "While reticulated pythons can stretch even longer, this murky-river giant of South America is the heaviest snake on Earth, weighing up to 500 pounds or more.",
+          "answer": "Green anaconda",
+          "acceptable": [
+            "Anaconda",
+            "A green anaconda",
+            "Anacondas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Living in Central and South American rainforests, this tiny green amphibian earns its name from see-through belly skin that reveals its beating heart.",
+          "answer": "Glass frog",
+          "acceptable": [
+            "A glass frog",
+            "Glass frogs"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a bulbous knob at the tip of the male's snout shaped like a traditional Indian clay pot, this endangered crocodilian packs over 100 needle-like teeth into its super-thin jaws for catching fish.",
+          "answer": "Gharial",
+          "acceptable": [
+            "A gharial",
+            "Gavial",
+            "Gharials"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The eastern species of this small, semi-aquatic salamander hatches in water, roams forest floors for years in a bright orange stage called a red eft, and then returns to ponds as an adult.",
+          "answer": "Newt",
+          "acceptable": [
+            "A newt",
+            "Eastern newt",
+            "Newts"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Covered in prickly spikes to deter predators, this Australian desert lizard collects morning dew on its skin and channels the water through tiny grooves straight to its mouth.",
+          "answer": "Thorny devil",
+          "acceptable": [
+            "A thorny devil",
+            "Thorny dragon",
+            "Moloch"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Africa's fastest snake isn't dark on the outside at all—its scales are olive or grayish, and it gets its name from the pitch-dark lining inside its mouth.",
+          "answer": "Black mamba",
+          "acceptable": [
+            "A black mamba",
+            "Black mambas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the \"snot otter\" and \"lasagna lizard\" for its slimy, rippled skin folds, this flat-headed giant hides under rocks in Appalachian streams and is North America's largest salamander.",
+          "answer": "Hellbender",
+          "acceptable": [
+            "A hellbender",
+            "Hellbender salamander",
+            "Snot otter",
+            "Lasagna lizard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Neither a worm nor a snake, this secretive, legless amphibian burrows through tropical soil and forms the third living group of amphibians alongside frogs and salamanders.",
+          "answer": "Caecilian",
+          "acceptable": [
+            "A caecilian",
+            "Caecilians"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Looking almost as flat as a dead leaf on South American riverbeds, this aquatic amphibian incubates its fertilized eggs sealed inside honeycomb-like pockets of skin on the mother's back.",
+          "answer": "Surinam toad",
+          "acceptable": [
+            "A Surinam toad",
+            "Pipa pipa",
+            "Star-fingered toad"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Surpassing the green anaconda in length, this massive Southeast Asian constrictor—named for the net-like pattern across its scales—is the longest snake species on Earth.",
+          "answer": "Reticulated python",
+          "acceptable": [
+            "A reticulated python",
+            "Reticulated pythons"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "When threatened in the deserts of the American Southwest, this plump plant-eating lizard wedges itself into a rock crevice and gulps air to puff up so predators can't yank it out.",
+          "answer": "Chuckwalla",
+          "acceptable": [
+            "A chuckwalla",
+            "Chuckwallas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the \"human fish\" for its pale pinkish skin, this blind cave salamander of Europe's Dinaric Alps can live over 100 years and survive up to a decade without eating.",
+          "answer": "Olm",
+          "acceptable": [
+            "An olm",
+            "Proteus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike its cousin the alligator, whose wide U-shaped snout hides its bottom teeth, this large reptile sports a narrower V-shaped snout with a big fourth lower tooth poking out when its mouth is shut.",
+          "answer": "A crocodile",
+          "acceptable": [
+            "Crocodile",
+            "Crocodiles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Looking like a moist-skinned lizard, this amphibian—once fabled to survive inside fire—can regrow lost tails and entire legs.",
+          "answer": "A salamander",
+          "acceptable": [
+            "Salamander"
           ]
         }
       ]

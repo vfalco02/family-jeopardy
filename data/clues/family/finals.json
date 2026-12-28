@@ -62,6 +62,19 @@
       ]
     },
     {
+      "category": "CANDY COUNTER",
+      "level": "family",
+      "prompt": "In 1922, confectioner Hans Riegel of Bonn, Germany, first molded this chewy fruit treat after trained animals that danced at European street festivals, creating the sweet that built his Haribo empire.",
+      "answer": "Gummy bears",
+      "acceptable": [
+        "Gummi bears",
+        "Gummy bear",
+        "Gummi bear",
+        "Goldbears",
+        "Goldbear"
+      ]
+    },
+    {
       "category": "CHILDREN'S BOOKS",
       "level": "family",
       "prompt": "In this classic novel by Lewis Carroll, a curious girl falls down a rabbit hole into a world of talking cards and a grinning cat.",
@@ -162,6 +175,15 @@
       "prompt": "The largest island on Earth, it is mostly covered in ice and is governed by Denmark.",
       "answer": "Greenland",
       "acceptable": []
+    },
+    {
+      "category": "MAN'S BEST FRIEND",
+      "level": "family",
+      "prompt": "In 1989 an Australian guide-dog breeder crossed two breeds to help a blind woman in Hawaii whose husband had severe allergies, coining this popular blended name that he later said opened a \"Pandora's box.\"",
+      "answer": "Labradoodle",
+      "acceptable": [
+        "Labradoodles"
+      ]
     },
     {
       "category": "OCEAN GIANTS",

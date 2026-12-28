@@ -75,6 +75,108 @@
           "prompt": "Still the highest-grossing stop-motion animated film ever made, this 2000 Aardman comedy follows spirited hen Ginger and fast-talking rooster Rocky hatching a daring escape from Mrs. Tweedy's farm.",
           "answer": "Chicken Run",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After Elsa accidentally traps the kingdom of Arendelle in endless winter, her sister Anna teams up with an ice harvester, a reindeer, and a talking snowman to save the realm.",
+          "answer": "Frozen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Blessed with 70 feet of glowing golden hair, Rapunzel leaves her hidden tower with runaway thief Flynn Rider to witness the kingdom's floating sky lanterns.",
+          "answer": "Tangled",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A kindhearted street thief in Agrabah rubs an ancient brass lamp and unleashes a fast-talking blue Genie voiced by Robin Williams.",
+          "answer": "Aladdin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A quirky family's cross-country road trip to drop their eldest daughter at college turns them into humanity's last hope during a smartphone-triggered robot uprising in this 2021 hit.",
+          "answer": "The Mitchells vs. the Machines",
+          "acceptable": [
+            "The Mitchells vs the Machines"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Based on Neil Gaiman's novella, this eerie stop-motion tale sends a curious girl through a tiny hidden door into an alternate home where everyone has buttons sewn over their eyes.",
+          "answer": "Coraline",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "DreamWorks' sweeping 1998 animated musical retells the story of Moses and earned the Best Original Song Oscar for \"When You Believe.\"",
+          "answer": "The Prince of Egypt",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 2016 Laika stop-motion epic set in ancient Japan, a one-eyed boy strums a magical shamisen that folds flat origami paper into moving warriors and mythical beasts.",
+          "answer": "Kubo and the Two Strings",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Set in Kilkenny, Ireland, in 1650, this Oscar-nominated 2020 Cartoon Saloon film follows a young hunter's daughter who meets a wild girl whose spirit turns into a wolf while she sleeps.",
+          "answer": "Wolfwalkers",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Don Bluth's G-rated 1982 animated debut adapts a Newbery-winning novel about a timid field mouse named Mrs. Brisby seeking help from super-intelligent former lab rats to save her sick son.",
+          "answer": "The Secret of NIMH",
+          "acceptable": [
+            "Secret of NIMH"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 2008 DreamWorks hit, a clumsy noodle-shop bear named Po unexpectedly becomes the Dragon Warrior and studies martial arts alongside the Furious Five.",
+          "answer": "Kung Fu Panda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Though often mistaken for a Tim Burton directorial effort, this 1993 stop-motion hit directed by Henry Selick follows Jack Skellington as he tries to take over Santa's cheerful December holiday.",
+          "answer": "The Nightmare Before Christmas",
+          "acceptable": [
+            "Nightmare Before Christmas",
+            "Tim Burton's The Nightmare Before Christmas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Directed by Don Bluth in 1988, this prehistoric adventure follows Littlefoot, a young Apatosaurus, and pals like Cera and Ducky on their trek to the Great Valley.",
+          "answer": "The Land Before Time",
+          "acceptable": [
+            "Land Before Time"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The very first feature officially produced by Studio Ghibli, this 1986 Hayao Miyazaki adventure follows orphans Pazu and Sheeta as they hunt for a legendary floating city sought by pirates and powered by a glowing blue levitation stone.",
+          "answer": "Castle in the Sky",
+          "acceptable": [
+            "Laputa: Castle in the Sky",
+            "Laputa"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Tom Hanks voices multiple roles aboard a magical steam train headed to the North Pole on Christmas Eve in this 2004 motion-capture movie.",
+          "answer": "The Polar Express",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Selfish young ruler Kuzco gets transformed into a llama by his scheming advisor Yzma in this 2000 Disney comedy.",
+          "answer": "The Emperor's New Groove",
+          "acceptable": []
         }
       ]
     },
@@ -153,6 +255,114 @@
           "acceptable": [
             "Owl House"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Guided by a talking Backpack and a rolled-up Map, this Nickelodeon preschooler paused after every question so young viewers could shout the answer right at the TV.",
+          "answer": "Dora the Explorer",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Armed with a Handy Dandy Notebook and a comfy red Thinking Chair, host Steve solved puzzles left behind by a playful spotted puppy's paw prints on this Nick Jr. favorite.",
+          "answer": "Blue's Clues",
+          "acceptable": [
+            "Blues Clues"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Following globetrotting billionaire Scrooge McDuck and his nephews Huey, Dewey, and Louie, this classic Disney cartoon earned a hit 2017 reboot starring David Tennant.",
+          "answer": "DuckTales",
+          "acceptable": [
+            "Duck Tales"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Mischievous twin brothers lived rent-free inside Boston's fancy Tipton Hotel—much to the dismay of manager Mr. Moseby—on this hit Disney Channel sitcom.",
+          "answer": "The Suite Life of Zack & Cody",
+          "acceptable": [
+            "Suite Life of Zack & Cody",
+            "The Suite Life of Zack and Cody",
+            "Suite Life of Zack and Cody"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "These mismatched San Diego stepbrothers constantly fell into disaster thanks to their prankster little sister on a Nickelodeon sitcom famous for Josh's furious shout of \"Megan!\"",
+          "answer": "Drake & Josh",
+          "acceptable": [
+            "Drake and Josh"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "San Francisco teen Raven Baxter caused nonstop comedic chaos on Disney Channel whenever she tried to stop brief glimpses of the future from her sudden psychic visions.",
+          "answer": "That's So Raven",
+          "acceptable": [
+            "Thats So Raven"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After a mishap inside his parents' ectoplasm-powered portal, 14-year-old Danny Fenton learns to \"go ghost\" and protect Amity Park on this Nickelodeon cartoon.",
+          "answer": "Danny Phantom",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hilary Duff starred as a clumsy middle-schooler navigating crushes and homework—while her snarky animated mini-me spilled her real thoughts—on this 2000s Disney Channel hit.",
+          "answer": "Lizzie McGuire",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running on Disney Channel from 2019 to 2022, this animated adventure sends 13-year-old Anne Boonchuy through a stolen gem-covered music box into a wild marshland filled with talking frogs.",
+          "answer": "Amphibia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Running from 1997 to 2001, this Disney cartoon followed T.J. Detweiler, Spinelli, Vince, Gretchen, Mikey, and Gus through the pint-sized playground politics of Third Street School.",
+          "answer": "Recess",
+          "acceptable": [
+            "Disney's Recess"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Traveling the globe in a high-tech RV called the ComVee while her parents filmed wildlife documentaries, Eliza secretly chatted with animals and her nervous chimp Darwin on this Nickelodeon series.",
+          "answer": "The Wild Thornberrys",
+          "acceptable": [
+            "Wild Thornberrys"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ocean Shores kids Otto, Reggie, Twister, and Sam surfed, skated, and complained about clueless beach tourists called \"shoobies\" on this Nickelodeon animated hit.",
+          "answer": "Rocket Power",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From 1993 to 1995, teams like the Silver Snakes and Purple Parrots listened to a giant talking stone head named Olmec before dodging Temple Guards on this Nickelodeon game show.",
+          "answer": "Legends of the Hidden Temple",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Defending the suburb of Tremorton from monsters while desperately wanting to fit in at high school, mechanical hero Jenny Wakeman—model XJ-9—starred in this 2003–2009 Nickelodeon cartoon.",
+          "answer": "My Life as a Teenage Robot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 2000s Nickelodeon cartoon, 10-year-old Rudy Tabootie steps through a blackboard portal into a world where erased drawings—including his blue pal Snap—come to life.",
+          "answer": "ChalkZone",
+          "acceptable": [
+            "Chalk Zone"
+          ]
         }
       ]
     },
@@ -228,6 +438,115 @@
           "difficulty": 5,
           "prompt": "Netflix's first Oscar-nominated animated feature, this 2019 2D gem sends spoiled postman Jesper to the frozen island town of Smeerensburg, where he sparks the legend of Santa Claus.",
           "answer": "Klaus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Supervillain Gru plots to shrink and steal the Moon—aided by his gibberish-speaking yellow helpers—while unexpectedly adopting three orphan girls named Margo, Edith, and Agnes in this 2010 animated comedy.",
+          "answer": "Despicable Me",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Down to the final one of his nine lives, DreamWorks' swashbuckling orange cat races Goldilocks, the Three Bears, and \"Big\" Jack Horner into the Dark Forest to reach the Wishing Star in this 2022 sequel.",
+          "answer": "Puss in Boots: The Last Wish",
+          "acceptable": [
+            "Puss in Boots 2"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hayao Miyazaki earned his second competitive Oscar for this 2023 Studio Ghibli film, in which a grieving 12-year-old named Mahito follows a talking gray bird into an abandoned tower during the Pacific War.",
+          "answer": "The Boy and the Heron",
+          "acceptable": [
+            "Boy and the Heron",
+            "How Do You Live?"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this 2012 stop-motion film from Laika, a misunderstood 11-year-old who can talk to ghosts must break a 300-year-old witch's curse to save the New England town of Blithe Hollow from seven zombies.",
+          "answer": "ParaNorman",
+          "acceptable": [
+            "Paranorman"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Oscar-nominated, hand-drawn 2014 film from Ireland's Cartoon Saloon follows a boy named Ben and his mute sister Saoirse, who learns she is a selkie—a seal in the ocean and human on land.",
+          "answer": "Song of the Sea",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this 2012 DreamWorks adventure, Jack Frost joins a superhero-style squad featuring Santa Claus, the Easter Bunny, the Tooth Fairy, and the Sandman to stop nightmare-bringer Pitch Black.",
+          "answer": "Rise of the Guardians",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Based on Gabrielle Vincent's children's books, this Oscar-nominated 2012 French-Belgian watercolor film pairs a hungry street-musician bear with an orphaned underground mouse who'd rather paint than become a dentist.",
+          "answer": "Ernest & Celestine",
+          "acceptable": [
+            "Ernest and Celestine",
+            "Ernest et Celestine",
+            "Ernest et Célestine"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Inventor Flint Lockwood accidentally causes cheeseburgers and giant spaghetti tornadoes to rain down on the island town of Swallow Falls in this 2009 animated comedy.",
+          "answer": "Cloudy with a Chance of Meatballs",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Set in 1920s New Orleans, this 2009 Disney animated film follows hardworking chef Tiana after she kisses an enchanted prince and turns green too.",
+          "answer": "The Princess and the Frog",
+          "acceptable": [
+            "Princess and the Frog"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Poppy and Branch are neon-haired, singing, hugging creatures in this colorful 2016 DreamWorks animated musical.",
+          "answer": "Trolls",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A caveman family leaves their shelter for the first time with help from an inventive boy named Guy in this 2013 DreamWorks comedy.",
+          "answer": "The Croods",
+          "acceptable": [
+            "Croods"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Featuring songs by Phil Collins, this 1999 Disney animated movie follows a boy raised by gorillas in the African jungle who meets researcher Jane Porter.",
+          "answer": "Tarzan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Victor accidentally slips a wedding ring onto a skeleton's finger in the woods in this 2005 Tim Burton stop-motion musical.",
+          "answer": "Corpse Bride",
+          "acceptable": [
+            "Tim Burton's Corpse Bride"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "From Ireland's Cartoon Saloon, this hand-drawn 2009 Oscar nominee follows young monk Brendan into a magical forest to help finish an illuminated manuscript.",
+          "answer": "The Secret of Kells",
+          "acceptable": [
+            "Secret of Kells"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Set in a fictional Japanese city where all canines are exiled to Trash Island, this 2018 stop-motion film was directed by Wes Anderson.",
+          "answer": "Isle of Dogs",
           "acceptable": []
         }
       ]
@@ -308,6 +627,100 @@
           "prompt": "Sporting a New York Yankees cap in 'Indiana Jones and the Temple of Doom,' this quick-thinking kid ties wooden blocks to his shoes to drive the getaway car.",
           "answer": "Short Round",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created by Tadashi Hamada in Big Hero 6, this huggable vinyl healthcare robot asks patients to rate their pain on a scale of one to ten before getting a red armored upgrade.",
+          "answer": "Baymax",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In How to Train Your Dragon, young Viking Hiccup crafts a prosthetic tail fin for this rare Night Fury dragon who becomes his fiercely loyal flying partner.",
+          "answer": "Toothless",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Up, this cheerful golden retriever wears a translation collar invented by Charles Muntz, letting him announce \"I have just met you, and I love you\" before getting distracted by squirrels.",
+          "answer": "Dug",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Voiced by Larry the Cable Guy, this rusty tow truck from Radiator Springs is Lightning McQueen's best pal in the Cars films and brags about being the world's best backward driver.",
+          "answer": "Mater",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This sticky-fingered little capuchin monkey accompanies Aladdin through Agrabah and accidentally triggers the Cave of Wonders' collapse by grabbing a forbidden giant ruby.",
+          "answer": "Abu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Serving as the official conscience of a wooden puppet in Disney's 1940 classic Pinocchio, this dapper insect sings \"When You Wish Upon a Star.\"",
+          "answer": "Jiminy Cricket",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Voiced by John Leguizamo, this clumsy, talkative ground sloth teams up with Manny the mammoth and Diego the saber-toothed tiger to return a human baby in Ice Age.",
+          "answer": "Sid",
+          "acceptable": [
+            "Sid the Sloth"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Disney's 2009 film The Princess and the Frog, this gap-toothed Cajun firefly guides Tiana and Naveen through the bayou while pining for the Evening Star he calls Evangeline.",
+          "answer": "Ray",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shaped like a giant fluffy white canine, this Luckdragon rescues young hero Atreyu and flies him across a magical land in the 1984 fantasy film The NeverEnding Story.",
+          "answer": "Falkor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Played by André the Giant in The Princess Bride, this huge, kindhearted henchman loves rhyming games and cheerfully asks, \"Anybody want a peanut?\"",
+          "answer": "Fezzik",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Studio Ghibli's 1989 favorite Kiki's Delivery Service, this sarcastic, talkative black cat joins a young witch as she opens a flying courier business in a seaside town.",
+          "answer": "Jiji",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Grumpy, highly educated, and fiercely skeptical of human folly, this talking pet owl advises the wizard Merlin in Disney's 1963 film The Sword in the Stone.",
+          "answer": "Archimedes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Jim Henson's 1986 film Labyrinth, this tiny, chivalrous terrier knight guards the bridge over the Bog of Eternal Stench while riding a cowardly sheepdog named Ambrosius.",
+          "answer": "Sir Didymus",
+          "acceptable": [
+            "Didymus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Disney's \"The Little Mermaid,\" this fussy red crab serves as King Triton's royal court composer and tries to convince Ariel that life is better beneath the waves.",
+          "answer": "Sebastian",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Voiced by Gilbert Gottfried in Disney's 1992 film Aladdin, Jafar's loud, sarcastic red parrot sidekick shares his name with the villain of Shakespeare's Othello.",
+          "answer": "Iago",
+          "acceptable": []
         }
       ]
     },
@@ -381,6 +794,105 @@
           "prompt": "After falling down a New York manhole right before his dream jazz gig, middle-school band teacher Joe Gardner fights to reunite his spirit with his body in this 2020 Oscar winner.",
           "answer": "Soul",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Two young sea monsters disguise themselves as humans to savor gelato, pasta, and dreams of riding a Vespa in the Italian Riviera village of Portorosso in this 2021 Pixar film.",
+          "answer": "Luca",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Set in Toronto in 2002, this 2022 Pixar film follows 13-year-old Meilin Lee—a huge fan of the boy band 4*Town—who poofs into a giant russet panda whenever her emotions surge.",
+          "answer": "Turning Red",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In a bustling metropolis where fire, water, earth, and air residents try to coexist, fiery shopkeeper Ember Lumen falls for tenderhearted city inspector Wade Ripple in this 2023 Pixar romance.",
+          "answer": "Elemental",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Elf brothers Ian and Barley Lightfoot ride off in a custom van named Guinevere on a 24-hour magical quest to bring back their late father's upper half in this 2020 Pixar adventure.",
+          "answer": "Onward",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Imagining a timeline where the planet-altering asteroid missed Earth, this 2015 Pixar film follows a timid young Apatosaurus named Arlo bonding with a wild human boy called Spot.",
+          "answer": "The Good Dinosaur",
+          "acceptable": [
+            "Good Dinosaur"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Winner of the Oscar for Best Animated Short, this 2018 film—the first Pixar short directed by a woman, Domee Shi—played ahead of Incredibles 2 and features a mother's handmade dumpling coming to life.",
+          "answer": "Bao",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Directed by Daniel Chong as Pixar's 30th feature film, this March 2026 release follows college student Mabel Tanaka transferring her consciousness into a robotic beaver to save a forest glade from a developer mayor.",
+          "answer": "Hoppers",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Pixar's very first short after spinning off from Lucasfilm in 1986, directed by John Lasseter, follows two bouncing desk lamps playing with a ball and introduced the studio's future logo mascot.",
+          "answer": "Luxo Jr.",
+          "acceptable": [
+            "Luxo Jr",
+            "Luxo Junior"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shown ahead of Finding Dory in theaters, this 2016 Oscar-winning short watches a hungry baby shorebird learn to face crashing surf with help from clever hermit crabs.",
+          "answer": "Piper",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Released in June 2025, this Pixar sci-fi comedy blasts an alien-obsessed 11-year-old up to the Communiverse, where intergalactic leaders mistakenly treat him as Earth's ambassador.",
+          "answer": "Elio",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A row of grumpy little blue creatures squeezed onto a telephone wire try to bounce away an awkward, oversized visitor in this 2000 Oscar-winning Pixar short.",
+          "answer": "For the Birds",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "An elderly man plays a dramatic speed-chess match against himself in an autumn park in this 1997 Oscar-winning Pixar short; its star later cameos as the toy restorer who repairs Woody in Toy Story 2.",
+          "answer": "Geri's Game",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Winner of the first Oscar ever awarded to a computer-animated film, this 1988 Pixar short follows a terrified wind-up one-man-band fleeing a destructive baby named Billy.",
+          "answer": "Tin Toy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known for barking \"No capes!\" at superhero clients, this pint-sized fashion designer outfits the Parr family in \"The Incredibles\".",
+          "answer": "Edna Mode",
+          "acceptable": [
+            "Edna"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hidden as an Easter egg in nearly every Pixar film, the yellow-and-white delivery truck belongs to this space-themed arcade and eatery from \"Toy Story\".",
+          "answer": "Pizza Planet",
+          "acceptable": [
+            "Pizza Planet truck"
+          ]
         }
       ]
     },
@@ -460,6 +972,117 @@
           "prompt": "Created by Genndy Tartakovsky, this 2001 Cartoon Network series—revived in 2017—follows a Japanese prince flung into the distant future by the shape-shifting demon Aku.",
           "answer": "Samurai Jack",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Blending 2D, 3D, and live-action backgrounds in the quirky town of Elmore, this Cartoon Network show follows a blue cat and his adopted goldfish brother Darwin, who sprouted legs.",
+          "answer": "The Amazing World of Gumball",
+          "acceptable": [
+            "Amazing World of Gumball",
+            "Gumball"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Based on Marc Brown's books, this PBS Kids favorite ran for 25 seasons following a glasses-wearing aardvark in Elwood City, his little sister D.W., and his best pal Buster Baxter.",
+          "answer": "Arthur",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "On a summer road trip with Grandpa Max and cousin Gwen, a kid discovers the alien Omnitrix wristwatch, which lets him transform into powerful hero forms in this Cartoon Network hit.",
+          "answer": "Ben 10",
+          "acceptable": [
+            "Ben Ten"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Debuting in 1962 as Hanna-Barbera's space-age counterpart to The Flintstones, this sitcom follows a sky-high Orbit City family complete with Rosie the robot maid and Astro the dog.",
+          "answer": "The Jetsons",
+          "acceptable": [
+            "Jetsons"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by Tom Ruegger with Steven Spielberg as executive producer, this 1993 comedy series stars Warner siblings Yakko, Wakko, and Dot bursting out of the studio water tower.",
+          "answer": "Animaniacs",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Living in the desolate town of Nowhere, Kansas, a jumpy pink canine repeatedly saves kind Muriel and grumpy Eustace Bagge from bizarre monsters in this Cartoon Network series.",
+          "answer": "Courage the Cowardly Dog",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Craig McCracken, this 2000s Cartoon Network series follows eight-year-old Mac visiting a towering Victorian mansion where outgrown childhood creations like the mischievous blue Bloo live.",
+          "answer": "Foster's Home for Imaginary Friends",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning four Emmy Awards with its stylish 1992 Dark Deco look, this Gotham City cartoon made history by inventing Harley Quinn before she ever appeared in comics.",
+          "answer": "Batman: The Animated Series",
+          "acceptable": [
+            "Batman TAS",
+            "BTAS"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 1968 Hanna-Barbera Saturday morning classic, 11 outrageous vehicles—including Penelope Pitstop and Dick Dastardly's cheating Mean Machine, numbered 00—compete across North America.",
+          "answer": "Wacky Races",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originally debuting in prime time in 1964 before becoming a Saturday morning staple, this Hanna-Barbera adventure series followed a globe-trotting 11-year-old boy, his scientist father, bodyguard Race Bannon, adopted brother Hadji, and a bulldog named Bandit.",
+          "answer": "Jonny Quest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Premiering on ABC and YTV in 1994, this groundbreaking series about Guardian Bob defending the digital city of Mainframe from viruses like Megabyte and Hexadecimal was TV's first fully computer-animated weekly show.",
+          "answer": "ReBoot",
+          "acceptable": [
+            "Reboot"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First airing on CBS Saturday mornings in 1969, this animated mystery series follows four teenagers and a snack-loving Great Dane who travel in the Mystery Machine to unmask costumed villains.",
+          "answer": "Scooby-Doo, Where Are You!",
+          "acceptable": [
+            "Scooby-Doo",
+            "Scooby Doo",
+            "Scooby-Doo Where Are You"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created as musical animated shorts that aired on ABC between Saturday morning cartoons starting in 1973, this educational series taught math, grammar, and civics with hits like \"Conjunction Junction\" and \"I'm Just a Bill.\"",
+          "answer": "Schoolhouse Rock!",
+          "acceptable": [
+            "Schoolhouse Rock"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Grizz, Panda, and Ice Bear travel around the San Francisco Bay Area in a \"bear stack\" in this Cartoon Network series.",
+          "answer": "We Bare Bears",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shouting \"Gotta blast!,\" this boy genius with a swirling brown pompadour invents wild gadgets alongside his robot dog Goddard in a Nickelodeon hit.",
+          "answer": "Jimmy Neutron",
+          "acceptable": [
+            "The Adventures of Jimmy Neutron, Boy Genius",
+            "The Adventures of Jimmy Neutron"
+          ]
         }
       ]
     },
@@ -570,6 +1193,317 @@
           "difficulty": 5,
           "prompt": "Elijah Wood voices Wirt, a shy teen wandering the autumn woods of the Unknown with his frog-carrying little brother Greg, in this 10-episode 2014 Cartoon Network miniseries.",
           "answer": "Over the Garden Wall",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Clad in a blue sailor suit with a bow tie, this short-tempered Disney waterfowl debuted in 1934's \"The Wise Little Hen\" and is uncle to Huey, Dewey, and Louie.",
+          "answer": "Donald Duck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First appearing in 1937's \"Porky's Duck Hunt,\" this lisping black Looney Tunes waterfowl often declares, \"You're despicable!\"",
+          "answer": "Daffy Duck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wearing a green tie and porkpie hat, this Hanna-Barbera resident of Jellystone Park tries to swipe \"pic-a-nic\" baskets with his pal Boo-Boo.",
+          "answer": "Yogi Bear",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Hailing from Frostbite Falls, Minnesota, a flying squirrel and a dimwitted moose constantly foil spies Boris Badenov and Natasha Fatale on this classic 1960s cartoon.",
+          "answer": "Rocky and Bullwinkle",
+          "acceptable": [
+            "The Adventures of Rocky and Bullwinkle",
+            "The Rocky and Bullwinkle Show",
+            "The Bullwinkle Show",
+            "Rocky & Bullwinkle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting in the 1919 silent short \"Feline Follies,\" this mischievous black-and-white kitty became a cartoon pioneer and later carried a yellow Magic Bag of Tricks.",
+          "answer": "Felix the Cat",
+          "acceptable": [
+            "Felix"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "These inventive stepbrothers spend summer vacation building wild backyard contraptions while their sister Candace tries to bust them and their pet platypus battles Dr. Doofenshmirtz.",
+          "answer": "Phineas and Ferb",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally voiced by Don Adams, this bumbling cyborg detective deploys bionic tools from his hat and trench coat while his clever niece Penny and dog Brain secretly crack each case.",
+          "answer": "Inspector Gadget",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created by Walt Disney and Ub Iwerks in 1927 before Mickey Mouse, this long-eared toon was traded back to Disney from NBCUniversal in 2006 in exchange for sportscaster Al Michaels.",
+          "answer": "Oswald the Lucky Rabbit",
+          "acceptable": [
+            "Oswald"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sporting a Roman-style helmet and sneakers, this soft-spoken Looney Tunes alien keeps trying to blow up Earth with his Illudium Q-36 Explosive Space Modulator because it blocks his view of Venus.",
+          "answer": "Marvin the Martian",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting in 1914 inside Winsor McCay's live vaudeville act, this groundbreaking cartoon short starred a playful sauropod who even appeared to eat a pumpkin tossed from the stage.",
+          "answer": "Gertie the Dinosaur",
+          "acceptable": [
+            "Gertie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After MGM closed its animation unit in 1957, the two animators who created Tom and Jerry launched this powerhouse TV studio behind \"The Flintstones,\" \"The Jetsons,\" and \"The Smurfs.\"",
+          "answer": "Hanna-Barbera",
+          "acceptable": [
+            "Hanna-Barbera Productions",
+            "Hanna Barbera"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as \"The Man of a Thousand Voices,\" this legendary actor brought Bugs Bunny, Daffy Duck, Porky Pig, Tweety, Sylvester, and Barney Rubble to life.",
+          "answer": "Mel Blanc",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Wearing a tall hat and vest, this clumsy Disney dog is famous for saying \"Gawrsh!\" and letting out a comical holler.",
+          "answer": "Goofy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This stuttering Looney Tunes pig closes out classic cartoons by popping out of a drum and saying, \"Th-th-th-that's all, folks!\"",
+          "answer": "Porky Pig",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mickey Mouse whistled at a riverboat helm in this 1928 Disney short, one of the earliest cartoons with synchronized sound.",
+          "answer": "Steamboat Willie",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CRITTER CINEMA",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This 1994 Disney classic follows a young cub who flees Pride Rock after a tragedy before returning years later to reclaim the throne from his scheming uncle.",
+          "answer": "The Lion King",
+          "acceptable": [
+            "Lion King"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 1942 Disney animated favorite, a wide-eyed young deer grows up in the forest alongside a bunny pal named Thumper and a shy skunk named Flower.",
+          "answer": "Bambi",
+          "acceptable": [
+            "Disney's Bambi"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Teased for his oversized ears, a baby circus elephant learns he can actually soar above the big top in this beloved 1941 animated film.",
+          "answer": "Dumbo",
+          "acceptable": [
+            "Disney's Dumbo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Canine parents Pongo and Perdita dash across London to rescue their kidnapped spotted puppies from fur-obsessed Cruella de Vil in this 1961 Disney hit.",
+          "answer": "101 Dalmatians",
+          "acceptable": [
+            "One Hundred and One Dalmatians",
+            "A Hundred and One Dalmatians"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A laid-back bear named Baloo teaches a boy raised by wolves about \"The Bare Necessities\" in this 1967 Disney musical, later remade in 2016.",
+          "answer": "The Jungle Book",
+          "acceptable": [
+            "Jungle Book"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A pampered cocker spaniel and a street-smart mutt famously share a single strand of spaghetti behind Tony's restaurant in this 1955 Disney romance.",
+          "answer": "Lady and the Tramp",
+          "acceptable": [
+            "Disney's Lady and the Tramp"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Max the terrier and a tough white bunny named Snowball headline this 2016 Illumination comedy revealing what household animals really do once owners leave for work.",
+          "answer": "The Secret Life of Pets",
+          "acceptable": [
+            "Secret Life of Pets"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "An inventive misfit ant named Flik hires a circus troupe of insects to stand up to bullying grasshoppers led by Hopper in this 1998 Pixar movie.",
+          "answer": "A Bug's Life",
+          "acceptable": [
+            "Bug's Life"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born without a singing voice, an emperor penguin named Mumble wins over his icy colony by tap-dancing instead in this 2006 Oscar-winning animated hit.",
+          "answer": "Happy Feet",
+          "acceptable": [
+            "Happy Feet movie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Adopted by Farmer Hoggett, a polite little pig proves he can herd sheep just as skillfully as any border collie in this heartwarming 1995 family film.",
+          "answer": "Babe",
+          "acceptable": [
+            "Babe: The Gallant Pig"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Parisian mama cat Duchess and her three kittens team up with jazz-loving alley cat Thomas O'Malley to get back home in this 1970 Disney musical.",
+          "answer": "The Aristocats",
+          "acceptable": [
+            "Aristocats"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A domesticated Spix's macaw named Blu travels from Minnesota to Brazil to meet Jewel, the last female of his species, in this colorful 2011 animated film.",
+          "answer": "Rio",
+          "acceptable": [
+            "Blue Sky's Rio"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Directed by Gore Verbinski, this Oscar-winning 2011 animated Western follows a theatrical pet chameleon who accidentally becomes sheriff of a thirsty desert town called Dirt.",
+          "answer": "Rango",
+          "acceptable": [
+            "Rango 2011"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this tearjerking 1993 family drama, a troubled boy named Jesse helps a captive orca leap over a rock breakwater wall to escape back to the ocean.",
+          "answer": "Free Willy",
+          "acceptable": [
+            "Free Willy 1993"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A slick wolf, a grumpy snake, a piranha, a shark, and a hacker tarantula try turning over a new leaf in this stylized 2022 DreamWorks heist comedy.",
+          "answer": "The Bad Guys",
+          "acceptable": [
+            "Bad Guys"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Based on Roald Dahl's novel, this 2009 stop-motion gem pits a dapper midnight chicken thief against cruel farmers Boggis, Bunce, and Bean.",
+          "answer": "Fantastic Mr. Fox",
+          "acceptable": [
+            "Roald Dahl's Fantastic Mr. Fox"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inspired by a true Florida rescue story, this 2011 film stars Winter, a bottlenose dolphin fitted with a pioneering prosthetic tail fluke at Clearwater Marine Aquarium.",
+          "answer": "Dolphin Tale",
+          "acceptable": [
+            "Dolphin Tale 2011"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Directed by Don Bluth, this 1986 animated classic follows young immigrant mouse Fievel Mousekewitz searching New York City after getting separated from his family.",
+          "answer": "An American Tail",
+          "acceptable": [
+            "American Tail"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Loosely inspired by the real 1925 sled-dog serum run to Nome, Alaska, this 1995 animated adventure casts its heroic lead as a half-wolf outcast carrying diphtheria medicine.",
+          "answer": "Balto",
+          "acceptable": [
+            "Balto 1995"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Matt Damon provides the inner narration for a wild Kiger mustang fighting to stay free across the Old West in this 2002 DreamWorks animated feature.",
+          "answer": "Spirit: Stallion of the Cimarron",
+          "acceptable": [
+            "Spirit",
+            "Spirit: Stallion of the Cimarron"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This dialogue-free Latvian animated movie following a solitary dark cat surviving a great flood aboard a sailboat won Latvia's first-ever Oscar in 2025.",
+          "answer": "Flow",
+          "acceptable": [
+            "Straume"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 1993 Disney adventure, two dogs named Shadow and Chance trek across the rugged Sierra Nevada alongside a sarcastic Himalayan cat named Sassy to find their owners.",
+          "answer": "Homeward Bound: The Incredible Journey",
+          "acceptable": [
+            "Homeward Bound",
+            "The Incredible Journey"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this 1977 Disney classic, two mice from an international aid society inside the U.N. building—timid janitor Bernard and glamorous agent Miss Bianca—venture to Devil's Bayou to save an orphan girl named Penny.",
+          "answer": "The Rescuers",
+          "acceptable": [
+            "Rescuers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this 1997 family comedy, a stray golden retriever wins over a 12-year-old boy—and a whole town—by sinking hoops for a middle school basketball team.",
+          "answer": "Air Bud",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 2007 animated comedy, a rebellious honeybee named Barry B. Benson sues the human race for stealing honey.",
+          "answer": "Bee Movie",
           "acceptable": []
         }
       ]
@@ -682,6 +1616,116 @@
           "answer": "The Milano",
           "acceptable": [
             "Milano"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In *Avengers: Endgame*, young Morgan Stark measures her affection for her dad Tony with this heartwarming quote that instantly became one of the MCU's biggest tearjerkers.",
+          "answer": "I love you 3000",
+          "acceptable": [
+            "I love you three thousand"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built inside a cave out of scrap parts, this glowing circular device keeps deadly shrapnel out of Tony Stark's heart while powering his Iron Man suits.",
+          "answer": "Arc reactor",
+          "acceptable": [
+            "the Arc reactor",
+            "arc-reactor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This sleek Avengers vertical-takeoff aircraft carries the team into battle—and famously flies Hulk straight off Earth at the end of *Avengers: Age of Ultron*.",
+          "answer": "Quinjet",
+          "acceptable": [
+            "the Quinjet"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This blue-skinned Ravager guides his glowing red arrow with a whistle—and hilariously declares \"I'm Mary Poppins, y'all!\" while floating down in *Guardians of the Galaxy Vol. 2*.",
+          "answer": "Yondu",
+          "acceptable": [
+            "Yondu Udonta"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Played by Michael Peña in the *Ant-Man* movies, this cheerful ex-con steals the show with frantic, lightning-fast stories where every other character lip-syncs in his voice.",
+          "answer": "Luis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stored in glowing red and blue vials in the *Ant-Man* films, these subatomic discoveries alter the space between atoms to shrink heroes to bug size—or swell them into giants.",
+          "answer": "Pym Particles",
+          "acceptable": [
+            "Pym particle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Guarded by the peacekeeping Nova Corps, this futuristic planet is where the Guardians of the Galaxy first unite to protect the Power Stone in their 2014 movie.",
+          "answer": "Xandar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Played by Ben Kingsley in *Iron Man 3* and *Shang-Chi*, this bumbling British actor was hired to impersonate a feared warlord known as the Mandarin.",
+          "answer": "Trevor Slattery",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the opening minutes of 2014's *Guardians of the Galaxy*, Peter Quill dances to \"Come and Get Your Love\" through the flooded ruins of this planet before grabbing the Orb.",
+          "answer": "Morag",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Modeled after China's mythological Dijiang, this plump, faceless creature with six legs and four wings leads the heroes through a bamboo maze in *Shang-Chi and the Legend of the Ten Rings*.",
+          "answer": "Morris",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Exposed in *Captain America: The Winter Soldier*, this Hydra-hijacked operation planned to launch three armed Helicarriers into orbit to eliminate millions of predicted future threats.",
+          "answer": "Project Insight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 2016's \"Doctor Strange\", the injured neurosurgeon travels to Kathmandu, Nepal, to seek healing at this hidden compound where the Ancient One trains sorcerers.",
+          "answer": "Kamar-Taj",
+          "acceptable": [
+            "Kamar Taj"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Released in 2019, this three-hour finale to Marvel's Infinity Saga sends surviving heroes on a \"time heist\" before opening dozens of glowing portals for a final battle against Thanos.",
+          "answer": "Avengers: Endgame",
+          "acceptable": [
+            "Endgame"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In the Marvel Cinematic Universe, Thanos hunts down six colorful cosmic gems—Space, Mind, Reality, Power, Time, and Soul—known collectively as these.",
+          "answer": "The Infinity Stones",
+          "acceptable": [
+            "Infinity Stones"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Steve Rogers's World War II best friend Bucky Barnes is brainwashed and given a cybernetic metal arm as this titular assassin.",
+          "answer": "The Winter Soldier",
+          "acceptable": [
+            "Winter Soldier",
+            "Bucky Barnes"
           ]
         }
       ]
@@ -799,6 +1843,346 @@
           "prompt": "Once concealed in the Himalayas and later relocated to the Blue Area of the Moon, this advanced Marvel Comics city serves as the royal capital of Black Bolt and the Inhumans.",
           "answer": "Attilan",
           "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known off duty as Ororo Munroe, this regal X-Men leader commands the weather itself—summoning howling winds, rainstorms, and crackling bolts of lightning.",
+          "answer": "Storm",
+          "acceptable": [
+            "Ororo Munroe"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Debuting in 1961 to launch the modern Marvel Age of Comics, this \"First Family\" unites Mister Fantastic, Invisible Woman, Human Torch, and the Thing.",
+          "answer": "Fantastic Four",
+          "acceptable": [
+            "The Fantastic Four"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Jersey City teenager and superfan Kamala Khan debuted in 2013 comics as this polymorphic hero who shouts \"Embiggen!\" while growing giant fists.",
+          "answer": "Ms. Marvel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inside the X-Mansion, the X-Men sharpen their teamwork inside this high-tech holographic training chamber filled with sudden traps and simulated foes.",
+          "answer": "Danger Room",
+          "acceptable": [
+            "The Danger Room"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sworn never to interfere—yet constantly breaking his vow—this giant bald alien watcher observes Earth from the Blue Area of the Moon and goes by this four-letter first name.",
+          "answer": "Uatu",
+          "acceptable": [
+            "Uatu the Watcher"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed \"The King,\" this legendary artist pioneered the crackling energy dots known as \"Kirby Krackle\" and co-created Captain America, the X-Men, and Black Panther.",
+          "answer": "Jack Kirby",
+          "acceptable": [
+            "Kirby"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Hidden beneath Xavier's mansion, this spherical chamber amplifies Professor X's telepathy so he can detect the minds of mutants all around the globe.",
+          "answer": "Cerebro",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First printed in a 1983 Captain Britain story, this \"Earth-\" designation names Marvel's main comic-book continuity—and was also claimed for the MCU's primary universe in Doctor Strange in the Multiverse of Madness.",
+          "answer": "Earth-616",
+          "acceptable": [
+            "616",
+            "Earth 616"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To save his peaceful homeworld Zenn-La from Galactus, Norrin Radd became this gleaming cosmic herald who rides through the stars on a flying board.",
+          "answer": "Silver Surfer",
+          "acceptable": [
+            "The Silver Surfer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Working with Stan Lee in the early 1960s, this famously private Marvel artist co-created both Spider-Man and Doctor Strange, defining the surreal look of the Mystic Arts.",
+          "answer": "Steve Ditko",
+          "acceptable": [
+            "Ditko"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Midtown Manhattan at 42nd Street and Madison Avenue stands this skyscraper that serves as the longtime home, lab, and headquarters of the Fantastic Four.",
+          "answer": "The Baxter Building",
+          "acceptable": [
+            "Baxter Building"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Professor X founded this mutant superhero team whose members include Wolverine, Storm, and Jean Grey.",
+          "answer": "The X-Men",
+          "acceptable": [
+            "X-Men"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This black alien symbiote famously bonds with Eddie Brock to become one of Spider-Man's fiercest rivals.",
+          "answer": "Venom",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Norman Osborn flies on a glider and tosses pumpkin bombs as this colorful Spider-Man archvillain.",
+          "answer": "Green Goblin",
+          "acceptable": [
+            "The Green Goblin"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Former U.S. Air Force pilot Carol Danvers gains cosmic energy powers and takes on this high-ranking superhero title.",
+          "answer": "Captain Marvel",
+          "acceptable": [
+            "Carol Danvers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MOVIE MAGIC & FX",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Filmmakers shoot actors in front of this solid, emerald-colored studio backdrop so computers can digitally swap in oceans, castles, or outer space behind them.",
+          "answer": "Green screen",
+          "acceptable": [
+            "green-screen",
+            "a green screen"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When a movie hero leaps off a rooftop or dives from an exploding car, a trained performer with this two-word job steps in to keep the star safe.",
+          "answer": "Stunt double",
+          "acceptable": [
+            "stunt performer",
+            "stuntman",
+            "stuntwoman"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Movie dinosaurs, flying dragons, and alien cities built entirely inside a computer are known by this three-letter abbreviation.",
+          "answer": "CGI",
+          "acceptable": [
+            "computer-generated imagery",
+            "computer generated imagery"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Movies like *The Nightmare Before Christmas* use this painstaking animation technique, moving puppets a tiny fraction of an inch between each camera snapshot.",
+          "answer": "Stop-motion",
+          "acceptable": [
+            "stop motion",
+            "stop-motion animation",
+            "stop motion animation"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Snapped shut right before a director shouts \"Action!\", this striped, hinged black-and-white slate helps editors line up the picture with the sound.",
+          "answer": "Clapperboard",
+          "acceptable": [
+            "clapboard",
+            "slate",
+            "film slate"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Andy Serkis wore a dotted bodysuit and face sensors to turn his real-life acting into digital characters like Gollum and Caesar through this two-word technology.",
+          "answer": "Motion capture",
+          "acceptable": [
+            "mocap",
+            "performance capture"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before computers did all the heavy lifting, crews built Hogwarts Castle and the Death Star as detailed, shrunk-down sets called these, then filmed them up close.",
+          "answer": "Miniatures",
+          "acceptable": [
+            "miniature models",
+            "scale models"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shooting hundreds of frames per second and playing them back at normal speed creates this stretched-out effect, perfect for dodging arrows or watching water splash.",
+          "answer": "Slow motion",
+          "acceptable": [
+            "slo-mo",
+            "slow-mo",
+            "slomo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "To make spaceships and confetti appear to pop off the theater screen, audiences wear a special pair of these, once famously built with one red lens and one blue lens.",
+          "answer": "3D glasses",
+          "acceptable": [
+            "anaglyph glasses",
+            "3-D glasses"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named after a Universal Studios sound pioneer, this behind-the-scenes craft mimics everyday noises using props—like snapping celery for crunching bones or clacking coconuts for hooves.",
+          "answer": "Foley",
+          "acceptable": [
+            "Foley art",
+            "Foley sound"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Without shrinking any actors, *The Lord of the Rings* made hobbits look tiny beside Gandalf by seating them at carefully planned distances from the lens—an illusion called this.",
+          "answer": "Forced perspective",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "George Lucas founded this legendary visual effects company, known as ILM for short, in May 1975 to bring the spaceships of *Star Wars* to life.",
+          "answer": "Industrial Light & Magic",
+          "acceptable": [
+            "ILM"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The opposite of digital CGI, this two-word term describes physical tricks performed live on set—such as real rain towers, foam boulders, and collapsing bridges.",
+          "answer": "Practical effects",
+          "acceptable": [
+            "physical effects",
+            "in-camera effects"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Animator Will Vinton coined and trademarked this catchy portmanteau word in 1978 for stop-motion films sculpted from modeling clay.",
+          "answer": "Claymation",
+          "acceptable": [
+            "clay animation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally recorded in 1951 for the film *Distant Drums*, this instantly recognizable, dramatic stock shriek has been slipped as an inside joke into hundreds of movies, from *Star Wars* to *Toy Story*.",
+          "answer": "Wilhelm scream",
+          "acceptable": [
+            "the Wilhelm scream"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Long before green-screen backgrounds, artists painted hyper-realistic castles, canyons, or alien skies directly onto glass panels or film frames to create this seamless two-word illusion.",
+          "answer": "Matte painting",
+          "acceptable": [
+            "matte paintings",
+            "glass shot"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Made famous in Alfred Hitchcock's *Vertigo* thanks to cameraman Irmin Roberts, this dizzying shot moves the camera backward while zooming the lens in so the background stretches wildly.",
+          "answer": "Dolly zoom",
+          "acceptable": [
+            "Vertigo effect",
+            "zolly",
+            "contra-zoom",
+            "Hitchcock shot"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Max Fleischer invented this frame-by-frame tracing technique in 1914; decades later it helped animate Disney's *Snow White* and turn wooden *Star Wars* props into glowing energy blades.",
+          "answer": "Rotoscoping",
+          "acceptable": [
+            "rotoscope"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In classic Hollywood car scenes, actors steered inside a stationary prop vehicle while pre-filmed highway footage played on a translucent backdrop behind them using this two-word trick.",
+          "answer": "Rear projection",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This French stage magician turned silent-film pioneer invented early trick photography and famously launched a rocket straight into the eye of the Moon in 1902.",
+          "answer": "Georges Méliès",
+          "acceptable": [
+            "Georges Melies",
+            "Melies",
+            "Méliès"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Japanese roboticist Masahiro Mori coined this two-word term in 1970 for the eerie feeling viewers get when lifelike CGI humans—like those in *The Polar Express*—look *almost* real.",
+          "answer": "Uncanny valley",
+          "acceptable": [
+            "the uncanny valley"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This four-time Oscar-winning sound designer created the beeps of R2-D2, the voice of *WALL-E*, and *Star Wars*' famous humming energy blades using a TV picture tube and a projector motor.",
+          "answer": "Ben Burtt",
+          "acceptable": [
+            "Burtt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented by Garrett Brown, this gyroscopic camera rig glided smoothly up the *Rocky* steps and crawled through California redwoods to film the speeder-bike chase in *Return of the Jedi*.",
+          "answer": "Steadicam",
+          "acceptable": [
+            "Steadycam"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Using a painstaking stop-motion process he called Dynamation, this visual effects legend took four and a half months to animate seven sword-fighting skeletons for 1963's *Jason and the Argonauts*.",
+          "answer": "Ray Harryhausen",
+          "acceptable": [
+            "Harryhausen"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Popularized by The Matrix, this visual effect appears to freeze a moment in midair while the camera sweeps smoothly around the action.",
+          "answer": "Bullet time",
+          "acceptable": [
+            "Bullet-time"
+          ]
         }
       ]
     },
@@ -876,6 +2260,126 @@
           "difficulty": 5,
           "prompt": "In Alan Rickman's feature film debut, this suave German mastermind poses as a terrorist at Los Angeles's Nakatomi Plaza to steal $640 million in bearer bonds.",
           "answer": "Hans Gruber",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Half-woman, half-octopus, this purple sea witch in The Little Mermaid strikes a deal with Ariel, trading human legs for the princess's singing voice.",
+          "answer": "Ursula",
+          "acceptable": [
+            "Ursula the Sea Witch"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Equipped with flying monkeys, green skin, and a broomstick, this Oz antagonist melts into a puddle when Dorothy throws a bucket of water at her in 1939's The Wizard of Oz.",
+          "answer": "The Wicked Witch of the West",
+          "acceptable": [
+            "Wicked Witch of the West",
+            "Wicked Witch"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Missing his left hand to a ticking crocodile in Disney's Peter Pan, this flamboyant Neverland pirate relies on Mr. Smee and vows revenge against the boy who never grew up.",
+          "answer": "Captain Hook",
+          "acceptable": [
+            "Hook",
+            "Captain James Hook"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This short-statured ruler of the spotless kingdom of Duloc exiles fairy tale creatures to Shrek's swamp and orders a Magic Mirror to help him choose a princess bride.",
+          "answer": "Lord Farquaad",
+          "acceptable": [
+            "Farquaad",
+            "Lord Maximus Farquaad"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Smelling sweetly of strawberries on the outside, this plush pink bear secretly rules Sunnyside Daycare like a prison warden in Toy Story 3.",
+          "answer": "Lotso",
+          "acceptable": [
+            "Lots-o'-Huggin' Bear",
+            "Lotso Huggin' Bear",
+            "Lotso Bear"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ruling Narnia in The Lion, the Witch and the Wardrobe, this icy sorceress locks the land in perpetual winter without Christmas and bribes Edmund Pevensie with enchanted Turkish Delight.",
+          "answer": "The White Witch",
+          "acceptable": [
+            "White Witch",
+            "Jadis",
+            "Jadis the White Witch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A former champion hammer thrower played by Pam Ferris in 1996's Matilda, this cruel Crunchem Hall headmistress locks misbehaving students inside a cramped closet called the Chokey.",
+          "answer": "Miss Trunchbull",
+          "acceptable": [
+            "Agatha Trunchbull",
+            "Ms. Trunchbull",
+            "Trunchbull"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dressed in pink cardigans inside an office lined with kitten plates, this tyrannical Ministry of Magic official takes over Hogwarts and forces students to write lines in the fifth Harry Potter film.",
+          "answer": "Dolores Umbridge",
+          "acceptable": [
+            "Umbridge",
+            "Professor Umbridge"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Voiced by Ken Page in The Nightmare Before Christmas, this gambling-obsessed bogeyman beneath Halloween Town is really a swarm of bugs packed inside a stitched burlap sack.",
+          "answer": "Oogie Boogie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Marty McFly's bullying rival in Hill Valley, this Back to the Future troublemaker uses a stolen sports almanac from 2015 to turn an alternate 1985 into his personal empire.",
+          "answer": "Biff Tannen",
+          "acceptable": [
+            "Biff"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Played by Christopher Lloyd in 1988's Who Framed Roger Rabbit, this sinister magistrate invents a toxic chemical bath called the Dip to wipe out Toons and flatten Toontown.",
+          "answer": "Judge Doom",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Towering and winged, this demonic ruler of the night summons spirits from graves to Modest Mussorgsky's \"Night on Bald Mountain\" in Disney's 1940 film Fantasia.",
+          "answer": "Chernabog",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Voiced by Vincent Price in Disney's 1986 film The Great Mouse Detective, this theatrical \"Napoleon of Crime\" flies into a rage whenever anyone dares call him a certain larger rodent instead of a mouse.",
+          "answer": "Professor Ratigan",
+          "acceptable": [
+            "Ratigan"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Disney's Beauty and the Beast, this vain hunter sings that as a grown man he eats five dozen eggs so he's \"roughly the size of a barge.\"",
+          "answer": "Gaston",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This scheming royal vizier of Agrabah plots to overthrow the Sultan and steal a magic lamp, aided by his loudmouthed parrot, Iago.",
+          "answer": "Jafar",
           "acceptable": []
         }
       ]
@@ -964,6 +2468,111 @@
           "prompt": "Set between the gleaming city of Piltover and its gritty undercity Zaun, this Netflix animated series adapted from 'League of Legends' won the Emmy for Outstanding Animated Program twice, in 2022 and 2025.",
           "answer": "Arcane",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 2018 Steven Spielberg sci-fi adventure, teenager Wade Watts hunts for a hidden Easter egg inside a sprawling virtual reality universe called the OASIS.",
+          "answer": "Ready Player One",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ryan Reynolds stars in this 2021 action comedy as a cheerful, blue-shirted bank teller who discovers he is actually a background NPC inside an open-world video game.",
+          "answer": "Free Guy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Based on a classic 1986 arcade game, this 2018 Dwayne Johnson blockbuster pits him alongside George, a mutated albino gorilla, against a giant crocodile and wolf.",
+          "answer": "Rampage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this groundbreaking 1982 Disney sci-fi film, programmer Kevin Flynn gets pulled inside a computer mainframe and forced to race glowing light cycles.",
+          "answer": "Tron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this 2001 blockbuster adapted from a hit action-adventure game series, Angelina Jolie portrays a globetrotting British archaeologist racing the Illuminati for an ancient relic.",
+          "answer": "Lara Croft: Tomb Raider",
+          "acceptable": [
+            "Tomb Raider"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famed for its pumping techno theme song, this 1995 martial arts film sends fighters Liu Kang and Sonya Blade to battle sorcerer Shang Tsung in an otherworldly tournament.",
+          "answer": "Mortal Kombat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Directed by Duncan Jones, this 2016 fantasy epic brings Blizzard's realm of Azeroth to life as human knights of Stormwind clash with orc warriors of the Horde.",
+          "answer": "Warcraft",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Matthew Broderick's teen hacker nearly triggers World War III in this 1983 thriller until the computer Joshua learns from tic-tac-toe that \"the only winning move is not to play.\"",
+          "answer": "WarGames",
+          "acceptable": [
+            "War Games"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this 2010 Disney fantasy adventure starring Jake Gyllenhaal as Dastan, the hero guards a mystical Dagger of Time that can rewind recent events.",
+          "answer": "Prince of Persia: The Sands of Time",
+          "acceptable": [
+            "Prince of Persia"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This 1994 Capcom adaptation cast Jean-Claude Van Damme as Colonel Guile and featured Raúl Juliá's memorable final theatrical film role as villain M. Bison.",
+          "answer": "Street Fighter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Remembered for the boast \"I love the Power Glove. It's so bad,\" this 1989 Fred Savage road-trip movie treated U.S. kids to an early sneak peek of Super Mario Bros. 3.",
+          "answer": "The Wizard",
+          "acceptable": [
+            "Wizard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this 1984 sci-fi adventure, teenager Alex Rogan beats the high score on an arcade cabinet—only to learn it was a secret test to recruit pilots for the Rylan Star League.",
+          "answer": "The Last Starfighter",
+          "acceptable": [
+            "Last Starfighter"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Directed by series creator Hironobu Sakaguchi, this ambitious 2001 sci-fi feature pioneered photorealistic CGI humans on screen even though it struggled at the box office.",
+          "answer": "Final Fantasy: The Spirits Within",
+          "acceptable": [
+            "The Spirits Within",
+            "Final Fantasy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this 2016 film based on a stealth-action game series, Michael Fassbender uses a giant robotic arm called the Animus to relive the memories of his 15th-century Spanish ancestor.",
+          "answer": "Assassin's Creed",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leaving Litwak's Arcade via a newly plugged-in Wi-Fi router, two best friends surf the web to find a replacement Sugar Rush steering wheel in this 2018 Disney sequel.",
+          "answer": "Ralph Breaks the Internet",
+          "acceptable": [
+            "Wreck-It Ralph 2"
+          ]
         }
       ]
     }
