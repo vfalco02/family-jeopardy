@@ -100,6 +100,158 @@
             "tuatara",
             "a tuatara"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nicknamed \"sea cows,\" these gentle Florida marine mammals steer with paddle-shaped tails and replace worn molars on a continuous conveyor belt.",
+          "answer": "The manatee",
+          "acceptable": [
+            "Manatee",
+            "A manatee",
+            "Manatees"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This plump, flightless pigeon relative native to Mauritius went extinct in the late 1600s after sailors and introduced animals arrived on the island.",
+          "answer": "The dodo",
+          "acceptable": [
+            "Dodo",
+            "A dodo",
+            "Dodo bird",
+            "The dodo bird"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1932, the Australian military actually deployed machine guns against thousands of these giant flightless birds in a bizarre wildlife \"war\" they failed to win.",
+          "answer": "The emu",
+          "acceptable": [
+            "Emu",
+            "An emu",
+            "Emus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Voted the \"world's ugliest animal\" in 2013, this deep-sea Australian fish only turns into a droopy gelatinous mess when hauled up to surface pressure.",
+          "answer": "The blobfish",
+          "acceptable": [
+            "Blobfish",
+            "A blobfish"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named from the Spanish word for \"clown,\" this Galápagos seabird lifts its brightly colored webbed feet high in a rhythmic courtship dance.",
+          "answer": "The blue-footed booby",
+          "acceptable": [
+            "Blue-footed booby",
+            "A blue-footed booby"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This sausage-shaped echinoderm breathes through its rear end and can expel its own sticky internal organs to distract predators before regenerating them.",
+          "answer": "The sea cucumber",
+          "acceptable": [
+            "Sea cucumber",
+            "A sea cucumber",
+            "Sea cucumbers"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also known as Mola mola, this giant, flat marine fish looks like a swimming head with no tail and basks sideways on the ocean surface.",
+          "answer": "The ocean sunfish",
+          "acceptable": [
+            "Ocean sunfish",
+            "An ocean sunfish",
+            "Mola mola",
+            "Sunfish",
+            "A sunfish"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Each eyeball of this tiny, nocturnal Southeast Asian primate is roughly as large as its entire brain, forcing it to rotate its head nearly 180 degrees to look around.",
+          "answer": "The tarsier",
+          "acceptable": [
+            "Tarsier",
+            "A tarsier",
+            "Tarsiers"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This crustacean snaps its oversized claw so fast it creates a collapsing bubble that flashes with light and reaches temperatures rivaling the sun's surface.",
+          "answer": "The pistol shrimp",
+          "acceptable": [
+            "Pistol shrimp",
+            "A pistol shrimp",
+            "Snapping shrimp",
+            "A snapping shrimp"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The world's only venomous primate licks a toxic oil from a gland on its inner elbow to coat its teeth before delivering a painful bite.",
+          "answer": "The slow loris",
+          "acceptable": [
+            "Slow loris",
+            "A slow loris",
+            "Slow lorises"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Despite a Latin name meaning \"from hell,\" this deep-sea cephalopod does not drink blood; it drifts in low-oxygen waters catching marine snow on sticky filaments.",
+          "answer": "The vampire squid",
+          "acceptable": [
+            "Vampire squid",
+            "A vampire squid"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rarely spotted in deep waters off Japan and elsewhere, this pale pink \"living fossil\" shark launches its hinged jaws forward like a slingshot to snatch prey.",
+          "answer": "The goblin shark",
+          "acceptable": [
+            "Goblin shark",
+            "A goblin shark"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the \"stinkbird\" for its manure-like odor from fermenting leaves in its gut, this Amazonian bird hatches chicks with two functional claws on each wing.",
+          "answer": "The hoatzin",
+          "acceptable": [
+            "Hoatzin",
+            "A hoatzin",
+            "Stinkbird",
+            "The stinkbird"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This deep-sea fish has a completely transparent, fluid-filled dome on its head through which its upward-pointing green tubular eyes peer.",
+          "answer": "The barreleye",
+          "acceptable": [
+            "Barreleye",
+            "A barreleye",
+            "Barreleye fish",
+            "The barreleye fish",
+            "Spookfish"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Barely 20 inches long, this bioluminescent parasite latches onto whales, dolphins, and even submarine sonar domes to carve out neat circular plugs.",
+          "answer": "The cookiecutter shark",
+          "acceptable": [
+            "Cookiecutter shark",
+            "A cookiecutter shark"
+          ]
         }
       ]
     }

@@ -1,6 +1,226 @@
 {
   "categories": [
     {
+      "title": "COCKTAIL HOUR",
+      "tier": 1,
+      "topic": "food",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Tequila, triple sec, and fresh lime juice make up this classic Mexican cocktail, traditionally served in a salt-rimmed glass.",
+          "answer": "A margarita",
+          "acceptable": [
+            "Margarita"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "White rum, lime juice, sugar, soda water, and muddled fresh mint leaves give this Cuban highball its crisp, refreshing kick.",
+          "answer": "A mojito",
+          "acceptable": [
+            "Mojito"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often served at brunch with a celery stalk, this savory cocktail pairs vodka with tomato juice, Worcestershire sauce, and hot sauce.",
+          "answer": "A Bloody Mary",
+          "acceptable": [
+            "Bloody Mary"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaken or stirred—and ordered \"dry\" with very little vermouth—this iconic gin or vodka cocktail is garnished with an olive or a lemon twist.",
+          "answer": "A martini",
+          "acceptable": [
+            "Martini"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made with rum, cream of coconut, and pineapple juice, this sweet tropical drink has been Puerto Rico's official national beverage since 1978.",
+          "answer": "A piña colada",
+          "acceptable": [
+            "Piña colada",
+            "Pina colada",
+            "A pina colada"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Served traditionally in a hammered copper mug, this cocktail combines vodka, lime juice, and spicy ginger beer.",
+          "answer": "A Moscow mule",
+          "acceptable": [
+            "Moscow mule"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whiskey, sugar, water, and a few dashes of bitters make up this timeless cocktail, often finished with an orange peel and a single large ice cube.",
+          "answer": "An Old Fashioned",
+          "acceptable": [
+            "Old Fashioned",
+            "Old-fashioned",
+            "An old-fashioned"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Popularized by Sex and the City, this bright pink cocktail mixes vodka, Cointreau, lime juice, and cranberry juice.",
+          "answer": "A Cosmopolitan",
+          "acceptable": [
+            "Cosmopolitan",
+            "Cosmo",
+            "A cosmo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Equal parts chilled champagne or sparkling wine and orange juice create this simple two-ingredient brunch favorite.",
+          "answer": "A mimosa",
+          "acceptable": [
+            "Mimosa"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Equal parts gin, sweet vermouth, and bitter red Campari give this Italian aperitif its ruby color and bittersweet bite.",
+          "answer": "A Negroni",
+          "acceptable": [
+            "Negroni"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Prosecco, soda water, and a bright orange Italian aperitivo liqueur combine in this bubbly Venetian patio drink.",
+          "answer": "An Aperol Spritz",
+          "acceptable": [
+            "Aperol Spritz"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rye whiskey, sweet vermouth, and Angostura bitters are stirred with ice and strained over a maraschino cherry in this New York-named classic.",
+          "answer": "A Manhattan",
+          "acceptable": [
+            "Manhattan"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created in London by bartender Dick Bradsell in the 1980s, this caffeinated nightcap shakes vodka and coffee liqueur with a fresh shot of hot coffee.",
+          "answer": "An espresso martini",
+          "acceptable": [
+            "Espresso martini"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Resembling a short wooden or plastic pestle, this bar tool is used to crush mint leaves, sugar cubes, or fruit in the bottom of a glass.",
+          "answer": "A muddler",
+          "acceptable": [
+            "Muddler"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bourbon, sugar or simple syrup, crushed ice, and a generous bouquet of fresh mint make this the signature drink of the Kentucky Derby.",
+          "answer": "A mint julep",
+          "acceptable": [
+            "Mint julep"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a rapid-firing World War I artillery piece, this sparkling cocktail tops gin, lemon juice, and simple syrup with champagne.",
+          "answer": "A French 75",
+          "acceptable": [
+            "French 75"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Though often made with artificial red dye today, this sweet crimson bar syrup in a Tequila Sunrise was traditionally made from pomegranates.",
+          "answer": "Grenadine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Trademarked by Goslings, this Bermudian highball layers dark rum over ginger beer with a squeeze of lime.",
+          "answer": "A Dark 'n' Stormy",
+          "acceptable": [
+            "Dark 'n' Stormy",
+            "Dark and Stormy",
+            "A Dark and Stormy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shaped like a tiny stainless-steel hourglass, this double-ended bar measure typically holds 1.5 ounces on one side and 0.75 or 1 ounce on the other.",
+          "answer": "A jigger",
+          "acceptable": [
+            "Jigger"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "New Orleans's official cocktail coats a chilled glass with absinthe or Herbsaint before adding rye whiskey, a sugar cube, and Peychaud's bitters.",
+          "answer": "A Sazerac",
+          "acceptable": [
+            "Sazerac"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Made with white rum, lime juice, grapefruit juice, and maraschino liqueur instead of sugar, this tart daiquiri variation honors a famous writer at Havana's El Floridita.",
+          "answer": "A Hemingway Daiquiri",
+          "acceptable": [
+            "Hemingway Daiquiri",
+            "Papa Doble",
+            "A Papa Doble",
+            "Hemingway Special",
+            "A Hemingway Special"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Still distilled in France by Carthusian monks using a secret recipe of 130 herbs and plants, this green or yellow liqueur powers a Last Word.",
+          "answer": "Chartreuse",
+          "acceptable": [
+            "Green Chartreuse"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed as a hair-of-the-dog hangover cure, this 1930s Savoy Cocktail Book classic shakes equal parts gin, Cointreau, Lillet Blanc, and lemon juice with an absinthe rinse.",
+          "answer": "A Corpse Reviver No. 2",
+          "acceptable": [
+            "Corpse Reviver No. 2",
+            "Corpse Reviver #2",
+            "Corpse Reviver 2",
+            "Corpse Reviver",
+            "A Corpse Reviver"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Vegans making a frothy Whiskey Sour or Ramos Gin Fizz often swap out raw egg white for this starchy liquid strained from a can of chickpeas.",
+          "answer": "Aquafaba",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Replacing the Negroni's gin with bourbon or rye whiskey creates this warming classic invented for American expatriate writer Erskine Gwynne in 1920s Paris.",
+          "answer": "A Boulevardier",
+          "acceptable": [
+            "Boulevardier"
+          ]
+        }
+      ]
+    },
+    {
       "title": "SAY CHEESE",
       "tier": 1,
       "topic": "food",
@@ -81,6 +301,132 @@
           "answer": "Manchego",
           "acceptable": [
             "queso manchego"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Accidentally created in Chester, New York, in 1872 while a dairyman tried to copy Neufchâtel, this spreadable staple of bagels and cheesecake is sold under a famous Pennsylvania city's name.",
+          "answer": "Cream cheese",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Offered in mild or sharp varieties, this smooth, semi-hard Italian slicing cheese is a classic choice on hoagies and Philly cheesesteaks.",
+          "answer": "Provolone",
+          "acceptable": [
+            "Provolone cheese"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often sold as individually wrapped glossy yellow slices, this mild, super-melty processed dairy staple crowns countless diner burgers and grilled sandwiches.",
+          "answer": "American cheese",
+          "acceptable": [
+            "American"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Originating in northern Italy's Lombardy and Piedmont regions, this crumbly, blue-veined cow's milk cheese melts into silky gnocchi sauces and tops pear salads.",
+          "answer": "Gorgonzola",
+          "acceptable": [
+            "Gorgonzola cheese"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sold traditionally in small round wooden boxes, this soft, bloomy-rind cow's milk cheese from Normandy is a slightly earthier cousin to Brie.",
+          "answer": "Camembert",
+          "acceptable": [
+            "Camembert cheese"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nutty, sweet, and slow-aged in Alpine cellars, this firm Swiss cow's milk cheese forms the golden broiled lid on classic French onion soup.",
+          "answer": "Gruyère",
+          "acceptable": [
+            "Gruyere",
+            "Gruyère cheese",
+            "Gruyere cheese"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Produced in northwestern Italy's alpine Aosta Valley, this rich, earthy melting cheese is the centerpiece of regional fonduta.",
+          "answer": "Fontina",
+          "acceptable": [
+            "Fontina cheese",
+            "Fontina Val d'Aosta"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Drawing its name from the Italian word for sheep, this sharp, salty hard cheese anchors authentic Roman sauces like cacio e pepe and carbonara.",
+          "answer": "Pecorino Romano",
+          "acceptable": [
+            "Pecorino",
+            "Romano"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hailing from Puglia, this fresh pouch-shaped cheese hides a lush, spoonable interior of cream and torn mozzarella shreds called stracciatella.",
+          "answer": "Burrata",
+          "acceptable": [
+            "Burrata cheese"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a historic port town in North Holland, this mild, pale yellow Dutch cheese ships for export sealed in a bright red paraffin wax shell.",
+          "answer": "Edam",
+          "acceptable": [
+            "Edam cheese"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originating in a historic duchy spanning parts of Belgium, Germany, and the Netherlands, this notoriously aromatic cheese gets its pungent smell from Brevibacterium linens—the same bacterium linked to human foot odor.",
+          "answer": "Limburger",
+          "acceptable": [
+            "Limburger cheese"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also known across Mexico as quesillo, this mellow white pasta filata cheese is wound into braided balls and pulled apart in delicate ribbons for melting.",
+          "answer": "Oaxaca cheese",
+          "acceptable": [
+            "Oaxaca",
+            "Quesillo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Outlawed from commercial sale in Italy and the EU, this traditional Sardinian pecorino intentionally harbors live cheese fly larvae that break down its fats.",
+          "answer": "Casu marzu",
+          "acceptable": [
+            "Casu martzu",
+            "Casu modde"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Washed repeatedly in Marc de Bourgogne pomace brandy, this intensely pungent Burgundy cow's milk cheese inspired an urban legend that it was banned on the Paris Métro.",
+          "answer": "Époisses",
+          "acceptable": [
+            "Epoisses",
+            "Époisses de Bourgogne",
+            "Epoisses de Bourgogne"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tinted bright orange with annatto and shaped like a bowling ball, this aged French specialty from Lille relies on live cheese mites to pit its dusty gray rind.",
+          "answer": "Mimolette",
+          "acceptable": [
+            "Mimolette cheese"
           ]
         }
       ]
@@ -170,6 +516,126 @@
           "acceptable": [
             "mate"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Brands like Canada Dry and Schweppes bottle this pale, fizzy soft drink, famously requested on airplane flights to settle a queasy stomach.",
+          "answer": "Ginger ale",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Whisked from dairy, sugar, and eggs and dusted with freshly grated nutmeg, this rich, chilled beverage is a fixture at December holiday parties.",
+          "answer": "Eggnog",
+          "acceptable": [
+            "Egg nog"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike clear shelf-stable juice, this cloudy, unfiltered autumn orchard favorite is pressed from whole apples and often served hot with cinnamon.",
+          "answer": "Apple cider",
+          "acceptable": [
+            "Cider",
+            "Sweet cider",
+            "Fresh cider"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Laced with bitter quinine originally used to fight malaria, this carbonated mixer glows an eerie bright blue under ultraviolet black light.",
+          "answer": "Tonic water",
+          "acceptable": [
+            "Tonic",
+            "Indian tonic water"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created in 1885 by pharmacist Charles Alderton at a Waco, Texas, drugstore, this burgundy soda boasts a secret blend of 23 distinct flavors.",
+          "answer": "Dr Pepper",
+          "acceptable": [
+            "Dr. Pepper"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Perfumed with citrusy oil of bergamot, this classic black tea blend is named for a 19th-century British prime minister.",
+          "answer": "Earl Grey",
+          "acceptable": [
+            "Earl Grey tea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Whirled up across India from yogurt, water, and ice, this cooling beverage comes savory with roasted cumin or famously sweet with ripe mango.",
+          "answer": "Lassi",
+          "acceptable": [
+            "Mango lassi"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Serving as a cola-based cousin to the ginger-ale Shirley Temple, this cherry-topped mocktail mixes cola and grenadine in honor of a singing cowboy star.",
+          "answer": "Roy Rogers",
+          "acceptable": [
+            "A Roy Rogers"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Invented at Louis Auster's Brooklyn candy store in the late 1800s, this foamy chocolate-syrup, milk, and seltzer classic famously contains neither of the two ingredients in its name.",
+          "answer": "Egg cream",
+          "acceptable": [
+            "An egg cream",
+            "Chocolate egg cream"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tangy and slightly fizzy, this fermented milk drink from the Caucasus Mountains is cultured using cauliflower-like probiotic clumps called \"grains.\"",
+          "answer": "Kefir",
+          "acceptable": [
+            "Milk kefir"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born in Lowell, Massachusetts, in 1876 as a bitter gentian-root \"nerve food,\" Maine's official soft drink even lent English a slang word for guts and spunk.",
+          "answer": "Moxie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Brewed from the trailing Smilax vine and ubiquitous in Old West saloons, this earthy, bittersweet soft drink preceded and resembles modern root beer.",
+          "answer": "Sarsaparilla",
+          "acceptable": [
+            "Sioux City Sarsaparilla"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Traditionally brewed across Slavic countries from toasted stale dark rye bread and sold from bright yellow street tanks in summer, this tangy drink contains trace alcohol.",
+          "answer": "Kvass",
+          "acceptable": [
+            "Kvas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originated in China's Wuyi Mountains of Fujian, this campfire-scented black tea gets its unmistakable aroma from leaves dried over smoldering pinewood fires.",
+          "answer": "Lapsang souchong",
+          "acceptable": [
+            "Zhengshan xiaozhong"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known as \"haymaker's punch\" on colonial American farms, this invigorating cooler mixed water with apple cider vinegar, ground ginger, and molasses or maple syrup.",
+          "answer": "Switchel",
+          "acceptable": [
+            "Switzel"
+          ]
         }
       ]
     },
@@ -250,6 +716,113 @@
           "acceptable": [
             "tajine"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Star anise, cinnamon, and charred ginger perfume the slow-simmered broth of this beloved Vietnamese rice-noodle soup served with basil, lime, and bean sprouts.",
+          "answer": "Pho",
+          "acceptable": [
+            "Phở"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crunchy on the outside and bright green with herbs inside, these deep-fried Middle Eastern chickpea or fava-bean patties are a staple inside stuffed pita.",
+          "answer": "Falafel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Korea's pungent, vibrant national side dish ferments salted napa cabbage or radish with garlic, ginger, and red gochugaru chili flakes.",
+          "answer": "Kimchi",
+          "acceptable": [
+            "Kimchee"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Northern Italian cooks ladle hot broth bit by bit into short-grain Arborio or Carnaroli rice, stirring constantly until starch makes this dish velvety.",
+          "answer": "Risotto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born in sunny Andalusia to beat summer heat, this chilled Spanish soup blends ripe tomatoes, cucumbers, bell peppers, garlic, stale bread, and olive oil.",
+          "answer": "Gazpacho",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often pan-finished in butter with sweet caramelized onions, these tender Polish half-moon pockets hold fillings like potato and cheese, sauerkraut, or plums.",
+          "answer": "Pierogi",
+          "acceptable": [
+            "Pierogies",
+            "Pyrohy",
+            "Varenyky"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Baked in a deep casserole dish across Greece, this layered comfort classic tops sautéed eggplant and spiced minced lamb with a thick blanket of golden béchamel.",
+          "answer": "Moussaka",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born from French colonial baking in Vietnam, this street-food sandwich packs crusty airy baguette with savory meat, cilantro, jalapeño, and pickled carrot and daikon.",
+          "answer": "Banh mi",
+          "acceptable": [
+            "Bánh mì"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A jewel of Burgundy home cooking, this classic French braise simmers chicken gently in red wine alongside mushrooms, pearl onions, and smoky pork lardons.",
+          "answer": "Coq au vin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cooked down in a spiced tomato-and-pepper purée for a signature smoky crust, this West African rice dish fuels an iconic friendly rivalry between Nigeria and Ghana.",
+          "answer": "Jollof rice",
+          "acceptable": [
+            "Jollof"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Associated especially with Osaka and Hiroshima, this savory Japanese cabbage pancake topped with bonito flakes and tangy sauce literally translates to \"grilled as you like it.\"",
+          "answer": "Okonomiyaki",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Traditionally a lingering Saturday feast in Brazil, this slow-simmered black-bean-and-pork stew arrives flanked by orange slices, collard greens, and toasted cassava farofa.",
+          "answer": "Feijoada",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the Adjarian style from the Black Sea coast of Georgia, this canoe-shaped baked cheese bread arrives piping hot with a pat of butter and a runny raw egg yolk on top.",
+          "answer": "Khachapuri",
+          "acceptable": [
+            "Adjarian khachapuri",
+            "Adjaruli khachapuri"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for China's southernmost island province, this poached-poultry-and-fragrant-rice hawker classic became embraced as an unofficial national dish of Singapore.",
+          "answer": "Hainanese chicken rice",
+          "acceptable": [
+            "Chicken rice"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rooted in South Africa's Cape Malay kitchens, this aromatic baked dish crowns gently curried minced meat and dried fruit with a golden savory egg custard and bay leaves.",
+          "answer": "Bobotie",
+          "acceptable": []
         }
       ]
     }

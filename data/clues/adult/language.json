@@ -81,6 +81,100 @@
           "acceptable": [
             "A connoisseur"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Worldwide, this brewed morning beverage comes primarily from roasted Arabica and Robusta beans.",
+          "answer": "Coffee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In North America this gridiron sport features touchdowns, while in most of the world the name refers to soccer.",
+          "answer": "Football",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This permanent ink design placed beneath the skin takes its English name from a Polynesian word.",
+          "answer": "Tattoo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nicknamed the \"Volunteer State,\" it's home to both the Grand Ole Opry in Nashville and Graceland in Memphis.",
+          "answer": "Tennessee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Resting atop a box spring or platform frame, this padded rectangle is often filled with memory foam or innerspring coils.",
+          "answer": "Mattress",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Visitors press this button beside an entryway to sound a chime inside and announce their arrival.",
+          "answer": "Doorbell",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This standard orchestral double-reed woodwind sits just below the tenor range, playing the bass part in a woodwind quintet.",
+          "answer": "Bassoon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Heath and Skor bars center on a crunchy layer of this confection made by caramelizing sugar and butter.",
+          "answer": "Toffee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This term can mean either the street location written on an envelope or a formal speech like Lincoln's at Gettysburg.",
+          "answer": "Address",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Coined in 1906 by Britain's *Daily Mail*, this term described militant women—like Emmeline Pankhurst's followers—campaigning for the right to vote.",
+          "answer": "Suffragette",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This city on the Tennessee River was immortalized by the Glenn Miller Orchestra's 1941 swing hit \"Choo Choo.\"",
+          "answer": "Chattanooga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for its resemblance to little reeds, this wide, tube-shaped Italian pasta is stuffed with filling and baked in sauce.",
+          "answer": "Cannelloni",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This traditional saffron-scented fish stew from Marseille is served with grilled bread and garlicky *rouille* sauce.",
+          "answer": "Bouillabaisse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This nocturnal North American nightjar gets its name from its loud, three-syllable nighttime call.",
+          "answer": "Whippoorwill",
+          "acceptable": [
+            "Whip-poor-will"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined in 1944 by Texas congressman Maury Maverick—inspired by a turkey's noise—this word refers to pompous, confusing bureaucratic jargon.",
+          "answer": "Gobbledygook",
+          "acceptable": [
+            "Gobbledygook"
+          ]
         }
       ]
     },
@@ -218,6 +312,138 @@
             "Janus word",
             "A Janus word"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike a simile, this figure of speech makes a direct comparison without using \"like\" or \"as,\" such as calling time a thief or saying all the world's a stage.",
+          "answer": "A metaphor",
+          "acceptable": [
+            "Metaphor",
+            "Metaphors"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "\"She sells seashells by the seashore\" and \"Peter Piper picked a peck of pickled peppers\" are classic examples of this tricky spoken phrase built to trip up speakers.",
+          "answer": "A tongue twister",
+          "acceptable": [
+            "Tongue twister",
+            "Tongue twisters"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this playful secret-code language beloved by kids, moving a word's initial consonant sound to the end and adding \"-ay\" turns \"hello\" into \"ellohay.\"",
+          "answer": "Pig Latin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Lewis Carroll popularized this French-derived word for smashing parts of two words together into one, like \"smog\" from smoke and fog or \"brunch\" from breakfast and lunch.",
+          "answer": "A portmanteau",
+          "acceptable": [
+            "Portmanteau",
+            "Portmanteau word",
+            "Blend word"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Speakers soften blunt or uncomfortable subjects with this polite substitute phrase, such as saying someone \"passed away\" instead of died or was \"let go\" instead of fired.",
+          "answer": "A euphemism",
+          "acceptable": [
+            "Euphemism",
+            "Euphemisms"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Originally a French printing-plate term, this word now labels an overused expression drained of freshness, like \"at the end of the day\" or \"avoid it like the plague.\"",
+          "answer": "A cliché",
+          "acceptable": [
+            "Cliché",
+            "Cliche",
+            "Clichés",
+            "Cliches"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a blundering character in Richard Brinsley Sheridan's 1775 play The Rivals, this comic slip replaces an intended word with a similar-sounding wrong one—like calling someone \"as headstrong as an allegory on the banks of Nile.\"",
+          "answer": "A malapropism",
+          "acceptable": [
+            "Malapropism",
+            "Malapropisms"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike an acronym such as NASA or scuba, which is pronounced as a single word, this kind of abbreviation—like FBI, ATM, or CNN—is read aloud one letter at a time.",
+          "answer": "An initialism",
+          "acceptable": [
+            "Initialism",
+            "Initialisms",
+            "Alphabetism"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "\"Sandwich,\" \"cardigan,\" \"boycott,\" and \"sideburns\" are all examples of this type of word named after a real or fictional person.",
+          "answer": "An eponym",
+          "acceptable": [
+            "Eponym",
+            "Eponyms"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Writer Sylvia Wright coined this term in 1954 after mishearing a Scottish ballad's \"laid him on the green\" as a fictional woman's name, giving us a word for misheard song lyrics like \"'scuse me while I kiss this guy.\"",
+          "answer": "A mondegreen",
+          "acceptable": [
+            "Mondegreen",
+            "Mondegreens"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Calling sailors \"all hands on deck\" or referring to a sharp car as \"nice wheels\" illustrates this figure of speech in which a part stands in for the whole, or the whole for a part.",
+          "answer": "A synecdoche",
+          "acceptable": [
+            "Synecdoche"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In both logic and rhetoric, this Greek-derived term names a statement that is true by definition or needlessly repeats the same idea, like \"boys will be boys\" or \"it is what it is.\"",
+          "answer": "A tautology",
+          "acceptable": [
+            "Tautology",
+            "Tautologies"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Greek-named figure of speech ends a line with a twist that forces you to reinterpret what came before, as in Mitch Hedberg's joke, \"I haven't slept for ten days, because that would be too long.\"",
+          "answer": "A paraprosdokian",
+          "acceptable": [
+            "Paraprosdokian",
+            "Paraprosdokians"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Seen in \"She broke his car and his heart\" and Dickens's line about going home \"in a flood of tears and a sedan-chair,\" this device yokes a single verb or adjective to two objects in different senses.",
+          "answer": "A zeugma",
+          "acceptable": [
+            "Zeugma",
+            "Syllepsis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the Greek for \"a cutting,\" this device wedges a word or phrase inside another—whether colloquially in \"abso-blooming-lutely\" or poetically in Shakespeare's \"how heinous e'er\" in Richard II.",
+          "answer": "Tmesis",
+          "acceptable": []
         }
       ]
     },
@@ -332,6 +558,116 @@
           "acceptable": [
             "Mesmerise",
             "To mesmerize"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This word for sudden, overwhelming terror traces back to the Greek god of flocks and wild places, whose startling shouts were blamed for scattering herds.",
+          "answer": "Panic",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Inspired by the legend of a Greek messenger running to Athens after a 490 B.C. battle against Persia, this word now names a 26.2-mile footrace.",
+          "answer": "Marathon",
+          "acceptable": [
+            "A marathon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named for a Germanic tribe that famously sacked Rome in 455 A.D., this noun describes the willful destruction or defacement of property.",
+          "answer": "Vandalism",
+          "acceptable": [
+            "Vandal",
+            "Vandals"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Derived from the French word \"sabot,\" meaning a wooden clog, this word for deliberate disruption is linked to the verb \"saboter,\" meaning to clatter or bungle clumsily.",
+          "answer": "Sabotage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Today meaning an independent-minded nonconformist, this term honors a 19th-century Texas rancher who famously declined to brand his calves.",
+          "answer": "Maverick",
+          "acceptable": [
+            "A maverick"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adopted into English via British India, this bathroom staple comes from a Hindi word meaning \"to press, knead, or massage.\"",
+          "answer": "Shampoo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Coined by William Tyndale in his 1530 Bible translation of Leviticus, this word names a ritual animal sent into the wilderness symbolically carrying the community's sins.",
+          "answer": "Scapegoat",
+          "acceptable": [
+            "A scapegoat"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The name of this facial-hair style is a playful reversal of the surname of Civil War Union general Ambrose Burnside, who sported voluminous cheek whiskers.",
+          "answer": "Sideburns",
+          "acceptable": [
+            "Burnsides"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This dramatic genre takes its name from ancient Greek roots that literally translate to \"goat song,\" likely tied to early choral festivals honoring Dionysus.",
+          "answer": "Tragedy",
+          "acceptable": [
+            "A tragedy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Entering European languages during the Crusades, this word for a stealthy killer derives from an Arabic nickname for members of the Nizari Ismaili sect.",
+          "answer": "Assassin",
+          "acceptable": [
+            "An assassin",
+            "Assassins"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "From the Latin for a place where three roads meet, this word later described the three foundational liberal arts—grammar, logic, and rhetoric—before coming to mean small, everyday facts.",
+          "answer": "Trivia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Now meaning menacing or evil, this adjective is simply the Latin word for \"on the left side,\" which Roman augurs often interpreted as a bad omen.",
+          "answer": "Sinister",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This synonym for chaotic uproar is a clipped corruption of London's Hospital of St. Mary of Bethlehem, which became notorious as a psychiatric asylum centuries ago.",
+          "answer": "Bedlam",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ancient Greek roots literally meaning \"fig-shower\" gave rise to this word for a self-serving flatterer, originally applied to informers in classical Athens.",
+          "answer": "Sycophant",
+          "acceptable": [
+            "A sycophant"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Borrowed from a pronunciation test at the Jordan River in the Book of Judges, this word for an in-group linguistic password literally means \"ear of grain\" or \"flowing stream\" in Hebrew.",
+          "answer": "Shibboleth",
+          "acceptable": [
+            "A shibboleth"
           ]
         }
       ]

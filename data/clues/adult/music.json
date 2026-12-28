@@ -72,6 +72,104 @@
           "prompt": "Inspired by Georges Seurat's pointillist painting of a Sunday afternoon by the Seine, this Stephen Sondheim and James Lapine masterpiece won the 1985 Pulitzer Prize for Drama.",
           "answer": "Sunday in the Park with George",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "ABBA hits like \"Dancing Queen\" and \"Waterloo\" power this jukebox musical set on a Greek island where Sophie invites three potential dads to her wedding.",
+          "answer": "Mamma Mia!",
+          "acceptable": [
+            "Mamma Mia"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Rydell High seniors Danny Zuko and Sandy Dumbrowski sing \"Summer Nights\" in this hit 1950s-set musical.",
+          "answer": "Grease",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Set in New York's East Village, Jonathan Larson's rock musical features the song \"Seasons of Love\" about 525,600 minutes.",
+          "answer": "Rent",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tevye the milkman sings \"If I Were a Rich Man\" in this 1964 musical set in the Russian village of Anatevka.",
+          "answer": "Fiddler on the Roof",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Co-created by Trey Parker, Matt Stone, and Robert Lopez, this satirical musical follows two young missionaries sent to Uganda.",
+          "answer": "The Book of Mormon",
+          "acceptable": [
+            "Book of Mormon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Skid Row florist Seymour Krelborn feeds human blood to a wisecracking plant named Audrey II in this Alan Menken musical.",
+          "answer": "Little Shop of Horrors",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stephen Sondheim's \"Demon Barber of Fleet Street\" teams up with meat-pie shop owner Mrs. Lovett in this dark 1979 musical.",
+          "answer": "Sweeney Todd",
+          "acceptable": [
+            "Sweeney Todd: The Demon Barber of Fleet Street"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Based on George Bernard Shaw's play Pygmalion, this Lerner and Loewe musical features Cockney flower girl Eliza Doolittle learning \"The Rain in Spain.\"",
+          "answer": "My Fair Lady",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set at Berlin's Kit Kat Klub during the rise of the Nazis, this Kander and Ebb musical stars Sally Bowles and the Emcee.",
+          "answer": "Cabaret",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Seventeen dancers audition for eight spots on Broadway in this 1975 Pulitzer Prize-winning musical featuring the finale \"One.\"",
+          "answer": "A Chorus Line",
+          "acceptable": [
+            "Chorus Line"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Before Hamilton, Lin-Manuel Miranda wrote this Tony-winning musical set over three days in Manhattan's Washington Heights.",
+          "answer": "In the Heights",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This 2017 musical tells the true story of 7,000 airline passengers stranded in Gander, Newfoundland, following 9/11.",
+          "answer": "Come From Away",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Confirmed bachelor Bobby turns 35 surrounded by his married friends in this 1970 Stephen Sondheim concept musical featuring \"Being Alive.\"",
+          "answer": "Company",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Adapted from Alison Bechdel's graphic memoir about growing up in her family's funeral home, this musical won five Tony Awards including Best Musical in 2015.",
+          "answer": "Fun Home",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Based on E. L. Doctorow's novel, this 1998 musical weaves together Coalhouse Walker Jr., Tateh, and a New Rochelle family at the turn of the 20th century.",
+          "answer": "Ragtime",
+          "acceptable": []
         }
       ]
     },
@@ -141,6 +239,280 @@
           "difficulty": 5,
           "prompt": "Holding the Billboard Hot 100 longevity record at 16 consecutive weeks for over two decades, this heartfelt 1995-96 duet paired Mariah Carey with Boyz II Men.",
           "answer": "One Sweet Day",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Michael Jackson debuted his signature moonwalk during a 1983 TV performance of this #1 hit about a woman claiming he is her son's father.",
+          "answer": "Billie Jean",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Opening with \"There's a fire starting in my heart,\" this Adele breakup anthem topped the Billboard Hot 100 for seven weeks in 2011.",
+          "answer": "Rolling in the Deep",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ed Sheeran's 2017 smash spent 12 weeks at #1 on the Billboard Hot 100 and became one of Spotify's most-streamed songs of all time.",
+          "answer": "Shape of You",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Luis Fonsi and Daddy Yankee's 2017 remix featuring Justin Bieber tied a then-record 16 weeks at #1 on the Billboard Hot 100.",
+          "answer": "Despacito",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Written and first recorded by Dolly Parton, Whitney Houston's soaring cover from The Bodyguard spent 14 weeks at #1 in 1992 and 1993.",
+          "answer": "I Will Always Love You",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Carly Rae Jepsen's earworm about handing a stranger her phone number spent nine weeks at #1 on the Hot 100 in the summer of 2012.",
+          "answer": "Call Me Maybe",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Clocking in at over seven minutes, this 1968 ballad written by Paul McCartney to comfort John Lennon's young son was the Beatles' longest-running U.S. #1 hit.",
+          "answer": "Hey Jude",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "TLC's 1995 #1 hit famously warns listeners not to go chasing these, advising them to stick to the rivers and the lakes they're used to.",
+          "answer": "Waterfalls",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originally written and recorded by Otis Redding, Aretha Franklin's 1967 soul anthem added the iconic \"R-E-S-P-E-C-T\" spelling and hit #1.",
+          "answer": "Respect",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Los del Río's Spanish-language dance craze, boosted by the Bayside Boys remix, topped the Billboard Hot 100 for 14 weeks in 1996.",
+          "answer": "Macarena",
+          "acceptable": [
+            "The Macarena"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Famously recorded without a bassline, this lead single from the Purple Rain soundtrack became Prince's first Billboard Hot 100 #1 hit in 1984.",
+          "answer": "When Doves Cry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Chubby Checker's 1960 dance craze hit #1 on the Billboard Hot 100 twice—first in September 1960 and again in January 1962.",
+          "answer": "The Twist",
+          "acceptable": [
+            "Twist"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A-ha's 1985 synth-pop classic combined a soaring falsetto chorus with a pencil-sketch animated music video on its way to #1.",
+          "answer": "Take On Me",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Marvin Gaye's 1968 Motown classic spent seven weeks at #1, a year after Gladys Knight & the Pips took the same song to #2.",
+          "answer": "I Heard It Through the Grapevine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1984, at age 44, Tina Turner became the then-oldest solo female artist to top the Hot 100 with this hit from Private Dancer.",
+          "answer": "What's Love Got to Do with It",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ONE-HIT WONDERS",
+      "tier": 1,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Baha Men won a 2001 Grammy for Best Dance Recording with this infectious stadium-anthem cover whose peak was #40 on the Billboard Hot 100.",
+          "answer": "Who Let the Dogs Out",
+          "acceptable": [
+            "Who Let the Dogs Out?"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sporting denim overalls in its 1982 video, Dexys Midnight Runners hit #1 on the Billboard Hot 100 in 1983 with this fiddle-driven pub sing-along, their sole U.S. Top 40 single.",
+          "answer": "Come On Eileen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "British anarcho-punk collective Chumbawamba notched its only U.S. Top 40 hit with this 1997 anthem promising, \"I get knocked down, but I get up again.\"",
+          "answer": "Tubthumping",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "German-born singer Lou Bega sampled Pérez Prado's 1949 instrumental for this #3 hit from 1999 name-checking Monica, Erica, Rita, Tina, Sandra, Mary, and Jessica.",
+          "answer": "Mambo No. 5",
+          "acceptable": [
+            "Mambo No. 5 (A Little Bit of...)"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sir Mix-a-Lot topped the Billboard Hot 100 for five weeks in 1992 with this candid hip-hop ode to curvy posteriors, his only Top 40 single.",
+          "answer": "Baby Got Back",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Choreographer-turned-pop-star Toni Basil dressed as a cheerleader to reach #1 in 1982 with this chant-driven adaptation of a 1979 track titled \"Kitty.\"",
+          "answer": "Mickey",
+          "acceptable": [
+            "Oh Mickey"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nena's German-language anti-war synth-pop smash climbed to #2 on the U.S. Hot 100 in 1984, keeping her English-language version off the U.S. chart entirely.",
+          "answer": "99 Luftballons",
+          "acceptable": [
+            "99 Red Balloons"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Lipps Inc.'s gleaming 1980 disco classic became a worldwide #1 and stood as the Minneapolis studio project's sole U.S. Top 40 single.",
+          "answer": "Funkytown",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Italian Eurodance trio Eiffel 65 turned Auto-Tuned vocals and a bouncy synth riff into this #6 U.S. smash in early 2000.",
+          "answer": "Blue (Da Ba Dee)",
+          "acceptable": [
+            "Blue"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built around a screeching horn loop sampled from Bob & Earl's \"Harlem Shuffle,\" House of Pain's 1992 #3 party starter still shakes Wisconsin's Camp Randall Stadium.",
+          "answer": "Jump Around",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Verve's soaring 1998 U.S. #12 single sparked a decades-long royalty dispute over an orchestral sample tied to the Rolling Stones' \"The Last Time.\"",
+          "answer": "Bitter Sweet Symphony",
+          "acceptable": [
+            "Bittersweet Symphony"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Linda Perry belted out this 1993 sing-along for 4 Non Blondes, omitting the exact title phrase from the lyrics so listeners wouldn't confuse it with Marvin Gaye's \"What's Going On.\"",
+          "answer": "What's Up?",
+          "acceptable": [
+            "What's Up"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Norman Greenbaum blended fuzz guitar, handclaps, and gospel backing vocals into this #3 single from 1970, his only Top 40 hit.",
+          "answer": "Spirit in the Sky",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originally a white rock band from Ohio, Wild Cherry pivoted to disco-funk and hit #1 in 1976 with this crowd-pleasing demand.",
+          "answer": "Play That Funky Music",
+          "acceptable": [
+            "Play That Funky Music White Boy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Atlanta hip-hop duo Tag Team peaked at #2 behind UB40's \"(I Can't Help) Falling in Love with You\" in 1993 with this stadium-shaking Miami bass anthem.",
+          "answer": "Whoomp! (There It Is)",
+          "acceptable": [
+            "Whoomp (There It Is)"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Featuring Bootsy Collins on bass and a cameo verse from Q-Tip, Deee-Lite's psychedelic 1990 dance hit topped out at #4 on the Hot 100.",
+          "answer": "Groove Is in the Heart",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Off-key piano chords and an unforgettable sing-along chorus propelled Biz Markie to #9 in 1990 with this tale of a college girlfriend's suspiciously close male pal.",
+          "answer": "Just a Friend",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Starland Vocal Band named this 1976 #1 pop-country hit—later lampooned in Anchorman—after a cheeky appetizer special on the menu at Clyde's of Georgetown in Washington, D.C.",
+          "answer": "Afternoon Delight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Brad Roberts's booming bass-baritone anchored this surreal 1994 #4 hit for Canadian band Crash Test Dummies, famous for its humming chorus.",
+          "answer": "Mmm Mmm Mmm Mmm",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Van McCoy won a Grammy and topped the Hot 100 in 1975 with this flute-led instrumental that sparked a nationwide disco line-dance craze.",
+          "answer": "The Hustle",
+          "acceptable": [
+            "Hustle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Duo Zager & Evans spent six weeks at #1 in 1969 with this dystopian sci-fi folk-rock ballad, then never placed another song inside the Hot 100.",
+          "answer": "In the Year 2525",
+          "acceptable": [
+            "In the Year 2525 (Exordium & Terminus)"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Belgian performer Jeanine Deckers—better known as The Singing Nun—went to #1 in the U.S. in 1963 with this upbeat French-language ode to Saint Dominic.",
+          "answer": "Dominique",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Walter Murphy gave classical music a polyester makeover in 1976, topping the Hot 100 and landing on the Saturday Night Fever soundtrack with this disco riff on a famous symphony.",
+          "answer": "A Fifth of Beethoven",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Widely cited as the first bubblegum pop single to hit #1 on the Billboard Hot 100, this psychedelic 1968 track was the lone Top 40 entry for The Lemon Pipers.",
+          "answer": "Green Tambourine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "English new-wave band The Vapors peaked at #36 on the U.S. Hot 100 in 1980 with this guitar-driven single whose songwriter denied the popular urban legend about its meaning.",
+          "answer": "Turning Japanese",
           "acceptable": []
         }
       ]
@@ -230,6 +602,126 @@
           "acceptable": [
             "Tempo rubato"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Meaning \"in the manner of the chapel\" in Italian, this term describes vocal music performed without any instrumental accompaniment.",
+          "answer": "A cappella",
+          "acceptable": [
+            "A capella",
+            "Acappella"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Derived from the Italian word for \"above,\" this is the highest standard classical female singing voice.",
+          "answer": "Soprano",
+          "acceptable": [
+            "A soprano"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often associated with Vienna and Johann Strauss II, this ballroom dance is traditionally written in 3/4 time.",
+          "answer": "A waltz",
+          "acceptable": [
+            "Waltz"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Abbreviated \"ff\" on sheet music, this Italian dynamic marking tells musicians to play very loudly.",
+          "answer": "Fortissimo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Marked on a score by an angle opening to the right, this Italian term instructs performers to gradually increase in volume.",
+          "answer": "Crescendo",
+          "acceptable": [
+            "A crescendo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Also called the F clef because its two dots straddle the fourth line, this symbol anchors the lower notes on a piano's grand staff.",
+          "answer": "The bass clef",
+          "acceptable": [
+            "Bass clef",
+            "The F clef",
+            "F clef"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Contrasted with staccato, this Italian musical direction tells a player to connect notes smoothly with no break between them.",
+          "answer": "Legato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Looking like a stacked fraction without a dividing bar, 3/4 or 4/4 at the start of a staff is an example of this rhythmic guide.",
+          "answer": "A time signature",
+          "acceptable": [
+            "Time signature",
+            "Meter"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When violinists or cellists set aside their bows and pluck the strings with their fingers, they are using this Italian-named technique.",
+          "answer": "Pizzicato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This American composer bridged jazz and classical music in 1924 with Rhapsody in Blue and later wrote the folk opera Porgy and Bess.",
+          "answer": "George Gershwin",
+          "acceptable": [
+            "Gershwin"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Mastered by J. S. Bach, this contrapuntal composition introduces a main subject in one voice and weaves it across entering voices in imitation.",
+          "answer": "A fugue",
+          "acceptable": [
+            "Fugue"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Prominently used by Richard Wagner in his Ring cycle, this German-named recurring musical phrase is tied to a specific character, place, or idea.",
+          "answer": "A leitmotif",
+          "acceptable": [
+            "Leitmotif",
+            "A leitmotiv",
+            "Leitmotiv"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Near the end of a concerto movement, the orchestra often pauses so the soloist can perform this showy, sometimes improvised passage alone.",
+          "answer": "A cadenza",
+          "acceptable": [
+            "Cadenza"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This American avant-garde composer created the 1952 piece 4'33\", in which performers make no intentional sound for four minutes and thirty-three seconds.",
+          "answer": "John Cage",
+          "acceptable": [
+            "Cage"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Italian for \"stubborn,\" this persistently repeated rhythmic or melodic pattern drives pieces like the hypnotic snare-drum line heard throughout Maurice Ravel's Boléro.",
+          "answer": "An ostinato",
+          "acceptable": [
+            "Ostinato"
+          ]
         }
       ]
     },
@@ -307,6 +799,123 @@
           "answer": "Björk",
           "acceptable": [
             "Bjork"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dubbed the \"Queen of Pop,\" she defined the 1980s with hits like \"Like a Virgin,\" \"Material Girl,\" and \"Vogue.\"",
+          "answer": "Madonna",
+          "acceptable": [
+            "Madonna Ciccone"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Famous for his flamboyant glasses and grand piano, this British icon sang \"Rocket Man,\" \"Tiny Dancer,\" and \"Candle in the Wind.\"",
+          "answer": "Elton John",
+          "acceptable": [
+            "Sir Elton John",
+            "Reginald Dwight"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Wearing a Catholic schoolgirl uniform in her 1998 \"...Baby One More Time\" video, this former Mouseketeer became a late-'90s pop phenomenon.",
+          "answer": "Britney Spears",
+          "acceptable": [
+            "Britney"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born Stefani Germanotta, this \"Poker Face\" singer turned heads in 2010 by wearing a dress made of raw beef to the MTV Video Music Awards.",
+          "answer": "Lady Gaga",
+          "acceptable": [
+            "Gaga",
+            "Stefani Germanotta"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Boasting a five-octave vocal range and 19 Billboard Hot 100 #1 singles, she dominates every December with \"All I Want for Christmas Is You.\"",
+          "answer": "Mariah Carey",
+          "acceptable": [
+            "Mariah"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "At age 18, she swept all four major Grammy categories in 2020 alongside her brother and producer Finneas for her debut studio album.",
+          "answer": "Billie Eilish",
+          "acceptable": [
+            "Eilish"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This British shapeshifter created the glam-rock alien persona Ziggy Stardust and scored hits from \"Space Oddity\" to \"Let's Dance.\"",
+          "answer": "David Bowie",
+          "acceptable": [
+            "Bowie",
+            "David Robert Jones"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Blind since infancy, this Motown prodigy wrote and recorded classic 1970s albums Innervisions and Songs in the Key of Life.",
+          "answer": "Stevie Wonder",
+          "acceptable": [
+            "Stevland Hardaway Morris"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rising from Colombia to global superstardom with \"Hips Don't Lie,\" she co-headlined the Super Bowl LIV halftime show with Jennifer Lopez.",
+          "answer": "Shakira",
+          "acceptable": [
+            "Shakira Ripoll"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known by a single name since her days with Sonny Bono, this \"Believe\" singer has won an Oscar, an Emmy, and a Grammy.",
+          "answer": "Cher",
+          "acceptable": [
+            "Cherilyn Sarkisian"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After rising to fame in the duo Wham!, this British vocalist went solo with the 1987 mega-hit album Faith.",
+          "answer": "George Michael",
+          "acceptable": [
+            "Georgios Kyriacos Panayiotou"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stepping out of her famous family's shadow with the 1986 album Control and 1989's Rhythm Nation 1814, she became a defining pop-R&B icon.",
+          "answer": "Janet Jackson",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1978 at age 19, this British singer became the first woman to top the UK Singles Chart with a self-written song, \"Wuthering Heights,\" decades before Stranger Things revived \"Running Up That Hill.\"",
+          "answer": "Kate Bush",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Towering with a signature flat-top haircut, this Jamaican-born model, James Bond villain, and \"Slave to the Rhythm\" singer bridged disco and new wave.",
+          "answer": "Grace Jones",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Fronted by Nigerian-born British vocalist Helen Folasade Adu, this smooth-soul band gave the world \"Smooth Operator\" and \"No Ordinary Love.\"",
+          "answer": "Sade",
+          "acceptable": [
+            "Sade Adu"
           ]
         }
       ]
@@ -390,6 +999,122 @@
           "prompt": "Released by Grandmaster Flash and the Furious Five in 1982, this groundbreaking track became the first hip-hop recording added to the Library of Congress's National Recording Registry in 2002.",
           "answer": "The Message",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At 12:01 a.m. on August 1, 1981, MTV launched its broadcast history by airing this Buggles song as its very first music video.",
+          "answer": "Video Killed the Radio Star",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 2003, this Detroit rapper became the first hip-hop artist to win an Academy Award for Best Original Song, taking home the Oscar for \"Lose Yourself.\"",
+          "answer": "Eminem",
+          "acceptable": [
+            "Marshall Mathers",
+            "Slim Shady"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 2016, this folk-rock legend became the first songwriter ever awarded the Nobel Prize in Literature.",
+          "answer": "Bob Dylan",
+          "acceptable": [
+            "Robert Zimmerman"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "His 1958 classic \"Johnny B. Goode\" was the only rock-and-roll track included on the 1977 Voyager Golden Record launched into interstellar space.",
+          "answer": "Chuck Berry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With 1986's Licensed to Ill, this New York trio became the first hip-hop act to reach #1 on the Billboard 200 album chart.",
+          "answer": "Beastie Boys",
+          "acceptable": [
+            "The Beastie Boys"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 1987, a year after the inaugural all-male class, the \"Queen of Soul\" became the first woman inducted into the Rock & Roll Hall of Fame.",
+          "answer": "Aretha Franklin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 2017, this Brooklyn mogul became the first rapper inducted into the Songwriters Hall of Fame, two years before becoming hip-hop's first billionaire.",
+          "answer": "Jay-Z",
+          "acceptable": [
+            "Shawn Carter",
+            "Jay Z"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Released in March 1995, Me Against the World made him the first artist to have a #1 album on the Billboard 200 while serving time in prison.",
+          "answer": "Tupac Shakur",
+          "acceptable": [
+            "2Pac",
+            "Tupac"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Featured in the 1955 film Blackboard Jungle, this Bill Haley & His Comets anthem became the first rock-and-roll record to hit #1 on the Billboard pop chart.",
+          "answer": "Rock Around the Clock",
+          "acceptable": [
+            "We're Gonna Rock Around the Clock"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "With their 1986 debut Hot, Cool & Vicious, this \"Push It\" trio became the first female rap act to earn gold and platinum album certifications in the U.S.",
+          "answer": "Salt-N-Pepa",
+          "acceptable": [
+            "Salt N Pepa"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Long before receiving a 2023 Kennedy Center Honor, this \"U.N.I.T.Y.\" rapper became the first hip-hop artist awarded a star on the Hollywood Walk of Fame in 2006.",
+          "answer": "Queen Latifah",
+          "acceptable": [
+            "Dana Owens"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 2007, this pioneering Bronx group behind \"The Message\" became the first hip-hop act inducted into the Rock & Roll Hall of Fame.",
+          "answer": "Grandmaster Flash and the Furious Five",
+          "acceptable": [
+            "Grandmaster Flash & the Furious Five"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known as \"Moondog,\" this Cleveland DJ popularized the phrase \"rock and roll\" on radio in the early 1950s and organized the genre's first major concert in 1952.",
+          "answer": "Alan Freed",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Released in September 1988, Lyte as a Rock made this Brooklyn emcee the first solo female rapper to put out a full-length studio album.",
+          "answer": "MC Lyte",
+          "acceptable": [
+            "Lana Moorer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "While practicing in his Bronx bedroom as a teenager in 1975, this DJ accidentally invented the iconic hip-hop technique of turntable scratching.",
+          "answer": "Grand Wizzard Theodore",
+          "acceptable": [
+            "Grandwizard Theodore",
+            "Theodore Livingston"
+          ]
         }
       ]
     }

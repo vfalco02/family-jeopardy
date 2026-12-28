@@ -86,6 +86,134 @@
           "acceptable": [
             "Isle Royale National Park"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Straddling the border of Tennessee and North Carolina, this misty Appalachian preserve is the most visited U.S. national park.",
+          "answer": "Great Smoky Mountains",
+          "acceptable": [
+            "The Great Smoky Mountains",
+            "Great Smoky Mountains National Park",
+            "The Smokies"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named for a spiky yucca and sitting where the Mojave and Colorado deserts meet in California, this park is famous for its boulder-strewn climbing routes.",
+          "answer": "Joshua Tree",
+          "acceptable": [
+            "Joshua Tree National Park"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crowned by a glaciated stratovolcano rising 14,411 feet southeast of Seattle, this Washington state park was established in 1899.",
+          "answer": "Mount Rainier",
+          "acceptable": [
+            "Mount Rainier National Park",
+            "Rainier"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spanning six million acres of interior Alaska, this national park centers on North America's tallest peak, once officially called Mount McKinley.",
+          "answer": "Denali",
+          "acceptable": [
+            "Denali National Park",
+            "Denali National Park and Preserve"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famous for its crimson limestone spires called hoodoos, this high-elevation Utah park forms a natural amphitheater along the Paunsaugunt Plateau.",
+          "answer": "Bryce Canyon",
+          "acceptable": [
+            "Bryce Canyon National Park"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Established in 1890 in California's southern Sierra Nevada, this park protects General Sherman, the world's largest single-stem tree by volume.",
+          "answer": "Sequoia",
+          "acceptable": [
+            "Sequoia National Park"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running along Virginia's Blue Ridge Mountains, this national park is traversed end-to-end by the 105-mile Skyline Drive.",
+          "answer": "Shenandoah",
+          "acceptable": [
+            "Shenandoah National Park"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Located in southwestern South Dakota, this park features sharply eroded buttes and one of the world's richest Oligocene mammal fossil beds.",
+          "answer": "Badlands",
+          "acceptable": [
+            "Badlands National Park",
+            "The Badlands"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nestled in New Mexico's Guadalupe Mountains, this park's subterranean limestone chambers include the vast Big Room and nightly bat flights.",
+          "answer": "Carlsbad Caverns",
+          "acceptable": [
+            "Carlsbad Caverns National Park"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Formed roughly 7,700 years ago when Mount Mazama collapsed, this southern Oregon park contains the deepest lake in the United States.",
+          "answer": "Crater Lake",
+          "acceptable": [
+            "Crater Lake National Park"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Preserving Ancestral Puebloan cliff dwellings such as Cliff Palace, this southwestern Colorado park was the first U.S. national park created to protect human-made works.",
+          "answer": "Mesa Verde",
+          "acceptable": [
+            "Mesa Verde National Park"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created in 1918 to protect the ash-filled Valley of Ten Thousand Smokes, this remote Alaskan park is famed for Brooks Falls' salmon-catching brown bears.",
+          "answer": "Katmai",
+          "acceptable": [
+            "Katmai National Park",
+            "Katmai National Park and Preserve"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a sharp U-turn of the border river between Texas and Mexico, this Chihuahuan Desert park contains the entire Chisos Mountains range.",
+          "answer": "Big Bend",
+          "acceptable": [
+            "Big Bend National Park"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Covering 13.2 million acres in south-central Alaska—larger than the country of Switzerland—this is the largest national park in the United States.",
+          "answer": "Wrangell-St. Elias",
+          "acceptable": [
+            "Wrangell-St. Elias National Park",
+            "Wrangell-St. Elias National Park and Preserve",
+            "Wrangell-Saint Elias"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Divided by the Green and Colorado Rivers into districts including Island in the Sky, The Needles, and the fiercely remote Maze, this park is the largest by acreage in Utah.",
+          "answer": "Canyonlands",
+          "acceptable": [
+            "Canyonlands National Park"
+          ]
         }
       ]
     },
@@ -159,6 +287,121 @@
           "acceptable": [
             "East Timor"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Occupying most of the Arabian Peninsula, this kingdom is home to Islam's two holiest cities, Mecca and Medina.",
+          "answer": "Saudi Arabia",
+          "acceptable": [
+            "Kingdom of Saudi Arabia"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Separated from its southern neighbor by the 38th Parallel and the DMZ, this East Asian nation has its capital at Pyongyang.",
+          "answer": "North Korea",
+          "acceptable": [
+            "Democratic People's Republic of Korea",
+            "DPRK"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Formerly known to Europeans as Formosa, this self-governing island lies across a namesake strait from China's Fujian province.",
+          "answer": "Taiwan",
+          "acceptable": [
+            "Republic of China"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known internationally as Persia until 1935, this Middle Eastern country borders both the Caspian Sea and the Persian Gulf.",
+          "answer": "Iran",
+          "acceptable": [
+            "Islamic Republic of Iran"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created during the 1947 partition of British India, this South Asian country has its capital at Islamabad and its largest city at Karachi.",
+          "answer": "Pakistan",
+          "acceptable": [
+            "Islamic Republic of Pakistan"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Returned to Chinese sovereignty by the United Kingdom in 1997, this Special Administrative Region sits on the eastern side of the Pearl River Delta.",
+          "answer": "Hong Kong",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The only landlocked country in Southeast Asia, it shares a long Mekong River border with Thailand and has Vientiane as its capital.",
+          "answer": "Laos",
+          "acceptable": [
+            "Lao People's Democratic Republic"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Located in southern Siberia, this crescent-shaped Russian lake is both the oldest and the deepest freshwater lake on Earth.",
+          "answer": "Lake Baikal",
+          "acceptable": [
+            "Baikal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Home to the ancient rose-red city of Petra, this Middle Eastern kingdom shares the Dead Sea with Israel and the West Bank.",
+          "answer": "Jordan",
+          "acceptable": [
+            "Hashemite Kingdom of Jordan"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Along with Liechtenstein, this Central Asian home of Silk Road cities Samarkand and Bukhara is one of the world's only two doubly landlocked countries.",
+          "answer": "Uzbekistan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Lying across the Strait of Malacca from the Malay Peninsula, this sixth-largest island in the world is the westernmost of Indonesia's major Sunda Islands.",
+          "answer": "Sumatra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Formerly known in English as Burma, this Bay of Bengal nation moved its capital from Yangon to the planned city of Naypyidaw in 2005.",
+          "answer": "Myanmar",
+          "acceptable": [
+            "Burma"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Encompassing two non-contiguous enclaves on the northern coast of Borneo, this oil-rich sultanate has its capital at Bandar Seri Begawan.",
+          "answer": "Brunei",
+          "acceptable": [
+            "Brunei Darussalam"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Once the world's fourth-largest lake, this basin between Kazakhstan and Uzbekistan shrank dramatically after Soviet irrigation projects diverted its feeder rivers.",
+          "answer": "The Aral Sea",
+          "acceptable": [
+            "Aral Sea"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bordering China in the Tian Shan mountains, this Central Asian republic has Bishkek as its capital and contains high-altitude Lake Issyk-Kul.",
+          "answer": "Kyrgyzstan",
+          "acceptable": [
+            "Kyrgyz Republic"
+          ]
         }
       ]
     },
@@ -226,6 +469,111 @@
           "difficulty": 5,
           "prompt": "Founded by the Knights of St. John in 1566, this fortified Mediterranean port is the capital of Malta and the smallest capital in the EU by area.",
           "answer": "Valletta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Located near the geographic center of the Iberian Peninsula, this capital city is home to the Prado Museum and Plaza Mayor.",
+          "answer": "Madrid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bisected by the River Liffey, this capital city is home to Trinity College, the Guinness Storehouse, and the setting of James Joyce's Ulysses.",
+          "answer": "Dublin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Situated on the Danube, this Austrian capital was the imperial seat of the Habsburgs and the adopted home of Mozart, Beethoven, and Freud.",
+          "answer": "Vienna",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Capital of Tuscany and birthplace of the Italian Renaissance, this city on the Arno River is famous for Brunelleschi's Duomo and the Uffizi Gallery.",
+          "answer": "Florence",
+          "acceptable": [
+            "Firenze"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dominated by a volcanic crag topped with an ancient castle, this Scottish capital hosts the world's largest arts festival each August.",
+          "answer": "Edinburgh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Home to Tivoli Gardens and the Little Mermaid statue, this Danish capital sits on the eastern coast of the island of Zealand.",
+          "answer": "Copenhagen",
+          "acceptable": [
+            "København"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Formed in 1873 by uniting two settlements on opposite banks of the Danube, this capital is renowned for its thermal baths and neo-Gothic Parliament Building.",
+          "answer": "Budapest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hosting the main institutions of the European Union and NATO headquarters, this Belgian capital features the ornate Grand-Place and the Manneken Pis statue.",
+          "answer": "Brussels",
+          "acceptable": [
+            "Bruxelles"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built across 14 islands where Lake Mälaren meets the Baltic Sea, this Nordic capital hosts the annual Nobel Prize banquet at its City Hall.",
+          "answer": "Stockholm",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Poland's royal capital until 1596, this southern city on the Vistula River is famed for Wawel Castle and Europe's largest medieval market square.",
+          "answer": "Kraków",
+          "acceptable": [
+            "Krakow",
+            "Cracow"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as the \"Pearl of the Adriatic,\" this walled Croatian coastal city served as a major filming location for King's Landing in Game of Thrones.",
+          "answer": "Dubrovnik",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Situated at the southwestern tip of a namesake alpine lake, this Swiss city hosts the headquarters of the World Health Organization and the International Committee of the Red Cross.",
+          "answer": "Geneva",
+          "acceptable": [
+            "Genève"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Standing at 64 degrees north latitude, this coastal city founded by Norse settler Ingólfr Arnarson is the world's northernmost capital of a sovereign state.",
+          "answer": "Reykjavík",
+          "acceptable": [
+            "Reykjavik"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Capital of Spain's Andalusia region, this city on the Guadalquivir River houses the world's largest Gothic cathedral and the tomb of Christopher Columbus.",
+          "answer": "Seville",
+          "acceptable": [
+            "Sevilla"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Separated from Helsinki by the Gulf of Finland, this Baltic capital boasts a UNESCO-listed medieval Old Town once known as Reval.",
+          "answer": "Tallinn",
           "acceptable": []
         }
       ]
@@ -321,6 +669,139 @@
           "acceptable": [
             "Mount Aconcagua"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Stretching across five countries in Asia, this massive mountain system contains Earth's highest peak, Mount Everest.",
+          "answer": "The Himalayas",
+          "acceptable": [
+            "Himalayas",
+            "Himalaya Mountains"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Flowing eastward through Oxford and London before emptying into the North Sea, this river is spanned by Tower Bridge.",
+          "answer": "The Thames",
+          "acceptable": [
+            "Thames",
+            "River Thames",
+            "The River Thames"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known in Mexico as the Río Bravo del Norte, this river forms the entire border between Texas and Mexico.",
+          "answer": "The Rio Grande",
+          "acceptable": [
+            "Rio Grande",
+            "Río Bravo",
+            "Río Bravo del Norte"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Flowing more than 3,900 miles from the Tibetan Plateau to Shanghai, this river is the longest in Asia and home to the Three Gorges Dam.",
+          "answer": "The Yangtze",
+          "acceptable": [
+            "Yangtze",
+            "Yangtze River",
+            "Chang Jiang"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Overlooking the Bay of Naples, this active stratovolcano is infamous for burying Pompeii and Herculaneum in 79 AD.",
+          "answer": "Mount Vesuvius",
+          "acceptable": [
+            "Vesuvius"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Winding past Notre-Dame Cathedral and the Eiffel Tower, this northern French river empties into the English Channel at Le Havre.",
+          "answer": "The Seine",
+          "acceptable": [
+            "Seine",
+            "Seine River"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rising to 28,251 feet in the Karakoram range on the Pakistan-China border, this notoriously treacherous peak is the second-highest mountain on Earth.",
+          "answer": "K2",
+          "acceptable": [
+            "Mount Godwin-Austen",
+            "Chhogori"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Flowing entirely within Russia for more than 2,190 miles before emptying into the Caspian Sea, this is the longest river in Europe.",
+          "answer": "The Volga",
+          "acceptable": [
+            "Volga",
+            "Volga River"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running north to south from the Arctic Ocean toward the Kazakh steppe, this ancient range serves as the traditional physiographic boundary between Europe and Asia.",
+          "answer": "The Ural Mountains",
+          "acceptable": [
+            "Ural Mountains",
+            "The Urals",
+            "Urals"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rising nearly 15,800 feet along the border of France and Italy, this massif is the highest mountain in the Alps and Western Europe.",
+          "answer": "Mont Blanc",
+          "acceptable": [
+            "Monte Bianco"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rising in eastern Turkey and joining the Tigris in southern Iraq to form the Shatt al-Arab, this river formed the western boundary of ancient Mesopotamia.",
+          "answer": "The Euphrates",
+          "acceptable": [
+            "Euphrates",
+            "Euphrates River"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Measured from its submerged base on the Pacific seafloor to its volcanic summit on Hawaiʻi Island, this peak stands more than 33,000 feet tall, surpassing Everest in total height.",
+          "answer": "Mauna Kea",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A dormant two-summited volcano rising 18,510 feet in Russia's Caucasus range, it is generally recognized as the highest peak in Europe.",
+          "answer": "Mount Elbrus",
+          "acceptable": [
+            "Elbrus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Flowing in a giant arc through Venezuela into the Atlantic, this South American river was explored in 1800 by Alexander von Humboldt, who confirmed its natural canal link to the Amazon basin.",
+          "answer": "The Orinoco",
+          "acceptable": [
+            "Orinoco",
+            "Orinoco River"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching more than 620 miles from the Massif Central to the Atlantic Ocean at Saint-Nazaire, this longest river in France is celebrated for the Renaissance châteaux lining its central valley.",
+          "answer": "The Loire",
+          "acceptable": [
+            "Loire",
+            "Loire River"
+          ]
         }
       ]
     },
@@ -394,6 +875,112 @@
           "prompt": "Formerly known as Dutch Guiana, this small nation on South America's northern coast is the only sovereign country outside Europe where Dutch is the official language.",
           "answer": "Suriname",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Founded on the Río de la Plata, this coastal metropolis is the capital and most populous city of Argentina.",
+          "answer": "Buenos Aires",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Home to the world's largest proven oil reserves, this northern South American country borders Colombia, Brazil, and Guyana.",
+          "answer": "Venezuela",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ahead of Rio de Janeiro, this financial hub in southeastern Brazil is the most populous city in both South America and the Southern Hemisphere.",
+          "answer": "São Paulo",
+          "acceptable": [
+            "Sao Paulo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shared by southern Argentina and Chile, this sparsely populated region of glaciers, steppes, and granite peaks takes its name from a word for \"big feet.\"",
+          "answer": "Patagonia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sitting roughly 8,660 feet high in the Andes, this city is the capital of Colombia.",
+          "answer": "Bogotá",
+          "acceptable": [
+            "Bogota"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Framed by the snowcapped Andes to the east and the Chilean Coastal Range to the west, this city is the capital of Chile.",
+          "answer": "Santiago",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Located about 15 miles south of the Equator at over 9,300 feet in elevation, it is the capital city of Ecuador.",
+          "answer": "Quito",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named by Dutch navigators for a town in Holland, this rocky headland on Chile's Hornos Island is the southernmost tip of the Tierra del Fuego archipelago.",
+          "answer": "Cape Horn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Alongside Bolivia, it is the only other landlocked country in South America, divided into two distinct regions by the river that shares its name.",
+          "answer": "Paraguay",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Best viewed from the air, these giant geoglyphs etched into a Peruvian coastal plateau depict figures including a hummingbird, a spider, and a monkey.",
+          "answer": "The Nazca Lines",
+          "acceptable": [
+            "Nazca Lines"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Housing Europe's primary spaceport near Kourou, this overseas department of France is the only territory on the South American mainland under European sovereignty.",
+          "answer": "French Guiana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Covering over 4,000 square miles on Bolivia's Altiplano, this vast glistening expanse is the world's largest salt flat.",
+          "answer": "Salar de Uyuni",
+          "acceptable": [
+            "Uyuni Salt Flat",
+            "The Uyuni Salt Flat"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because Earth bulges at the Equator, the summit of this inactive Ecuadorian volcano is the point on Earth's surface farthest from the planet's center.",
+          "answer": "Chimborazo",
+          "acceptable": [
+            "Mount Chimborazo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Spanning parts of Brazil, Bolivia, and Paraguay, this seasonal floodplain covering over 50,000 square miles is the world's largest tropical wetland.",
+          "answer": "The Pantanal",
+          "acceptable": [
+            "Pantanal"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rising at the tripoint where Brazil, Guyana, and Venezuela meet, this sheer-sided, flat-topped plateau—a formation known as a tepui—helped inspire Arthur Conan Doyle's 1912 novel The Lost World.",
+          "answer": "Mount Roraima",
+          "acceptable": [
+            "Roraima",
+            "Tepui Roraima"
+          ]
         }
       ]
     }

@@ -77,6 +77,109 @@
             "Haagen-Dazs",
             "Haagen Dazs"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1971, graphic design student Carolyn Davidson was paid just $35 to create this sportswear giant's curved \"Swoosh\" logo.",
+          "answer": "Nike",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This global payment network debuted its overlapping red and yellow circles in the late 1960s and felt so iconic that it dropped its company name from the logo in 2019.",
+          "answer": "Mastercard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Designer Rob Janoff added a deliberate bite mark to this tech titan's 1977 fruit emblem so viewers would never mistake it for a cherry.",
+          "answer": "Apple",
+          "acceptable": [
+            "Apple Inc."
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tucked inside the Matterhorn mountain emblem of this Swiss triangular chocolate bar is the silhouette of a rearing bear, honoring its hometown of Bern.",
+          "answer": "Toblerone",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Introduced in 1989, this Japanese automaker's logo arranges three overlapping ovals so the two inner loops form a stylized \"T\" symbolizing the united hearts of customer and company.",
+          "answer": "Toyota",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Look closely at the middle two \"T\"s in this tortilla chip brand's logo and you'll spot two friends dipping a chip into a bowl of salsa perched on the dot of the \"I.\"",
+          "answer": "Tostitos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The small green reptile stitched onto this French apparel maker's polo shirts honors its co-founder's fierce tennis nickname, \"The Crocodile.\"",
+          "answer": "Lacoste",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Beginning with a lion named Slats in 1924, this Hollywood studio's opening card frames a roaring big cat inside a golden filmstrip inscribed \"Ars Gratia Artis.\"",
+          "answer": "Metro-Goldwyn-Mayer",
+          "acceptable": [
+            "MGM"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rather than a spinning airplane propeller as legend holds, this German automaker's blue-and-white roundel pairs the emblem shape of predecessor Rapp Motorenwerke with the Bavarian flag colors.",
+          "answer": "BMW",
+          "acceptable": [
+            "Bayerische Motoren Werke"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inspired by virtual corkboards, this visual discovery platform hides a sharp pushpin silhouette inside its stylized white \"P\" icon on a red circle.",
+          "answer": "Pinterest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sony's iconic laptop brand crafted a clever wordmark in which the \"VA\" forms an analog sine wave while the \"IO\" doubles as the binary digits 1 and 0.",
+          "answer": "VAIO",
+          "acceptable": [
+            "Sony VAIO"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Registered in 1877 as the first U.S. trademark for a breakfast cereal, this grain brand's smiling mascot in a broad-brimmed hat is nicknamed \"Larry\" by company insiders.",
+          "answer": "Quaker Oats",
+          "acceptable": [
+            "Quaker",
+            "The Quaker Oats Company"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named by dropping the first syllable of San Francisco, this networking giant tops its logo with blue vertical bars that represent both a digital signal and the Golden Gate Bridge.",
+          "answer": "Cisco",
+          "acceptable": [
+            "Cisco Systems"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Inside the tilted oval badge of this South Korean automaker, the slanted silver \"H\" doubles as two silhouettes—a representative and a satisfied customer—shaking hands.",
+          "answer": "Hyundai",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed in 1982 by Stanford professor Vaughan Pratt, the orange diamond logo of this pioneering Silicon Valley firm is a rotational ambigram reading the company's name from any angle.",
+          "answer": "Sun Microsystems",
+          "acceptable": []
         }
       ]
     },
@@ -165,6 +268,125 @@
           "answer": "Zaha Hadid",
           "acceptable": [
             "Hadid"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Grant Wood's iconic 1930 painting shows a stern pitchfork-holding farmer beside his spinster daughter in front of a white Iowa house.",
+          "answer": "American Gothic",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Celebrated for unflinching self-portraits filled with Mexican folk imagery, monkeys, and floral crowns, this painter spent much of her life at La Casa Azul in Coyoacán.",
+          "answer": "Frida Kahlo",
+          "acceptable": [
+            "Kahlo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This French master repeatedly painted the Japanese footbridge and water lilies in the lush gardens he cultivated at Giverny.",
+          "answer": "Claude Monet",
+          "acceptable": [
+            "Monet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Frank Lloyd Wright designed this spiraling white concrete museum on Manhattan's Fifth Avenue, which opened in 1959 with a continuous quarter-mile ramp.",
+          "answer": "The Guggenheim Museum",
+          "acceptable": [
+            "Guggenheim Museum",
+            "The Solomon R. Guggenheim Museum",
+            "Solomon R. Guggenheim Museum",
+            "The Guggenheim"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Painted around 1665 by Johannes Vermeer, this luminous tronie at The Hague's Mauritshuis shows a young woman in a blue-and-gold headscarf glancing over her shoulder.",
+          "answer": "Girl with a Pearl Earring",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Leonardo da Vinci painted this dramatic late-15th-century mural directly on the dining hall wall of Milan's Santa Maria delle Grazie convent.",
+          "answer": "The Last Supper",
+          "acceptable": [
+            "Last Supper"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known for swooping, sculptural facades of gleaming metal, this Pritzker Prize-winning architect created Bilbao's Guggenheim Museum and Los Angeles's Walt Disney Concert Hall.",
+          "answer": "Frank Gehry",
+          "acceptable": [
+            "Gehry"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Botticelli's 1480s tempera masterpiece at Florence's Uffizi Gallery shows a Roman goddess arriving ashore atop a giant scalloped shell.",
+          "answer": "The Birth of Venus",
+          "acceptable": [
+            "Birth of Venus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Chinese-American architect sparked initial controversy before earning acclaim for designing the glass-and-steel pyramid in the courtyard of the Louvre.",
+          "answer": "I. M. Pei",
+          "acceptable": [
+            "Pei",
+            "Ieoh Ming Pei"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rembrandt's towering 1642 Dutch Golden Age group portrait of Captain Frans Banninck Cocq's militia company is the centerpiece of Amsterdam's Rijksmuseum.",
+          "answer": "The Night Watch",
+          "acceptable": [
+            "Night Watch"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Derived from the French term for \"raw concrete,\" this stark 20th-century architectural style favors massive, blocky, unapologetically exposed forms.",
+          "answer": "Brutalism",
+          "acceptable": [
+            "Brutalist architecture"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Edward Hopper's haunting 1942 canvas at the Art Institute of Chicago peers into a brightly lit corner diner where four solitary figures sit late at night.",
+          "answer": "Nighthawks",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Renaissance genius solved a century-old engineering puzzle by constructing the massive self-supporting octagonal dome of Florence Cathedral without wooden scaffolding beneath it.",
+          "answer": "Filippo Brunelleschi",
+          "acceptable": [
+            "Brunelleschi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On the rear wall of Jan van Eyck's meticulously detailed 1434 double portrait hangs a convex mirror reflecting two extra visitors stepping into the room.",
+          "answer": "The Arnolfini Portrait",
+          "acceptable": [
+            "Arnolfini Portrait",
+            "The Arnolfini Wedding"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Closely tied to the motto \"less is more,\" this German-American modernist designed the sleek Barcelona Pavilion and collaborated on New York's bronze-and-glass Seagram Building.",
+          "answer": "Ludwig Mies van der Rohe",
+          "acceptable": [
+            "Mies van der Rohe"
           ]
         }
       ]

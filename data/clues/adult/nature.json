@@ -85,6 +85,136 @@
           "prompt": "Paired with food-carrying phloem in a plant's vascular system, this woody tissue forms tiny pipes that pull water and dissolved minerals upward from roots to leaves.",
           "answer": "Xylem",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In the 1630s, a speculative craze in the Netherlands drove prices for rare bulbs of this spring-blooming flower to astronomical heights.",
+          "answer": "A tulip",
+          "acceptable": [
+            "Tulips",
+            "Tulip"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Aloe, jade, and agave belong to this drought-tolerant plant group named for the thick, fleshy tissues it uses to store water.",
+          "answer": "A succulent",
+          "acceptable": [
+            "Succulents",
+            "Succulent"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Holiday tradition says to steal a kiss beneath this parasitic evergreen plant, whose sticky white berries are spread by birds wiping their beaks on tree branches.",
+          "answer": "Mistletoe",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Native to California's Sierra Nevada mountains, this massive redwood species includes the General Sherman tree, the largest single-stem tree on Earth by volume.",
+          "answer": "A giant sequoia",
+          "acceptable": [
+            "Sequoia",
+            "A sequoia",
+            "Redwood",
+            "A redwood",
+            "Sierra redwood"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Literally meaning \"planted in a container\" in Japanese, this centuries-old art uses careful pruning and wiring to grow miniature trees that mimic full-sized ones.",
+          "answer": "Bonsai",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the first U.S. minister to Mexico, Joel Roberts Poinsett, this winter favorite gets its bright red color from modified leaves called bracts rather than true petals.",
+          "answer": "A poinsettia",
+          "acceptable": [
+            "Poinsettia",
+            "Poinsettias"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tough structural polysaccharide makes up plant cell walls and stands as the most abundant organic polymer on Earth, giving cotton and wood their strength.",
+          "answer": "Cellulose",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often shaped like a bowling pin at the center of a flower, this female reproductive structure consists of the stigma, style, and ovary.",
+          "answer": "A pistil",
+          "acceptable": [
+            "Pistil",
+            "Carpel",
+            "A carpel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sacred in both Hinduism and Buddhism, this aquatic plant relies on microscopic waxy bumps on its leaves that repel water and wash away dirt.",
+          "answer": "A lotus",
+          "acceptable": [
+            "Lotus",
+            "Sacred lotus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called a living fossil because its fan-shaped leaves appear in Mesozoic rock strata, this ornamental street tree is the sole surviving species of its botanical division.",
+          "answer": "A ginkgo",
+          "acceptable": [
+            "Ginkgo",
+            "Ginkgo biloba",
+            "Maidenhair tree"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Peas, lentils, and peanuts belong to this plant family, whose root nodules host bacteria that convert atmospheric nitrogen into forms plants can absorb.",
+          "answer": "A legume",
+          "acceptable": [
+            "Legumes",
+            "Legume",
+            "Fabaceae"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Typically green and leaf-like, each of these outer floral parts encloses and protects a developing flower bud before it opens; together, they form the calyx.",
+          "answer": "A sepal",
+          "acceptable": [
+            "Sepals",
+            "Sepal",
+            "Calyx"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Found between the wood and inner bark of woody plants, this thin layer of actively dividing cells produces new xylem inward and new phloem outward to widen a trunk each year.",
+          "answer": "Cambium",
+          "acceptable": [
+            "Vascular cambium"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for the glistening, sticky droplets tipping its tentacle-like leaf hairs, this carnivorous bog plant curls around trapped insects to digest them.",
+          "answer": "A sundew",
+          "acceptable": [
+            "Sundew",
+            "Sundews",
+            "Drosera"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Second only to cellulose among plant polymers, this rigid organic compound fills the spaces between cell-wall fibers in wood, keeping trees upright and waterproof.",
+          "answer": "Lignin",
+          "acceptable": []
         }
       ]
     },
@@ -168,6 +298,134 @@
           "answer": "El Niño",
           "acceptable": [
             "El Nino"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Meaning \"little girl\" in Spanish, this climate pattern cools the central and eastern tropical Pacific Ocean as the counterpart to El Niño.",
+          "answer": "La Niña",
+          "acceptable": [
+            "La Nina"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When a strong tropical cyclone forms in the northwestern Pacific Ocean rather than the Atlantic, meteorologists give it this regional name.",
+          "answer": "A typhoon",
+          "acceptable": [
+            "Typhoon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Formed when sulfur dioxide and nitrogen oxides react with atmospheric moisture, this corrosive precipitation can damage forests, limestone monuments, and lake ecosystems.",
+          "answer": "Acid rain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Represented on weather maps as a blue line edged with triangles, this boundary forms when dense chilly air pushes under warmer air, often triggering sudden storms.",
+          "answer": "A cold front",
+          "acceptable": [
+            "Cold front"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This large area of low pressure and frigid air perpetually swirls around Earth's poles, occasionally dipping southward in winter to send temperatures plunging.",
+          "answer": "The polar vortex",
+          "acceptable": [
+            "Polar vortex"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the direction its fierce coastal winds blow, this powerful extratropical storm tracks up the U.S. East Coast and frequently buries New England in snow.",
+          "answer": "A nor'easter",
+          "acceptable": [
+            "Nor'easter",
+            "Noreaster"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Extending roughly 5 to 9 miles above Earth's surface, this lowest layer of the atmosphere is where nearly all clouds form and everyday weather takes place.",
+          "answer": "The troposphere",
+          "acceptable": [
+            "Troposphere"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Distinguished by a deep, persistently rotating updraft called a mesocyclone, this severe thunderstorm type produces most of the strongest tornadoes.",
+          "answer": "A supercell",
+          "acceptable": [
+            "Supercell",
+            "Supercell thunderstorm"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Developed in the early 1970s by a civil engineer and a National Hurricane Center director, this 1-to-5 system classifies hurricanes based on sustained wind speed.",
+          "answer": "The Saffir-Simpson scale",
+          "acceptable": [
+            "Saffir-Simpson scale",
+            "Saffir-Simpson Hurricane Wind Scale"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sailors dreaded getting becalmed in this equatorial belt of light, shifting winds, whose name became an everyday idiom for low spirits or stagnation.",
+          "answer": "The doldrums",
+          "acceptable": [
+            "Doldrums",
+            "Equatorial doldrums"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often nicknamed a \"Pineapple Express\" when streaming moisture from near Hawaii to the U.S. West Coast, this narrow corridor in the sky transports vast amounts of water vapor.",
+          "answer": "An atmospheric river",
+          "acceptable": [
+            "Atmospheric river",
+            "Pineapple Express"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced in 1971 by storm researcher Tetsuya Theodore Fujita and later enhanced in 2007, this rating system measures tornado intensity by damage to structures and trees.",
+          "answer": "The Fujita scale",
+          "acceptable": [
+            "Fujita scale",
+            "Enhanced Fujita scale",
+            "EF scale",
+            "F scale"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking its name from the Latin word for \"twig\" or \"streak,\" this phenomenon appears as wispy shafts of rain or ice crystals that evaporate in dry air before reaching the ground.",
+          "answer": "Virga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unlike a tornado's inward swirl, this sudden, localized downdraft inside a thunderstorm slams into the ground and blasts outward at damaging speeds, posing a major hazard to aircraft.",
+          "answer": "A microburst",
+          "acceptable": [
+            "Microburst",
+            "Wet microburst",
+            "Dry microburst"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Meteorologists use this explosive term when a mid-latitude cyclone's central barometric pressure plunges by at least 24 millibars in 24 hours.",
+          "answer": "Bombogenesis",
+          "acceptable": [
+            "A bomb cyclone",
+            "Bomb cyclone",
+            "Explosive cyclogenesis"
           ]
         }
       ]

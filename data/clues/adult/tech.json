@@ -1,6 +1,216 @@
 {
   "categories": [
     {
+      "title": "TECH TITANS",
+      "tier": 1,
+      "topic": "tech",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Co-founding Apple in a Los Altos garage in 1976, this black-turtleneck visionary later unveiled the iPod, iPhone, and iPad before his death in 2011.",
+          "answer": "Steve Jobs",
+          "acceptable": [
+            "Jobs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After dropping out of Harvard in 1975 to co-found Microsoft with Paul Allen, he later shifted much of his attention and fortune to global health philanthropy.",
+          "answer": "Bill Gates",
+          "acceptable": [
+            "Gates"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "He launched \"TheFacebook\" from a Harvard dorm room in 2004 and still sits at the helm of its parent company, Meta.",
+          "answer": "Mark Zuckerberg",
+          "acceptable": [
+            "Zuckerberg"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1994, this former Wall Street executive drove to Seattle and started an online bookstore named Amazon out of his garage.",
+          "answer": "Jeff Bezos",
+          "acceptable": [
+            "Bezos"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Beyond leading electric carmaker Tesla and rocket firm SpaceX, this billionaire acquired Twitter in 2022 and rebranded it as X.",
+          "answer": "Elon Musk",
+          "acceptable": [
+            "Musk"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Affectionately called \"Woz,\" this engineering mastermind personally designed both the Apple I and Apple II computers in the 1970s.",
+          "answer": "Steve Wozniak",
+          "acceptable": [
+            "Wozniak",
+            "Woz"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often spotted in a trademark black leather jacket, this Nvidia co-founder and CEO guided a graphics-chip maker to the center of the modern AI boom.",
+          "answer": "Jensen Huang",
+          "acceptable": [
+            "Huang"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A 19th-century mathematician and daughter of poet Lord Byron, she wrote the first published algorithm intended for Charles Babbage's Analytical Engine.",
+          "answer": "Ada Lovelace",
+          "acceptable": [
+            "Lovelace",
+            "Augusta Ada King"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 1991, this Finnish-American programmer posted a free operating-system kernel online that grew into Linux, and he later invented the Git version-control system.",
+          "answer": "Linus Torvalds",
+          "acceptable": [
+            "Torvalds"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This elusive pseudonym belongs to the still-unidentified author—or group—behind the 2008 Bitcoin whitepaper.",
+          "answer": "Satoshi Nakamoto",
+          "acceptable": [
+            "Nakamoto"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking over as Microsoft's CEO in 2014, this Indian-born executive shifted the company toward the Azure cloud and a landmark OpenAI partnership.",
+          "answer": "Satya Nadella",
+          "acceptable": [
+            "Nadella"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Directing software engineering for MIT's Apollo Guidance Computer team, she popularized the term \"software engineering\" and posed beside a towering stack of flight code.",
+          "answer": "Margaret Hamilton",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The flamboyant co-founder of database giant Oracle, this billionaire also snapped up roughly 98 percent of the Hawaiian island of Lanai in 2012.",
+          "answer": "Larry Ellison",
+          "acceptable": [
+            "Ellison"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Between starring roles in golden-age Hollywood films, this Austrian-born actress co-invented a wartime frequency-hopping radio scheme tied to later wireless tech.",
+          "answer": "Hedy Lamarr",
+          "acceptable": [
+            "Lamarr"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After sending Twitter's first tweet as co-founder in 2006, this bearded entrepreneur also launched the mobile-payments company Square, later renamed Block.",
+          "answer": "Jack Dorsey",
+          "acceptable": [
+            "Dorsey"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Naming his creation after Monty Python rather than a reptile, this Dutch programmer designed Python in the late 1980s and served as its \"Benevolent Dictator for Life.\"",
+          "answer": "Guido van Rossum",
+          "acceptable": [
+            "van Rossum"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A former English teacher from Hangzhou, this charismatic executive co-founded the e-commerce titan Alibaba in his apartment in 1999.",
+          "answer": "Jack Ma",
+          "acceptable": [
+            "Ma Yun"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founding TSMC in Taiwan in 1987 at age 55, this engineer pioneered the pure-play foundry model that fabricates chips designed by Apple, Nvidia, and AMD.",
+          "answer": "Morris Chang",
+          "acceptable": [
+            "Chang"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At Bell Labs, this computer scientist created the C programming language and co-developed Unix with Ken Thompson, shaping modern operating systems.",
+          "answer": "Dennis Ritchie",
+          "acceptable": [
+            "Ritchie"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In December 1968, his landmark \"Mother of All Demos\" unveiled video conferencing, hypertext, and the first prototype computer mouse.",
+          "answer": "Douglas Engelbart",
+          "acceptable": [
+            "Doug Engelbart",
+            "Engelbart"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Celebrated alongside Bob Kahn as a \"father of the internet\" for co-designing TCP/IP, this suit-wearing pioneer has long served as Google's Chief Internet Evangelist.",
+          "answer": "Vint Cerf",
+          "acceptable": [
+            "Vinton Cerf",
+            "Cerf"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A former child chess prodigy and co-founder of Google DeepMind, this British AI leader shared the 2024 Nobel Prize in Chemistry for AlphaFold's protein-structure breakthroughs.",
+          "answer": "Demis Hassabis",
+          "acceptable": [
+            "Hassabis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Widely dubbed the \"Mother of the Internet,\" she invented the Spanning Tree Protocol in 1985 so large Ethernet networks could survive redundant links without endless loops.",
+          "answer": "Radia Perlman",
+          "acceptable": [
+            "Perlman"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The programming genius behind Doom and Quake at id Software, he revolutionized 3D game engines before serving as chief technology officer of Oculus VR.",
+          "answer": "John Carmack",
+          "acceptable": [
+            "Carmack"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "By automating the 1890 U.S. Census with a punched-card tabulator, this inventor slashed processing time and founded a firm that merged into IBM.",
+          "answer": "Herman Hollerith",
+          "acceptable": [
+            "Hollerith"
+          ]
+        }
+      ]
+    },
+    {
       "title": "GREAT INVENTIONS",
       "tier": 2,
       "topic": "tech",
@@ -91,6 +301,139 @@
           "acceptable": [
             "Jacquard loom",
             "Jacquard machine"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Perfected with interlocking teeth by Gideon Sundback, this fastener got its catchy everyday name in 1923 from a line of B.F. Goodrich rubber boots.",
+          "answer": "The zipper",
+          "acceptable": [
+            "Zipper"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Patented by Eli Whitney in 1794, this hand-cranked machine transformed Southern agriculture by rapidly pulling seeds out of short-staple cotton fibers.",
+          "answer": "The cotton gin",
+          "acceptable": [
+            "Cotton gin"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "James Watt's 1769 separate-condenser upgrade made this Industrial Revolution workhorse far more fuel-efficient than Thomas Newcomen's earlier version.",
+          "answer": "The steam engine",
+          "acceptable": [
+            "Steam engine"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Thomas Edison tested his 1877 tinfoil-cylinder invention by reciting \"Mary Had a Little Lamb\" and listening in amazement as it played his voice back.",
+          "answer": "The phonograph",
+          "acceptable": [
+            "Phonograph",
+            "Tinfoil phonograph"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Frustrated with servants chipping her fine china, Josephine Cochrane patented this copper-boiler appliance in 1886 and won a top prize at the 1893 Chicago World's Fair.",
+          "answer": "The dishwasher",
+          "acceptable": [
+            "Dishwasher",
+            "Dishwashing machine"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After watching a snowy New York City streetcar driver repeatedly open his front window to clear sleet by hand, Mary Anderson patented this spring-loaded rubber blade in 1903.",
+          "answer": "The windshield wiper",
+          "acceptable": [
+            "Windshield wiper",
+            "Windshield wipers",
+            "Windscreen wiper",
+            "Windscreen wipers"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Willis Carrier devised the first modern version of this in 1902 not to keep workers cool, but to control humidity at a Brooklyn printing plant so color inks stayed aligned.",
+          "answer": "Air conditioning",
+          "acceptable": [
+            "Air conditioner",
+            "Modern air conditioning",
+            "An air conditioner"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1938, DuPont chemist Roy Plunkett sawed open a cylinder of refrigerant gas that had stopped flowing despite its weight and found a waxy white powder later trademarked under this slick name.",
+          "answer": "Teflon",
+          "acceptable": [
+            "PTFE",
+            "Polytetrafluoroethylene"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1965, DuPont's Stephanie Kwolek convinced a lab technician to spin a cloudy, thin solution rather than discard it, producing this fiber roughly five times stronger than steel by weight.",
+          "answer": "Kevlar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dayton saloonkeeper James Ritty patented the \"Incorruptible Cashier\" in 1879, adapting a steamship's propeller counter to keep his bartenders from skimming drink sales.",
+          "answer": "The cash register",
+          "acceptable": [
+            "Cash register",
+            "Ritty's Incorruptible Cashier",
+            "Incorruptible Cashier"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Patented in 1856, this pneumatic method forced air through molten pig iron to burn away excess carbon, slashing the cost of mass-producing steel.",
+          "answer": "The Bessemer process",
+          "acceptable": [
+            "Bessemer process",
+            "Bessemer converter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Synthesized by Leo Baekeland from phenol and formaldehyde under heat and pressure, this thermosetting resin patented in 1909 became the world's first fully synthetic plastic.",
+          "answer": "Bakelite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First put to work at the New York Tribune in 1886, Ottmar Mergenthaler's hot-metal typesetter cast an entire row of type at once and was hailed by Thomas Edison as the \"Eighth Wonder of the World.\"",
+          "answer": "The Linotype machine",
+          "acceptable": [
+            "Linotype machine",
+            "Linotype",
+            "The Linotype"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hauled up from a Greek shipwreck in 1901, this 2nd-century BCE bronze gearwork tracked eclipses and the four-year Olympic cycle and is often called the world's oldest known analog computer.",
+          "answer": "The Antikythera mechanism",
+          "acceptable": [
+            "Antikythera mechanism"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Required on British merchant hulls by the Merchant Shipping Act of 1876 after an MP's crusade against overloaded \"coffin ships,\" this reference mark indicates a vessel's maximum safe loading depth.",
+          "answer": "The Plimsoll line",
+          "acceptable": [
+            "Plimsoll line",
+            "Plimsoll mark",
+            "The Plimsoll mark",
+            "Load line",
+            "The load line"
           ]
         }
       ]

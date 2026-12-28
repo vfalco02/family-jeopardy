@@ -88,6 +88,351 @@
           "acceptable": [
             "Barbican"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Arthurian legend, this circular piece of furniture in Camelot ensured that no seated knight outranked another.",
+          "answer": "The Round Table",
+          "acceptable": [
+            "Round Table"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This dark underground prison beneath a castle takes its name from the French word *donjon*, originally meaning the castle's main tower.",
+          "answer": "A dungeon",
+          "acceptable": [
+            "Dungeon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This medieval knightly code of conduct emphasized bravery, loyalty, courtesy, and the protection of the weak.",
+          "answer": "Chivalry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Powered by twisted ropes or bent wood tension, this siege engine hurled heavy stones over or against castle walls.",
+          "answer": "A catapult",
+          "acceptable": [
+            "Catapult"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before earning knighthood himself, this teenage apprentice polished armor, tended warhorses, and carried weapons for a knight.",
+          "answer": "A squire",
+          "acceptable": [
+            "Squire"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Serving as both the lord's residence and the defenders' final refuge, this heavily fortified central tower stood inside a castle's walls.",
+          "answer": "A keep",
+          "acceptable": [
+            "Keep",
+            "The keep",
+            "A donjon",
+            "Donjon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mounted horizontally on a wooden stock and fired with a trigger, this medieval ranged weapon packed enough force to pierce plate armor.",
+          "answer": "A crossbow",
+          "acceptable": [
+            "Crossbow",
+            "An arbalest",
+            "Arbalest"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built along the Thames by William the Conqueror, this fortress has served as a royal palace, a prison, and home to the Crown Jewels.",
+          "answer": "The Tower of London",
+          "acceptable": [
+            "Tower of London"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founded to protect pilgrims traveling to Jerusalem, this wealthy military order was arrested and suppressed by King Philip IV of France in 1307.",
+          "answer": "The Knights Templar",
+          "acceptable": [
+            "Knights Templar",
+            "Templars",
+            "The Templars"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Using specialized terms like *gules* for red and *azure* for blue, this system of rules governs the design of coats of arms.",
+          "answer": "Heraldry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This notched parapet atop a castle wall alternates raised shields called merlons with open gaps called crenels so archers can shoot and take cover.",
+          "answer": "A battlement",
+          "acceptable": [
+            "Battlement",
+            "Battlements",
+            "Crenellations",
+            "A crenellation"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Expanded by the Knights Hospitaller in western Syria, this UNESCO World Heritage site is famed as one of the best-preserved concentric Crusader castles.",
+          "answer": "Krak des Chevaliers",
+          "acceptable": [
+            "Crac des Chevaliers"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This two-handed medieval polearm combines an axe blade, a spear point, and a back hook, and is still carried ceremonially by the Vatican's Swiss Guard.",
+          "answer": "A halberd",
+          "acceptable": [
+            "Halberd"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Supported by projecting stone corbels, this downward opening in a castle's parapet floor let defenders drop rocks or boiling liquids onto attackers below.",
+          "answer": "A machicolation",
+          "acceptable": [
+            "Machicolation",
+            "Machicolations"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dressed in motley colors and a cap topped with jingling bells, this lively medieval court entertainer kept kings and nobles laughing—and was uniquely allowed to poke fun at them.",
+          "answer": "A jester",
+          "acceptable": [
+            "Jester",
+            "Court jester",
+            "A court jester",
+            "Court fool",
+            "A court fool"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "THE COLD WAR",
+      "tier": 1,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Popularized by Winston Churchill in a 1946 speech in Fulton, Missouri, this two-word metaphor described the ideological divide cutting across Europe.",
+          "answer": "The Iron Curtain",
+          "acceptable": [
+            "Iron Curtain"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Taking office in 1985, this final leader of the Soviet Union won the 1990 Nobel Peace Prize for helping bring a peaceful end to the Cold War.",
+          "answer": "Mikhail Gorbachev",
+          "acceptable": [
+            "Gorbachev"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At Berlin's Brandenburg Gate in 1987, this U.S. president famously challenged the Soviet leader, saying, \"Mr. Gorbachev, tear down this wall!\"",
+          "answer": "Ronald Reagan",
+          "acceptable": [
+            "Reagan"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Lasting 13 tense days in October 1962, this confrontation over Soviet ballistic missiles brought the United States and the USSR to the brink of nuclear war.",
+          "answer": "The Cuban Missile Crisis",
+          "acceptable": [
+            "Cuban Missile Crisis"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leading a 1959 revolution that overthrew Fulgencio Batista, he aligned Cuba with the Soviet Union and ruled the island for nearly half a century.",
+          "answer": "Fidel Castro",
+          "acceptable": [
+            "Castro"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Succeeding Lenin and ruling the Soviet Union until his death in 1953, he established Eastern Bloc satellite states after World War II.",
+          "answer": "Joseph Stalin",
+          "acceptable": [
+            "Stalin"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Officially the European Recovery Program, this 1948 U.S. aid initiative poured over $13 billion into rebuilding Western Europe after World War II.",
+          "answer": "The Marshall Plan",
+          "acceptable": [
+            "Marshall Plan",
+            "European Recovery Program",
+            "The European Recovery Program"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Formed in May 1955 as a counterweight to NATO, this collective-defense treaty linked the Soviet Union and seven Eastern Bloc nations.",
+          "answer": "The Warsaw Pact",
+          "acceptable": [
+            "Warsaw Pact"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched in April 1961 by CIA-trained Cuban exiles, this failed amphibious assault at Playa Girón was a major early setback for the Kennedy administration.",
+          "answer": "The Bay of Pigs Invasion",
+          "acceptable": [
+            "Bay of Pigs",
+            "The Bay of Pigs",
+            "Bay of Pigs Invasion"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Located on Friedrichstrasse between the American and Soviet sectors, this was the most famous crossing point in the Berlin Wall.",
+          "answer": "Checkpoint Charlie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When the Soviet Union blockaded West Berlin in 1948, Western Allies flew in over two million tons of food and fuel during this 11-month operation.",
+          "answer": "The Berlin Airlift",
+          "acceptable": [
+            "Berlin Airlift"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a Republican senator from Wisconsin, this term describes the early-1950s campaign of reckless accusations of communist subversion and treason.",
+          "answer": "McCarthyism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known by the fitting acronym MAD, this Cold War deterrence doctrine held that a full-scale nuclear attack by one superpower would guarantee the annihilation of both.",
+          "answer": "Mutually assured destruction",
+          "acceptable": [
+            "MAD"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Popularized by President Dwight D. Eisenhower in 1954, this geopolitical idea warned that if one country fell to communism, neighboring nations would soon follow.",
+          "answer": "The Domino Theory",
+          "acceptable": [
+            "Domino Theory"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unveiled by President Reagan in 1983, this proposed space-based missile defense system was nicknamed \"Star Wars\" by critics and the press.",
+          "answer": "The Strategic Defense Initiative",
+          "acceptable": [
+            "Strategic Defense Initiative",
+            "SDI",
+            "Star Wars"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Paired with the economic restructuring of perestroika, this Russian word meaning \"openness\" was Mikhail Gorbachev's policy of freer public debate and media transparency.",
+          "answer": "Glasnost",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Announced in a March 1947 speech requesting aid for Greece and Turkey, this U.S. foreign policy pledged support to free peoples resisting authoritarian subjugation.",
+          "answer": "The Truman Doctrine",
+          "acceptable": [
+            "Truman Doctrine"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Captured by the Soviets when his U-2 reconnaissance plane was shot down over Sverdlovsk in May 1960, this American pilot was later freed in a spy swap for Rudolf Abel.",
+          "answer": "Francis Gary Powers",
+          "acceptable": [
+            "Gary Powers",
+            "Powers"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founded at the Gdańsk Shipyard in 1980 under leader Lech Wałęsa, this independent Polish trade union became the Eastern Bloc's first non-communist political force.",
+          "answer": "Solidarity",
+          "acceptable": [
+            "Solidarność",
+            "Solidarnosc"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Borrowed from French for \"relaxation,\" this term refers to the 1970s easing of Cold War tensions marked by arms-control treaties between Washington and Moscow.",
+          "answer": "Détente",
+          "acceptable": [
+            "Detente"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "At the 1959 American National Exhibition in Moscow, Vice President Richard Nixon and Nikita Khrushchev argued over capitalism and communism inside a model home in this famous exchange.",
+          "answer": "The Kitchen Debate",
+          "acceptable": [
+            "Kitchen Debate"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Writing under the pseudonym \"X\" in 1947 after his famous \"Long Telegram\" from Moscow, this American diplomat laid out the Cold War strategy of containment.",
+          "answer": "George Kennan",
+          "acceptable": [
+            "Kennan",
+            "George F. Kennan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Signed in 1975 by 35 nations including the U.S. and USSR, this landmark diplomatic agreement recognized post-WWII European borders while pledging respect for human rights.",
+          "answer": "The Helsinki Accords",
+          "acceptable": [
+            "Helsinki Accords",
+            "Helsinki Final Act",
+            "The Helsinki Final Act"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In November and December 1989, peaceful mass protests in Prague led by figures like Václav Havel ended communist rule in Czechoslovakia during this bloodless transition.",
+          "answer": "The Velvet Revolution",
+          "acceptable": [
+            "Velvet Revolution"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Convicted under the Espionage Act of passing U.S. atomic bomb secrets to the Soviet Union, this married couple were executed at Sing Sing in June 1953.",
+          "answer": "Julius and Ethel Rosenberg",
+          "acceptable": [
+            "The Rosenbergs",
+            "Rosenbergs"
+          ]
         }
       ]
     },
@@ -174,6 +519,128 @@
           "prompt": "Chancellor to King Djoser in the 27th century BCE, this polymath designed the Step Pyramid at Saqqara and was later deified as a god of medicine and healing.",
           "answer": "Imhotep",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Combining phonetic signs, ideograms, and determinatives, this formal Egyptian writing system takes its name from Greek words meaning \"sacred carvings.\"",
+          "answer": "Hieroglyphics",
+          "acceptable": [
+            "Hieroglyphs",
+            "Egyptian hieroglyphs",
+            "Egyptian hieroglyphics"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Meaning \"flesh-eater\" in Greek, this carved stone outer coffin held the nested wooden cases and mummy of a wealthy Egyptian.",
+          "answer": "A sarcophagus",
+          "acceptable": [
+            "Sarcophagus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Located on the west bank of the Nile across from ancient Thebes, this desert gorge contains rock-cut tombs for pharaohs from the 18th to 20th Dynasties.",
+          "answer": "The Valley of the Kings",
+          "acceptable": [
+            "Valley of the Kings"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as \"the Great,\" this 19th-Dynasty pharaoh reigned for 66 years, built the temples at Abu Simbel, and fought the Hittites at Kadesh.",
+          "answer": "Ramesses II",
+          "acceptable": [
+            "Ramses II",
+            "Ramesses the Great",
+            "Ramses the Great"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famously immortalized in a painted limestone bust now in Berlin, she was the Great Royal Wife of Akhenaten during Egypt's Amarna Period.",
+          "answer": "Nefertiti",
+          "acceptable": [
+            "Queen Nefertiti"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shaped like a cross with a looped top, this ancient Egyptian hieroglyph and amulet symbolized life.",
+          "answer": "An ankh",
+          "acceptable": [
+            "Ankh",
+            "The ankh"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sister and wife of Osiris and mother of Horus, this Egyptian goddess of magic and healing was later worshiped across the Roman Empire.",
+          "answer": "Isis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rather than a single standardized text, this collection of funerary spells—called The Book of Coming Forth by Day in Egyptian—guided souls through the afterlife.",
+          "answer": "The Book of the Dead",
+          "acceptable": [
+            "Book of the Dead",
+            "The Book of Coming Forth by Day",
+            "Book of Coming Forth by Day"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Backed financially by Lord Carnarvon, this British archaeologist discovered the nearly intact tomb of Tutankhamun in November 1922.",
+          "answer": "Howard Carter",
+          "acceptable": [
+            "Carter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally named Amenhotep IV, this radical 18th-Dynasty pharaoh abandoned Egypt's traditional pantheon to elevate the sun disk Aten and built a new capital at Amarna.",
+          "answer": "Akhenaten",
+          "acceptable": [
+            "Amenhotep IV"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named by French soldiers for its resemblance to a gun cartridge, this oval loop enclosed the royal names of Egyptian pharaohs in carved inscriptions.",
+          "answer": "A cartouche",
+          "acceptable": [
+            "Cartouche"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "By comparing royal names on the Rosetta Stone and the Philae obelisk, this French philologist cracked the code of Egyptian hieroglyphs in 1822.",
+          "answer": "Jean-François Champollion",
+          "acceptable": [
+            "Champollion",
+            "Jean-Francois Champollion"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Harvested from dry lake beds such as Wadi El Natrun, this naturally occurring sodium salt mixture was packed around corpses for weeks to desiccate them during embalming.",
+          "answer": "Natron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Played on a 30-square grid with throwsticks and pawns, this ancient Egyptian board game—several sets of which were buried with Tutankhamun—held deep funerary significance.",
+          "answer": "Senet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Represented as a goddess wearing an ostrich feather, this fundamental Egyptian concept embodied truth, cosmic order, and justice, and was weighed against a deceased person's heart.",
+          "answer": "Ma'at",
+          "acceptable": [
+            "Maat"
+          ]
         }
       ]
     },
@@ -259,6 +726,122 @@
           "prompt": "After splitting administration into the four-ruler Tetrarchy in 293 CE, this emperor voluntarily abdicated in 305 and retired to a palace in modern-day Croatia to grow cabbages.",
           "answer": "Diocletian",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Along with nearby Herculaneum, this prosperous Bay of Naples city was buried under ash and pumice when Mount Vesuvius erupted in 79 CE.",
+          "answer": "Pompeii",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Derived from the Latin word for \"sword,\" this armed combatant entertained Roman crowds in arenas and was usually enslaved or a prisoner of war.",
+          "answer": "A gladiator",
+          "acceptable": [
+            "Gladiator",
+            "Gladiators"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often accused by hostile historians of \"fiddling\" during the Great Fire of 64 CE, this extravagant emperor was the last ruler of the Julio-Claudian dynasty.",
+          "answer": "Nero",
+          "acceptable": [
+            "Emperor Nero"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching 73 miles across northern England from the Tyne to the Solway Firth, this stone fortification marked the northwestern frontier of the Roman Empire.",
+          "answer": "Hadrian's Wall",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Originally trained at a gladiator school in Capua, this Thracian rebel led a massive slave uprising against the Roman Republic in 73–71 BCE.",
+          "answer": "Spartacus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Crossing this shallow northern Italian river with his army in 49 BCE, Julius Caesar committed treason and sparked a Roman civil war.",
+          "answer": "The Rubicon",
+          "acceptable": [
+            "Rubicon",
+            "The Rubicon River",
+            "Rubicon River"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Meaning \"Roman peace\" in Latin, this roughly two-century period of relative stability stretched from the rise of Augustus to the death of Marcus Aurelius.",
+          "answer": "Pax Romana",
+          "acceptable": [
+            "The Pax Romana"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Able to hold at least 150,000 spectators in a valley between the Palatine and Aventine hills, this elongated track was Rome's largest venue for chariot racing.",
+          "answer": "The Circus Maximus",
+          "acceptable": [
+            "Circus Maximus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The last of Rome's \"Five Good Emperors,\" this Stoic ruler wrote the personal philosophical reflections known as Meditations while on military campaign.",
+          "answer": "Marcus Aurelius",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Begun in 312 BCE to move Roman legions quickly south to Capua and later extended to Brindisi, this stone-paved highway was Rome's most famous ancient road.",
+          "answer": "The Appian Way",
+          "acceptable": [
+            "Appian Way",
+            "Via Appia"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Augustus as an elite imperial bodyguard, this military unit grew so powerful that it assassinated emperors and even auctioned off the throne.",
+          "answer": "The Praetorian Guard",
+          "acceptable": [
+            "Praetorian Guard",
+            "The Praetorians"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Left slightly unfinished at Virgil's death in 19 BCE, this Latin epic poem traces the wanderings of a Trojan hero destined to found the Roman people.",
+          "answer": "The Aeneid",
+          "acceptable": [
+            "Aeneid"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Produced in large coastal vats across the Mediterranean, this pungent condiment made from fermented fish guts was a staple flavoring in Roman cuisine.",
+          "answer": "Garum",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Famous for leaving his plow to serve as dictator for about two weeks in 458 BCE before returning to his farm, this Roman patrician inspired an American society of Revolutionary officers.",
+          "answer": "Cincinnatus",
+          "acceptable": [
+            "Lucius Quinctius Cincinnatus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Inscribed on bronze plaques around 450 BCE after plebeian protests, this foundational code was Ancient Rome's first written body of public law.",
+          "answer": "The Twelve Tables",
+          "acceptable": [
+            "Twelve Tables",
+            "Law of the Twelve Tables"
+          ]
         }
       ]
     },
@@ -385,6 +968,124 @@
           "prompt": "Begun by Darius I around 518 BCE in modern-day Iran, this ceremonial Persian capital showcased the colossal Apadana audience hall before burning during Alexander the Great's campaign in 330 BCE.",
           "answer": "Persepolis",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Tutored as a youth by Aristotle, this Macedonian king created an empire stretching from Greece to northwestern India before dying in Babylon at age 32.",
+          "answer": "Alexander the Great",
+          "acceptable": [
+            "Alexander III of Macedon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known mainly through the dialogues of his student Plato, this Athenian philosopher was sentenced to death in 399 BCE for corrupting the youth and impiety.",
+          "answer": "Socrates",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "From the Greek for \"between the rivers,\" this ancient region between the Tigris and Euphrates was home to Sumer, Akkad, and Assyria.",
+          "answer": "Mesopotamia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Founded under the Ptolemaic dynasty in Egypt, this legendary center of scholarship aimed to collect a copy of every known scroll in the Mediterranean world.",
+          "answer": "The Library of Alexandria",
+          "acceptable": [
+            "Library of Alexandria",
+            "Great Library of Alexandria",
+            "The Great Library of Alexandria"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born in the state of Lu in 551 BCE, this Chinese thinker taught principles of filial piety, social harmony, and moral governance collected in the Analects.",
+          "answer": "Confucius",
+          "acceptable": [
+            "Kong Fuzi",
+            "Kong Qiu"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 480 BCE, King Leonidas led 300 Spartans and allied Greek forces in a famous three-day stand at this narrow coastal pass against Xerxes I's Persian army.",
+          "answer": "The Battle of Thermopylae",
+          "acceptable": [
+            "Thermopylae"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Founded in 1325 on an island in Lake Texcoco, this canal-crossed metropolis served as the capital of the Aztec Empire.",
+          "answer": "Tenochtitlan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Founded by Phoenician settlers in modern-day Tunisia, this maritime power fought Rome in three Punic Wars before its destruction in 146 BCE.",
+          "answer": "Carthage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built from mud bricks in stepped tiers topped by a shrine, this towering Mesopotamian temple structure reached its peak in cities like Ur and Babylon.",
+          "answer": "A ziggurat",
+          "acceptable": [
+            "Ziggurat",
+            "Ziggurats"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founder of the Achaemenid Persian Empire in the 6th century BCE, he conquered Babylon and allowed exiled peoples—including the Jews—to return home.",
+          "answer": "Cyrus the Great",
+          "acceptable": [
+            "Cyrus II"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Consulting a priestess called the Pythia over a chasm on Mount Parnassus, ancient Greeks traveled to this sanctuary of Apollo for cryptic prophecies.",
+          "answer": "The Oracle of Delphi",
+          "acceptable": [
+            "Oracle of Delphi",
+            "Delphi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Horrified by the bloodshed of his conquest of Kalinga, this 3rd-century BCE Mauryan emperor converted to Buddhism and inscribed edicts of tolerance on pillars across India.",
+          "answer": "Ashoka",
+          "acceptable": [
+            "Ashoka the Great",
+            "Asoka"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because the Inca had no conventional written alphabet, record-keepers used this system of dyed, knotted cotton or camelid-fiber cords to track taxes and census figures.",
+          "answer": "A quipu",
+          "acceptable": [
+            "Quipu",
+            "Khipu",
+            "A khipu"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Deciphered by architect Michael Ventris in 1952, this Bronze Age syllabic script turned out to record an archaic form of Greek used by the Mycenaeans.",
+          "answer": "Linear B",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dating to around 9600–8200 BCE in southeastern Turkey, this hilltop site of carved T-shaped limestone pillars is one of the world's oldest known monumental sanctuaries.",
+          "answer": "Göbekli Tepe",
+          "acceptable": [
+            "Gobekli Tepe"
+          ]
         }
       ]
     },
@@ -480,6 +1181,119 @@
             "Atatürk",
             "Mustafa Kemal",
             "Mustafa Kemal Ataturk"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After representing Illinois in the U.S. Senate, he made history in 2008 by being elected the first Black president of the United States.",
+          "answer": "Barack Obama",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ascending the throne in 1952, she reigned for 70 years until 2022, becoming the longest-reigning monarch in British history.",
+          "answer": "Queen Elizabeth II",
+          "acceptable": [
+            "Elizabeth II"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The principal author of the Declaration of Independence, this Virginian went on to serve as the third president of the United States.",
+          "answer": "Thomas Jefferson",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Corsican-born general crowned himself Emperor of the French in 1804 before suffering his final military defeat at Waterloo.",
+          "answer": "Napoleon Bonaparte",
+          "acceptable": [
+            "Napoleon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After serving as Supreme Allied Commander in Europe during World War II, this five-star general won two terms in the White House in the 1950s.",
+          "answer": "Dwight D. Eisenhower",
+          "acceptable": [
+            "Eisenhower"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed the \"Iron Lady,\" this Conservative leader became Britain's first female prime minister in 1979 and held office until 1990.",
+          "answer": "Margaret Thatcher",
+          "acceptable": [
+            "Thatcher"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born a German princess, she ruled Russia as empress for 34 years in the 18th century, championing Enlightenment ideals while expanding the empire.",
+          "answer": "Catherine the Great",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Trained as a quantum chemist in East Germany, she served four terms as Germany's first female chancellor from 2005 to 2021.",
+          "answer": "Angela Merkel",
+          "acceptable": [
+            "Merkel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "King of the Franks and Lombards, he was crowned Emperor of the Romans by Pope Leo III on Christmas Day in the year 800.",
+          "answer": "Charlemagne",
+          "acceptable": [
+            "Charles the Great"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A former Milwaukee schoolteacher, she became Israel's fourth prime minister in 1969 and the first woman to lead the country.",
+          "answer": "Golda Meir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Prussian \"Iron Chancellor\" used a policy of \"blood and iron\" and three decisive wars to unify Germany in 1871.",
+          "answer": "Otto von Bismarck",
+          "acceptable": [
+            "Bismarck"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "He kept a plaque reading \"The Buck Stops Here\" on his Oval Office desk, succeeded Franklin D. Roosevelt in April 1945, and issued the 1948 executive order desegregating the U.S. armed forces.",
+          "answer": "Harry S. Truman",
+          "acceptable": [
+            "Harry Truman",
+            "Truman"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed the Sun King, this Bourbon ruler turned Versailles into Europe's grandest court and sat on the French throne for 72 years—the longest verified reign of any sovereign European monarch.",
+          "answer": "Louis XIV",
+          "acceptable": [
+            "King Louis XIV",
+            "Louis the Fourteenth",
+            "The Sun King"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The only child of India's first prime minister, Jawaharlal Nehru, she took office in January 1966 to become her nation's first female prime minister, eventually serving nearly 16 years across two stretches.",
+          "answer": "Indira Gandhi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking office in Ceylon in July 1960 after her husband's assassination, this Sri Lanka Freedom Party leader became the world's first female prime minister.",
+          "answer": "Sirimavo Bandaranaike",
+          "acceptable": [
+            "Bandaranaike"
           ]
         }
       ]
@@ -612,6 +1426,129 @@
             "Smoot-Hawley Tariff Act",
             "Hawley-Smoot Tariff"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ratified in 1791, this collective name refers to the first ten amendments to the U.S. Constitution, guaranteeing freedoms such as speech and religion.",
+          "answer": "The Bill of Rights",
+          "acceptable": [
+            "Bill of Rights"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Japan's surprise air attack on this Hawaiian naval base on December 7, 1941, brought the United States into World War II.",
+          "answer": "Pearl Harbor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Triggered in the wake of the 1929 stock market crash, this severe decade-long economic downturn saw U.S. unemployment soar near 25 percent.",
+          "answer": "The Great Depression",
+          "acceptable": [
+            "Great Depression"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Issued by Abraham Lincoln and taking effect on January 1, 1863, this executive order declared enslaved people in Confederate-held territory to be free.",
+          "answer": "The Emancipation Proclamation",
+          "acceptable": [
+            "Emancipation Proclamation"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as \"Moses\" on the Underground Railroad, she guided about 70 enslaved people to freedom and later served as a Union scout and spy.",
+          "answer": "Harriet Tubman",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Led scientifically by J. Robert Oppenheimer, this top-secret World War II program developed the first atomic bombs.",
+          "answer": "The Manhattan Project",
+          "acceptable": [
+            "Manhattan Project"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a Washington, D.C. office complex burglarized in 1972, this political scandal ultimately forced President Richard Nixon to resign.",
+          "answer": "Watergate",
+          "acceptable": [
+            "The Watergate scandal",
+            "Watergate scandal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Severe drought and over-plowing turned Great Plains topsoil into choking black blizzards during this 1930s ecological disaster.",
+          "answer": "The Dust Bowl",
+          "acceptable": [
+            "Dust Bowl"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This grim name describes the forced 1830s march of the Cherokee and other Southeastern Native American nations to Indian Territory in Oklahoma.",
+          "answer": "The Trail of Tears",
+          "acceptable": [
+            "Trail of Tears"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Thurgood Marshall argued this landmark 1954 Supreme Court case whose unanimous decision outlawed racial segregation in public schools.",
+          "answer": "Brown v. Board of Education",
+          "acceptable": [
+            "Brown vs. Board of Education",
+            "Brown v. Board"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Written by Chief Justice John Marshall in 1803, this Supreme Court ruling established the doctrine of judicial review.",
+          "answer": "Marbury v. Madison",
+          "acceptable": [
+            "Marbury vs. Madison"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1853 the United States bought nearly 30,000 square miles of southern Arizona and New Mexico from Mexico in this deal to secure a southern rail route.",
+          "answer": "The Gadsden Purchase",
+          "acceptable": [
+            "Gadsden Purchase"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Warren G. Harding-era bribery affair centered on Interior Secretary Albert Fall secretly leasing federal oil reserves in Wyoming and California.",
+          "answer": "The Teapot Dome scandal",
+          "acceptable": [
+            "Teapot Dome",
+            "Teapot Dome scandal"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This informal backroom deal resolved the bitterly disputed 1876 presidential race between Rutherford B. Hayes and Samuel J. Tilden—delivering Hayes the White House while pulling federal troops out of the South and ending Reconstruction.",
+          "answer": "The Compromise of 1877",
+          "acceptable": [
+            "Compromise of 1877",
+            "The Wormley Agreement"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed into law by Chester A. Arthur in 1883 after President James A. Garfield was assassinated by a disappointed office-seeker, this landmark statute began replacing the spoils system with competitive merit exams.",
+          "answer": "The Pendleton Civil Service Reform Act",
+          "acceptable": [
+            "Pendleton Act",
+            "The Pendleton Act",
+            "Pendleton Civil Service Act",
+            "The Pendleton Civil Service Act"
+          ]
         }
       ]
     },
@@ -700,6 +1637,133 @@
           "prompt": "Decades before Vasco da Gama sailed around Africa, this Ming Dynasty admiral led seven monumental \"treasure fleet\" voyages across the Indian Ocean to East Africa between 1405 and 1433.",
           "answer": "Zheng He",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Striking Europe in the mid-1300s, this devastating bubonic plague pandemic killed an estimated one-third to one-half of the continent's population.",
+          "answer": "The Black Death",
+          "acceptable": [
+            "Black Death",
+            "The Bubonic Plague",
+            "Bubonic Plague"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Beginning in 1789, this upheaval toppled King Louis XVI, proclaimed the Rights of Man, and established France's First Republic.",
+          "answer": "The French Revolution",
+          "acceptable": [
+            "French Revolution"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Enforced from 1948 until the early 1990s, this official South African policy institutionalized racial segregation and white minority rule.",
+          "answer": "Apartheid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spanning from the late 1940s to 1991, this geopolitical rivalry between the United States and Soviet Union played out through proxy conflicts and arms races without direct full-scale combat.",
+          "answer": "The Cold War",
+          "acceptable": [
+            "Cold War"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Taking place on June 6, 1944, this Allied amphibious assault on the beaches of Normandy remains the largest seaborne invasion in history.",
+          "answer": "D-Day",
+          "acceptable": [
+            "The Normandy landings",
+            "Normandy landings",
+            "Operation Overlord"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 1917 upheaval forced Tsar Nicholas II to abdicate and culminated in Vladimir Lenin's Bolsheviks seizing power.",
+          "answer": "The Russian Revolution",
+          "acceptable": [
+            "Russian Revolution",
+            "The Bolshevik Revolution",
+            "Bolshevik Revolution"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Lasting from 1793 to 1794 under Maximilien Robespierre's faction, this bloodiest phase of the French Revolution sent thousands to the guillotine.",
+          "answer": "The Reign of Terror",
+          "acceptable": [
+            "Reign of Terror"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Fought intermittently from 1337 to 1453, this series of conflicts pitted England against France over claims to the French throne.",
+          "answer": "The Hundred Years' War",
+          "acceptable": [
+            "Hundred Years' War",
+            "The Hundred Years War"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Crushed by an eight-nation alliance in 1900–1901, this anti-foreign uprising in Qing China was led by the Society of Righteous and Harmonious Fists.",
+          "answer": "The Boxer Rebellion",
+          "acceptable": [
+            "Boxer Rebellion"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Taking effect in August 1947, this division of British colonial territory created the independent nations of India and Pakistan amid massive displacement.",
+          "answer": "The Partition of India",
+          "acceptable": [
+            "Partition of India"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ordered by William the Conqueror in 1086, this comprehensive land and property survey cataloged wealth across England for taxation.",
+          "answer": "The Domesday Book",
+          "acceptable": [
+            "Domesday Book"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Issued by King Henry IV in 1598 and revoked by Louis XIV in 1685, this decree granted substantial religious rights to France's Protestant Huguenots.",
+          "answer": "The Edict of Nantes",
+          "acceptable": [
+            "Edict of Nantes"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Signed on February 6, 1840, between the British Crown and Māori chiefs, this pact is considered New Zealand's founding document.",
+          "answer": "The Treaty of Waitangi",
+          "acceptable": [
+            "Treaty of Waitangi"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In the 1450s, this German goldsmith from Mainz transformed literacy across Europe with his mechanical printing press and his famed 42-line Latin Bible.",
+          "answer": "Johannes Gutenberg",
+          "acceptable": [
+            "Gutenberg"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ignited after Qing officials confiscated chests of a lucrative narcotic smuggled from British India, these two mid-19th-century conflicts—the first ended by the 1842 Treaty of Nanking—forced China to cede Hong Kong Island to Britain.",
+          "answer": "The Opium Wars",
+          "acceptable": [
+            "Opium Wars",
+            "Opium War",
+            "The Opium War"
+          ]
         }
       ]
     }

@@ -2,6 +2,76 @@
   "categories": [],
   "finals": [
     {
+      "category": "20TH-CENTURY ART",
+      "level": "adult",
+      "prompt": "Measuring just 9.5 by 13 inches at New York's Museum of Modern Art, this famous 1931 Surrealist canvas drew part of its inspiration from Camembert cheese melting in the August sun.",
+      "answer": "The Persistence of Memory",
+      "acceptable": [
+        "Persistence of Memory"
+      ]
+    },
+    {
+      "category": "90S CINEMA",
+      "level": "adult",
+      "prompt": "Released in September 1994 between \"Forrest Gump\" and \"Pulp Fiction,\" this prison drama grossed only about $16 million in its initial theatrical run—yet earned seven Oscar nominations and became the top VHS rental of 1995.",
+      "answer": "The Shawshank Redemption",
+      "acceptable": [
+        "Shawshank Redemption"
+      ]
+    },
+    {
+      "category": "BASEBALL LORE",
+      "level": "adult",
+      "prompt": "Despite pitching a record 27 Major League seasons, recording 5,714 strikeouts, and throwing seven no-hitters, this hard-throwing Texan retired in 1993 without ever winning a Cy Young Award.",
+      "answer": "Nolan Ryan",
+      "acceptable": [
+        "Lynn Nolan Ryan",
+        "Lynn Nolan Ryan Jr.",
+        "Nolan Ryan Jr."
+      ]
+    },
+    {
+      "category": "BRAND ORIGINS",
+      "level": "adult",
+      "prompt": "In 1968, 3M chemist Spencer Silver accidentally created a weak, reusable adhesive; six years later, colleague Art Fry found its ideal use when the paper scraps marking his church hymnal kept falling out, eventually leading to this office staple.",
+      "answer": "Post-it Notes",
+      "acceptable": [
+        "Post-it Note",
+        "A Post-it Note",
+        "Post-it",
+        "Post-its"
+      ]
+    },
+    {
+      "category": "BROADWAY MUSICALS",
+      "level": "adult",
+      "prompt": "During its 1943 out-of-town tryouts in New Haven, the landmark debut collaboration of Richard Rodgers and Oscar Hammerstein II was titled \"Away We Go!\" before receiving a shorter, state-named title punctuated with a celebratory exclamation mark.",
+      "answer": "Oklahoma!",
+      "acceptable": [
+        "Oklahoma"
+      ]
+    },
+    {
+      "category": "CLASSIC COCKTAILS",
+      "level": "adult",
+      "prompt": "Created at Harry's Bar in Venice in 1948, this blend of Prosecco and white peach purée took its name from a 15th-century Venetian painter whose saints' robes matched its soft pinkish hue.",
+      "answer": "A Bellini",
+      "acceptable": [
+        "Bellini",
+        "The Bellini",
+        "Bellini cocktail"
+      ]
+    },
+    {
+      "category": "CLASSIC ROCK",
+      "level": "adult",
+      "prompt": "Suggested by bassist John McVie while the band endured divorces and breakups during its 1976 recording sessions, the title of this Grammy Album of the Year winner keeps its British spelling, reflecting three of the group's five members.",
+      "answer": "Rumours",
+      "acceptable": [
+        "Rumors"
+      ]
+    },
+    {
       "category": "COMEDY INSTITUTIONS",
       "level": "adult",
       "prompt": "Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.",
@@ -29,6 +99,23 @@
         "Nintendo Game Boy",
         "The Game Boy"
       ]
+    },
+    {
+      "category": "HIP-HOP CLASSICS",
+      "level": "adult",
+      "prompt": "Formed on Staten Island in 1992 by nine original MCs led by RZA, this pioneering hip-hop collective nicknamed its home borough \"Shaolin\" and took its name from a 1983 Hong Kong martial arts film.",
+      "answer": "Wu-Tang Clan",
+      "acceptable": [
+        "The Wu-Tang Clan",
+        "Wu-Tang"
+      ]
+    },
+    {
+      "category": "MODERN FICTION",
+      "level": "adult",
+      "prompt": "After reading a brief New York Times item about the 1959 murder of a Kansas farm family, Truman Capote traveled to Holcomb—accompanied by a childhood friend who would soon win a Pulitzer Prize for her debut novel—to research this 1966 \"nonfiction novel.\"",
+      "answer": "In Cold Blood",
+      "acceptable": []
     },
     {
       "category": "MUSIC HISTORY",

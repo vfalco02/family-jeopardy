@@ -101,6 +101,98 @@
           "acceptable": [
             "Teiresias"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often symbolized by the peacock, this queen of the Olympian gods is the wife of Zeus and the Greek goddess of marriage.",
+          "answer": "Hera",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This mortal Gorgon with snakes for hair turned onlookers to stone until Perseus beheaded her using a polished shield as a mirror.",
+          "answer": "Medusa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Twin sister of Apollo, this Olympian goddess of the hunt and wilderness is traditionally depicted with a silver bow and a deer.",
+          "answer": "Artemis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Titan defied Zeus by stealing fire from the gods and giving it to humanity, earning eternal torment chained to a mountain crag.",
+          "answer": "Prometheus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Condemned to Tartarus for cheating death twice, this crafty king of Corinth must eternally push a heavy boulder uphill only to watch it roll back down.",
+          "answer": "Sisyphus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Son of Zeus and the mortal Semele, this Olympian god of wine, festivity, and theater carries a fennel staff called a thyrsus.",
+          "answer": "Dionysus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When her daughter Persephone was abducted into the underworld, this goddess of agriculture withheld the harvest and plunged the earth into winter.",
+          "answer": "Demeter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This legendary Thracian musician charmed Hades and Persephone with his lyre to win back his wife Eurydice, only to lose her by looking back too soon.",
+          "answer": "Orpheus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After spurning the nymph Echo, this handsome hunter was cursed by Nemesis to fall hopelessly in love with his own reflection in a pool.",
+          "answer": "Narcissus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This sorceress princess of Colchis helped Jason claim the Golden Fleece, then took devastating vengeance when he abandoned her in Corinth.",
+          "answer": "Medea",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After boasting that her weaving skills surpassed Athena's, this Lydian maiden was transformed into the first spider.",
+          "answer": "Arachne",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Before slaying the Minotaur on Crete, this Athenian hero defeated bandits like Procrustes on the road from Troezen, and later forgot to hoist white sails on his voyage home.",
+          "answer": "Theseus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unknowingly fulfilling a prophecy from Delphi, this Theban king solved the riddle of the Sphinx, married his mother Jocasta, and blinded himself upon learning the truth.",
+          "answer": "Oedipus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tutored by the centaur Chiron, this Greek god of medicine carried a serpent-entwined staff and was struck down by Zeus for raising the dead.",
+          "answer": "Asclepius",
+          "acceptable": [
+            "Aesculapius"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Cypriot sculptor fell in love with his own ivory statue of an ideal woman, prompting Aphrodite to bring the sculpture to life.",
+          "answer": "Pygmalion",
+          "acceptable": []
         }
       ]
     },
@@ -179,6 +271,112 @@
             "Cuchulain",
             "Cuchulainn"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Arthurian legend, this famed wizard served as counselor and mentor to King Arthur and was closely tied to prophecy and shapeshifting.",
+          "answer": "Merlin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The Roman counterpart to the Greek Eros, this winged god of desire fires arrows that spark love in gods and mortals alike.",
+          "answer": "Cupid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Irish folklore, this mischievous, solitary fairy is known as a shoemaker who guards a hidden stash of gold at the end of a rainbow.",
+          "answer": "A leprechaun",
+          "acceptable": [
+            "Leprechaun"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Celebrated as the greatest knight of the Round Table in Arthurian romance, this champion's affair with Queen Guinevere helped bring down Camelot.",
+          "answer": "Lancelot",
+          "acceptable": [
+            "Sir Lancelot"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alongside Brahma and Vishnu, this Hindu deity known as \"the Destroyer\" performs the cosmic dance of Tandava with a third eye and a trident.",
+          "answer": "Shiva",
+          "acceptable": [
+            "Lord Shiva"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often depicted as a falcon or a falcon-headed man, this Egyptian sky god lost an eye in battle with Set before claiming the throne of Egypt.",
+          "answer": "Horus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called Sasquatch, this towering, ape-like cryptid of Pacific Northwest folklore became a pop-culture icon after the 1967 Patterson-Gimlin film.",
+          "answer": "Bigfoot",
+          "acceptable": [
+            "Sasquatch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Hindu tradition, this cosmic preserver god descends to Earth in ten major avatars, including Rama and Krishna, whenever dharma is threatened.",
+          "answer": "Vishnu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Identified with the Sumerian Inanna, this Mesopotamian goddess of love, fertility, and war lent her name to Babylon's famed blue-glazed brick gate.",
+          "answer": "Ishtar",
+          "acceptable": [
+            "Inanna"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The ibis-headed Egyptian god of wisdom, writing, and the moon, he served as the divine scribe recording the weighing of the heart in the afterlife.",
+          "answer": "Thoth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A powerful enchantress of Arthurian legend, she is often portrayed as King Arthur's half-sister and rival, with an epithet meaning \"the fairy.\"",
+          "answer": "Morgan le Fay",
+          "acceptable": [
+            "Morgana",
+            "Morgaine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Haitian Vodou, this loa of the dead and crossroads is traditionally depicted wearing a black top hat, dark glasses, and a tailcoat while smoking a cigar.",
+          "answer": "Baron Samedi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Irish mythology, this triple goddess of war, fate, and sovereignty frequently appeared over battlefields in the form of a crow or raven.",
+          "answer": "The Morrigan",
+          "acceptable": [
+            "Morrigan",
+            "Morrígan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the Babylonian creation epic Enuma Elish, this primordial goddess of the salt sea is slain by Marduk, who splits her body to form heaven and earth.",
+          "answer": "Tiamat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Aided by a mirrored bronze shield from Athena and winged sandals from Hermes, this Greek hero slayed Medusa and later rescued the princess Andromeda.",
+          "answer": "Perseus",
+          "acceptable": []
         }
       ]
     },
@@ -259,6 +457,123 @@
           "answer": "Ratatoskr",
           "acceptable": [
             "Ratatosk"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "These shieldmaidens of Odin ride over battlefields to select the bravest slain warriors and guide them to the hall of the honored dead.",
+          "answer": "The Valkyries",
+          "acceptable": [
+            "Valkyries",
+            "A Valkyrie",
+            "Valkyrie"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the radiant god of light and purity, this beloved son of Odin and Frigg was impervious to all things on Earth except mistletoe.",
+          "answer": "Baldur",
+          "acceptable": [
+            "Balder"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Norse cosmology, this rugged, snow-swept realm among the nine worlds is home to the frost and rock giants.",
+          "answer": "Jotunheim",
+          "acceptable": [
+            "Jötunheimr",
+            "Jotunheimr"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Also called the Midgard Serpent, this colossal sea monster—offspring of Loki—grew large enough to encircle the mortal world and bite its own tail.",
+          "answer": "Jormungandr",
+          "acceptable": [
+            "The Midgard Serpent",
+            "Midgard Serpent",
+            "Jörmungandr"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Queen of the Aesir and wife of Odin, this Norse goddess of marriage, motherhood, and foresight gave her name to the fifth day of the English workweek.",
+          "answer": "Frigg",
+          "acceptable": [
+            "Frigga"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Odin's pair of black ravens, whose Old Norse names translate to \"Thought\" and \"Memory,\" fly across the world each day to bring him news.",
+          "answer": "Huginn and Muninn",
+          "acceptable": [
+            "Hugin and Munin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This one-handed Norse god of war and justice—namesake of Tuesday—sacrificed his right hand in the jaws of Fenrir so the gods could bind the wolf.",
+          "answer": "Tyr",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dwelling beside the Well of Urd at Yggdrasil's roots, this trio of female beings—Urd, Verdandi, and Skuld—shape the destinies of gods and mortals.",
+          "answer": "The Norns",
+          "acceptable": [
+            "Norns"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born where the ice of Niflheim met the fire of Muspelheim, this primeval giant was slain by Odin and his brothers to fashion the earth, sea, and sky.",
+          "answer": "Ymir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Crafted by the dwarves known as the Sons of Ivaldi, this magical spear belonging to Odin never misses its target in flight.",
+          "answer": "Gungnir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Keeper of the golden apples that grant the Norse gods eternal youth, this goddess was once kidnapped by the giant Thjazi before Loki rescued her.",
+          "answer": "Idunn",
+          "acceptable": [
+            "Idun",
+            "Iðunn"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Beheaded during the truce between the Aesir and Vanir, this wise deity had his head preserved with herbs by Odin, who continued to consult it for counsel.",
+          "answer": "Mimir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because iron chains could not hold Fenrir, dwarves forged this silken, unbreakable ribbon from six impossible things, including a cat's footfall and a woman's beard.",
+          "answer": "Gleipnir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Resting beneath Niflheim, this great dragon or serpent continually gnaws at the roots of the World Tree while trading insults with an eagle high above.",
+          "answer": "Nidhogg",
+          "acceptable": [
+            "Níðhöggr",
+            "Nidhoggr"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built by dwarves for the god Freyr, this enchanted ship always caught a fair wind when its sails were raised and could fold up small enough to fit in a pouch.",
+          "answer": "Skidbladnir",
+          "acceptable": [
+            "Skíðblaðnir"
           ]
         }
       ]

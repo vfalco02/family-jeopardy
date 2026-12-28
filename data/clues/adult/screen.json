@@ -73,6 +73,108 @@
           "prompt": "In this 2002 Steven Spielberg caper, Leonardo DiCaprio plays a young con artist posing as a Pan Am pilot, a doctor, and a prosecutor while dodging an FBI agent played by Tom Hanks.",
           "answer": "Catch Me If You Can",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 2001 comedy, sorority sister Elle Woods enrolls at Harvard Law School to win back her ex-boyfriend—and masters the 'bend and snap.'",
+          "answer": "Legally Blonde",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Heath Ledger won a posthumous Best Supporting Actor Oscar as the Joker in this 2008 Christopher Nolan blockbuster.",
+          "answer": "The Dark Knight",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A bachelor party in Las Vegas goes wildly off the rails—involving a missing groom, a baby, and Mike Tyson's tiger—in this 2009 comedy.",
+          "answer": "The Hangover",
+          "acceptable": [
+            "Hangover"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "'Stay classy, San Diego' is the signature sign-off of Will Ferrell's mustachioed 1970s newsreader in this 2004 comedy.",
+          "answer": "Anchorman",
+          "acceptable": [
+            "Anchorman: The Legend of Ron Burgundy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Moon boots, tater tots, and a 'Vote for Pedro' T-shirt became pop-culture staples thanks to this quirky 2004 indie comedy set in Preston, Idaho.",
+          "answer": "Napoleon Dynamite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ben Stiller flashes 'Blue Steel' and 'Magnum' as a dimwitted male model brainwashed to assassinate the prime minister of Malaysia in this 2001 comedy.",
+          "answer": "Zoolander",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "High schoolers Seth and Evan try to buy alcohol for a party using Fogell's fake 'McLovin' ID in this 2007 teen comedy.",
+          "answer": "Superbad",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sandra Bullock plays tomboyish FBI agent Gracie Hart, who goes undercover at the Miss United States pageant where a contestant names April 25 'the perfect date,' in this 2000 comedy.",
+          "answer": "Miss Congeniality",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Simon Pegg and Nick Frost hole up at their favorite pub, The Winchester, during a London zombie outbreak in this 2004 'rom-zom-com.'",
+          "answer": "Shaun of the Dead",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The Hoover family piles into a battered yellow VW bus for a cross-country trip to a California child beauty pageant in this 2006 Oscar-winning comedy-drama.",
+          "answer": "Little Miss Sunshine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning eight Oscars, Danny Boyle's 2008 drama follows Mumbai teen Jamal Malik as he explains how he knew every answer on India's version of a famous TV quiz show.",
+          "answer": "Slumdog Millionaire",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking its title from an Alexander Pope poem, this 2004 Charlie Kaufman-scripted film stars Jim Carrey and Kate Winslet as exes erasing each other from their memories.",
+          "answer": "Eternal Sunshine of the Spotless Mind",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Guillermo del Toro's dark 2006 Spanish-language fantasy weaves a young girl's encounters with a faun and the Pale Man into post-Civil War Spain.",
+          "answer": "Pan's Labyrinth",
+          "acceptable": [
+            "El laberinto del fauno"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Loosely adapted from Homer's 'Odyssey,' this 2000 Coen brothers film follows three escaped convicts in Depression-era Mississippi who record 'Man of Constant Sorrow.'",
+          "answer": "O Brother, Where Art Thou?",
+          "acceptable": [
+            "O Brother Where Art Thou"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this 2001 Steven Soderbergh heist remake, a newly paroled master thief played by George Clooney assembles a star-studded crew to rob Terry Benedict's Bellagio, Mirage, and MGM Grand casinos simultaneously.",
+          "answer": "Ocean's Eleven",
+          "acceptable": [
+            "Ocean's 11",
+            "Oceans Eleven",
+            "Oceans 11"
+          ]
         }
       ]
     },
@@ -150,6 +252,113 @@
           "acceptable": [
             "Goonies"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bruce Willis battles terrorists inside Los Angeles's Nakatomi Plaza on Christmas Eve in this 1988 action classic.",
+          "answer": "Die Hard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Robin Williams disguises himself as a Scottish nanny to spend time with his kids after a divorce in this 1993 family comedy.",
+          "answer": "Mrs. Doubtfire",
+          "acceptable": [
+            "Mrs Doubtfire"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Whip-cracking archaeologist Indiana Jones races the Nazis for a biblical relic in this 1981 Steven Spielberg adventure.",
+          "answer": "Raiders of the Lost Ark",
+          "acceptable": [
+            "Indiana Jones and the Raiders of the Lost Ark"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Matthew Broderick plays hooky in Chicago—borrowing a 1961 Ferrari and lip-syncing 'Twist and Shout' on a parade float—in this 1986 John Hughes hit.",
+          "answer": "Ferris Bueller's Day Off",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Weatherman Phil Connors finds himself reliving February 2 over and over in Punxsutawney, Pennsylvania, in this 1993 Bill Murray comedy.",
+          "answer": "Groundhog Day",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Five mismatched high schoolers—a brain, an athlete, a basket case, a princess, and a criminal—spend a Saturday in detention in this 1985 film.",
+          "answer": "The Breakfast Club",
+          "acceptable": [
+            "Breakfast Club"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Returning as a protector rather than a killer, Arnold Schwarzenegger faces Robert Patrick's liquid-metal T-1000 in this 1991 sequel.",
+          "answer": "Terminator 2: Judgment Day",
+          "acceptable": [
+            "Terminator 2",
+            "T2"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sweeping all five major Oscars, this 1991 thriller pairs FBI trainee Clarice Starling with imprisoned cannibal Hannibal Lecter.",
+          "answer": "The Silence of the Lambs",
+          "acceptable": [
+            "Silence of the Lambs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Loosely based on Jane Austen's 'Emma,' this 1995 teen comedy stars Alicia Silverstone as Beverly Hills matchmaker Cher Horowitz.",
+          "answer": "Clueless",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tommy Lee Jones won an Oscar as U.S. Marshal Samuel Gerard, who tells Harrison Ford's Dr. Richard Kimble 'I don't care!' near a dam in this 1993 hit.",
+          "answer": "The Fugitive",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unaware that his entire life on Seahaven Island is a 24/7 reality broadcast directed by Christof, Jim Carrey's character seeks the truth in this 1998 film.",
+          "answer": "The Truman Show",
+          "acceptable": [
+            "Truman Show"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning four Oscars including Best Picture, this 1988 road drama pairs Tom Cruise's hustler Charlie Babbitt with Dustin Hoffman as his autistic savant brother Raymond.",
+          "answer": "Rain Man",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Directed by Luc Besson, this 1997 sci-fi hit stars Bruce Willis as cabdriver Korben Dallas and Milla Jovovich as the orange-haired Leeloo.",
+          "answer": "The Fifth Element",
+          "acceptable": [
+            "Fifth Element"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Blending live action with classic animation, this 1988 noir comedy stars Bob Hoskins as private eye Eddie Valiant investigating a murder in Toontown.",
+          "answer": "Who Framed Roger Rabbit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sean Connery captains a stealth Soviet nuclear submarine—equipped with a caterpillar drive—toward the American coast in this 1990 Tom Clancy adaptation.",
+          "answer": "The Hunt for Red October",
+          "acceptable": [
+            "Hunt for Red October"
+          ]
         }
       ]
     },
@@ -223,6 +432,112 @@
           "acceptable": [
             "Third Rock from the Sun"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this CBS sitcom, architect Ted Mosby spends nine seasons recounting to his kids how he met his wife, aided by friends Marshall, Lily, Robin, and Barney.",
+          "answer": "How I Met Your Mother",
+          "acceptable": [
+            "HIMYM"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Eric Forman's basement in Point Place, Wisconsin serves as the hangout for Hyde, Kelso, Jackie, Donna, and Fez in this retro Fox comedy.",
+          "answer": "That '70s Show",
+          "acceptable": [
+            "That 70s Show"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sportswriter Ray Barone lives across the street from his meddling parents, Frank and Marie, on Long Island in this long-running CBS sitcom.",
+          "answer": "Everybody Loves Raymond",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Manhattan lawyer Will Truman and interior designer Grace Adler share an apartment—and banter with Karen Walker and Jack McFarland—in this NBC hit.",
+          "answer": "Will & Grace",
+          "acceptable": [
+            "Will and Grace"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wealthy jingle writer Charlie Harper's Malibu beach house gets crowded when his divorced brother Alan and nephew Jake move in on this CBS sitcom.",
+          "answer": "Two and a Half Men",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After getting dumped by her boyfriend, Flushing native Fran Fine becomes caretaker to Broadway producer Maxwell Sheffield's three children in this 1990s sitcom.",
+          "answer": "The Nanny",
+          "acceptable": [
+            "Nanny"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this semi-improvised HBO comedy, Seinfeld co-creator Larry David plays a fictionalized, socially blunt version of himself navigating Los Angeles.",
+          "answer": "Curb Your Enthusiasm",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The self-centered owners of Paddy's Pub—Charlie, Mac, Dennis, Dee, and Frank—scheme their way through Pennsylvania in this long-running FX comedy.",
+          "answer": "It's Always Sunny in Philadelphia",
+          "acceptable": [
+            "Always Sunny"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "IPS delivery driver Doug Heffernan and his wife Carrie share their home with her eccentric father, Arthur Spooner, in this Kevin James sitcom.",
+          "answer": "The King of Queens",
+          "acceptable": [
+            "King of Queens"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Queen Latifah starred as Flavor magazine publisher Khadijah James, sharing a Brooklyn brownstone with three friends in this 1993 Fox sitcom.",
+          "answer": "Living Single",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After winning a $100,000 scratch-off lottery ticket and immediately getting hit by a car, petty thief Earl Hickey sets out to right every wrong on a karma list in this NBC sitcom.",
+          "answer": "My Name Is Earl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Identical twins separated at birth reunite while shopping at a Detroit mall and convince their adoptive parents to move in together in this 1990s comedy.",
+          "answer": "Sister, Sister",
+          "acceptable": [
+            "Sister Sister"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Garry Shandling starred as a neurotic late-night talk-show host alongside Rip Torn as producer Artie and Jeffrey Tambor as sidekick Hank Kingsley in this HBO satire.",
+          "answer": "The Larry Sanders Show",
+          "acceptable": [
+            "Larry Sanders Show"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Phil Hartman, Stephen Root, and Dave Foley worked at New York City AM station WNYX in this ensemble sitcom created by Paul Simms.",
+          "answer": "NewsRadio",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Michael J. Fox won three Golden Globes playing Mike Flaherty, the deputy mayor keeping New York's bumbling Mayor Randall Winston out of trouble in this ABC sitcom.",
+          "answer": "Spin City",
+          "acceptable": []
         }
       ]
     },
@@ -303,6 +618,102 @@
           "prompt": "Narrated by Ron Howard, this cult-favorite sitcom follows level-headed Michael Bluth trying to hold together his eccentric family—and the money inside their frozen banana stand.",
           "answer": "Arrested Development",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Peter and Lois Griffin raise Meg, Chris, baby Stewie, and talking dog Brian in Quahog, Rhode Island in this animated Fox sitcom.",
+          "answer": "Family Guy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After losing their fortune, video-store magnate Johnny Rose, his wife Moira, and adult kids David and Alexis relocate to a small town they bought as a joke in this comedy series.",
+          "answer": "Schitt's Creek",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Patriarch Logan Roy pits his four children—Connor, Kendall, Roman, and Shiv—against one another for control of media giant Waystar Royco in this HBO drama.",
+          "answer": "Succession",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Propane salesman Hank, substitute Spanish teacher Peggy, and son Bobby live on Rainey Street in Arlen, Texas in this animated comedy.",
+          "answer": "King of the Hill",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shoe salesman Al Bundy, wife Peggy, and kids Kelly and Bud trade insults in Chicago in the sitcom that helped launch Fox in 1987.",
+          "answer": "Married... with Children",
+          "acceptable": [
+            "Married with Children"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Frankenstein-like Herman, vampire wife Lily, Grandpa, and werewolf son Eddie live at 1313 Mockingbird Lane in this 1960s CBS sitcom.",
+          "answer": "The Munsters",
+          "acceptable": [
+            "Munsters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Blue-collar conservative Archie Bunker clashes with his son-in-law \"Meathead\" Mike in Queens while Edith and Gloria keep the peace in this 1970s sitcom.",
+          "answer": "All in the Family",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Fast-talking single mom Lorelai and her bookish daughter Rory drink endless coffee in Stars Hollow, Connecticut in this WB dramedy.",
+          "answer": "Gilmore Girls",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dry-cleaning mogul George and his wife Louise \"Weezy\" move from Queens to a \"deluxe apartment in the sky\" in Manhattan in this All in the Family spinoff.",
+          "answer": "The Jeffersons",
+          "acceptable": [
+            "Jeffersons"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Based on Eddie Huang's memoir, this ABC sitcom follows Louis and Jessica Huang raising three sons after moving from D.C. to Orlando in 1995.",
+          "answer": "Fresh Off the Boat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Eldest daughter Fiona holds together her five siblings under alcoholic father Frank Gallagher on Chicago's South Side in this long-running Showtime series.",
+          "answer": "Shameless",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Charles and Caroline Ingalls raise daughters Mary, Laura, and Carrie in Walnut Grove, Minnesota in this 1974–1983 NBC drama.",
+          "answer": "Little House on the Prairie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Oil-rich Ewing patriarch Jock, Miss Ellie, and feuding brothers J.R. and Bobby rule Southfork Ranch in this iconic CBS primetime soap.",
+          "answer": "Dallas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "James and Florida Evans raise kids J.J., Thelma, and Michael in Chicago's Cabrini-Green housing project in this 1970s CBS sitcom.",
+          "answer": "Good Times",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ward and June Cleaver raised sons Wally and Theodore in the suburban town of Mayfield on this quintessential 1957–1963 family sitcom.",
+          "answer": "Leave It to Beaver",
+          "acceptable": []
         }
       ]
     },
@@ -379,6 +790,98 @@
           "difficulty": 5,
           "prompt": "This Apple TV+ alternate-history drama kicks off in 1969 when Soviet cosmonaut Alexei Leonov beats the U.S. to the Moon, keeping the space race alive for decades.",
           "answer": "For All Mankind",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Julie Andrews voices gossip columnist Lady Whistledown in this Shonda Rhimes-produced Netflix Regency romance series.",
+          "answer": "Bridgerton",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Jeremy Allen White stars as fine-dining chef Carmy Berzatto, who returns to Chicago to run his late brother's sandwich shop, in this Hulu dramedy.",
+          "answer": "The Bear",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Based on Andrzej Sapkowski's fantasy books, this Netflix series originally starred Henry Cavill as monster hunter Geralt of Rivia.",
+          "answer": "The Witcher",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Billy Butcher leads a vigilante squad against the corrupt, corporate-owned superheroes known as The Seven in this satirical Prime Video series.",
+          "answer": "The Boys",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adapted from a British miniseries, Netflix's 2013 political thriller starred Kevin Spacey as scheming U.S. Congressman Frank Underwood.",
+          "answer": "House of Cards",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Jenji Kohan created this 2013 Netflix prison dramedy inspired by Piper Kerman's memoir about her time behind bars at Litchfield Penitentiary.",
+          "answer": "Orange Is the New Black",
+          "acceptable": [
+            "OITNB"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Jason Bateman and Laura Linney star as Marty and Wendy Byrde, who relocate from Chicago to Missouri to launder money for a Mexican cartel, in this Netflix crime drama.",
+          "answer": "Ozark",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Employees at Lumon Industries undergo a surgical procedure separating their work and personal memories in this Apple TV+ sci-fi thriller.",
+          "answer": "Severance",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Will Arnett voices a washed-up 1990s sitcom star—who happens to be an anthropomorphic horse—living in Hollywoo in this Netflix animated tragicomedy.",
+          "answer": "BoJack Horseman",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The first two seasons of this Netflix crime drama follow DEA agents Steve Murphy and Javier Peña hunting Colombian drug kingpin Pablo Escobar.",
+          "answer": "Narcos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Steven Yeun and Ali Wong star as two strangers whose minor road-rage incident spirals into an all-consuming feud in this 2023 Netflix dark comedy-drama.",
+          "answer": "Beef",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Missing children uncover a sprawling generational time-travel conspiracy in the German town of Winden in this critically acclaimed Netflix sci-fi thriller.",
+          "answer": "Dark",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Based on Mick Herron's novels, this Apple TV+ spy thriller stars Gary Oldman as Jackson Lamb, the irascible boss of disgraced MI5 agents exiled to Slough House.",
+          "answer": "Slow Horses",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Executive-produced by David Fincher, this Netflix series stars Jonathan Groff and Holt McCallany as late-1970s FBI agents interviewing serial killers to pioneer criminal profiling.",
+          "answer": "Mindhunter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Jean Smart stars as legendary Las Vegas stand-up Deborah Vance, who clashes with Gen-Z comedy writer Ava Daniels, played by Hannah Einbinder, on this Emmy-winning HBO Max series.",
+          "answer": "Hacks",
           "acceptable": []
         }
       ]
@@ -463,6 +966,116 @@
             "Alfonso Cuaron",
             "Cuaron"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This New York filmmaker directed Robert De Niro in Taxi Driver and Raging Bull before winning a Best Director Oscar for The Departed.",
+          "answer": "Martin Scorsese",
+          "acceptable": [
+            "Scorsese"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known for nonlinear storytelling and sharp dialogue, he won two Best Original Screenplay Oscars for Pulp Fiction and Django Unchained.",
+          "answer": "Quentin Tarantino",
+          "acceptable": [
+            "Tarantino"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dubbed the \"Master of Suspense,\" this British-born director helmed Rear Window, Vertigo, North by Northwest, and Psycho.",
+          "answer": "Alfred Hitchcock",
+          "acceptable": [
+            "Hitchcock"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This British director launched the Alien franchise in 1979 and later helmed Blade Runner, Gladiator, and The Martian.",
+          "answer": "Ridley Scott",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In the 1970s, he directed The Godfather, The Godfather Part II, The Conversation, and the Vietnam War epic Apocalypse Now.",
+          "answer": "Francis Ford Coppola",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "He wrote, directed, and starred as Mookie in Do the Right Thing, and later won an Oscar for co-writing BlacKkKlansman.",
+          "answer": "Spike Lee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Meticulous to a fault, this director made Dr. Strangelove, 2001: A Space Odyssey, A Clockwork Orange, and The Shining.",
+          "answer": "Stanley Kubrick",
+          "acceptable": [
+            "Kubrick"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After starring as Richie Cunningham on Happy Days, he moved behind the camera to direct Apollo 13, Splash, and Oscar-winning A Beautiful Mind.",
+          "answer": "Ron Howard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This French-Canadian director brought Arrival, Blade Runner 2049, and the two-part adaptation of Frank Herbert's Dune to the screen.",
+          "answer": "Denis Villeneuve",
+          "acceptable": [
+            "Villeneuve"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 2010, she became the first woman to win the Academy Award for Best Director for the Iraq War thriller The Hurt Locker.",
+          "answer": "Kathryn Bigelow",
+          "acceptable": [
+            "Bigelow"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After getting his start directing music videos, he helmed bleak thrillers like Se7en, Fight Club, Zodiac, and The Social Network.",
+          "answer": "David Fincher",
+          "acceptable": [
+            "Fincher"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "He pioneered visual-effects filmmaking as the director of Back to the Future, Who Framed Roger Rabbit, Forrest Gump, and Cast Away.",
+          "answer": "Robert Zemeckis",
+          "acceptable": [
+            "Zemeckis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Born in Austria-Hungary, this Golden Age writer-director made Double Indemnity, Sunset Boulevard, Some Like It Hot, and The Apartment.",
+          "answer": "Billy Wilder",
+          "acceptable": [
+            "Wilder"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "He holds the all-time record with four Best Director Oscars, winning for The Informer, The Grapes of Wrath, How Green Was My Valley, and The Quiet Man.",
+          "answer": "John Ford",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A staple of New York cinema, he directed his feature debut 12 Angry Men in 1957 and later helmed Dog Day Afternoon and Network.",
+          "answer": "Sidney Lumet",
+          "acceptable": [
+            "Lumet"
+          ]
         }
       ]
     },
@@ -533,6 +1146,107 @@
           "prompt": "Placed over the end credits of 1995's 'Batman Forever', this lush Seal ballad swept both Record and Song of the Year at the 1996 Grammy Awards.",
           "answer": "Kiss from a Rose",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Kenny Loggins urged everyone to \"cut loose\" on this chart-topping title track from the 1984 Kevin Bacon dance film.",
+          "answer": "Footloose",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "John Travolta struts down a Brooklyn sidewalk carrying a can of paint to this Bee Gees disco anthem at the start of Saturday Night Fever.",
+          "answer": "Stayin' Alive",
+          "acceptable": [
+            "Staying Alive"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Prince won an Academy Award for Best Original Song Score for the 1984 film featuring this title ballad performed with The Revolution.",
+          "answer": "Purple Rain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Kenny Loggins revved up this synth-rock hit as F-14 Tomcats launched off an aircraft carrier in the opening of 1986's Top Gun.",
+          "answer": "Danger Zone",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Jennifer Grey runs into Patrick Swayze's arms for an iconic lift during the finale of Dirty Dancing, set to this Bill Medley and Jennifer Warnes duet.",
+          "answer": "(I've Had) The Time of My Life",
+          "acceptable": [
+            "The Time of My Life",
+            "Time of My Life"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Demi Moore and Patrick Swayze sit at a pottery wheel in 1990's Ghost while The Righteous Brothers' 1965 recording of this ballad plays.",
+          "answer": "Unchained Melody",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Adele won the Academy Award for Best Original Song with this brooding 2012 anthem, the first James Bond theme ever to win an Oscar.",
+          "answer": "Skyfall",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sampling Stevie Wonder's \"Pastime Paradise,\" this 1995 Coolio and L.V. hit was the centerpiece of the Michelle Pfeiffer drama Dangerous Minds.",
+          "answer": "Gangsta's Paradise",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Written by Paul Simon for The Graduate, this 1968 Simon & Garfunkel No. 1 hit features the famous line asking where Joe DiMaggio has gone.",
+          "answer": "Mrs. Robinson",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Paul Newman performs bicycle stunts for Katharine Ross in Butch Cassidy and the Sundance Kid to this Oscar-winning B.J. Thomas song.",
+          "answer": "Raindrops Keep Fallin' on My Head",
+          "acceptable": [
+            "Raindrops Keep Falling on My Head"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Huey Lewis and the News scored their first Billboard Hot 100 No. 1 with this upbeat track written for 1985's Back to the Future.",
+          "answer": "The Power of Love",
+          "acceptable": [
+            "Power of Love"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sitting on a New York fire escape with an acoustic guitar, Audrey Hepburn sings this Henry Mancini and Johnny Mercer classic in Breakfast at Tiffany's.",
+          "answer": "Moon River",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Real-life duo Glen Hansard and Markéta Irglová won an Oscar for this acoustic duet from the 2007 Irish musical Once.",
+          "answer": "Falling Slowly",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Performed during an energetic dance-off in RRR, this Telugu track became the first song from an Indian film to win Best Original Song at the Oscars.",
+          "answer": "Naatu Naatu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Written by Harold Arlen and Yip Harburg, this ballad sung by Judy Garland in \"The Wizard of Oz\" won the Academy Award for Best Original Song for 1939.",
+          "answer": "Over the Rainbow",
+          "acceptable": [
+            "Somewhere Over the Rainbow"
+          ]
         }
       ]
     },
@@ -613,6 +1327,104 @@
           "prompt": "On this cult-favorite British panel game, five comedians tackle absurd creative challenges judged by towering host Greg Davies and sidekick Alex Horne for a golden head trophy.",
           "answer": "Taskmaster",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Two teams compete to name the most popular responses to polls of 100 people in this long-running game show famous for \"Survey says!\"",
+          "answer": "Family Feud",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Judges Simon Cowell, Paula Abdul, and Randy Jackson helped launch Kelly Clarkson's career on the 2002 debut season of this Fox singing competition.",
+          "answer": "American Idol",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Debuting on ABC in 2002, this dating series follows one single man narrowing down a mansion full of contestants via weekly rose ceremonies.",
+          "answer": "The Bachelor",
+          "acceptable": [
+            "Bachelor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Regis Philbin famously asked contestants \"Is that your final answer?\" while offering lifelines like 50:50 and Phone-a-Friend on this quiz show.",
+          "answer": "Who Wants to Be a Millionaire",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Contestants battle in sewing, comedy, and \"Lip Sync for Your Life\" challenges to avoid hearing \"Sashay away\" on this Emmy-winning competition.",
+          "answer": "RuPaul's Drag Race",
+          "acceptable": [
+            "Drag Race"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hosted by Howie Mandel, contestants pick from 26 numbered briefcases held by models while negotiating buyout offers from an unseen Banker.",
+          "answer": "Deal or No Deal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Chefs compete in Quickfire and Elimination Challenges before judges including Tom Colicchio tell the loser to \"pack your knives and go\" on this Bravo series.",
+          "answer": "Top Chef",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inspired by George Orwell's 1984, houseguests are cut off from the outside world under constant cameras and compete for Head of Household and Power of Veto.",
+          "answer": "Big Brother",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Commuters stepping into Ben Bailey's New York City taxi unexpectedly play trivia for money before earning three strikes on this Discovery Channel show.",
+          "answer": "Cash Cab",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Celebrities and everyday players try to banish secret \"murderers\" from a Scottish Highlands castle in this Alan Cumming-hosted Peacock hit.",
+          "answer": "The Traitors",
+          "acceptable": [
+            "Traitors"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Contestants yell \"Big bucks, no whammies, stop!\" to avoid a cartoon gremlin wiping out their winnings on this 1980s CBS game show.",
+          "answer": "Press Your Luck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Fashion designers race against the clock at Parsons while mentor Tim Gunn reminds them to \"make it work\" on this reality series.",
+          "answer": "Project Runway",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hosted by Victoria Coren Mitchell, this BBC Two quiz show uses Egyptian hieroglyphs for round buttons and challenges teams to solve a \"Connecting Wall.\"",
+          "answer": "Only Connect",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Wielding a signature long, thin microphone, Gene Rayburn hosted this 1970s CBS hit where contestants tried to fill in the blanks identically to a celebrity panel.",
+          "answer": "Match Game",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running on CBS from 1950 to 1967, this panel show hosted by John Charles Daly challenged panelists to guess everyday contestants' jobs and, while blindfolded, identify mystery guests.",
+          "answer": "What's My Line?",
+          "acceptable": [
+            "Whats My Line"
+          ]
         }
       ]
     },
@@ -687,6 +1499,114 @@
           "prompt": "Ethan Hawke borrows Jude Law's DNA to pursue spaceflight in this sleek 1997 thriller whose title uses only the four letters of DNA's nucleobases.",
           "answer": "Gattaca",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Luke Skywalker, Princess Leia, and the planet-destroying Death Star debuted in this 1977 George Lucas space opera.",
+          "answer": "Star Wars",
+          "acceptable": [
+            "A New Hope",
+            "Star Wars: A New Hope",
+            "Star Wars: Episode IV - A New Hope",
+            "Star Wars: Episode IV – A New Hope"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "James Cameron directed this 1984 sci-fi thriller starring Arnold Schwarzenegger as a cybernetic assassin sent back in time to kill Sarah Connor.",
+          "answer": "The Terminator",
+          "acceptable": [
+            "Terminator"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sigourney Weaver's Warrant Officer Ripley faces a lethal xenomorph aboard the towing ship Nostromo in Ridley Scott's 1979 sci-fi horror film.",
+          "answer": "Alien",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "George Miller's 2015 post-apocalyptic chase film stars Tom Hardy and Charlize Theron as Imperator Furiosa commandeering an armored War Rig across the desert.",
+          "answer": "Mad Max: Fury Road",
+          "acceptable": [
+            "Fury Road"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Matthew McConaughey pilots a spacecraft through a wormhole near Saturn to find humanity a new home in this 2014 Christopher Nolan epic.",
+          "answer": "Interstellar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Keanu Reeves stars as a retired hitman seeking vengeance for his stolen car and murdered puppy in this 2014 neo-noir action film.",
+          "answer": "John Wick",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Paul Verhoeven's 1987 satirical action film sees murdered Detroit officer Alex Murphy resurrected by Omni Consumer Products as a cyborg law enforcer.",
+          "answer": "RoboCop",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Neill Blomkamp's 2009 sci-fi film is set in Johannesburg, where stranded insectoid aliens derogatorily nicknamed \"prawns\" are confined to a guarded slum.",
+          "answer": "District 9",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also marketed with the tagline \"Live. Die. Repeat.\", this 2014 Doug Liman film traps Tom Cruise and Emily Blunt in a time loop fighting alien Mimics.",
+          "answer": "Edge of Tomorrow",
+          "acceptable": [
+            "Live Die Repeat",
+            "Live. Die. Repeat."
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Based on a Philip K. Dick story, this 2002 Steven Spielberg thriller stars Tom Cruise as the head of Washington, D.C.'s Precrime unit, which relies on three psychic \"precogs.\"",
+          "answer": "Minority Report",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Alfonso Cuarón's 2006 dystopian thriller, famed for its unbroken long-take action scenes, stars Clive Owen in a 2027 world plagued by 18 years of human infertility.",
+          "answer": "Children of Men",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Alex Garland's 2014 directorial debut, young programmer Caleb wins a week-long retreat to administer a Turing test to a humanoid AI named Ava.",
+          "answer": "Ex Machina",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Inspired by the French short film La Jetée, Terry Gilliam's 1995 thriller stars Bruce Willis as convict James Cole, sent back in time to trace a deadly plague.",
+          "answer": "12 Monkeys",
+          "acceptable": [
+            "Twelve Monkeys"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Charlton Heston's stranded astronaut George Taylor learns the shocking truth about his crash landing when he sees the half-buried Statue of Liberty at the end of this 1968 sci-fi classic.",
+          "answer": "Planet of the Apes",
+          "acceptable": [
+            "The Planet of the Apes"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At Antarctica's Outpost 31, Kurt Russell's helicopter pilot R.J. MacReady tests crewmates' blood samples with a heated copper wire to expose a shape-shifting alien in this 1982 John Carpenter classic.",
+          "answer": "The Thing",
+          "acceptable": [
+            "John Carpenter's The Thing"
+          ]
         }
       ]
     },
@@ -772,6 +1692,109 @@
             "Allons-y",
             "Allons y"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This three-word flirtatious greeting was the go-to pickup line of Matt LeBlanc's Joey Tribbiani on Friends.",
+          "answer": "How you doin'?",
+          "acceptable": [
+            "How you doing?"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Steve Carell's Michael Scott couldn't resist dropping this immature four-word punchline at inappropriate moments on The Office.",
+          "answer": "That's what she said",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Leonard Nimoy's Spock paired this four-word Vulcan blessing with a split-fingered salute on Star Trek.",
+          "answer": "Live long and prosper",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Host Jeff Probst utters this four-word dismissal whenever he snuffs out an eliminated contestant's torch on Survivor.",
+          "answer": "The tribe has spoken",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This repetitive three-word verbal shortcut was used on Seinfeld to gloss over the most salacious parts of a story.",
+          "answer": "Yada, yada, yada",
+          "acceptable": [
+            "Yada yada yada"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Almost every opening title sequence of Fox's The X-Files concluded with this five-word paranormal tagline.",
+          "answer": "The truth is out there",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Jack Lord's Steve McGarrett regularly barked this three-word arrest order to his detective partner Danny Williams on Hawaii Five-O.",
+          "answer": "Book 'em, Danno",
+          "acceptable": [
+            "Book him, Danno"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Gary Coleman's Arnold Jackson delivered this skeptical four-word question to his older brother on Diff'rent Strokes.",
+          "answer": "Whatchu talkin' 'bout, Willis?",
+          "acceptable": [
+            "What you talkin' 'bout, Willis?",
+            "What'chu talkin' 'bout, Willis?"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tom Haverford and Donna Meagle celebrated an annual day of lavish self-indulgence named for this three-word slogan on Parks and Recreation.",
+          "answer": "Treat yo' self",
+          "acceptable": [
+            "Treat yourself"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Will Arnett's Gob Bluth and several other family members frequently muttered this regretful five-word admission on Arrested Development.",
+          "answer": "I've made a huge mistake",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "George Peppard's cigar-chomping Hannibal Smith famously delivered this eight-word line after a successful caper on The A-Team.",
+          "answer": "I love it when a plan comes together",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Fashion mentor Tim Gunn used this encouraging three-word rallying cry to motivate stressed designers on Project Runway.",
+          "answer": "Make it work",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "H. Jon Benjamin's spy protagonist shouted this single word whenever someone around him stumbled into an unintended double entendre on Archer.",
+          "answer": "Phrasing!",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A time-traveling Future Hiro delivered this cryptic seven-word warning to Peter Petrelli during the first season of NBC's sci-fi drama Heroes.",
+          "answer": "Save the cheerleader, save the world",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Telly Savalas's lollipop-sucking New York police lieutenant Theo Kojak popularized this five-word catchphrase on 1970s television.",
+          "answer": "Who loves ya, baby?",
+          "acceptable": [
+            "Who loves you, baby?"
+          ]
         }
       ]
     },
@@ -851,6 +1874,104 @@
           "acceptable": [
             "IT Crowd"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Alan Alda starred as surgeon Hawkeye Pierce in this classic CBS comedy-drama set at the 4077th Mobile Army Surgical Hospital during the Korean War.",
+          "answer": "M*A*S*H",
+          "acceptable": [
+            "MASH"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Julia Louis-Dreyfus won six consecutive Emmys as Selina Meyer in this HBO political satire about the Vice President's office.",
+          "answer": "Veep",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mike Judge co-created this HBO comedy about awkward programmer Richard Hendricks and his compression startup Pied Piper in Northern California's tech hub.",
+          "answer": "Silicon Valley",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this groundbreaking 1970s CBS sitcom, Mary Richards moved to Minneapolis and took a job as an associate producer at WJM-TV.",
+          "answer": "The Mary Tyler Moore Show",
+          "acceptable": [
+            "Mary Tyler Moore"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Judd Hirsch, Danny DeVito, and Christopher Lloyd worked the night shift at New York's Sunshine Cab Company in this late-1970s sitcom.",
+          "answer": "Taxi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Harry Anderson presided as upbeat Judge Harry Stone over the overnight arraignment shift in a Manhattan courtroom on this 1980s NBC sitcom.",
+          "answer": "Night Court",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set at a struggling Ohio radio station switching from easy listening to rock and roll, this sitcom famously featured a disastrous Thanksgiving turkey drop.",
+          "answer": "WKRP in Cincinnati",
+          "acceptable": [
+            "WKRP"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running for only 12 episodes in the 1970s, this BBC comedy starred John Cleese as manic Torquay hotelier Basil Fawlty.",
+          "answer": "Fawlty Towers",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Comedy Central mockumentary followed the bumbling, short-shorts-wearing deputies of Nevada's Washoe County Sheriff's Department.",
+          "answer": "Reno 911!",
+          "acceptable": [
+            "Reno 911"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Linda Bloodworth-Thomason, this 1980s CBS hit centered on four outspoken women running an Atlanta interior design firm called Sugarbaker & Associates.",
+          "answer": "Designing Women",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Adam Scott, Lizzy Caplan, and Ken Marino played struggling Hollywood actors working for a Los Angeles catering company in this cult Starz comedy.",
+          "answer": "Party Down",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Jay Harrington starred as the head of research and development at the hilariously unethical conglomerate Veridian Dynamics in this short-lived 2009 ABC comedy.",
+          "answer": "Better Off Ted",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Hal Linden played the calm, weary captain of Manhattan's 12th Precinct detective squad room on this 1975–1982 ABC sitcom, which also featured Abe Vigoda as Detective Fish.",
+          "answer": "Barney Miller",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Candice Bergen won five Emmys playing the sharp-tongued anchor of the fictional newsmagazine \"FYI\" on this 1988–1998 CBS workplace sitcom.",
+          "answer": "Murphy Brown",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Aaron Sorkin's 1998–2000 ABC comedy-drama starred Josh Charles and Peter Krause as co-anchors Dan Rydell and Casey McCall behind the scenes of a fictional evening highlights show on the cable network CSC.",
+          "answer": "Sports Night",
+          "acceptable": []
         }
       ]
     }

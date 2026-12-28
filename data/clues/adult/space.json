@@ -88,6 +88,130 @@
           "acceptable": [
             "Tombaugh"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "While Neil Armstrong and Buzz Aldrin walked on the Moon in 1969, this Apollo 11 astronaut stayed in lunar orbit piloting the Command Module Columbia.",
+          "answer": "Michael Collins",
+          "acceptable": [
+            "Collins"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This astronomer and host of the 1980 TV series Cosmos championed the Voyager Golden Record and inspired the \"Pale Blue Dot\" photograph.",
+          "answer": "Carl Sagan",
+          "acceptable": [
+            "Sagan"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "He commanded the ill-fated Apollo 13 mission in 1970 and was portrayed by Tom Hanks in Ron Howard's 1995 film.",
+          "answer": "Jim Lovell",
+          "acceptable": [
+            "James Lovell",
+            "Lovell"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Selected from over 11,000 applicants, this New Hampshire high school social studies teacher flew aboard the Space Shuttle Challenger in 1986.",
+          "answer": "Christa McAuliffe",
+          "acceptable": [
+            "McAuliffe",
+            "Sharon Christa McAuliffe"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 1610, this Italian astronomer published Sidereus Nuncius after using a telescope to observe lunar mountains and four moons orbiting Jupiter.",
+          "answer": "Galileo Galilei",
+          "acceptable": [
+            "Galileo"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This NASA astronaut spent 340 consecutive days on the International Space Station in 2015–2016 while his identical twin brother Mark served as a ground-based control subject.",
+          "answer": "Scott Kelly",
+          "acceptable": [
+            "Commander Scott Kelly"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "An aerospace engineer and Air Force veteran, he became the first African American in space aboard the Space Shuttle Challenger in August 1983.",
+          "answer": "Guion Bluford",
+          "acceptable": [
+            "Guy Bluford",
+            "Bluford"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In March 1965, this Soviet cosmonaut exited the Voskhod 2 spacecraft to perform humanity's very first spacewalk.",
+          "answer": "Alexei Leonov",
+          "acceptable": [
+            "Leonov",
+            "Aleksei Leonov"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed \"Oppy,\" this solar-powered Mars rover operated from 2004 to 2018, traveling more than a marathon's distance across the Martian surface.",
+          "answer": "Opportunity",
+          "acceptable": [
+            "Oppy",
+            "Opportunity rover"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Weighing just 23 pounds, this six-wheeled 1997 Mars Pathfinder vehicle was the first rover ever to operate on another planet.",
+          "answer": "Sojourner",
+          "acceptable": [
+            "Sojourner rover"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This former Air Force test pilot made NASA history as the first woman to pilot a Space Shuttle in 1995 and the first to command one in 1999.",
+          "answer": "Eileen Collins",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Launched in 2018 and named for a pioneering astrophysicist, this NASA spacecraft became the first human-made object to fly through the Sun's corona.",
+          "answer": "Parker Solar Probe",
+          "acceptable": [
+            "Parker"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Apollo 17 Lunar Module pilot in 1972 remains the only professional geologist ever to walk on the Moon.",
+          "answer": "Harrison Schmitt",
+          "acceptable": [
+            "Jack Schmitt",
+            "Schmitt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched in 1972, this NASA probe became the first spacecraft to cross the asteroid belt and fly past Jupiter, carrying a gold-anodized plaque depicting human figures.",
+          "answer": "Pioneer 10",
+          "acceptable": [
+            "Pioneer Ten"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "NASA's first Black supervisor at Langley Research Center, this mathematician taught her West Area Computing team FORTRAN in the late 1950s.",
+          "answer": "Dorothy Vaughan",
+          "acceptable": [
+            "Vaughan"
+          ]
         }
       ]
     },
@@ -223,6 +347,132 @@
           "acceptable": [
             "parsec",
             "parsecs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Inside the core of a star like our Sun, this atomic process combines hydrogen nuclei into helium, releasing vast amounts of light and heat.",
+          "answer": "Nuclear fusion",
+          "acceptable": [
+            "Fusion"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Also known as Ursa Minor, this northern constellation features Polaris, the North Star, at the tip of its handle.",
+          "answer": "The Little Dipper",
+          "acceptable": [
+            "Little Dipper",
+            "Ursa Minor"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After exhausting its fuel and shedding its outer layers, a Sun-sized star ends its life as this dense, Earth-sized stellar remnant.",
+          "answer": "A white dwarf",
+          "acceptable": [
+            "White dwarf",
+            "A white dwarf star",
+            "White dwarf star"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This invisible boundary surrounding a black hole marks the point of no return, beyond which even light cannot escape.",
+          "answer": "An event horizon",
+          "acceptable": [
+            "Event horizon",
+            "The event horizon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Characterized by a central bulge and pinwheel-like rotating arms of stars and gas, the Milky Way is an example of this type of galaxy.",
+          "answer": "A spiral galaxy",
+          "acceptable": [
+            "Spiral galaxy",
+            "Barred spiral galaxy",
+            "A barred spiral galaxy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Easily spotted in the northern sky by its distinctive \"W\" or \"M\" shape, this constellation is named after a boastful queen of Greek myth.",
+          "answer": "Cassiopeia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also called the Seven Sisters, this bright open star cluster in the constellation Taurus is Messier object M45 and inspired the name of Subaru.",
+          "answer": "The Pleiades",
+          "acceptable": [
+            "Pleiades",
+            "The Seven Sisters",
+            "Seven Sisters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At roughly 4.24 light-years from Earth, this dim red dwarf is the closest known star to our solar system.",
+          "answer": "Proxima Centauri",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Formed when a massive star collapses in a supernova, this ultra-dense stellar core is so compact that a single teaspoon of its matter would weigh billions of tons.",
+          "answer": "A neutron star",
+          "acceptable": [
+            "Neutron star"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First directly imaged by the Event Horizon Telescope in 2022, this supermassive black hole sits at the very center of the Milky Way.",
+          "answer": "Sagittarius A*",
+          "acceptable": [
+            "Sagittarius A-star",
+            "Sgr A*"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Accounting for roughly 68 percent of the universe, this mysterious phenomenon is thought to be driving the accelerating expansion of space.",
+          "answer": "Dark energy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In the 1920s, this American astronomer proved that distant nebulae were actually separate galaxies and showed that the universe is expanding.",
+          "answer": "Edwin Hubble",
+          "acceptable": [
+            "Hubble"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for an Indian-American astrophysicist, this threshold of roughly 1.4 solar masses is the maximum mass a stable white dwarf can sustain before collapsing.",
+          "answer": "The Chandrasekhar limit",
+          "acceptable": [
+            "Chandrasekhar limit"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Working as a \"Harvard Computer\" at the turn of the 20th century, she developed the O-B-A-F-G-K-M spectral classification system still used for stars today.",
+          "answer": "Annie Jump Cannon",
+          "acceptable": [
+            "Cannon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because its rhythmic brightening and dimming correlates directly with its true luminosity, this type of pulsating star serves as a vital \"standard candle\" for measuring cosmic distances.",
+          "answer": "A Cepheid variable",
+          "acceptable": [
+            "Cepheid variable",
+            "Cepheid",
+            "A Cepheid",
+            "Cepheid variable star"
           ]
         }
       ]

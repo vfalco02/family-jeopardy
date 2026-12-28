@@ -121,6 +121,124 @@
           "prompt": "Glare-cutting sunglasses block horizontally vibrating light waves bouncing off water or roads, putting this optical property to work.",
           "answer": "Polarization",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Just beyond the red end of the visible spectrum, this type of radiation is used by most TV remote controls and thermal imaging cameras.",
+          "answer": "Infrared",
+          "acceptable": [
+            "Infrared light",
+            "Infrared radiation",
+            "IR"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike white light, which combines all visible wavelengths, this color results when a surface absorbs virtually all visible light that hits it.",
+          "answer": "Black",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This seven-letter mnemonic spells out the traditional sequence of colors in the visible spectrum, from longest wavelength to shortest.",
+          "answer": "ROYGBIV",
+          "acceptable": [
+            "Roy G. Biv"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Because light slows down when entering water from air, this bending of light waves makes a straw in a glass look broken.",
+          "answer": "Refraction",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Outnumbering cone cells by roughly 20 to 1 in the human retina, these photoreceptor cells specialize in low-light vision rather than color.",
+          "answer": "Rod cells",
+          "acceptable": [
+            "Rods",
+            "Rod photoreceptors"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Standing for cyan, magenta, yellow, and key (black), this four-letter color model is used in color printing.",
+          "answer": "CMYK",
+          "acceptable": [
+            "CMYK color model"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Blacklight posters and tonic water under UV light glow because of this phenomenon, in which a substance absorbs high-energy light and immediately emits visible light.",
+          "answer": "Fluorescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Seen over hot asphalt or desert sand, this optical illusion occurs when layers of air at different temperatures refract skyward light rays.",
+          "answer": "A mirage",
+          "acceptable": [
+            "Mirage"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Most commonly caused by missing or faulty photopigments on the X chromosome, this inherited condition affects roughly 1 in 12 men.",
+          "answer": "Color blindness",
+          "acceptable": [
+            "Red-green color blindness",
+            "Color vision deficiency",
+            "Daltonism"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike fluorescence, which stops the instant the light source is removed, this process lets glow-in-the-dark stars keep shining for minutes or hours.",
+          "answer": "Phosphorescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Optical fibers trap light signals inside a glass core using this phenomenon, which occurs when light hits a boundary at a steeper angle than the critical angle.",
+          "answer": "Total internal reflection",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced by Einstein in 1905 to explain the photoelectric effect, this massless elementary particle is a quantum of electromagnetic radiation.",
+          "answer": "A photon",
+          "acceptable": [
+            "Photon",
+            "Photons"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because a simple glass lens refracts shorter blue wavelengths more strongly than longer red ones, photographs can show colored fringes due to this optical flaw.",
+          "answer": "Chromatic aberration",
+          "acceptable": [
+            "Color fringing"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a 19th-century Irish physicist, this scattering of light by suspended colloidal particles makes headlights visible in fog and gives blue eyes their color.",
+          "answer": "The Tyndall effect",
+          "acceptable": [
+            "Tyndall effect",
+            "Tyndall scattering"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Producing an eerie blue glow in underwater nuclear reactors, this electromagnetic radiation is emitted when a charged particle travels through a medium faster than light does in that medium.",
+          "answer": "Cherenkov radiation",
+          "acceptable": [
+            "Cherenkov effect",
+            "Vavilov-Cherenkov radiation"
+          ]
         }
       ]
     },
@@ -203,6 +321,131 @@
           "acceptable": [
             "codon",
             "codons"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "These undifferentiated cells can divide and develop into many specialized cell types, such as nerve, muscle, or blood cells.",
+          "answer": "Stem cells",
+          "acceptable": [
+            "Stem cell"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Biconcave and lacking a nucleus in mammals, these oxygen-carrying cells give blood its crimson color.",
+          "answer": "Red blood cells",
+          "acceptable": [
+            "Red blood cell",
+            "Erythrocytes"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike animal cells, plant and fungal cells have this rigid outer layer that provides structural support.",
+          "answer": "A cell wall",
+          "acceptable": [
+            "Cell wall"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike meiosis, this type of cell division produces two genetically identical daughter cells.",
+          "answer": "Mitosis",
+          "acceptable": [
+            "Mitotic division"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This gel-like substance fills the interior of a cell, suspending its organelles within the cell membrane.",
+          "answer": "Cytoplasm",
+          "acceptable": [
+            "Cytosol"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Born in 1996 at the Roslin Institute in Scotland, she was the first mammal cloned from an adult somatic cell.",
+          "answer": "Dolly the sheep",
+          "acceptable": [
+            "Dolly"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Found in plant cells and algae, these double-membraned organelles are the site where photosynthesis takes place.",
+          "answer": "Chloroplasts",
+          "acceptable": [
+            "A chloroplast",
+            "Chloroplast"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Completed in 2003, this international scientific effort mapped and sequenced all roughly 3 billion base pairs of human DNA.",
+          "answer": "The Human Genome Project",
+          "acceptable": [
+            "Human Genome Project"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A permanent alteration in the nucleotide sequence of an organism's DNA is known by this term.",
+          "answer": "A mutation",
+          "acceptable": [
+            "Mutation",
+            "Genetic mutation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Produced largely in the mitochondria, this three-letter nucleotide molecule is famously called the energy currency of the cell.",
+          "answer": "ATP",
+          "acceptable": [
+            "Adenosine triphosphate"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for an Italian Nobel laureate, this stacked organelle modifies, sorts, and packages proteins for secretion or delivery.",
+          "answer": "The Golgi apparatus",
+          "acceptable": [
+            "Golgi apparatus",
+            "Golgi body",
+            "The Golgi body"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Invented by Kary Mullis in 1983, this three-letter lab technique uses thermal cycling to amplify a single segment of DNA into millions of copies.",
+          "answer": "PCR",
+          "acceptable": [
+            "Polymerase chain reaction"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This field studies heritable changes in gene expression—often driven by DNA methylation—that occur without altering the underlying DNA sequence.",
+          "answer": "Epigenetics",
+          "acceptable": [
+            "Epigenetic inheritance"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Derived from Greek words meaning 'falling off,' this regulated process of programmed cell death helps sculpt fingers and toes during embryonic development.",
+          "answer": "Apoptosis",
+          "acceptable": [
+            "Programmed cell death"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This American cytogeneticist won an unshared 1983 Nobel Prize for discovering jumping genes, or transposons, in maize.",
+          "answer": "Barbara McClintock",
+          "acceptable": [
+            "McClintock"
           ]
         }
       ]
@@ -328,6 +571,129 @@
           "acceptable": [
             "Le Chatelier principle"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Making up about 78 percent of Earth's atmosphere, this colorless, odorless gas has the chemical symbol N.",
+          "answer": "Nitrogen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Found in nearly every chemistry lab, this flat-bottomed cylindrical glass container usually has a small pouring lip on its rim.",
+          "answer": "A beaker",
+          "acceptable": [
+            "Beaker"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chemically known as sodium bicarbonate, this white household powder fizzes vigorously when mixed with vinegar.",
+          "answer": "Baking soda",
+          "acceptable": [
+            "Sodium bicarbonate",
+            "Bicarbonate of soda"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Occupying Group 18 on the far right of the periodic table, these elements—including helium, neon, and argon—rarely react with anything.",
+          "answer": "Noble gases",
+          "acceptable": [
+            "The noble gases",
+            "Inert gases"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike an ionic bond, in which electrons are transferred, this type of chemical bond forms when atoms share pairs of electrons.",
+          "answer": "A covalent bond",
+          "acceptable": [
+            "Covalent bond",
+            "Covalent bonding"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dipped into a solution to test its acidity, this dye-treated strip turns red in an acid and blue in a base.",
+          "answer": "Litmus paper",
+          "acceptable": [
+            "Litmus",
+            "Litmus strip"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a 19th-century German chemist, this lab flask has a flat bottom, a conical body, and a narrow cylindrical neck to prevent spills while swirling.",
+          "answer": "An Erlenmeyer flask",
+          "acceptable": [
+            "Erlenmeyer flask",
+            "Conical flask"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for potash, this reactive alkali metal has the chemical symbol K, from its Neo-Latin name kalium.",
+          "answer": "Potassium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Used to purify water and make spirits, this separation process heats a liquid mixture and condenses the vapors of components with lower boiling points.",
+          "answer": "Distillation",
+          "acceptable": [
+            "Fractional distillation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Boasting the highest melting point of any pure metal, this element used in incandescent light filaments gets its symbol W from 'wolfram.'",
+          "answer": "Tungsten",
+          "acceptable": [
+            "Wolfram"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike an exothermic process, which releases heat, a chemical reaction that absorbs heat from its surroundings—like an instant cold pack—is described by this adjective.",
+          "answer": "Endothermic",
+          "acceptable": [
+            "An endothermic reaction",
+            "Endothermic reaction"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Diamond, graphite, and buckminsterfullerene are examples of these—different structural forms of the same chemical element in the same physical state.",
+          "answer": "Allotropes",
+          "acceptable": [
+            "Allotropy",
+            "An allotrope"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The only person to win two unshared Nobel Prizes, this scientist won the 1954 Chemistry prize for his work on the chemical bond and the 1962 Peace Prize.",
+          "answer": "Linus Pauling",
+          "acceptable": [
+            "Pauling"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Developed in early 20th-century Germany, this industrial process fixes atmospheric nitrogen with hydrogen gas to synthesize ammonia for fertilizers.",
+          "answer": "The Haber process",
+          "acceptable": [
+            "Haber process",
+            "Haber-Bosch process",
+            "The Haber-Bosch process"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Latin for 'royal water,' this corrosive mixture of nitric and hydrochloric acids earned its name because it can dissolve gold and platinum.",
+          "answer": "Aqua regia",
+          "acceptable": []
         }
       ]
     }

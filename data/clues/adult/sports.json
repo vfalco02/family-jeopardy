@@ -1,6 +1,224 @@
 {
   "categories": [
     {
+      "title": "CHECKERED FLAG",
+      "tier": 1,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Founded in 1948 by Bill France Sr., this organization is the premier sanctioning body for stock car racing in the United States.",
+          "answer": "NASCAR",
+          "acceptable": [
+            "The National Association for Stock Car Auto Racing"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "During a race, drivers pull off the track for this brief pause where a crew changes tires, adds fuel, and makes quick adjustments.",
+          "answer": "A pit stop",
+          "acceptable": [
+            "Pit stop"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Held every Memorial Day weekend at the Brickyard, this 200-lap race is one of the oldest and most prestigious events in motorsport.",
+          "answer": "The Indianapolis 500",
+          "acceptable": [
+            "Indianapolis 500",
+            "The Indy 500",
+            "Indy 500"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Awarded to the fastest qualifier, this coveted front-row, inside starting spot gives a driver a clear track at the start of the race.",
+          "answer": "Pole position",
+          "acceptable": [
+            "The pole",
+            "Pole"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Waved by track marshals during a race, this solid-colored banner warns drivers of a hazard ahead and puts the field under caution.",
+          "answer": "A yellow flag",
+          "acceptable": [
+            "Yellow flag",
+            "A caution flag",
+            "Caution flag"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the \"Great American Race,\" this 200-lap NASCAR Cup Series season opener takes place each February in Florida.",
+          "answer": "The Daytona 500",
+          "acceptable": [
+            "Daytona 500"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This British superstar tied Michael Schumacher's record with seven Formula One World Championships and became the first driver to surpass 100 Grand Prix wins.",
+          "answer": "Lewis Hamilton",
+          "acceptable": [
+            "Sir Lewis Hamilton"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nicknamed \"The King,\" he won a record 200 NASCAR Cup Series races and seven championships while famously driving the number 43 car.",
+          "answer": "Richard Petty",
+          "acceptable": [
+            "Petty"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Also called slipstreaming, this aerodynamic racing technique involves trailing closely behind another car to cut wind resistance and gain speed or save fuel.",
+          "answer": "Drafting",
+          "acceptable": [
+            "Slipstreaming"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First held in France in 1923, this grueling endurance race tests both speed and mechanical reliability around the clock on the Circuit de la Sarthe.",
+          "answer": "The 24 Hours of Le Mans",
+          "acceptable": [
+            "24 Hours of Le Mans",
+            "Le Mans"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born in Italy before moving to the U.S., this racing icon won the Indianapolis 500, the Daytona 500, and the Formula One World Championship.",
+          "answer": "Mario Andretti",
+          "acceptable": [
+            "Andretti"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "With her victory at Japan's Twin Ring Motegi in 2008, she became the first woman to win an IndyCar Series race.",
+          "answer": "Danica Patrick",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Revered in Brazil and across Formula One as a master of wet-weather driving, this three-time world champion died in a crash at Imola in 1994.",
+          "answer": "Ayrton Senna",
+          "acceptable": [
+            "Senna"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Derived from a French word for a trick or maze, this tight S-shaped sequence of turns is placed on a straightaway to slow race cars down.",
+          "answer": "A chicane",
+          "acceptable": [
+            "Chicane"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as \"The Intimidator\" for his aggressive style in the black No. 3 Chevrolet, he won seven NASCAR Cup championships.",
+          "answer": "Dale Earnhardt",
+          "acceptable": [
+            "Earnhardt",
+            "Dale Earnhardt Sr."
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Driving for Red Bull, this Dutch racer won four consecutive Formula One World Championships from 2021 through 2024, including 19 wins in 2023.",
+          "answer": "Max Verstappen",
+          "acceptable": [
+            "Verstappen"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unofficially comprising wins in the Monaco Grand Prix, the Indianapolis 500, and the 24 Hours of Le Mans, this feat has only ever been achieved by Graham Hill.",
+          "answer": "The Triple Crown of Motorsport",
+          "acceptable": [
+            "Triple Crown of Motorsport",
+            "The Triple Crown",
+            "Triple Crown"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Displayed to a specific driver alongside their car number, this racing signal orders them to enter the pits immediately for a rule infraction or mechanical danger.",
+          "answer": "A black flag",
+          "acceptable": [
+            "Black flag"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed \"Super Tex,\" he was the first driver to win the Indianapolis 500 four times, capturing the Borg-Warner Trophy in 1961, 1964, 1967, and 1977.",
+          "answer": "A.J. Foyt",
+          "acceptable": [
+            "Foyt"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sanctioned in the United States by the NHRA, this head-to-head acceleration sprint takes place on a straight strip starting at a \"Christmas tree\" light gantry.",
+          "answer": "Drag racing",
+          "acceptable": [
+            "NHRA drag racing"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Just six weeks after suffering severe burns in a fiery 1976 crash at the Nürburgring, this Austrian Formula One champion returned to the cockpit to race at Monza.",
+          "answer": "Niki Lauda",
+          "acceptable": [
+            "Lauda"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced to Formula One in 2011 to assist overtaking, this movable rear-wing flap mechanism is commonly known by the initials DRS.",
+          "answer": "Drag Reduction System",
+          "acceptable": [
+            "DRS",
+            "The Drag Reduction System"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dominating Formula One's first decade in the 1950s, this Argentine driver won five World Championships across four different teams, a record that stood for 46 years.",
+          "answer": "Juan Manuel Fangio",
+          "acceptable": [
+            "Fangio"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unlike closed-circuit racing, this motorsport pits a driver and a pace-note-reading co-driver against the clock over point-to-point public or off-road stages.",
+          "answer": "Rallying",
+          "acceptable": [
+            "Rally racing",
+            "Rally"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built on a former Air Force base in Alabama in 1969, this 2.66-mile tri-oval is the longest and fastest oval track on the NASCAR schedule.",
+          "answer": "Talladega Superspeedway",
+          "acceptable": [
+            "Talladega",
+            "Alabama International Motor Speedway"
+          ]
+        }
+      ]
+    },
+    {
       "title": "GRIDIRON LINGO",
       "tier": 1,
       "topic": "sports",
@@ -88,6 +306,144 @@
           "acceptable": [
             "The coffin corner"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When a ball carrier loses possession of the football inbounds before being down, either team may recover this loose ball.",
+          "answer": "A fumble",
+          "acceptable": [
+            "Fumble"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A defender records this stat by tackling the quarterback behind the line of scrimmage before a forward pass is thrown.",
+          "answer": "A sack",
+          "acceptable": [
+            "Sack",
+            "A quarterback sack",
+            "Quarterback sack"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named after a Catholic prayer, this desperate long-distance pass is heaved toward the end zone as time runs out.",
+          "answer": "A Hail Mary",
+          "acceptable": [
+            "Hail Mary",
+            "A Hail Mary pass",
+            "Hail Mary pass"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Football broadcasts often highlight this high-stakes area of the field stretching from the opponent's 20-yard line to the goal line.",
+          "answer": "The red zone",
+          "acceptable": [
+            "Red zone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This slang term describes an interception that a defensive player returns all the way to the end zone for a touchdown.",
+          "answer": "A pick-six",
+          "acceptable": [
+            "Pick-six",
+            "A pick 6",
+            "Pick 6"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Established where the football is spotted before each snap, this imaginary boundary separates the offense and defense until the play begins.",
+          "answer": "The line of scrimmage",
+          "acceptable": [
+            "Line of scrimmage"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Attempted late in a game when a trailing team needs the ball back right away, this short kickoff must travel at least 10 yards before the kicking team can recover it.",
+          "answer": "An onside kick",
+          "acceptable": [
+            "Onside kick"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Instead of kicking a single extra point after a touchdown, a team can run or pass into the end zone from the two-yard line for this play.",
+          "answer": "A two-point conversion",
+          "acceptable": [
+            "Two-point conversion",
+            "A 2-point conversion",
+            "2-point conversion"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this offensive formation, the quarterback stands several yards behind the center to catch a long snap rather than lining up directly under center.",
+          "answer": "The shotgun",
+          "acceptable": [
+            "Shotgun",
+            "Shotgun formation",
+            "The shotgun formation",
+            "A shotgun formation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "By waving one arm overhead before fielding a punt or kickoff, a returner claims this status, prohibiting tacklers from hitting them in exchange for giving up any return.",
+          "answer": "A fair catch",
+          "acceptable": [
+            "Fair catch"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This penalty is called when a quarterback inside the tackle box deliberately throws an uncatchable pass solely to avoid a sack and loss of yardage.",
+          "answer": "Intentional grounding",
+          "acceptable": [
+            "Grounding"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "When a kickoff sails out of the end zone or a returner downs the ball in their own end zone, this ruling ends the play and awards possession to the receiving team past its goal line.",
+          "answer": "A touchback",
+          "acceptable": [
+            "Touchback"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after the five-cent coin, this defensive alignment substitutes a fifth defensive back in place of a linebacker to counter pass-heavy formations.",
+          "answer": "A nickel defense",
+          "acceptable": [
+            "Nickel defense",
+            "Nickel package",
+            "A nickel package",
+            "Nickel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originally evoking Prohibition smugglers hiding bottles, this deceptive play sees the quarterback fake a handoff and roll outside the pocket to run or pass.",
+          "answer": "A bootleg",
+          "acceptable": [
+            "Bootleg",
+            "A bootleg play",
+            "Bootleg play"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Also called a hook and lateral, this classic trick play has a receiver catch a short pass and immediately pitch the ball backward to a trailing teammate at full speed.",
+          "answer": "A hook and ladder",
+          "acceptable": [
+            "Hook and ladder",
+            "Hook and lateral",
+            "A hook and lateral"
+          ]
         }
       ]
     },
@@ -171,6 +527,124 @@
           "prompt": "Invented in Acapulco in 1969 by Enrique Corcuera, this booming doubles sport uses tennis-style scoring and solid perforated paddles on a court where glass walls stay in play.",
           "answer": "Padel",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In tennis, missing two consecutive serves forfeits the point immediately and is known by this two-word error.",
+          "answer": "A double fault",
+          "acceptable": [
+            "double fault"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Swinging a tennis racket across your body with the back of your hitting hand facing the net produces this classic stroke, the counterpart to the forehand.",
+          "answer": "A backhand",
+          "acceptable": [
+            "backhand"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In tennis or badminton, sending a high, arcing shot over an opponent standing close to the net is known by this three-letter term.",
+          "answer": "A lob",
+          "acceptable": [
+            "lob"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Played barefoot on sand by two-player teams rather than six, this Olympic sport debuted as a full medal event at the 1996 Atlanta Games.",
+          "answer": "Beach volleyball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Softly tapping a tennis or squash ball with backspin so it barely clears the net and dies quickly is known by this two-word shot.",
+          "answer": "A drop shot",
+          "acceptable": [
+            "drop shot"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In 2023, an Indian doubles player smashed this racket sport's projectile at a Guinness-verified 565 kilometers per hour—over 351 miles per hour.",
+          "answer": "Badminton",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed the \"Happy Slam,\" this tennis major takes place every January on blue hard courts at Melbourne Park.",
+          "answer": "The Australian Open",
+          "acceptable": [
+            "Australian Open",
+            "Aussie Open"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When a standard tennis set deadlocks at six games apiece, players enter this special race to seven points—win by two—to decide the set.",
+          "answer": "A tiebreak",
+          "acceptable": [
+            "tiebreak",
+            "tiebreaker",
+            "a tiebreaker"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inside a four-walled indoor court where even the ceiling is in play, athletes swing short stringed rackets tethered to their wrists in this fast-paced sport.",
+          "answer": "Racquetball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In tennis, hitting the ball between your own legs while facing away from the net—often while chasing down an overhead shot—goes by this casual nickname.",
+          "answer": "A tweener",
+          "acceptable": [
+            "tweener",
+            "between-the-legs shot",
+            "hot-dog shot"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning an entire tennis set without losing a single point—24 consecutive points in standard scoring—achieves this rare, gleaming feat.",
+          "answer": "A golden set",
+          "acceptable": [
+            "golden set"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "When YMCA instructor William G. Morgan invented volleyball in Holyoke, Massachusetts, in 1895, he originally gave it this delicate, badminton-inspired name.",
+          "answer": "Mintonette",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known as court tennis in the United States, this asymmetric indoor ancestor of modern lawn tennis features a sloped wooden roof called a penthouse.",
+          "answer": "Real tennis",
+          "acceptable": [
+            "court tennis",
+            "royal tennis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In squash, hitting the ball off a side wall or back wall first so that it rebounds onto the front wall is known by this humble-opposite verb.",
+          "answer": "A boast",
+          "acceptable": [
+            "boast"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching across the bottom of the front wall in squash, this metal strip functions like a tennis net and emits a telltale clang when struck.",
+          "answer": "The tin",
+          "acceptable": [
+            "tin"
+          ]
         }
       ]
     },
@@ -265,6 +739,129 @@
           "acceptable": [
             "Larsen"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First played in 1903 between Boston and Pittsburgh, this best-of-seven Fall Classic crowns Major League Baseball's champion each autumn.",
+          "answer": "The World Series",
+          "acceptable": [
+            "World Series",
+            "The Fall Classic",
+            "Fall Classic"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Gripped along the seams and snapped off the wrist, this classic breaking pitch drops sharply downward as it nears home plate.",
+          "answer": "A curveball",
+          "acceptable": [
+            "Curveball"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Any batted ball that settles in out-of-play territory beyond the first- or third-base lines is ruled this, counting as a strike unless the batter already has two.",
+          "answer": "A foul ball",
+          "acceptable": [
+            "Foul ball",
+            "A foul"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Opened in 1914 and famed for its ivy-covered brick outfield walls and hand-turned scoreboard, it is the longtime home of the Chicago Cubs.",
+          "answer": "Wrigley Field",
+          "acceptable": [
+            "Wrigley"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Playing mostly for the Braves in Milwaukee and Atlanta, \"Hammerin' Hank\" broke Babe Ruth's career home run record with his 715th blast in 1974.",
+          "answer": "Hank Aaron",
+          "acceptable": [
+            "Henry Aaron"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A pitcher achieves this milestone by completing a game without allowing a single base hit, though opposing batters may still reach base via walks or errors.",
+          "answer": "A no-hitter",
+          "acceptable": [
+            "No-hitter"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Excelling as both a pitcher and a slugger, this Japanese superstar became the first MLB player to hit 50 home runs and steal 50 bases in a single season in 2024.",
+          "answer": "Shohei Ohtani",
+          "acceptable": [
+            "Ohtani"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A batter accomplishes this rare single-game feat by recording a single, a double, a triple, and a home run in the same contest.",
+          "answer": "Hitting for the cycle",
+          "acceptable": [
+            "The cycle",
+            "A cycle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed \"The Iron Horse\" for playing in 2,130 consecutive games, this Yankees first baseman called himself the \"luckiest man on the face of the earth\" in 1939.",
+          "answer": "Lou Gehrig",
+          "acceptable": [
+            "Gehrig"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Major League Baseball's top annual pitching honor is named for this Hall of Famer who holds the all-time record with 511 career wins.",
+          "answer": "Cy Young",
+          "acceptable": [
+            "Denton True Young"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Released with minimal spin off the fingertips rather than the knuckles, this unpredictable pitch flutters and darts erratically on air currents toward the plate.",
+          "answer": "A knuckleball",
+          "acceptable": [
+            "Knuckleball",
+            "A knuckler"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A 15-time All-Star right fielder for Pittsburgh with exactly 3,000 hits, this humanitarian died in a 1972 plane crash while delivering earthquake aid to Nicaragua.",
+          "answer": "Roberto Clemente",
+          "acceptable": [
+            "Clemente"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after light-hitting shortstop Mario Mendoza, this informal baseball benchmark refers to a .200 batting average.",
+          "answer": "The Mendoza Line",
+          "acceptable": [
+            "Mendoza Line"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "As general manager of the Brooklyn Dodgers in the 1940s, this executive signed Jackie Robinson to break MLB's color barrier after earlier pioneering the minor league farm system.",
+          "answer": "Branch Rickey",
+          "acceptable": [
+            "Rickey"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed \"The Splendid Splinter,\" this Boston Red Sox left fielder hit .406 in 1941, becoming the last MLB player to bat .400 or better over a full season.",
+          "answer": "Ted Williams",
+          "acceptable": []
         }
       ]
     },
@@ -347,6 +944,126 @@
           "answer": "Larisa Latynina",
           "acceptable": [
             "Latynina"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Years before claiming the heavyweight crown under this chosen name, he won Olympic light heavyweight boxing gold at the 1960 Rome Games as Cassius Clay.",
+          "answer": "Muhammad Ali",
+          "acceptable": [
+            "Ali",
+            "Cassius Clay"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Scoring a dramatic 10 on her final vault at the 1984 Los Angeles Games, she became the first American woman to win the Olympic gymnastics all-around gold medal.",
+          "answer": "Mary Lou Retton",
+          "acceptable": [
+            "Retton"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "At age 17 in PyeongChang, this American snowboarder became the youngest woman to win an Olympic snowboarding gold medal in the halfpipe, then defended her title in 2022.",
+          "answer": "Chloe Kim",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Long before Michael Phelps surpassed his single-Games mark in 2008, this mustachioed American swimmer won seven gold medals at the 1972 Munich Olympics.",
+          "answer": "Mark Spitz",
+          "acceptable": [
+            "Spitz"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Winning consecutive Olympic heptathlon golds in 1988 and 1992 along with long jump gold, she was widely hailed as the \"World's Greatest Female Athlete.\"",
+          "answer": "Jackie Joyner-Kersee",
+          "acceptable": [
+            "Joyner-Kersee"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite hitting his head on the springboard during a preliminary dive in Seoul in 1988, he came back to win his second straight Olympic sweep of springboard and platform gold.",
+          "answer": "Greg Louganis",
+          "acceptable": [
+            "Louganis"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "With seven gold medals among her 11 total Olympic podium finishes from 2004 to 2020, she is the most decorated U.S. track and field Olympian in history.",
+          "answer": "Allyson Felix",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stripped of his 1912 Stockholm pentathlon and decathlon golds for having played semi-pro baseball, this Sac and Fox athlete had his sole champion status restored by the IOC in 2022.",
+          "answer": "Jim Thorpe",
+          "acceptable": [
+            "Thorpe"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as \"Flo-Jo\" for her colorful nails and one-legged running suits, this sprinter won three golds in 1988 and still holds the women's 100-meter and 200-meter world records.",
+          "answer": "Florence Griffith Joyner",
+          "acceptable": [
+            "Flo-Jo",
+            "Griffith Joyner"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After winning two track and field golds and a high jump silver at the 1932 Los Angeles Games, this versatile Texan later co-founded the LPGA.",
+          "answer": "Babe Didrikson Zaharias",
+          "acceptable": [
+            "Babe Didrikson",
+            "Mildred Didrikson",
+            "Zaharias"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At the high-altitude 1968 Mexico City Olympics, this American stunned the track world by shattering the long jump world record by nearly two feet with a leap of 8.90 meters.",
+          "answer": "Bob Beamon",
+          "acceptable": [
+            "Beamon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning back-to-back Olympic marathons in Rio in 2016 and Tokyo in 2021, this Kenyan distance runner also became the first human to cover 26.2 miles in under two hours in a special event.",
+          "answer": "Eliud Kipchoge",
+          "acceptable": [
+            "Kipchoge"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running barefoot through Rome at the 1960 Olympics, this Ethiopian soldier became the first Sub-Saharan African gold medalist, then repeated as marathon champion in shoes in 1964.",
+          "answer": "Abebe Bikila",
+          "acceptable": [
+            "Bikila"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the \"Flying Finn,\" this distance runner won nine Olympic gold medals across the 1920, 1924, and 1928 Games, including taking the 1,500- and 5,000-meter finals within an hour in Paris.",
+          "answer": "Paavo Nurmi",
+          "acceptable": [
+            "Nurmi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Overcoming injuries across four Olympiads, this American discus thrower became the first track and field athlete to win gold in the same individual event at four straight Games, from 1956 to 1968.",
+          "answer": "Al Oerter",
+          "acceptable": [
+            "Oerter"
           ]
         }
       ]
@@ -434,6 +1151,132 @@
           "prompt": "Sitting in the shadow of Mont Blanc, this French Alpine resort town hosted the very first Winter Olympic Games, opening in January 1924.",
           "answer": "Chamonix",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created in 1913 in blue, yellow, black, green, and red, these five interlocking emblems symbolize the union of the world's inhabited continents.",
+          "answer": "The Olympic rings",
+          "acceptable": [
+            "Olympic rings",
+            "Olympic symbol",
+            "the five Olympic rings"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Matching the length of an ancient Greek Olympiad, this span of time is the standard interval between consecutive Summer Olympic Games.",
+          "answer": "Four years",
+          "acceptable": [
+            "4 years"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The Parade of Nations, traditionally led into the stadium by Greece, is the centerpiece of this spectacle kicking off each Olympics.",
+          "answer": "The Opening Ceremony",
+          "acceptable": [
+            "Opening Ceremony",
+            "Opening Ceremonies"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite tearing two ligaments in her ankle on her first vault, this gymnast stuck a second try at the 1996 Atlanta Games to seal team gold for the Magnificent Seven.",
+          "answer": "Kerri Strug",
+          "acceptable": [
+            "Strug"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Led by Kobe Bryant and LeBron James, the 2008 U.S. men's basketball squad earned this rhyming nickname by reclaiming Olympic gold four years after winning bronze.",
+          "answer": "The Redeem Team",
+          "acceptable": [
+            "Redeem Team"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Competing on home soil in Sydney in 2000, this Indigenous Australian sprinter lit the Olympic cauldron and later stormed to gold in the 400 meters.",
+          "answer": "Cathy Freeman",
+          "acceptable": [
+            "Freeman"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "On the 200-meter medal stand at the 1968 Mexico City Olympics, these two American sprinters silently raised black-gloved fists during \"The Star-Spangled Banner.\"",
+          "answer": "Tommie Smith and John Carlos",
+          "acceptable": [
+            "John Carlos and Tommie Smith",
+            "Smith and Carlos"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After tearing his hamstring mid-race in a 1992 Barcelona 400-meter semifinal, this British runner hobbled across the finish line supported by his father, Jim.",
+          "answer": "Derek Redmond",
+          "acceptable": [
+            "Redmond"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At the 1984 Sarajevo Winter Games, this British ice-dancing pair earned perfect 6.0 artistic-impression scores from all nine judges for their routine to Ravel's Bolero.",
+          "answer": "Torvill and Dean",
+          "acceptable": [
+            "Jayne Torvill and Christopher Dean",
+            "Dean and Torvill"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Realizing her medal hopes were gone during her 1998 Nagano free skate, this French figure skater defied Olympic rules by landing a dramatic one-footed backflip.",
+          "answer": "Surya Bonaly",
+          "acceptable": [
+            "Bonaly"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In one of the wildest finishes in Winter Games history, this Australian speedskater won 1,000-meter gold in 2002 after all four rivals ahead of him crashed on the final turn.",
+          "answer": "Steven Bradbury",
+          "acceptable": [
+            "Bradbury"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After collapsing in the 1912 Stockholm marathon and leaving Sweden without telling officials, this Japanese runner returned in 1967 to finish in an official time of over 54 years.",
+          "answer": "Shizo Kanakuri",
+          "acceptable": [
+            "Kanakuri"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Winning four golds in Mexico City just months after the 1968 Soviet invasion of Czechoslovakia, this gymnast turned her head down and away on the podium during the Soviet anthem.",
+          "answer": "Vera Caslavska",
+          "acceptable": [
+            "Věra Čáslavská",
+            "Caslavska"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Finishing the 1968 Olympic marathon last with a bandaged, bloodied knee, this Tanzanian runner famously said his country didn't send him 5,000 miles to start the race, but to finish it.",
+          "answer": "John Stephen Akhwari",
+          "acceptable": [
+            "Akhwari"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "During a stormy 1988 Seoul sailing race, this Canadian gave up second place to rescue two injured Singaporean sailors, earning the rare Pierre de Coubertin Medal.",
+          "answer": "Lawrence Lemieux",
+          "acceptable": [
+            "Lemieux"
+          ]
         }
       ]
     },
@@ -531,6 +1374,133 @@
             "Bannister",
             "Sir Roger Bannister"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Rather than throwing overhead, competitors in this field event explosively push a heavy metal sphere from inside a circular ring.",
+          "answer": "Shot put",
+          "acceptable": [
+            "the shot put"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Athletes sprint down a runway and leap from a wooden takeoff board into a sand pit in this horizontal track-and-field event.",
+          "answer": "Long jump",
+          "acceptable": [
+            "the long jump",
+            "broad jump"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Competitors soar over a suspended horizontal crossbar and drop onto a thick crash mat in this vertical jumping event.",
+          "answer": "High jump",
+          "acceptable": [
+            "the high jump"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Once called the \"hop, step, and jump,\" this field event requires athletes to chain three distinct leaping phases before landing in the sand.",
+          "answer": "Triple jump",
+          "acceptable": [
+            "the triple jump"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Athletes spin inside a protective wire cage to hurl a heavy metal ball attached to a steel wire and handle in this somewhat misnamed throwing event.",
+          "answer": "Hammer throw",
+          "acceptable": [
+            "the hammer throw",
+            "the hammer"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Moving out of the starting blocks prematurely—defined electronically as reacting in under one-tenth of a second—triggers this disqualification call.",
+          "answer": "A false start",
+          "acceptable": [
+            "false start"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pairing seven disciplines over two days—including hurdles, shot put, and the 800 meters—this is the women's Olympic multi-event counterpart to the decathlon.",
+          "answer": "The heptathlon",
+          "acceptable": [
+            "heptathlon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In a four-person relay, the team's final runner—typically its fastest closer—runs this nautical-sounding stage of the race.",
+          "answer": "Anchor leg",
+          "acceptable": [
+            "the anchor leg"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often nicknamed a \"rabbit\" in distance races, this hired runner sets a brisk early tempo before stepping off the track so contenders can chase fast times.",
+          "answer": "A pacemaker",
+          "acceptable": [
+            "pacemaker",
+            "pacer",
+            "a pacer",
+            "rabbit",
+            "a rabbit"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Because outer lanes curve farther around the oval, races of 200 meters and longer align runners in this offset formation.",
+          "answer": "A staggered start",
+          "acceptable": [
+            "staggered start",
+            "stagger",
+            "the stagger"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the \"Czech Locomotive,\" this grimacing runner swept the 5,000 meters, 10,000 meters, and—in his first-ever try—the marathon at the 1952 Helsinki Games.",
+          "answer": "Emil Zatopek",
+          "acceptable": [
+            "Emil Zátopek",
+            "Zatopek"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "More than three decades after clearing 2.45 meters—over eight feet—in Salamanca in 1993, this Cuban star still holds the men's high jump world record.",
+          "answer": "Javier Sotomayor",
+          "acceptable": [
+            "Sotomayor"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Located in Eugene, Oregon—nicknamed \"TrackTown USA\"—this storied University of Oregon stadium hosted the 2022 World Athletics Championships.",
+          "answer": "Hayward Field",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "At the 1995 World Championships in Gothenburg, this British athlete twice broke the triple jump world record, becoming the first man to clear 18 meters.",
+          "answer": "Jonathan Edwards",
+          "acceptable": [
+            "Edwards"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Winner of both the 1,500- and 5,000-meter Olympic golds in 2004, this Moroccan runner still holds the men's 1,500-meter world record of 3:26.00.",
+          "answer": "Hicham El Guerrouj",
+          "acceptable": [
+            "El Guerrouj"
+          ]
         }
       ]
     },
@@ -627,6 +1597,134 @@
           "answer": "The Ashes",
           "acceptable": [
             "Ashes"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In American horse racing, capturing the Kentucky Derby, Preakness Stakes, and Belmont Stakes in the same year completes this coveted sweep.",
+          "answer": "The Triple Crown",
+          "acceptable": [
+            "Triple Crown"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Awarded daily at the Tour de France to the rider with the lowest cumulative time, this bright garment is called the maillot jaune in French.",
+          "answer": "The yellow jersey",
+          "acceptable": [
+            "yellow jersey",
+            "maillot jaune"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often shortened to three letters, this annual title honors the top individual performer of a regular season or championship series in major U.S. pro leagues.",
+          "answer": "Most Valuable Player",
+          "acceptable": [
+            "MVP",
+            "The MVP"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Presented to each World Series champion, this sterling-silver MLB prize bristles with 30 gold-plated flags—one for every franchise.",
+          "answer": "The Commissioner's Trophy",
+          "acceptable": [
+            "Commissioner's Trophy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First raced around Britain's Isle of Wight in 1851, this ornate silver ewer—sailing's top prize—is the oldest active trophy in international sport.",
+          "answer": "The America's Cup",
+          "acceptable": [
+            "America's Cup",
+            "Auld Mug"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Golfers from Europe and the United States battle every two years for this match-play trophy named after an English seed merchant.",
+          "answer": "The Ryder Cup",
+          "acceptable": [
+            "Ryder Cup"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Before the current FIFA World Cup prize debuted in 1974, this gold predecessor—famously found by a dog named Pickles after a 1966 theft—was retired by Brazil.",
+          "answer": "The Jules Rimet Trophy",
+          "acceptable": [
+            "Jules Rimet Trophy",
+            "Jules Rimet Cup"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First contested in 1871-72, this English knockout tournament featuring lower-division upset specialists is the oldest national soccer competition in the world.",
+          "answer": "The FA Cup",
+          "acceptable": [
+            "FA Cup",
+            "Football Association Challenge Cup"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Weighing 27 pounds, this PGA Championship trophy was famously left in a taxi by Walter Hagen and found unopened years later in a Detroit factory.",
+          "answer": "The Wanamaker Trophy",
+          "acceptable": [
+            "Wanamaker Trophy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Finishing dead last in rugby's Six Nations or the Australian Football League earns a team this unflattering kitchen-utensil distinction.",
+          "answer": "The Wooden Spoon",
+          "acceptable": [
+            "wooden spoon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Awarded to the Rugby World Cup champion, this gilded trophy honors the schoolboy credited by legend with first picking up the ball and running.",
+          "answer": "The Webb Ellis Cup",
+          "acceptable": [
+            "Webb Ellis Cup",
+            "William Webb Ellis Cup"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Serving as South America's equivalent of Europe's Champions League, this annual knockout tournament crowns the continent's top club soccer team.",
+          "answer": "The Copa Libertadores",
+          "acceptable": [
+            "Copa Libertadores",
+            "CONMEBOL Libertadores"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Made in 1864 and showing a central figure symbolizing temperance, this gilt-silver salver has gone to Wimbledon's women's singles champion since 1886.",
+          "answer": "The Venus Rosewater Dish",
+          "acceptable": [
+            "Venus Rosewater Dish",
+            "Rosewater Dish"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Crafted by Tiffany & Co. in 1860 and valued at over $4 million, this Preakness Stakes prize is escorted to Pimlico each year by the Maryland National Guard.",
+          "answer": "The Woodlawn Vase",
+          "acceptable": [
+            "Woodlawn Vase"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Contested annually in rugby union between New Zealand's All Blacks and Australia's Wallabies, this large silver cup honors a former Governor-General of New Zealand.",
+          "answer": "The Bledisloe Cup",
+          "acceptable": [
+            "Bledisloe Cup"
           ]
         }
       ]

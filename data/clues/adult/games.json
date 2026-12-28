@@ -70,6 +70,118 @@
           "prompt": "Named for a walled medieval city in southern France, this 2001 Spiel des Jahres tile-laying hit has players place little wooden 'meeples' as knights, monks, farmers, or thieves.",
           "answer": "Carcassonne",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Gary Gygax and Dave Arneson ignited tabletop role-playing in 1974 with this fantasy powerhouse navigated by a referee known as the DM and 20-sided dice.",
+          "answer": "Dungeons & Dragons",
+          "acceptable": [
+            "D&D",
+            "Dungeons and Dragons"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Brainstormed in 1979 by two Canadian journalists over a game of Scrabble, this pop-culture knowledge race rewards players with colorful pie wedges.",
+          "answer": "Trivial Pursuit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Introduced by Kohner Brothers in 1965, this race-around-the-board favorite eliminates lost dice using a clear plastic dome called the Pop-O-Matic bubble.",
+          "answer": "Trouble",
+          "acceptable": [
+            "Frustration"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Played with four walls of clacking tiles picturing bamboos, dots, characters, winds, and dragons, this Chinese classic bears a name translating to \"sparrow.\"",
+          "answer": "Mahjong",
+          "acceptable": [
+            "Mah jong",
+            "Mah-jongg",
+            "Mahjongg"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Milton Bradley's 1988 timed word game drops a chunky 20-sided letter die, awarding points only for valid category answers nobody else wrote down.",
+          "answer": "Scattergories",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched via a 2010 Kickstarter as \"a party game for horrible people,\" this deadpan hit pairs black fill-in-the-blank prompt cards with irreverent white answers.",
+          "answer": "Cards Against Humanity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mathematician Richard Garfield birthed the collectible trading-card genre in 1993 with this fantasy duel built around five colors of mana.",
+          "answer": "Magic: The Gathering",
+          "acceptable": [
+            "Magic",
+            "MTG",
+            "Magic the Gathering"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First released in 1984 by creators Laura Robinson and Paul Toyne, this bluffing game dares players to invent convincing fake definitions for obscure real dictionary words.",
+          "answer": "Balderdash",
+          "acceptable": [
+            "Beyond Balderdash"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Developed in the 1940s by Ephraim Hertzano and honored with the 1980 Spiel des Jahres, this tile-based twist on rummy lets players rearrange existing runs and sets on the table.",
+          "answer": "Rummikub",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Notorious for ending friendships since Allan Calhamer released it in 1959, this pre-World War I conquest game uses zero dice—just secret pacts and simultaneous orders.",
+          "answer": "Diplomacy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Winning the 2009 Spiel des Jahres, Donald X. Vaccarino's influential 2008 hit popularized \"deck-building,\" where you buy stronger cards mid-game to fill your own draw pile.",
+          "answer": "Dominion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Antoine Bauza's clever 2010 cooperative card game about launching fireworks, you hold your hand facing outward so teammates can see your cards—while you cannot.",
+          "answer": "Hanabi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Excavated from Sumerian tombs dating back roughly 4,500 years, this Mesopotamian race game had its rules reconstructed by British Museum curator Irving Finkel from a cuneiform tablet.",
+          "answer": "The Royal Game of Ur",
+          "acceptable": [
+            "Royal Game of Ur",
+            "Game of Ur",
+            "Ur"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often nicknamed \"Viking chess,\" this asymmetric Nordic board game pits an outnumbered king and his defenders in the center against a ring of attackers blocking his escape to the corners.",
+          "answer": "Hnefatafl",
+          "acceptable": [
+            "Tafl",
+            "Viking chess"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed by Ananda Gupta and Jason Matthews, this tense two-player Cold War card-driven game dominated BoardGameGeek's overall #1 ranking for more than five straight years.",
+          "answer": "Twilight Struggle",
+          "acceptable": []
         }
       ]
     },
@@ -144,6 +256,105 @@
           "difficulty": 5,
           "prompt": "Designed by Eugene Jarvis for Williams Electronics in 1981, this notoriously tough side-scrolling shooter paired a top-of-screen radar scanner with smart bombs to rescue tiny humanoids from alien Landers.",
           "answer": "Defender",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Born from an unauthorized MIT-student hack kit named Crazy Otto, this 1982 Bally Midway smash introduced four rotating mazes, bouncing bonus fruit, and a bow-wearing heroine.",
+          "answer": "Ms. Pac-Man",
+          "acceptable": [
+            "Ms Pac-Man",
+            "Miss Pac-Man"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Subterranean tunnels, falling boulders, goggled Pookas, and fire-breathing Fygars define this 1982 Namco classic where enemies inflate until they burst.",
+          "answer": "Dig Dug",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Using a spinning trackball in Atari's 1980 Cold War hit, players launch interceptors to protect six cities until an inevitable nuclear doom flashes \"THE END.\"",
+          "answer": "Missile Command",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Data East's tasty 1982 maze game, chef Peter Pepper dashes across giant buns and patties while dodging relentless foes named Mr. Hot Dog, Mr. Pickle, and Mr. Egg.",
+          "answer": "BurgerTime",
+          "acceptable": [
+            "Burger Time"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Knights mounted on flying ostriches duel over bubbling lava in this 1982 Williams hit, where colliding from the higher altitude shatters your rival into an egg.",
+          "answer": "Joust",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Atari's four-player 1985 dungeon crawler starred Thor, Thyra, Merlin, and Questor and became unforgettable for urgent narrator warnings like \"Wizard needs food badly!\"",
+          "answer": "Gauntlet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Designed by Dave Theurer in 1981, this pioneering color-vector tube shooter strapped a spinning rotary dial to the claw blaster swirling along neon geometric rims.",
+          "answer": "Tempest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set to Henry Mancini's driving Peter Gunn theme, Bally Midway's 1983 highway action game let your G-6155 Interceptor roll right inside a moving weapons van for oil slicks and smoke screens.",
+          "answer": "Spy Hunter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Yu Suzuki's sunlit 1986 Sega hydraulic cabinet put you behind the wheel of a red Ferrari Testarossa cruising branching coastal highways to \"Magical Sound Shower.\"",
+          "answer": "Out Run",
+          "acceptable": [
+            "OutRun"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally rigged with genuine brass Budweiser handles—before a family-friendly root-beer rebrand—this 1983 Bally Midway hit challenged frantic bartenders to slide mugs down four lanes.",
+          "answer": "Tapper",
+          "acceptable": [
+            "Root Beer Tapper"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Celebrated as the first arcade hit drawn in isometric 3D perspective, Sega's 1982 space shooter forced pilots to watch their fighter's shadow to clear fortress walls.",
+          "answer": "Zaxxon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Early Williams speech synthesis gave players chills as a giant pieced-together skull-ship taunted them with booming cries of \"Beware, I live!\" and \"I hunger!\"",
+          "answer": "Sinistar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Wrapped in a sculpted fiberglass shell by Nolan Bushnell and Ted Dabney in 1971, this rocket-versus-saucer pioneer holds the distinction of being the first commercial coin-op video game.",
+          "answer": "Computer Space",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A commercial flop turned holy grail, Dave Theurer's 1984 Atari release broke new ground as the first arcade game rendered with filled, flat-shaded 3D polygons.",
+          "answer": "I, Robot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stern Electronics' 1980 voice-synthesized maze shooter barked \"Intruder alert!\" and unleashed an unstoppable bouncing smiley face named Evil Otto—spawning grim urban legends of fatal heart attacks.",
+          "answer": "Berzerk",
           "acceptable": []
         }
       ]
@@ -226,6 +437,115 @@
           "difficulty": 5,
           "prompt": "Built with an analog computer and a laboratory oscilloscope by physicist William Higinbotham, this 1958 Brookhaven exhibit is hailed as one of the earliest video games.",
           "answer": "Tennis for Two",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Split into pieces representing Power, Wisdom, and Courage, this golden three-triangle relic is central to the Legend of Zelda series.",
+          "answer": "The Triforce",
+          "acceptable": [
+            "Triforce"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known formally as Spartan-117, this green-armored supersoldier is the main protagonist of the Halo franchise.",
+          "answer": "Master Chief",
+          "acceptable": [
+            "John-117",
+            "Spartan-117"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Rivaling Nintendo in the 1990s console wars, this Japanese company created the Genesis system and mascot Sonic the Hedgehog.",
+          "answer": "Sega",
+          "acceptable": [
+            "Sega Corporation"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Originally a Spartan warrior in Greek mythology before moving to Norse realms, this ash-covered god-slayer headlines God of War.",
+          "answer": "Kratos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Home to the sinister Umbrella Corporation, this fictional Midwestern town suffers a zombie outbreak in the early Resident Evil games.",
+          "answer": "Raccoon City",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Voiced by Ellen McLain, this passive-aggressive AI oversees Aperture Science's Enrichment Center in Portal.",
+          "answer": "GLaDOS",
+          "acceptable": [
+            "Genetic Lifeform and Disk Operating System"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Originating in a 2005 World of Warcraft raid video, this paladin's shouted name became an internet meme for recklessly charging ahead without a plan.",
+          "answer": "Leeroy Jenkins",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famous for cinematic cutscenes and fourth-wall-breaking boss fights like Psycho Mantis, this Japanese auteur created Metal Gear and Death Stranding.",
+          "answer": "Hideo Kojima",
+          "acceptable": [
+            "Kojima"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In the Fallout universe, this pre-war corporation built massive subterranean bunkers while secretly conducting unethical experiments on their inhabitants.",
+          "answer": "Vault-Tec",
+          "acceptable": [
+            "Vault-Tec Corporation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built by industrialist Andrew Ryan as an Objectivist utopia at the bottom of the Atlantic Ocean, this Art Deco city is the setting of BioShock.",
+          "answer": "Rapture",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popularized by the 1977 text adventure Zork, this unseen creature lurks in dark places and is famously likely to eat you if you lack a light source.",
+          "answer": "A grue",
+          "acceptable": [
+            "Grue",
+            "The grue"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as the \"kill screen\" in the original Pac-Man arcade game, this stage corrupts the right half of the display due to an 8-bit integer overflow.",
+          "answer": "Level 256",
+          "acceptable": [
+            "Stage 256",
+            "256"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Co-founder of Sierra On-Line, this pioneering designer created the 1980 graphic adventure Mystery House and the King's Quest series.",
+          "answer": "Roberta Williams",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "According to a persistent 2000s urban legend, this mysterious 1981 Portland arcade cabinet was a government psychology experiment that induced amnesia and nightmares.",
+          "answer": "Polybius",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Lucas Pope's 2013 border-inspector thriller Papers, Please, players stamp passports and catch smugglers while working for this bleak fictional nation.",
+          "answer": "Arstotzka",
           "acceptable": []
         }
       ]

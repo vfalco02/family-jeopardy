@@ -1,6 +1,188 @@
 {
   "categories": [
     {
+      "title": "BANNED BOOKS",
+      "tier": 1,
+      "topic": "books",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "George Orwell's dystopian novel featuring Big Brother and the Thought Police was banned in the USSR and has also faced U.S. school challenges over politics and sexual content.",
+          "answer": "1984",
+          "acceptable": [
+            "Nineteen Eighty-Four"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "J.D. Salinger's classic narrated by disillusioned prep-school teen Holden Caulfield has been both a classroom staple and one of America's most frequently banned books since 1960.",
+          "answer": "The Catcher in the Rye",
+          "acceptable": [
+            "Catcher in the Rye"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ironically targeted by censors itself, Ray Bradbury's novel centers on \"fireman\" Guy Montag, whose job is to burn books.",
+          "answer": "Fahrenheit 451",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Margaret Atwood's novel set in the theocratic Republic of Gilead, where fertile women like Offred are subjugated, has repeatedly landed on the ALA's most-challenged lists.",
+          "answer": "The Handmaid's Tale",
+          "acceptable": [
+            "Handmaid's Tale"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Banned by the Concord Public Library in 1885 as \"trash,\" Mark Twain's Mississippi River novel has also been challenged in modern times over its racial slurs.",
+          "answer": "The Adventures of Huckleberry Finn",
+          "acceptable": [
+            "Huckleberry Finn",
+            "Adventures of Huckleberry Finn",
+            "Huck Finn"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Aldous Huxley's 1932 dystopia of test-tube castes and the mood-altering drug soma was banned in Ireland and Australia shortly after publication.",
+          "answer": "Brave New World",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alice Walker's Pulitzer-winning epistolary novel following Celie in rural Georgia has faced decades of U.S. school bans for its frank depictions of abuse and sexuality.",
+          "answer": "The Color Purple",
+          "acceptable": [
+            "Color Purple"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "William Golding's story of stranded British schoolboys descending into savagery with Piggy and a conch shell has been challenged in schools for violence and profanity.",
+          "answer": "Lord of the Flies",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Maya Angelou's 1969 memoir of growing up in Stamps, Arkansas, has been a frequent target of library challenges for its candid portrayal of racism and childhood trauma.",
+          "answer": "I Know Why the Caged Bird Sings",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Maia Kobabe's graphic memoir topped the American Library Association's list of most-challenged books for three straight years beginning in 2021.",
+          "answer": "Gender Queer",
+          "acceptable": [
+            "Gender Queer: A Memoir"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rejected by major American publishers as obscene, Vladimir Nabokov's 1955 novel narrated by Humbert Humbert first saw print in Paris with Olympia Press.",
+          "answer": "Lolita",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After the U.S. Post Office burned serialized issues of The Little Review, James Joyce's 1922 modernist masterpiece was cleared of obscenity charges in a landmark 1933 ruling.",
+          "answer": "Ulysses",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Burned in a North Dakota high school furnace in 1973, Kurt Vonnegut's anti-war novel follows Billy Pilgrim as he becomes \"unstuck in time.\"",
+          "answer": "Slaughterhouse-Five",
+          "acceptable": [
+            "Slaughterhouse Five"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Condemned as unpatriotic defeatism, Erich Maria Remarque's harrowing World War I novel was publicly burned by the Nazis in 1933.",
+          "answer": "All Quiet on the Western Front",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Based on two male chinstrap penguins raising a chick in the Central Park Zoo, this 2005 picture book has frequented ALA banned-book lists for two decades.",
+          "answer": "And Tango Makes Three",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "D.H. Lawrence's 1928 novel of an affair between an aristocrat and gamekeeper Oliver Mellors wasn't legally sold unexpurgated in Britain until Penguin Books won a 1960 trial.",
+          "answer": "Lady Chatterley's Lover",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Toni Morrison's 1987 Pulitzer-winning novel about Sethe, haunted by the ghost of her murdered child, has repeatedly been challenged in high school AP English classrooms.",
+          "answer": "Beloved",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Banned in India and several Muslim-majority nations upon release in 1988, this Salman Rushdie novel prompted Iran's Ayatollah Khomeini to issue a fatwa.",
+          "answer": "The Satanic Verses",
+          "acceptable": [
+            "Satanic Verses"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Henry Miller's 1934 memoir-like novel of bohemian Paris remained banned as obscene in the United States until a 1964 Supreme Court decision.",
+          "answer": "Tropic of Cancer",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Angered by its portrayal of migrant labor, officials in Kern County, California—the Joad family's destination—banned and burned this 1939 Steinbeck novel.",
+          "answer": "The Grapes of Wrath",
+          "acceptable": [
+            "Grapes of Wrath"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rejected by Soviet literary journals, Boris Pasternak's Nobel-winning novel was smuggled to Italy for its 1957 publication and stayed banned in the USSR until 1988.",
+          "answer": "Doctor Zhivago",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Norman Mailer and Allen Ginsberg testified to the literary merit of William S. Burroughs's surreal 1959 novel during a landmark 1966 Massachusetts obscenity trial.",
+          "answer": "Naked Lunch",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Radclyffe Hall's pioneering 1928 lesbian novel about Stephen Gordon was declared an \"obscene libel\" by a London magistrate and ordered destroyed.",
+          "answer": "The Well of Loneliness",
+          "acceptable": [
+            "Well of Loneliness"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Published in 1748 by John Cleland, this erotic novel was finally cleared in the U.S. by a 1966 Supreme Court ruling that shaped modern obscenity law.",
+          "answer": "Fanny Hill",
+          "acceptable": [
+            "Memoirs of a Woman of Pleasure"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Margaret Thatcher's government fought a high-profile international legal battle in the late 1980s to suppress this tell-all memoir by former MI5 officer Peter Wright.",
+          "answer": "Spycatcher",
+          "acceptable": []
+        }
+      ]
+    },
+    {
       "title": "BOOKS & AUTHORS",
       "tier": 2,
       "topic": "books",
@@ -84,6 +266,125 @@
             "Ursula Le Guin",
             "Le Guin"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Regency-era English novelist introduced Elizabeth Bennet, Elinor Dashwood, and Emma Woodhouse, though her name never appeared on her books during her lifetime.",
+          "answer": "Jane Austen",
+          "acceptable": [
+            "Austen"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Nobel-winning American author drew on his love of deep-sea fishing, bullfighting, and war in The Old Man and the Sea and The Sun Also Rises.",
+          "answer": "Ernest Hemingway",
+          "acceptable": [
+            "Hemingway"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Harvard symbologist Robert Langdon races from the Louvre to Westminster Abbey to decode clues hidden in Leonardo's paintings in this 2003 Dan Brown bestseller.",
+          "answer": "The Da Vinci Code",
+          "acceptable": [
+            "Da Vinci Code"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After This Side of Paradise made him a Jazz Age celebrity at 23, this Minnesota-born author chronicled West Egg excess in The Great Gatsby.",
+          "answer": "F. Scott Fitzgerald",
+          "acceptable": [
+            "Scott Fitzgerald",
+            "Fitzgerald"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Gillian Flynn's 2012 thriller opens with Nick Dunne returning home on his fifth wedding anniversary to find his wife Amy mysteriously missing.",
+          "answer": "Gone Girl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Colombian Nobel laureate helped define magical realism with Love in the Time of Cholera and the multigenerational saga of the Buendía family.",
+          "answer": "Gabriel García Márquez",
+          "acceptable": [
+            "Gabriel Garcia Marquez",
+            "García Márquez",
+            "Garcia Marquez"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At just 18, she began writing the tale of Victor Frankenstein during a rainy 1816 summer in Switzerland alongside Percy Shelley and Lord Byron.",
+          "answer": "Mary Shelley",
+          "acceptable": [
+            "Shelley"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Joseph Heller's 1961 World War II satire, bombardier Yossarian learns that asking to be grounded for insanity proves he is sane enough to keep flying.",
+          "answer": "Catch-22",
+          "acceptable": [
+            "Catch 22"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This reclusive Japanese novelist blends jazz, cats, and surreal parallel worlds in Norwegian Wood, Kafka on the Shore, and 1Q84.",
+          "answer": "Haruki Murakami",
+          "acceptable": [
+            "Murakami"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Oscar Wilde's only novel tells of a vain young Londoner who stays eternally youthful while a portrait hidden in his attic bears the scars of his sins.",
+          "answer": "The Picture of Dorian Gray",
+          "acceptable": [
+            "Picture of Dorian Gray"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Pulitzer-winning writer of Blood Meridian, No Country for Old Men, and The Road was famous for sparing punctuation and skipping quotation marks.",
+          "answer": "Cormac McCarthy",
+          "acceptable": [
+            "McCarthy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Published 11 years after John Kennedy Toole's death thanks to his mother's persistence, this Pulitzer-winning farce stars pompous New Orleans hot-dog vendor Ignatius J. Reilly.",
+          "answer": "A Confederacy of Dunces",
+          "acceptable": [
+            "Confederacy of Dunces"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Famous for avoiding cameras since the 1960s—even voicing a paper-bag-headed cartoon of himself on The Simpsons—this postmodernist wrote The Crying of Lot 49 and Gravity's Rainbow.",
+          "answer": "Thomas Pynchon",
+          "acceptable": [
+            "Pynchon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Kazuo Ishiguro won the 1989 Booker Prize for this novel narrated by Stevens, an emotionally repressed butler at Darlington Hall reflecting on his past.",
+          "answer": "The Remains of the Day",
+          "acceptable": [
+            "Remains of the Day"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Clocking in at over 1,000 pages with hundreds of endnotes, David Foster Wallace's sprawling 1996 novel revolves around a tennis academy, a halfway house, and a fatally entertaining film.",
+          "answer": "Infinite Jest",
+          "acceptable": []
         }
       ]
     }
