@@ -333,6 +333,17 @@ body {
   margin-left: 0.32rem;
 }
 
+.scores.two-rows .player-meta {
+  gap: 0.35rem;
+}
+
+.scores.two-rows .coin-pill {
+  font-size: 0.72rem;
+  padding: 0.05rem 0.42rem;
+  border-width: 0.1rem;
+  box-shadow: 0.1rem 0.1rem 0 #000;
+}
+
 .player.picking {
   transform: translate(-0.2rem, -0.2rem);
   border-color: var(--team-color, var(--cyan));
@@ -344,7 +355,32 @@ body {
 .player-info {
   min-width: 0;
   display: grid;
-  gap: 0.15rem;
+  gap: 0.2rem;
+}
+
+.player-meta {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.coin-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  background: var(--bg);
+  color: var(--yellow);
+  border: 0.12rem solid var(--yellow);
+  border-radius: 999px;
+  box-shadow: 0.14rem 0.14rem 0 #000;
+  padding: 0.08rem 0.52rem;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .player .name {
@@ -359,6 +395,7 @@ body {
 }
 
 .player .team-roster {
+  min-width: 0;
   font-family: var(--font-geo);
   font-size: 0.88rem;
   font-weight: 700;
@@ -476,6 +513,41 @@ body {
   font-size: 1.6rem;
   flex: 0 0 auto;
 }
+
+.clue-val-badge.shifted {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-color: var(--white);
+}
+
+.clue-val-badge .val-orig {
+  opacity: 0.62;
+  text-decoration: line-through;
+  font-size: 1.3rem;
+}
+
+.clue-val-badge .val-arrow {
+  color: var(--yellow);
+  font-size: 1.4rem;
+}
+
+.clue-val-badge.up .val-new { color: var(--lime); }
+.clue-val-badge.down .val-new { color: var(--pink); }
+
+.shift-pill {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.1;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  border: 0.14rem solid var(--ink);
+  box-shadow: 0.16rem 0.16rem 0 #000;
+  color: var(--ink);
+}
+
+.shift-pill.up { background: var(--lime); }
+.shift-pill.down { background: var(--pink); }
 
 .clue-modal-body {
   flex: 1;
@@ -1167,12 +1239,16 @@ body {
   z-index: 30;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.8rem;
+  max-width: min(88vw, 76rem);
   padding: 0.9rem 2.2rem;
-  border-radius: 999px;
+  border-radius: 2rem;
   border: 0.24rem solid var(--ink);
   font-family: var(--font-display);
   font-size: 1.9rem;
+  line-height: 1.18;
+  text-align: center;
   text-transform: uppercase;
   letter-spacing: 0.02em;
   color: var(--ink);
@@ -1180,9 +1256,14 @@ body {
   animation: powerPop 360ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+.power-toast.board-banner {
+  font-size: 1.68rem;
+  padding: 0.85rem 2rem;
+}
+
 .power-toast.boost { background: var(--lime); }
 .power-toast.mischief { background: var(--cyan); box-shadow: 0.5rem 0.5rem 0 var(--pink); }
-.power-toast-icon { font-size: 2.2rem; }
+.power-toast-icon { flex: 0 0 auto; font-size: 2.2rem; }
 
 @keyframes powerPop {
   0% { opacity: 0; transform: translateX(-50%) translateY(-2.5rem) scale(0.75) rotate(-4deg); }
@@ -1241,6 +1322,22 @@ body {
   box-shadow: 0.3rem 0.3rem 0 #000;
   padding: 0.4rem 1.4rem;
 }
+
+.wager-shift-badge {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.05em;
+  text-shadow: none;
+  color: var(--ink);
+  border: 0.18rem solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 0.3rem 0.3rem 0 #000;
+  padding: 0.4rem 1.15rem;
+  transform: rotate(-2deg);
+}
+
+.wager-shift-badge.up { background: var(--lime); }
+.wager-shift-badge.down { background: var(--pink); }
 
 .ready-pill.frozen {
   background: var(--cyan);

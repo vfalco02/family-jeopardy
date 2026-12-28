@@ -34,7 +34,10 @@ export function WagerClueModal({
   countdown: Countdown
   juniorHalfPenalty: boolean
 }) {
-  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
+  const valueMult = powers?.valueMultiplier ?? 1
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round, valueMult)
+  const shiftPct = Math.round((valueMult - 1) * 100)
+  const shiftLabel = shiftPct > 0 ? `+${shiftPct}%` : `−${Math.abs(shiftPct)}%`
   const stageBadge = {
     wager: '🎰 Place Wagers',
     clue: '📖 Listen to Clue',
@@ -73,6 +76,11 @@ export function WagerClueModal({
               <div className="wager-stars-hero">
                 {starsFor(wagerClue.difficulty)}
                 <span className="wager-cap-pill">MAX BET {money(tableCap)}</span>
+                {valueMult !== 1 && (
+                  <span className={`wager-shift-badge ${shiftPct > 0 ? 'up' : 'down'}`}>
+                    📊 {shiftLabel}
+                  </span>
+                )}
               </div>
               <div className="dd-cat">{category}</div>
               <div className="dd-who">Stack your bet — 🔥 2× &amp; 🧊 Sit Out open now!</div>

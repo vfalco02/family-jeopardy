@@ -8,14 +8,24 @@ import {
   activeBoard,
   EARLY_BUZZ_FREEZE_MS,
   ROUND_NAMES,
+  type GameBanner,
+  type PowerUpKind,
   type PublicState,
 } from '../../shared/types.js'
+import {
+  ALL_POWER_KINDS,
+  MAX_HAND_SIZE,
+  SHOP_BY_ID,
+  totalHandCount,
+} from '../../shared/shop.js'
 import { playChime } from './chime.js'
 import { JoinScreen } from './components/JoinScreen.js'
 import { PowerUpTray } from './components/PowerUpTray.js'
 import { WagerClueCard } from './components/WagerClueCard.js'
 import { DailyDoubleCard } from './components/DailyDoubleCard.js'
 import { FinalCard } from './components/FinalCard.js'
+import { ShopDrawer } from './components/ShopDrawer.js'
+import { BoardPickerModal, type BoardPickerMode } from './components/BoardPickerModal.js'
 import './buzz.css'
 
 const PLAYER_KEY = 'fj.playerId'
@@ -41,10 +51,19 @@ export default function Buzz() {
   const [soundOn, setSoundOn] = useState(() => localStorage.getItem(SOUND_KEY) !== 'off')
   const [clientId] = useState(getClientId)
   const [shakeTick, setShakeTick] = useState(0)
+  const [shopOpen, setShopOpen] = useState(false)
+  const [boardPicker, setBoardPicker] = useState<BoardPickerMode | null>(null)
+  const [toast, setToast] = useState<string | null>(null)
+  const [mysteryReveal, setMysteryReveal] = useState<{ id: string; cards: PowerUpKind[] } | null>(null)
+  const [liveBanner, setLiveBanner] = useState<GameBanner | null>(null)
   const audioRef = useRef<AudioContext | null>(null)
   const prevWinnerRef = useRef<string | null>(null)
   const prevFreezeRef = useRef<number>(0)
   const lastLocalFreezeRef = useRef<number>(0)
+  const mysteryInitRef = useRef(false)
+  const prevMysteryIdRef = useRef<string | null>(null)
+  const bannerInitRef = useRef(false)
+  const prevBannerIdRef = useRef<string | null>(null)
 
   const selectPlayer = useCallback((id: string) => {
     setPlayerId(id)
@@ -119,6 +138,62 @@ export default function Buzz() {
     prevWinnerRef.current = winnerId
   }, [winnerId, winnerClientId, me?.id, isTeams, clientId, soundOn])
 
+  // Celebrate whenever a brand-new Mystery Box draw arrives for this player.
+  useEffect(() => {
+    if (!state) return
+    const nextId = state.myMystery?.id ?? null
+    if (!mysteryInitRef.current) {
+      mysteryInitRef.current = true
+      prevMysteryIdRef.current = nextId
+      return
+    }
+    if (state.myMystery && nextId !== prevMysteryIdRef.current) {
+      prevMysteryIdRef.current = nextId
+      setMysteryReveal(state.myMystery)
+      if (soundOn) playChime(audioRef.current, 'win')
+      navigator.vibrate?.([35, 30, 50])
+    }
+  }, [state, soundOn])
+
+  // Show brief notification banner whenever a new boardBanner fires (trap, hidden space, hijack, halftime).
+  useEffect(() => {
+    if (!state) return
+    const nextId = state.boardBanner?.id ?? null
+    if (!bannerInitRef.current) {
+      bannerInitRef.current = true
+      prevBannerIdRef.current = nextId
+      return
+    }
+    if (state.boardBanner && nextId !== prevBannerIdRef.current) {
+      prevBannerIdRef.current = nextId
+      setLiveBanner(state.boardBanner)
+    }
+  }, [state])
+
+  useEffect(() => {
+    if (!liveBanner) return
+    const t = window.setTimeout(() => setLiveBanner(null), 5000)
+    return () => window.clearTimeout(t)
+  }, [liveBanner])
+
+  useEffect(() => {
+    if (!toast) return
+    const t = window.setTimeout(() => setToast(null), 3000)
+    return () => window.clearTimeout(t)
+  }, [toast])
+
+  // Auto-close Shop & Board Picker the moment a clue or Final Jeopardy opens.
+  const inBoardOrBreak =
+    (state?.phase === 'board' || state?.phase === 'roundEnd') &&
+    !state?.active &&
+    !state?.final
+  useEffect(() => {
+    if (!inBoardOrBreak) {
+      setShopOpen(false)
+      setBoardPicker(null)
+    }
+  }, [inBoardOrBreak])
+
   if (!state) {
     return (
       <div className="buzz-shell">
@@ -160,6 +235,21 @@ export default function Buzz() {
   const isSkipped = !!state.cluePowers?.skipped.includes(me.id)
   const isHalved = !!state.cluePowers?.halved.includes(me.id)
   const classicPowersOn = state.settings?.classicPowerUps ?? true
+  const shopEnabled = state.gameMode === 'wager' || classicPowersOn
+  const handCount = totalHandCount(me.powerUps)
+  const trapCount = me.powerUps?.trap ?? 0
+  const hijackCount = me.powerUps?.hijack ?? 0
+  const heldKinds = ALL_POWER_KINDS.filter((k) => (me.powerUps?.[k] ?? 0) > 0)
+  const showBoardShop =
+    shopEnabled &&
+    (state.phase === 'board' || state.phase === 'roundEnd') &&
+    !active &&
+    !state.final
+  const canBoardTactics =
+    shopEnabled && state.phase === 'board' && !active && !state.final
+  const valueMult = state.cluePowers?.valueMultiplier ?? 1
+  const shiftedValue = active ? Math.round(active.value * valueMult) : 0
+  const pendingFreezeMs = state.cluePowers?.freezeOnOpen?.[me.id] ?? 0
   const freezeEnabled = state.settings?.earlyBuzzFreeze ?? true
   const freezeMs = state.settings?.freezeMs ?? EARLY_BUZZ_FREEZE_MS
   const freezeRemainingMs = freezeEnabled ? Math.max(0, frozenUntil - (freezeNow + serverOffset)) : 0
@@ -308,7 +398,22 @@ export default function Buzz() {
             {me.junior && <span className="jr-tag">⭐ JR</span>}
             {isTeams && memberName.trim() && <span className="me-tag">{memberName.trim()}</span>}
           </div>
-          <div className={`sc${me.score < 0 ? ' neg' : ''}`}>{money(me.score)}</div>
+          <div className="me-stats">
+            <div className={`sc${me.score < 0 ? ' neg' : ''}`}>{money(me.score)}</div>
+            {shopEnabled && (
+              <>
+                <span className="coin-pill" title="Brawl Coins">
+                  🪙 {me.coins ?? 0}
+                </span>
+                <span
+                  className={`hand-pill${handCount >= MAX_HAND_SIZE ? ' full' : ''}`}
+                  title="Cards in hand"
+                >
+                  🃏 {handCount}/{MAX_HAND_SIZE}
+                </span>
+              </>
+            )}
+          </div>
         </div>
         <div className="top-actions">
           <button
@@ -337,6 +442,21 @@ export default function Buzz() {
 
       {status !== 'open' && <div className="banner-bad">Reconnecting…</div>}
       {error && <div className="banner-bad">{error}</div>}
+      {liveBanner && (
+        <button
+          type="button"
+          className={`game-banner tone-${liveBanner.tone}`}
+          onClick={() => setLiveBanner(null)}
+        >
+          <span className="game-banner-icon">{liveBanner.icon}</span>
+          <span className="game-banner-text">{liveBanner.text}</span>
+        </button>
+      )}
+      {toast && (
+        <div className="buzz-toast" role="status" aria-live="polite">
+          {toast}
+        </div>
+      )}
 
       {state.final ? (
         <FinalCard
@@ -389,7 +509,23 @@ export default function Buzz() {
           {active ? (
             <div className="clue-box">
               <div className="clue-meta">
-                {activeCategory} — ${active.value}
+                <span>
+                  {activeCategory} —{' '}
+                  {valueMult !== 1 ? (
+                    <>
+                      <s className="old-val">${active.value}</s> → ${shiftedValue}
+                    </>
+                  ) : (
+                    `$${active.value}`
+                  )}
+                </span>
+                {(valueMult !== 1 || state.cluePowers?.swapped) && (
+                  <span className="clue-meta-badges">
+                    {valueMult > 1 && <span className="mod-badge up">📊 +50%</span>}
+                    {valueMult < 1 && <span className="mod-badge down">📊 −50%</span>}
+                    {state.cluePowers?.swapped && <span className="mod-badge swap">🔄 Swapped</span>}
+                  </span>
+                )}
               </div>
               <div className="clue-prompt">{active.prompt}</div>
               {state.myHint && (
@@ -400,6 +536,11 @@ export default function Buzz() {
               )}
               {isHalved && !state.revealedAnswer && (
                 <div className="sabotage-note">✂️ Someone cut your payout in HALF on this clue!</div>
+              )}
+              {pendingFreezeMs > 0 && !buzzer?.open && !buzzer?.winnerId && !state.revealedAnswer && !isSkipped && (
+                <div className="sabotage-note">
+                  ❄️ Freeze armed on you ({(pendingFreezeMs / 1000).toFixed(pendingFreezeMs % 1000 === 0 ? 0 : 1)}s when buzzers open)!
+                </div>
               )}
               {state.revealedAnswer && (
                 <div className="clue-reveal">{state.revealedAnswer}</div>
@@ -422,6 +563,72 @@ export default function Buzz() {
             </div>
           )}
 
+          {showBoardShop && (
+            <div className="board-shop-panel">
+              {canBoardTactics && (trapCount > 0 || hijackCount > 0) && (
+                <div className="board-tactics-row">
+                  {trapCount > 0 && (
+                    <button
+                      type="button"
+                      className="tactic-btn trap"
+                      onClick={() => {
+                        playTapSound()
+                        setBoardPicker('trap')
+                      }}
+                    >
+                      💣 Plant Trap ({trapCount})
+                    </button>
+                  )}
+                  {hijackCount > 0 && (
+                    <button
+                      type="button"
+                      className="tactic-btn hijack"
+                      disabled={!!state.pickHijacked}
+                      onClick={() => {
+                        playTapSound()
+                        setBoardPicker('hijack')
+                      }}
+                    >
+                      {state.pickHijacked
+                        ? '🔀 Hijack Used'
+                        : `🔀 Hijack Pick (${hijackCount})`}
+                    </button>
+                  )}
+                </div>
+              )}
+
+              <button
+                type="button"
+                className="shop-open-btn"
+                onClick={() => {
+                  playTapSound()
+                  setShopOpen(true)
+                }}
+              >
+                <span className="shop-open-main">🛒 Power-Up Shop</span>
+                <span className="shop-open-meta">🪙 {me.coins ?? 0}</span>
+              </button>
+
+              {heldKinds.length > 0 && (
+                <div className="board-hand-strip">
+                  <span className="board-hand-title">My Hand:</span>
+                  <div className="hand-pills compact">
+                    {heldKinds.map((k) => {
+                      const meta = SHOP_BY_ID[k]
+                      const count = me.powerUps?.[k] ?? 0
+                      return (
+                        <span key={k} className={`held-pill ${meta.group}`}>
+                          {meta.icon} {meta.name}
+                          {count > 1 ? ` ×${count}` : ''}
+                        </span>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
           {active && classicPowersOn && !state.revealedAnswer && !isSkipped && (
             <PowerUpTray
               me={me}
@@ -429,6 +636,7 @@ export default function Buzz() {
               powers={state.cluePowers}
               lastSkippedIds={state.lastSkippedIds ?? []}
               phase={winnerId ? 'classic-buzzed' : 'classic-open'}
+              gameMode={state.gameMode}
               lockedOut={lockedOut}
               ddPlayerId={null}
               onPlaySound={playTapSound}
@@ -460,6 +668,35 @@ export default function Buzz() {
             </div>
           </div>
         </main>
+      )}
+
+      {shopOpen && showBoardShop && (
+        <ShopDrawer
+          me={me}
+          gameMode={state.gameMode}
+          mysteryReveal={mysteryReveal}
+          onDismissMystery={() => setMysteryReveal(null)}
+          onPlaySound={playTapSound}
+          onClose={() => setShopOpen(false)}
+          send={send}
+        />
+      )}
+
+      {boardPicker && canBoardTactics && (
+        <BoardPickerModal
+          mode={boardPicker}
+          board={board}
+          gameMode={state.gameMode}
+          myTraps={state.myTraps ?? []}
+          playerId={me.id}
+          onDone={(msg) => {
+            playTapSound()
+            setBoardPicker(null)
+            setToast(msg)
+          }}
+          onClose={() => setBoardPicker(null)}
+          send={send}
+        />
       )}
     </div>
   )

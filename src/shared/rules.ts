@@ -37,6 +37,7 @@ export const computeWagerDelta = (
 
 /**
  * Compute score delta for a Classic Mode clue or Daily Double.
+ * - `valueMultiplier` (0.5 / 1 / 1.5 from 📊 Value Shift) scales base value first.
  * - Halve cuts correct payout in half (does NOT soften wrong-answer penalty).
  * - Double multiplies correct payout by 2×.
  * - Shield reduces wrong-answer loss to $0.
@@ -46,13 +47,15 @@ export const computeClassicDelta = (
   baseValue: number,
   correct: boolean,
   mods: ScoringModifiers,
+  valueMultiplier = 1,
 ): number => {
+  const shifted = Math.round(baseValue * valueMultiplier)
   if (correct) {
-    const gain = mods.halved ? Math.round(baseValue / 2) : baseValue
+    const gain = mods.halved ? Math.round(shifted / 2) : shifted
     return mods.doubled ? gain * 2 : gain
   }
   if (mods.shielded) return 0
-  return -(mods.junior && mods.juniorHalfPenalty ? Math.round(baseValue / 2) : baseValue)
+  return -(mods.junior && mods.juniorHalfPenalty ? Math.round(shifted / 2) : shifted)
 }
 
 /**

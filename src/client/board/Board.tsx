@@ -10,7 +10,6 @@ import {
   activeBoard,
   ROUND_NAMES,
   wagerSquareCap,
-  type PowerEvent,
   type PublicState,
 } from '../../shared/types.js'
 import { FinalScreen } from './components/FinalScreen.js'
@@ -21,13 +20,23 @@ import { TimerBar } from './components/TimerBar.js'
 import { WagerClueModal } from './components/WagerClueModal.js'
 import './board.css'
 
+type ToastBanner = {
+  id: string
+  icon: string
+  text: string
+  tone: 'boost' | 'mischief'
+  source: 'clue' | 'board'
+  durationMs: number
+}
+
 export default function Board() {
   const { state, onlineMembers, serverOffset, status, send } = useGame<PublicState>('board', '')
   const appOrigin = useAppOrigin()
   const [qrMode, setQrMode] = useState<'buzz' | 'host'>('buzz')
-  const [powerToast, setPowerToast] = useState<PowerEvent | null>(null)
+  const [toast, setToast] = useState<ToastBanner | null>(null)
   const soundOn = state?.tvSoundOn ?? true
   const prevRef = useRef<{
+    initialized: boolean
     ddKey: string | null
     winnerId: string | null
     answerRevealed: boolean
@@ -36,8 +45,10 @@ export default function Board() {
     finalSpotlightId: string | null
     finalMarks: Record<string, boolean>
     powerEventId: string | null
+    boardBannerId: string | null
     scores: Record<string, number>
   }>({
+    initialized: false,
     ddKey: null,
     winnerId: null,
     answerRevealed: false,
@@ -46,6 +57,7 @@ export default function Board() {
     finalSpotlightId: null,
     finalMarks: {},
     powerEventId: null,
+    boardBannerId: null,
     scores: {},
   })
 
@@ -104,18 +116,42 @@ export default function Board() {
     const finalMarks: Record<string, boolean> = { ...(state.final?.marks ?? {}) }
     const powerEvent = state.cluePowers?.lastEvent ?? null
     const powerEventId = powerEvent?.id ?? null
+    const boardBanner = state.boardBanner ?? null
+    const boardBannerId = boardBanner?.id ?? null
     const scores: Record<string, number> = {}
     for (const p of state.players) scores[p.id] = p.score
 
-    if (powerEvent && powerEventId !== prev.powerEventId) {
-      setPowerToast(powerEvent)
+    const newBoardBanner = prev.initialized && !!boardBanner && boardBannerId !== prev.boardBannerId
+    const newPowerEvent = prev.initialized && !!powerEvent && powerEventId !== prev.powerEventId
+
+    if (newBoardBanner) {
+      setToast({
+        id: boardBanner.id,
+        icon: boardBanner.icon,
+        text: boardBanner.text,
+        tone: boardBanner.tone,
+        source: 'board',
+        durationMs: 4500,
+      })
+    } else if (newPowerEvent) {
+      const info = powerToastText(powerEvent)
+      setToast({
+        id: powerEvent.id,
+        icon: info.icon,
+        text: info.text,
+        tone: info.tone,
+        source: 'clue',
+        durationMs: 3600,
+      })
     } else if (!state.active) {
-      setPowerToast(null)
+      setToast((cur) => (cur?.source === 'clue' ? null : cur))
     }
 
-    if (soundOn) {
-      if (powerEvent && powerEventId !== prev.powerEventId) {
-        playSound(powerEvent.kind === 'skip' || powerEvent.kind === 'halve' ? 'sabotage' : 'powerUp')
+    if (soundOn && prev.initialized) {
+      if (newBoardBanner) {
+        playSound(boardBanner.tone === 'mischief' ? 'sabotage' : 'powerUp')
+      } else if (newPowerEvent) {
+        playSound(powerToastText(powerEvent).tone === 'mischief' ? 'sabotage' : 'powerUp')
       } else if (ddKey && ddKey !== prev.ddKey) {
         playSound('dailyDouble')
       } else if (winnerId && winnerId !== prev.winnerId) {
@@ -152,6 +188,7 @@ export default function Board() {
     }
 
     prevRef.current = {
+      initialized: true,
       ddKey,
       winnerId,
       answerRevealed: state.answerRevealed,
@@ -160,16 +197,17 @@ export default function Board() {
       finalSpotlightId,
       finalMarks,
       powerEventId,
+      boardBannerId,
       scores,
     }
   }, [state, soundOn])
 
-  // Auto-dismiss the floating power-up sticker after 4.2s.
+  // Auto-dismiss the floating power-up / board banner sticker.
   useEffect(() => {
-    if (!powerToast) return
-    const t = setTimeout(() => setPowerToast(null), 4200)
+    if (!toast) return
+    const t = setTimeout(() => setToast(null), toast.durationMs)
     return () => clearTimeout(t)
-  }, [powerToast?.id])
+  }, [toast?.id, toast?.durationMs])
 
   const prevSoundRef = useRef<boolean | null>(null)
   useEffect(() => {
@@ -288,6 +326,12 @@ export default function Board() {
     !!buzzer &&
     state.players.length > 0 &&
     state.players.every((p) => buzzer.lockedOut.includes(p.id))
+  const showCoins = state.gameMode === 'wager' || state.settings.classicPowerUps
+  const valueMult = state.cluePowers?.valueMultiplier ?? 1
+  const hasValueShift = !!active && !dd && valueMult !== 1
+  const shiftedValue = active ? Math.round(active.value * valueMult) : 0
+  const shiftPct = Math.round((valueMult - 1) * 100)
+  const shiftLabel = shiftPct > 0 ? `+${shiftPct}%` : `−${Math.abs(shiftPct)}%`
 
   return (
     <div className={`screen${state.players.length > 4 ? ' many-players' : ''}`}>
@@ -413,7 +457,16 @@ export default function Board() {
                     {p.name}
                     {p.junior && <span className="jr-badge" title="Junior player">⭐ JR</span>}
                   </div>
-                  {memberText && <div className="team-roster">{memberText}</div>}
+                  {(showCoins || memberText) && (
+                    <div className="player-meta">
+                      {showCoins && (
+                        <span className="coin-pill" title="Brawl Coins">
+                          🪙 {p.coins ?? 0}
+                        </span>
+                      )}
+                      {memberText && <span className="team-roster">{memberText}</span>}
+                    </div>
+                  )}
                 </div>
                 <div className={`score${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
               </div>
@@ -464,8 +517,19 @@ export default function Board() {
               <span className="clue-cat-label">
                 {dd ? `🔥 DAILY DOUBLE · ${activeCategory}` : activeCategory}
               </span>
-              <span className="clue-val-badge">
-                {dd ? `${ddPlayer?.name ?? ''} · ${money(dd.wager)}` : `$${active.value}`}
+              <span className={`clue-val-badge${hasValueShift ? ` shifted ${shiftPct > 0 ? 'up' : 'down'}` : ''}`}>
+                {dd ? (
+                  `${ddPlayer?.name ?? ''} · ${money(dd.wager)}`
+                ) : hasValueShift ? (
+                  <>
+                    <span className="val-orig">${active.value}</span>
+                    <span className="val-arrow">→</span>
+                    <span className="val-new">${shiftedValue}</span>
+                    <span className={`shift-pill ${shiftPct > 0 ? 'up' : 'down'}`}>({shiftLabel})</span>
+                  </>
+                ) : (
+                  `$${active.value}`
+                )}
               </span>
             </div>
             <div className="clue-modal-body">
@@ -517,14 +581,14 @@ export default function Board() {
         </div>
       )}
 
-      {powerToast && (
+      {toast && (
         <div
-          key={powerToast.id}
-          className={`power-toast ${powerToastText(powerToast).tone}`}
+          key={toast.id}
+          className={`power-toast ${toast.tone}${toast.source === 'board' ? ' board-banner' : ''}`}
           role="status"
         >
-          <span className="power-toast-icon">{powerToastText(powerToast).icon}</span>
-          <span>{powerToastText(powerToast).text}</span>
+          <span className="power-toast-icon">{toast.icon}</span>
+          <span>{toast.text}</span>
         </div>
       )}
 

@@ -1,19 +1,22 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../../shared/protocol.js'
 import {
-  JUNIOR_POWERS,
-  STANDARD_POWERS,
-  startingPowers,
-  type PowerUpKind,
-} from '../../shared/types.js'
+  HALFTIME_COINS,
+  JUNIOR_HALFTIME_COINS,
+  JUNIOR_STARTING_COINS,
+  LAST_PLACE_BOOST_COINS,
+  STARTING_COINS,
+  startingCoins,
+} from '../../shared/shop.js'
+import { startingPowers } from '../../shared/types.js'
 import {
-  clamp,
   newGame,
   placeDailyDoubles,
-  sanitizePowers,
+  placeHiddenSpaces,
   sanitizeSettings,
   startingScore,
   stripDailyDoubles,
+  stripHiddenSpaces,
   testBoard,
   type ClientRole,
   type HandlerCtx,
@@ -66,18 +69,12 @@ export const handleLobby = (
       ctx.snapshot()
       player.junior = msg.junior
       if (s.phase === 'lobby') {
+        player.coins = startingCoins(msg.junior)
         player.powerUps = startingPowers(msg.junior)
-      } else {
-        const cur = sanitizePowers(player.powerUps, !msg.junior)
-        const kinds: PowerUpKind[] = ['hint', 'shield', 'double', 'skip', 'halve']
-        for (const k of kinds) {
-          if (msg.junior) {
-            cur[k] = clamp(cur[k] + (JUNIOR_POWERS[k] - STANDARD_POWERS[k]), 0, 9)
-          } else {
-            cur[k] = Math.min(cur[k], STANDARD_POWERS[k])
-          }
-        }
-        player.powerUps = cur
+      } else if (msg.junior) {
+        // Grant the Junior coin head-start bonus if enabled mid-game.
+        player.coins =
+          (player.coins ?? STARTING_COINS) + (JUNIOR_STARTING_COINS - STARTING_COINS)
       }
       return true
     }
@@ -98,6 +95,7 @@ export const handleLobby = (
     case 'settings:update': {
       if (from !== 'host') return false
       const prevBankroll = s.settings.startingBankroll
+      const prevBoardSpaces = s.settings.boardSpaces
       const next = sanitizeSettings({ ...s.settings, ...msg.patch })
       if (JSON.stringify(next) === JSON.stringify(s.settings)) return false
       s.settings = next
@@ -108,6 +106,9 @@ export const handleLobby = (
       }
       if (s.phase === 'lobby' && s.gameMode === 'wager' && next.startingBankroll !== prevBankroll) {
         for (const p of s.players) p.score = next.startingBankroll
+      }
+      if (s.phase === 'lobby' && s.rounds[0]?.length && next.boardSpaces !== prevBoardSpaces) {
+        s.rounds = next.boardSpaces ? placeHiddenSpaces(s.rounds) : stripHiddenSpaces(s.rounds)
       }
       return true
     }
@@ -121,6 +122,7 @@ export const handleLobby = (
         id: nanoid(8),
         name,
         score: startingScore(s.gameMode, s.settings),
+        coins: startingCoins(false),
         junior: false,
         powerUps: startingPowers(false),
       })
@@ -136,12 +138,15 @@ export const handleLobby = (
       if (s.pickerId === msg.id) s.pickerId = null
       if (s.dailyDouble?.playerId === msg.id) s.dailyDouble.playerId = s.players[0]?.id ?? null
       s.lastSkippedIds = s.lastSkippedIds.filter((id) => id !== msg.id)
+      s.traps = s.traps.filter((t) => t.byId !== msg.id)
+      if (s.lastMysteryDraw) delete s.lastMysteryDraw[msg.id]
       if (s.cluePowers) {
         s.cluePowers.hinted = s.cluePowers.hinted.filter((id) => id !== msg.id)
         s.cluePowers.shielded = s.cluePowers.shielded.filter((id) => id !== msg.id)
         s.cluePowers.doubled = s.cluePowers.doubled.filter((id) => id !== msg.id)
         s.cluePowers.skipped = s.cluePowers.skipped.filter((id) => id !== msg.id)
         s.cluePowers.halved = s.cluePowers.halved.filter((id) => id !== msg.id)
+        if (s.cluePowers.freezeOnOpen) delete s.cluePowers.freezeOnOpen[msg.id]
       }
       if (s.wagerClue) {
         delete s.wagerClue.wagers[msg.id]
@@ -189,9 +194,41 @@ export const handleLobby = (
       s.wagerClue = null
       s.cluePowers = null
       s.lastSkippedIds = []
+      s.pickHijacked = false
       ctx.clearTimer()
       s.showQr = false
-      for (const p of s.players) p.powerUps = startingPowers(p.junior)
+
+      // Halftime coin refill + Last-Place Comeback Boost before Double Jeopardy!
+      for (const p of s.players) {
+        const refill = p.junior ? JUNIOR_HALFTIME_COINS : HALFTIME_COINS
+        p.coins = (p.coins ?? startingCoins(p.junior)) + refill
+      }
+      if (s.players.length >= 2) {
+        const scores = s.players.map((p) => p.score)
+        const minScore = Math.min(...scores)
+        const maxScore = Math.max(...scores)
+        if (minScore < maxScore) {
+          const trailing = s.players.filter((p) => p.score === minScore)
+          for (const p of trailing) {
+            p.coins = (p.coins ?? startingCoins(p.junior)) + LAST_PLACE_BOOST_COINS
+          }
+          const names = trailing.map((p) => p.name).join(' & ')
+          s.boardBanner = {
+            id: nanoid(6),
+            icon: '🚀',
+            text: `COMEBACK BOOST! ${names} +${LAST_PLACE_BOOST_COINS} coins for Double Jeopardy!`,
+            tone: 'boost',
+          }
+        } else {
+          s.boardBanner = {
+            id: nanoid(6),
+            icon: '🪙',
+            text: `DOUBLE JEOPARDY! Everyone got halftime coins!`,
+            tone: 'boost',
+          }
+        }
+      }
+
       s.phase = 'board'
       return true
     }
@@ -209,6 +246,7 @@ export const handleLobby = (
       const initScore = startingScore(s.gameMode, s.settings)
       for (const p of s.players) {
         p.score = initScore
+        p.coins = startingCoins(p.junior)
         p.powerUps = startingPowers(p.junior)
       }
       const hasDD = s.rounds.some((b) => b.some((c) => c.clues.some((q) => q.dailyDouble)))
@@ -217,9 +255,19 @@ export const handleLobby = (
       } else if ((s.gameMode === 'wager' || !s.settings.dailyDoubles) && hasDD) {
         s.rounds = stripDailyDoubles(s.rounds)
       }
+      const hasSpaces = s.rounds.some((b) => b.some((c) => c.clues.some((q) => q.hiddenSpace)))
+      if (s.settings.boardSpaces && !hasSpaces) {
+        s.rounds = placeHiddenSpaces(s.rounds)
+      } else if (!s.settings.boardSpaces && hasSpaces) {
+        s.rounds = stripHiddenSpaces(s.rounds)
+      }
       s.round = 0
       s.cursor = { cat: 0, clue: 0 }
       s.active = null
+      s.traps = []
+      s.boardBanner = null
+      s.lastMysteryDraw = {}
+      s.pickHijacked = false
       s.showQr = false
       s.phase = 'board'
       return true
@@ -229,7 +277,12 @@ export const handleLobby = (
       if (from !== 'host') return false
       ctx.snapshot()
       ctx.resetSession(
-        newGame(s.settings.dailyDoubles && s.gameMode === 'classic', false, s.difficulty),
+        newGame(
+          s.settings.dailyDoubles && s.gameMode === 'classic',
+          false,
+          s.difficulty,
+          s.settings.boardSpaces,
+        ),
       )
       return true
     }

@@ -318,6 +318,38 @@ export const recordUse = (
 
 export const resetUsage = () => writeUsage({ categories: {}, clues: {}, finals: {} })
 
+/**
+ * Draw a fresh replacement clue of the same category & difficulty (for 🔄 Swap Clue),
+ * excluding any answers already used on this board.
+ */
+export const drawReplacementClue = (
+  categoryTitle: string,
+  difficulty: number,
+  excludeAnswers: Iterable<string>,
+): { prompt: string; answer: string; acceptable: string[] } | null => {
+  const excluded = new Set([...excludeAnswers].map((a) => a.trim().toLowerCase()))
+  if (categoryTitle.startsWith('TEST ')) {
+    const n = excluded.size + 1
+    return { prompt: `Swapped Test Clue #${n}`, answer: `Swapped Test ${n}`, acceptable: ['Test'] }
+  }
+  const bank = loadBank()
+  const cat = bank.categories.find((c) => c.title === categoryTitle)
+  if (!cat) return null
+  const usage = readUsage(bank)
+  const candidates = cat.clues.filter(
+    (q) => q.difficulty === difficulty && !excluded.has(q.answer.trim().toLowerCase()),
+  )
+  const pool =
+    candidates.length > 0
+      ? candidates
+      : cat.clues.filter((q) => !excluded.has(q.answer.trim().toLowerCase()))
+  if (pool.length === 0) return null
+  const minPlays = Math.min(...pool.map((q) => cluePlays(usage, cat.title, q.answer)))
+  const freshest = pool.filter((q) => cluePlays(usage, cat.title, q.answer) === minPlays)
+  const pick = freshest[Math.floor(Math.random() * freshest.length)]!
+  return { prompt: pick.prompt, answer: pick.answer, acceptable: [...pick.acceptable] }
+}
+
 export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] } => {
   const bank = loadBank()
   const usage = readUsage(bank)

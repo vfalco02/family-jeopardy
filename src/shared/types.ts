@@ -6,7 +6,10 @@ export const ROUND_VALUES: number[][] = [
 
 export const ROUND_NAMES = ['Jeopardy', 'Double Jeopardy']
 
-/** A single square on the board. `answer`/`acceptable` are host-only. */
+/** Hidden bonus or hazard secretly placed behind an unplayed board square. */
+export type HiddenSpaceKind = 'coins' | 'freeCard' | 'tax' | 'sticky' | 'robinHood'
+
+/** A single square on the board. `answer`/`acceptable`/`hiddenSpace` are host/server-only. */
 export type Clue = {
   value: number
   /** Shown on the TV. Phrased as a statement, Jeopardy-style. */
@@ -18,6 +21,8 @@ export type Clue = {
   played: boolean
   /** Hidden from publicView; revealed only when selected. */
   dailyDouble?: boolean
+  /** Hidden bonus or sabotage space; stripped from publicView until triggered. */
+  hiddenSpace?: HiddenSpaceKind
 }
 
 export type Category = {
@@ -33,37 +38,65 @@ export type CategoryLevel = 'family' | 'adult' | 'extreme'
 /** Host-selected game difficulty filter ('all' mixes every bucket). */
 export type GameDifficulty = 'all' | CategoryLevel
 
-export type PowerUpKind = 'hint' | 'shield' | 'double' | 'skip' | 'halve'
+export type PowerUpKind =
+  | 'hint'
+  | 'freeze'
+  | 'valueShift'
+  | 'shield'
+  | 'swap'
+  | 'halve'
+  | 'double'
+  | 'trap'
+  | 'hijack'
+  | 'skip'
 
 export type PowerInventory = Record<PowerUpKind, number>
 
+/** Shop replaces fixed starter cards — players start with empty hands and buy with 🪙 Brawl Coins. */
 export const STANDARD_POWERS: PowerInventory = {
-  hint: 1,
-  shield: 1,
-  double: 1,
-  skip: 0,
+  hint: 0,
+  freeze: 0,
+  valueShift: 0,
+  shield: 0,
+  swap: 0,
   halve: 0,
+  double: 0,
+  trap: 0,
+  hijack: 0,
+  skip: 0,
 }
 
-export const JUNIOR_POWERS: PowerInventory = {
-  hint: 3,
-  shield: 2,
-  double: 2,
-  skip: 2,
-  halve: 2,
-}
+export const JUNIOR_POWERS: PowerInventory = { ...STANDARD_POWERS }
 
-export const startingPowers = (junior?: boolean): PowerInventory =>
-  junior ? { ...JUNIOR_POWERS } : { ...STANDARD_POWERS }
+export const startingPowers = (_junior?: boolean): PowerInventory => ({ ...STANDARD_POWERS })
 
 export type Player = {
   id: string
   name: string
   score: number
-  /** ⭐ Junior players get half miss-penalty + Mischief cards + extra Boost charges. */
+  /** 🪙 Brawl Coins spent in the Power-Up Shop (separate from Jeopardy score). */
+  coins?: number
+  /** ⭐ Junior players get half miss-penalty + extra starter & per-clue Brawl Coins. */
   junior?: boolean
-  /** Remaining one-use power-up charges for the current round. */
+  /** Power-up & sabotage cards currently held in this player's hand. */
   powerUps?: PowerInventory
+}
+
+/** A player-planted secret trap sitting on an unplayed square of a round. */
+export type BoardTrap = {
+  round: number
+  cat: number
+  clue: number
+  byId: string
+  byName: string
+}
+
+/** Public announcement banner on the TV (power-up, trap, hidden space, hijack, halftime boost). */
+export type GameBanner = {
+  id: string
+  icon: string
+  text: string
+  tone: 'boost' | 'mischief'
 }
 
 export type PowerEvent = {
@@ -73,6 +106,7 @@ export type PowerEvent = {
   byName: string
   targetId?: string
   targetName?: string
+  detail?: string
 }
 
 export type CluePowers = {
@@ -86,6 +120,12 @@ export type CluePowers = {
   skipped: string[]
   /** Player/team IDs whose wager/payout on this clue is cut in half by ✂️ Halve. */
   halved: string[]
+  /** Player/team IDs frozen for 3s when buzzers open (from ❄️ Freeze, 💣 Trap, or ❄️ Sticky space). */
+  freezeOnOpen?: Record<string, number>
+  /** Clue value multiplier set by 📊 Value Shift (0.5, 1, or 1.5). */
+  valueMultiplier?: number
+  /** True once 🔄 Swap Clue has already swapped this square (max 1 per clue). */
+  swapped?: boolean
   /** Latest power-up event for animated TV sticker + sound effect. */
   lastEvent: PowerEvent | null
 }
@@ -141,8 +181,10 @@ export type GameSettings = {
   wagerAnswerSec: number
   /** Whether ⭐ Junior players only lose 50% on wrong answers. */
   juniorHalfPenalty: boolean
-  /** Whether Boost & Mischief power-up cards are enabled in Classic Mode. */
+  /** Whether Boost & Mischief power-up cards & Shop are enabled in Classic Mode. */
   classicPowerUps: boolean
+  /** Whether secret bonus & hazard spaces are hidden behind board squares. */
+  boardSpaces: boolean
 }
 
 export const DEFAULT_SETTINGS: GameSettings = {
@@ -158,6 +200,7 @@ export const DEFAULT_SETTINGS: GameSettings = {
   wagerAnswerSec: 20,
   juniorHalfPenalty: true,
   classicPowerUps: true,
+  boardSpaces: true,
 }
 
 export type BuzzerState = {
@@ -255,6 +298,14 @@ export type GameState = {
   cluePowers: CluePowers | null
   /** Players who were forced to sit out on the previous clue (prevents back-to-back targeting). */
   lastSkippedIds: string[]
+  /** Secret player-planted board traps (withheld from TV & opponents in publicView). */
+  traps: BoardTrap[]
+  /** Latest TV-wide banner event (board trap sprung, hidden space, hijack, halftime comeback boost). */
+  boardBanner: GameBanner | null
+  /** Last Mystery Box draw per player so their phone can celebrate what they won. */
+  lastMysteryDraw?: Record<string, { id: string; cards: PowerUpKind[] }>
+  /** True if the current pick was already hijacked (prevents hijack chains). */
+  pickHijacked?: boolean
   /** Configurable timer, buzzer, and gameplay rules. */
   settings: GameSettings
   /** Set when a board came from Claude; null for the built-in sample. */
@@ -273,8 +324,8 @@ export type GameState = {
 export const activeBoard = <T extends { rounds: unknown[][]; round: number }>(s: T) =>
   (s.rounds[s.round] ?? []) as T['rounds'][number]
 
-/** What board clients receive: identical, minus the answers and hidden Daily Double flags. */
-export type PublicClue = Omit<Clue, 'answer' | 'acceptable' | 'dailyDouble'>
+/** What board clients receive: identical, minus the answers, Daily Double flags, and hidden spaces. */
+export type PublicClue = Omit<Clue, 'answer' | 'acceptable' | 'dailyDouble' | 'hiddenSpace'>
 
 /**
  * The final round leaks in stages: the category is public immediately, the
@@ -294,9 +345,11 @@ export type PublicWagerClue = Omit<WagerClueState, 'wagers' | 'responses' | 'mar
   marks: Record<string, boolean>
 }
 
-// bankFinal is omitted, not nulled: it holds the Final Jeopardy answer for the
-// board currently in play, and publicView spreads GameState wholesale.
-export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal' | 'wagerClue'> & {
+// bankFinal, traps, and lastMysteryDraw are omitted from publicView so secrets never leak.
+export type PublicState = Omit<
+  GameState,
+  'rounds' | 'final' | 'bankFinal' | 'wagerClue' | 'traps' | 'lastMysteryDraw'
+> & {
   rounds: { title: string; clues: PublicClue[] }[][]
   final: PublicFinal | null
   wagerClue: PublicWagerClue | null
@@ -304,23 +357,27 @@ export type PublicState = Omit<GameState, 'rounds' | 'final' | 'bankFinal' | 'wa
   revealedAnswer: string | null
   /** Private Wheel-of-Fortune hint pattern sent ONLY to a phone whose player/team used 💡 Hint on this clue. */
   myHint?: string | null
+  /** Coordinates of board traps planted by THIS player/team in the active round (private to owner). */
+  myTraps?: Cursor[]
+  /** Latest Mystery Box cards won by THIS player/team (private to buyer). */
+  myMystery?: { id: string; cards: PowerUpKind[] } | null
 }
 
 /** Cap on a Final Jeopardy wager. Anyone at or below zero can still bet $1000 —
  *  house rule, so nobody is locked out of the last question. */
 export const wagerCap = (score: number) => Math.max(score, 1000)
 
-/** Max table bet for a Wager Mode square: $500–$2,500 in Round 1, $1,000–$5,000 in Round 2. */
-export const wagerSquareCap = (difficulty: number, round: number) =>
-  Math.max(1, Math.min(5, Math.round(difficulty))) * (round === 0 ? 500 : 1000)
+/** Max table bet for a Wager Mode square: $500–$2,500 in Round 1, $1,000–$5,000 in Round 2 (scaled by Value Shift). */
+export const wagerSquareCap = (difficulty: number, round: number, multiplier = 1) =>
+  Math.max(200, Math.round(Math.max(1, Math.min(5, Math.round(difficulty))) * (round === 0 ? 500 : 1000) * multiplier))
 
 /** Cap on a Wager Mode clue bet: min of player's bankroll (with $200 House Stake floor) and the square's difficulty cap. */
-export const wagerClueCap = (score: number, difficulty = 5, round = 0) =>
-  Math.min(Math.max(score, 200), wagerSquareCap(difficulty, round))
+export const wagerClueCap = (score: number, difficulty = 5, round = 0, multiplier = 1) =>
+  Math.min(Math.max(score, 200), wagerSquareCap(difficulty, round, multiplier))
 
 /** Minimum bet in Wager Mode ($100) so the leader can't turtle at $0. */
-export const wagerClueMin = (score: number, difficulty = 5, round = 0) =>
-  Math.min(100, wagerClueCap(score, difficulty, round))
+export const wagerClueMin = (score: number, difficulty = 5, round = 0, multiplier = 1) =>
+  Math.min(100, wagerClueCap(score, difficulty, round, multiplier))
 
 /** Build a Wheel-of-Fortune style hint pattern from any answer string (never reveals the full answer). */
 export const makeHintPattern = (answer: string): string => {

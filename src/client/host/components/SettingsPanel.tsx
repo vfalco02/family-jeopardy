@@ -15,7 +15,7 @@ export function SettingsPanel({
   send: (m: ClientMsg) => void
   onClose: () => void
 }) {
-  const s = state.settings ?? DEFAULT_SETTINGS
+  const s: GameSettings = { ...DEFAULT_SETTINGS, ...state.settings }
   const update = (patch: Partial<GameSettings>) => send({ t: 'settings:update', patch })
 
   const stepNum = (
@@ -156,7 +156,7 @@ export function SettingsPanel({
         </div>
       </div>
 
-      <h2>Wager Mode &amp; Junior</h2>
+      <h2>Wager Mode, Shop &amp; Junior</h2>
       <div className="players">
         <StepperRow
           label="Starting bankroll"
@@ -194,8 +194,21 @@ export function SettingsPanel({
           className={s.classicPowerUps ? 'toggle-on' : 'ghost'}
           onClick={() => update({ classicPowerUps: !s.classicPowerUps })}
         >
-          🃏 Power-ups in Classic Mode: {s.classicPowerUps ? 'ON' : 'OFF'}
+          🏪 Power-Up Shop (Classic): {s.classicPowerUps ? 'ON' : 'OFF'}
         </button>
+        <div className="status" style={{ padding: '2px 0' }}>
+          Allow Brawl Coins &amp; Shop power-ups in Classic Mode.
+        </div>
+        <button
+          type="button"
+          className={s.boardSpaces ? 'toggle-on' : 'ghost'}
+          onClick={() => update({ boardSpaces: !s.boardSpaces })}
+        >
+          🎲 Hidden board spaces: {s.boardSpaces ? 'ON' : 'OFF'}
+        </button>
+        <div className="status" style={{ padding: '2px 0' }}>
+          Hide 5 secret bonus &amp; hazard tiles per round.
+        </div>
       </div>
 
       <div className="footer">

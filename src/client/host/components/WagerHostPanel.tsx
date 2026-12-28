@@ -11,7 +11,7 @@ import {
   type Player,
   type WagerClueState,
 } from '../../../shared/types.js'
-import { PowerBadges } from './PowerBadges.js'
+import { CluePowerBadges, PowerBadges } from './PowerBadges.js'
 
 export function WagerHostPanel({
   wagerClue,
@@ -42,7 +42,11 @@ export function WagerHostPanel({
   acceptable: string[]
   send: (m: ClientMsg) => void
 }) {
-  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
+  const valueMultiplier = powers?.valueMultiplier ?? 1
+  const baseCap = wagerSquareCap(wagerClue.difficulty, round)
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round, valueMultiplier)
+  const shiftPct = Math.round((valueMultiplier - 1) * 100)
+  const shiftLabel = shiftPct > 0 ? `+${shiftPct}%` : `−${Math.abs(shiftPct)}%`
   const skipped = new Set(powers?.skipped ?? [])
   const halved = new Set(powers?.halved ?? [])
   const doubled = new Set(powers?.doubled ?? [])
@@ -55,8 +59,19 @@ export function WagerHostPanel({
   return (
     <div className="clue-card">
       <div className="meta">
-        🎰 {category} · {starsFor(wagerClue.difficulty)} · Max {money(tableCap)}
+        🎰 {category} · {starsFor(wagerClue.difficulty)} · Max{' '}
+        {valueMultiplier !== 1 ? (
+          <>
+            <span className="val-strike">{money(baseCap)}</span> →{' '}
+            <span className={valueMultiplier > 1 ? 'val-up' : 'val-down'}>
+              {money(tableCap)} ({shiftLabel})
+            </span>
+          </>
+        ) : (
+          money(tableCap)
+        )}
       </div>
+      <CluePowerBadges powers={powers} players={players} />
       <div className="prompt">{prompt}</div>
       <div className="answer">
         <div className="label">Answer</div>
@@ -72,7 +87,7 @@ export function WagerHostPanel({
             Wagers ({readyCount}/{activePlayers.length} locked in)
           </h2>
           <div className="status" style={{ padding: '0 0 2px', textAlign: 'left' }}>
-            Pre-clue cards open now: 🔥 2× Double &amp; 🧊 Sit Out.
+            Pre-clue cards open now: 🔥 2× Double, 📊 Value Shift &amp; 🧊 Sit Out.
           </div>
           <div className="players">
             {players.map((p) =>
@@ -90,7 +105,11 @@ export function WagerHostPanel({
                   player={p}
                   difficulty={wagerClue.difficulty}
                   round={round}
-                  value={wagerClue.wagers[p.id] ?? wagerClueMin(p.score, wagerClue.difficulty, round)}
+                  valueMultiplier={valueMultiplier}
+                  value={
+                    wagerClue.wagers[p.id] ??
+                    wagerClueMin(p.score, wagerClue.difficulty, round, valueMultiplier)
+                  }
                   ready={wagerClue.wagerReady.includes(p.id)}
                   by={teamMode ? wagerClue.wagerBy?.[p.id] : undefined}
                   powers={powers}
@@ -117,7 +136,7 @@ export function WagerHostPanel({
         <div className="buzz-panel open">
           <div className="buzz-tag">🔒 Reading clue — phones locked</div>
           <div className="status" style={{ padding: 0, textAlign: 'left' }}>
-            Read the clue aloud (post-clue cards 💡 Hint, 🛡️ Shield &amp; ✂️ Halve are open now), then tap below to start
+            Read the clue aloud (post-clue cards 💡 Hint, 🛡️ Shield, 🔄 Swap &amp; ✂️ Halve are open now), then tap below to start
             answer entry{timersEnabled ? ' and the countdown timer' : ''}.
           </div>
           <button
@@ -192,7 +211,8 @@ export function WagerHostPanel({
               const mark = wagerClue.marks[p.id]
               const resp = wagerClue.responses[p.id]
               const rawBet =
-                wagerClue.wagers[p.id] ?? wagerClueMin(p.score, wagerClue.difficulty, round)
+                wagerClue.wagers[p.id] ??
+                wagerClueMin(p.score, wagerClue.difficulty, round, valueMultiplier)
               const isHalf = halved.has(p.id)
               const effBet = effectiveWager(rawBet, isHalf)
               const delta = computeWagerDelta(rawBet, mark, {
@@ -275,6 +295,7 @@ function WagerClueInput({
   player,
   difficulty,
   round,
+  valueMultiplier,
   value,
   ready,
   by,
@@ -284,6 +305,7 @@ function WagerClueInput({
   player: Player
   difficulty: number
   round: number
+  valueMultiplier: number
   value: number
   ready: boolean
   by?: string
@@ -292,8 +314,8 @@ function WagerClueInput({
 }) {
   const [draft, setDraft] = useState(String(value))
   useEffect(() => setDraft(String(value)), [value])
-  const minBet = wagerClueMin(player.score, difficulty, round)
-  const cap = wagerClueCap(player.score, difficulty, round)
+  const minBet = wagerClueMin(player.score, difficulty, round, valueMultiplier)
+  const cap = wagerClueCap(player.score, difficulty, round, valueMultiplier)
   const commit = () => send({ t: 'wager:bet', playerId: player.id, amount: Number(draft) || minBet })
 
   return (

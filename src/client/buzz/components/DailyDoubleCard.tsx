@@ -110,6 +110,7 @@ export function DailyDoubleCard({
                 powers={powers}
                 lastSkippedIds={lastSkippedIds}
                 phase="dd-pre"
+                gameMode="classic"
                 lockedOut={false}
                 ddPlayerId={dd.playerId}
                 onPlaySound={onPlaySound}
@@ -146,6 +147,7 @@ export function DailyDoubleCard({
               powers={powers}
               lastSkippedIds={lastSkippedIds}
               phase="dd-post"
+              gameMode="classic"
               lockedOut={!isMine}
               ddPlayerId={dd.playerId}
               onPlaySound={onPlaySound}

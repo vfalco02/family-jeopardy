@@ -2,9 +2,9 @@ import type { ClientMsg } from '../../shared/protocol.js'
 import { computeClassicDelta } from '../../shared/rules.js'
 import { activeBoard, dailyDoubleCap } from '../../shared/types.js'
 import {
-  blankCluePowers,
   clamp,
   clueAt,
+  openClueAt,
   scoringModsFor,
   type ClientRole,
   type HandlerCtx,
@@ -45,51 +45,7 @@ export const handleClassic = (
       const clue = clueAt(s, s.cursor)
       if (!clue || clue.played) return false
       ctx.snapshot()
-      s.active = { ...s.cursor }
-      s.answerRevealed = false
-      s.showQr = false
-      s.phase = 'clue'
-      s.cluePowers = blankCluePowers()
-      if (s.gameMode === 'wager') {
-        s.dailyDouble = null
-        s.buzzer = null
-        ctx.clearTimer()
-        s.wagerClue = {
-          stage: 'wager',
-          difficulty: s.cursor.clue + 1,
-          wagers: {},
-          wagerReady: [],
-          wagerBy: {},
-          responses: {},
-          responseBy: {},
-          marks: {},
-        }
-      } else if (clue.dailyDouble && s.players.length > 0) {
-        s.wagerClue = null
-        s.dailyDouble = {
-          stage: 'wager',
-          playerId: s.pickerId ?? s.players[0]!.id,
-          wager: 0,
-        }
-        s.buzzer = null
-        ctx.clearTimer()
-      } else {
-        s.wagerClue = null
-        s.dailyDouble = null
-        s.buzzer = {
-          open: s.autoOpenBuzzers,
-          winnerId: null,
-          lockedOut: [],
-          frozenUntil: {},
-          frozenBy: {},
-        }
-        if (s.autoOpenBuzzers) {
-          ctx.setTimer(s.settings.buzzOpenSec * 1000)
-        } else {
-          ctx.clearTimer()
-        }
-      }
-      return true
+      return openClueAt(ctx, s.cursor)
     }
 
     case 'clue:close': {
@@ -99,7 +55,13 @@ export const handleClassic = (
       // If the answer was already revealed on the TV, closing finishes the clue
       // instead of putting an already-spoiled clue back on the board.
       if (s.answerRevealed || s.wagerClue?.stage === 'results') {
-        ctx.closeActive()
+        const correctIds =
+          s.wagerClue?.stage === 'results'
+            ? Object.entries(s.wagerClue.marks)
+                .filter(([, ok]) => ok)
+                .map(([id]) => id)
+            : []
+        ctx.closeActive(correctIds)
       } else {
         s.active = null
         s.answerRevealed = false
@@ -107,6 +69,7 @@ export const handleClassic = (
         s.dailyDouble = null
         s.wagerClue = null
         s.cluePowers = null
+        s.pickHijacked = false
         ctx.clearTimer()
         s.phase = 'board'
       }
@@ -180,9 +143,24 @@ export const handleClassic = (
       }
 
       const frozenUntil = s.buzzer.frozenUntil?.[msg.playerId] ?? 0
-      // Buzzing before the host opens buzzers — or mashing while frozen — applies/resets
-      // the configured freeze penalty (whole team in Team Mode) when enabled.
-      if (!s.buzzer.open || (s.settings.earlyBuzzFreeze && now < frozenUntil)) {
+      // Blocked while frozen (from ❄️ Freeze 3s, 💣 Trap, ❄️ Sticky, or early-buzz penalty).
+      if (now < frozenUntil) {
+        if (!s.settings.earlyBuzzFreeze) return false
+        s.buzzer.frozenUntil = {
+          ...(s.buzzer.frozenUntil ?? {}),
+          [msg.playerId]: Math.max(frozenUntil, now + s.settings.freezeMs),
+        }
+        if (s.teamMode) {
+          const by = msg.by?.trim().slice(0, 20)
+          s.buzzer.frozenBy = { ...(s.buzzer.frozenBy ?? {}) }
+          if (by) s.buzzer.frozenBy[msg.playerId] = by
+          else delete s.buzzer.frozenBy[msg.playerId]
+        }
+        return true
+      }
+
+      // Buzzing before the host opens buzzers applies the early-buzz freeze when enabled.
+      if (!s.buzzer.open) {
         if (!s.settings.earlyBuzzFreeze) return false
         s.buzzer.frozenUntil = {
           ...(s.buzzer.frozenUntil ?? {}),
@@ -213,10 +191,11 @@ export const handleClassic = (
       if (!player || !clue) return false
       ctx.snapshot()
       const base = s.dailyDouble ? s.dailyDouble.wager : clue.value
-      player.score += computeClassicDelta(base, msg.correct, scoringModsFor(s, player))
+      const mult = s.dailyDouble ? 1 : (s.cluePowers?.valueMultiplier ?? 1)
+      player.score += computeClassicDelta(base, msg.correct, scoringModsFor(s, player), mult)
       if (msg.correct) {
         s.pickerId = msg.playerId
-        ctx.closeActive()
+        ctx.closeActive([msg.playerId])
       } else if (s.dailyDouble) {
         // No steals on a Daily Double — reveal the answer on the TV.
         s.answerRevealed = true

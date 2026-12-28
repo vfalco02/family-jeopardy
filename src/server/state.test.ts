@@ -32,8 +32,8 @@ describe('Game state machine', () => {
   it('runs Classic Mode buzzers, early-buzz freeze, steals, and undo', () => {
     const g = new Game()
     const [dad, mom] = setupPlayers(g, ['Dad', 'Mom'])
-    // Disable Daily Doubles for deterministic buzzer testing on (0,1).
-    g.apply({ t: 'settings:update', patch: { dailyDoubles: false } }, 'host')
+    // Disable Daily Doubles & hidden spaces for deterministic buzzer testing on (0,1).
+    g.apply({ t: 'settings:update', patch: { dailyDoubles: false, boardSpaces: false } }, 'host')
     g.apply({ t: 'game:test' }, 'host')
     g.apply({ t: 'game:start' }, 'host')
 
@@ -67,14 +67,30 @@ describe('Game state machine', () => {
     assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 0)
   })
 
-  it('enforces Wager Mode stages, difficulty caps, phase-balanced powers, private hints, and Round 2 refresh', () => {
+  it('enforces Wager Mode stages, difficulty caps, phase-balanced powers, private hints, and Round 2 comeback boost', () => {
     const g = new Game()
     g.apply({ t: 'game:mode', mode: 'wager' }, 'host')
+    g.apply({ t: 'settings:update', patch: { boardSpaces: false } }, 'host')
     const [dad, mom, kid] = setupPlayers(g, ['Dad', 'Mom', 'Kid'])
     g.apply({ t: 'player:junior', id: kid!.id, junior: true }, 'host')
     g.apply({ t: 'game:test' }, 'host')
     g.state.rounds[0]![0]!.clues[2]!.answer = 'Home Alone'
     g.apply({ t: 'game:start' }, 'host')
+
+    // Players start with Brawl Coins (300 standard, 500 Junior) and buy cards from the Shop.
+    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.coins, 300)
+    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.coins, 500)
+    // Grant Kid enough coins to stock a full tactical hand for this test.
+    g.state.players.find((p) => p.id === kid!.id)!.coins = 3000
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'skip' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'double' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'hint' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'halve' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'shield' }, 'player'), true)
+    // Hand cap of 5 prevents buying a 6th card
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'hint' }, 'player'), false)
+    // Freeze is Classic-only and blocked in Wager Mode
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'freeze' }, 'player'), false)
 
     // Row 2 (3★ -> max $1,500)
     g.apply({ t: 'cursor:set', cat: 0, clue: 2 }, 'host')
@@ -127,34 +143,140 @@ describe('Game state machine', () => {
     assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, 1500)
     assert.equal(g.state.players.find((p) => p.id === kid!.id)!.score, 3200)
 
+    const dadCoinsBefore = g.state.players.find((p) => p.id === dad!.id)!.coins!
+    const momCoinsBefore = g.state.players.find((p) => p.id === mom!.id)!.coins!
+    const kidCoinsBefore = g.state.players.find((p) => p.id === kid!.id)!.coins!
     assert.equal(g.apply({ t: 'wager:advance' }, 'host'), true)
     assert.equal(g.state.phase, 'board')
     assert.deepEqual(g.state.lastSkippedIds, [dad!.id])
+    // Participation coins (+75 / +100 Junior) + correct bonus (+125 for Kid)
+    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.coins, dadCoinsBefore + 75)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.coins, momCoinsBefore + 75)
+    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.coins, kidCoinsBefore + 100 + 125)
 
-    // Anti-repeat guard on next clue + Round 2 refresh
+    // Anti-repeat guard on next clue (buy another skip first)
+    g.state.players.find((p) => p.id === kid!.id)!.coins = 1000
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'skip' }, 'player'), true)
     g.apply({ t: 'cursor:set', cat: 0, clue: 0 }, 'host')
     g.apply({ t: 'cursor:select' }, 'host')
     assert.equal(g.apply({ t: 'power:use', playerId: kid!.id, kind: 'skip', targetId: dad!.id }, 'player'), false)
     g.apply({ t: 'clue:close' }, 'host')
 
+    // Round 2 halftime boost: Mom is in last place ($1,500) so she gets +150 halftime + +400 comeback boost!
+    const momBeforeR2 = g.state.players.find((p) => p.id === mom!.id)!.coins!
+    const kidBeforeR2 = g.state.players.find((p) => p.id === kid!.id)!.coins!
     assert.equal(g.apply({ t: 'round:next' }, 'host'), true)
-    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.powerUps!.skip, 2)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.coins, momBeforeR2 + 150 + 400)
+    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.coins, kidBeforeR2 + 250)
+    // Purchased hand persists into Double Jeopardy
+    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.powerUps!.shield, 1)
+    assert.equal(g.state.players.find((p) => p.id === kid!.id)!.powerUps!.skip, 1)
+    assert.ok(g.state.boardBanner?.text.includes('COMEBACK BOOST'))
     assert.deepEqual(g.state.lastSkippedIds, [])
   })
 
   it('respects classicPowerUps toggle in Classic Mode without disabling Wager Mode', () => {
     const g = new Game()
     const [, kid] = setupPlayers(g, ['Dad', 'Kid'])
-    g.apply({ t: 'settings:update', patch: { dailyDoubles: false } }, 'host')
+    g.apply({ t: 'settings:update', patch: { dailyDoubles: false, boardSpaces: false } }, 'host')
     g.apply({ t: 'player:junior', id: kid!.id, junior: true }, 'host')
     g.apply({ t: 'game:test' }, 'host')
     g.apply({ t: 'game:start' }, 'host')
+
+    assert.equal(g.apply({ t: 'shop:buy', playerId: kid!.id, itemId: 'hint' }, 'player'), true)
     g.apply({ t: 'cursor:select' }, 'host')
 
     assert.equal(g.apply({ t: 'settings:update', patch: { classicPowerUps: false } }, 'host'), true)
     assert.equal(g.apply({ t: 'power:use', playerId: kid!.id, kind: 'hint' }, 'player'), false)
     assert.equal(g.apply({ t: 'settings:update', patch: { classicPowerUps: true } }, 'host'), true)
     assert.equal(g.apply({ t: 'power:use', playerId: kid!.id, kind: 'hint' }, 'player'), true)
+  })
+
+  it('supports Mystery Box, Board Traps (secret & opponent-only), Hijack Pick, Freeze 3s, Value Shift, and Swap Clue', () => {
+    const g = new Game()
+    const [dad, mom] = setupPlayers(g, ['Dad', 'Mom'])
+    g.apply({ t: 'settings:update', patch: { dailyDoubles: false, boardSpaces: false, earlyBuzzFreeze: false } }, 'host')
+    g.apply({ t: 'game:test' }, 'host')
+    g.apply({ t: 'game:start' }, 'host')
+
+    // Mystery box opens immediately and exposes myMystery only to the buyer
+    g.state.players.find((p) => p.id === dad!.id)!.coins = 5000
+    g.state.players.find((p) => p.id === mom!.id)!.coins = 5000
+    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'mystery' }, 'player'), true)
+    assert.ok((publicView(g.state, dad!.id).myMystery?.cards.length ?? 0) >= 1)
+    assert.equal(publicView(g.state, mom!.id).myMystery, null)
+
+    // Plant a secret 💣 Board Trap on (1, 1)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: dad!.id, itemId: 'trap' }, 'player'), true)
+    assert.equal(g.apply({ t: 'power:trap', playerId: dad!.id, cat: 1, clue: 1 }, 'player'), true)
+    assert.deepEqual(publicView(g.state, dad!.id).myTraps, [{ cat: 1, clue: 1 }])
+    assert.deepEqual(publicView(g.state, mom!.id).myTraps, [])
+    assert.deepEqual(publicView(g.state, null).myTraps, [])
+
+    // When Mom picks (1, 1), trap steals $200 to Dad and queues 3s buzzer freeze on Mom!
+    g.state.pickerId = mom!.id
+    g.apply({ t: 'cursor:set', cat: 1, clue: 1 }, 'host')
+    assert.equal(g.apply({ t: 'cursor:select' }, 'host'), true)
+    assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 200)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, -200)
+    assert.ok(g.state.boardBanner?.text.includes('TRAP'))
+    // Opening buzzers applies the queued 3s freeze even though earlyBuzzFreeze is false
+    assert.equal(g.apply({ t: 'buzz:open' }, 'host'), true)
+    assert.equal(g.apply({ t: 'buzz', playerId: mom!.id }, 'player'), false)
+    assert.equal(g.apply({ t: 'buzz', playerId: dad!.id }, 'player'), true)
+    g.apply({ t: 'pass' }, 'host')
+    g.apply({ t: 'pass' }, 'host')
+
+    // 🔀 Hijack Pick + 📊 Value Shift +50% + 🔄 Swap Clue + ❄️ Freeze 3s
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'hijack' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'valueShift' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'swap' }, 'player'), true)
+    assert.equal(g.apply({ t: 'shop:buy', playerId: mom!.id, itemId: 'freeze' }, 'player'), true)
+
+    assert.equal(g.apply({ t: 'power:hijack', playerId: mom!.id, cat: 2, clue: 1 }, 'player'), true)
+    assert.equal(g.state.phase, 'clue')
+    assert.deepEqual(g.state.active, { cat: 2, clue: 1 })
+    assert.ok(g.state.boardBanner?.text.includes('HIJACKED'))
+
+    assert.equal(g.apply({ t: 'power:use', playerId: mom!.id, kind: 'valueShift', shift: 'up' }, 'player'), true)
+    assert.equal(g.state.cluePowers?.valueMultiplier, 1.5)
+    assert.equal(g.apply({ t: 'power:use', playerId: mom!.id, kind: 'swap' }, 'player'), true)
+    assert.equal(g.state.cluePowers?.swapped, true)
+    // Second swap on same clue blocked
+    assert.equal(g.apply({ t: 'power:use', playerId: mom!.id, kind: 'swap' }, 'player'), false)
+
+    assert.equal(g.apply({ t: 'power:use', playerId: mom!.id, kind: 'freeze', targetId: dad!.id }, 'player'), true)
+    assert.equal(g.apply({ t: 'buzz:open' }, 'host'), true)
+    assert.equal(g.apply({ t: 'buzz', playerId: dad!.id }, 'player'), false)
+    assert.equal(g.apply({ t: 'buzz', playerId: mom!.id }, 'player'), true)
+    // $400 × 1.5 = +$600
+    const momBeforeAward = g.state.players.find((p) => p.id === mom!.id)!.score
+    assert.equal(g.apply({ t: 'award', playerId: mom!.id, correct: true }, 'host'), true)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, momBeforeAward + 600)
+  })
+
+  it('places secret Hidden Board Spaces and triggers them when picked (and strips them from publicView)', () => {
+    const g = new Game()
+    const [dad, mom] = setupPlayers(g, ['Dad', 'Mom'])
+    g.apply({ t: 'settings:update', patch: { dailyDoubles: false, boardSpaces: true } }, 'host')
+    g.apply({ t: 'game:test' }, 'host')
+    g.apply({ t: 'game:start' }, 'host')
+
+    const spacesInR1 = g.state.rounds[0]!.flatMap((c) => c.clues.filter((q) => q.hiddenSpace))
+    assert.equal(spacesInR1.length, 5)
+    // Public view never leaks hiddenSpace
+    const pubBoard = publicView(g.state, dad!.id).rounds[0]!
+    assert.ok(pubBoard.every((c) => c.clues.every((q) => !('hiddenSpace' in q))))
+
+    // Force a known 'coins' hidden space on (0,0) and trigger it
+    g.state.rounds[0]![0]!.clues[0]!.hiddenSpace = 'coins'
+    g.state.pickerId = mom!.id
+    const coinsBefore = g.state.players.find((p) => p.id === mom!.id)!.coins!
+    g.apply({ t: 'cursor:set', cat: 0, clue: 0 }, 'host')
+    assert.equal(g.apply({ t: 'cursor:select' }, 'host'), true)
+    assert.equal(g.state.players.find((p) => p.id === mom!.id)!.coins, coinsBefore + 250)
+    assert.ok(g.state.boardBanner?.text.includes('BONUS STASH'))
+    assert.equal(g.state.rounds[0]![0]!.clues[0]!.hiddenSpace, undefined)
   })
 
   it('runs Final Jeopardy writing lock and one-by-one TV spotlight reveal', () => {

@@ -1,5 +1,18 @@
+import { nanoid } from 'nanoid'
 import type { ScoringModifiers } from '../../shared/rules.js'
-import type { Category } from '../../shared/types.js'
+import {
+  ALL_POWER_KINDS,
+  drawMysteryCards,
+  FREEZE_POWER_MS,
+  HAZARD_FREEZE_MS,
+  HAZARD_TAX_CASH,
+  MAX_HAND_SIZE,
+  SHOP_BY_ID,
+  startingCoins,
+  totalHandCount,
+  TRAP_STEAL_CASH,
+} from '../../shared/shop.js'
+import type { Category, Cursor, HiddenSpaceKind, Player } from '../../shared/types.js'
 import {
   activeBoard,
   DEFAULT_SETTINGS,
@@ -39,7 +52,7 @@ export interface HandlerCtx {
   snapshot(): void
   setTimer(durationMs: number, now?: number): void
   clearTimer(): void
-  closeActive(): void
+  closeActive(correctPlayerIds?: string[]): void
   reopenBuzzers(opts?: ReopenBuzzersOpts): boolean
   installBoard(board: BoardInstallInput, startNow?: boolean): void
   resetSession(overrides?: Partial<GameState>): void
@@ -97,6 +110,8 @@ export const sanitizeSettings = (input?: Partial<GameSettings>): GameSettings =>
     typeof input?.classicPowerUps === 'boolean'
       ? input.classicPowerUps
       : DEFAULT_SETTINGS.classicPowerUps,
+  boardSpaces:
+    typeof input?.boardSpaces === 'boolean' ? input.boardSpaces : DEFAULT_SETTINGS.boardSpaces,
 })
 
 export const blankCluePowers = (): CluePowers => ({
@@ -105,19 +120,234 @@ export const blankCluePowers = (): CluePowers => ({
   doubled: [],
   skipped: [],
   halved: [],
+  freezeOnOpen: {},
+  valueMultiplier: 1,
+  swapped: false,
   lastEvent: null,
 })
 
 export const sanitizePowers = (input?: Partial<PowerInventory>, junior?: boolean): PowerInventory => {
   const base = startingPowers(junior)
   if (!input) return base
-  return {
-    hint: Number.isFinite(input.hint) ? clamp(Math.round(input.hint!), 0, 9) : base.hint,
-    shield: Number.isFinite(input.shield) ? clamp(Math.round(input.shield!), 0, 9) : base.shield,
-    double: Number.isFinite(input.double) ? clamp(Math.round(input.double!), 0, 9) : base.double,
-    skip: Number.isFinite(input.skip) ? clamp(Math.round(input.skip!), 0, 9) : base.skip,
-    halve: Number.isFinite(input.halve) ? clamp(Math.round(input.halve!), 0, 9) : base.halve,
+  const out = { ...base }
+  for (const k of ALL_POWER_KINDS) {
+    out[k] = Number.isFinite(input[k]) ? clamp(Math.round(input[k]!), 0, 9) : base[k]
   }
+  return out
+}
+
+export const powersEnabledForMode = (s: GameState): boolean =>
+  s.gameMode === 'wager' || s.settings.classicPowerUps
+
+export const stripHiddenSpaces = (rounds: Category[][]): Category[][] =>
+  rounds.map((board) =>
+    board.map((c) => ({
+      title: c.title,
+      clues: c.clues.map(({ hiddenSpace: _drop, ...q }) => q),
+    })),
+  )
+
+const HIDDEN_SPACE_POOL: HiddenSpaceKind[] = ['coins', 'freeCard', 'tax', 'sticky', 'robinHood']
+
+/** Secretly place 5 hidden bonus/hazard spaces per round on non-Daily-Double squares. */
+export const placeHiddenSpaces = (rounds: Category[][]): Category[][] =>
+  stripHiddenSpaces(rounds).map((board) => {
+    const coords: Cursor[] = []
+    board.forEach((cat, cIdx) => {
+      cat.clues.forEach((q, qIdx) => {
+        if (!q.dailyDouble) coords.push({ cat: cIdx, clue: qIdx })
+      })
+    })
+    coords.sort(() => Math.random() - 0.5)
+    HIDDEN_SPACE_POOL.forEach((kind, i) => {
+      const at = coords[i]
+      if (!at) return
+      const clue = board[at.cat]?.clues[at.clue]
+      if (clue) clue.hiddenSpace = kind
+    })
+    return board
+  })
+
+/** Open a board square (used by both cursor:select and 🔀 Hijack Pick), firing any traps or hidden spaces. */
+export const openClueAt = (
+  ctx: HandlerCtx,
+  at: Cursor,
+  opts?: { pickerOverrideId?: string; hijackedBy?: Player },
+): boolean => {
+  const s = ctx.state
+  const clue = clueAt(s, at)
+  if (!clue || clue.played) return false
+
+  s.active = { ...at }
+  s.answerRevealed = false
+  s.showQr = false
+  s.phase = 'clue'
+  s.cluePowers = blankCluePowers()
+
+  const pickerId = opts?.pickerOverrideId ?? s.pickerId ?? s.players[0]?.id ?? null
+  const picker = pickerId ? s.players.find((p) => p.id === pickerId) ?? null : null
+  const banners: { icon: string; text: string; tone: 'boost' | 'mischief' }[] = []
+
+  if (opts?.hijackedBy) {
+    banners.push({
+      icon: '🔀',
+      text: `${opts.hijackedBy.name} HIJACKED the pick!`,
+      tone: 'mischief',
+    })
+  }
+
+  // 1. Check for a secret player-planted 💣 Board Trap on this square (triggers on opponents only).
+  const trapIdx = s.traps.findIndex(
+    (t) => t.round === s.round && t.cat === at.cat && t.clue === at.clue,
+  )
+  if (trapIdx >= 0 && picker && s.traps[trapIdx]!.byId !== picker.id) {
+    const trap = s.traps.splice(trapIdx, 1)[0]!
+    const owner = s.players.find((p) => p.id === trap.byId)
+    picker.score -= TRAP_STEAL_CASH
+    if (owner) owner.score += TRAP_STEAL_CASH
+    if (s.gameMode === 'wager') {
+      if (!s.cluePowers.halved.includes(picker.id)) s.cluePowers.halved.push(picker.id)
+      banners.push({
+        icon: '💣',
+        text: `TRAP! ${trap.byName} stole $${TRAP_STEAL_CASH} from ${picker.name} & halved their bet!`,
+        tone: 'mischief',
+      })
+    } else {
+      s.cluePowers.freezeOnOpen = { ...(s.cluePowers.freezeOnOpen ?? {}), [picker.id]: FREEZE_POWER_MS }
+      banners.push({
+        icon: '💣',
+        text: `TRAP! ${trap.byName} stole $${TRAP_STEAL_CASH} from ${picker.name} & froze their buzzer 3s!`,
+        tone: 'mischief',
+      })
+    }
+  }
+
+  // 2. Check for a secret 🎁/⚠️ Hidden Board Space (if enabled).
+  if (s.settings.boardSpaces && clue.hiddenSpace && picker) {
+    const kind = clue.hiddenSpace
+    delete clue.hiddenSpace
+    if (kind === 'coins') {
+      picker.coins = (picker.coins ?? startingCoins(picker.junior)) + 250
+      banners.push({
+        icon: '🪙',
+        text: `BONUS STASH! ${picker.name} found +250 coins!`,
+        tone: 'boost',
+      })
+    } else if (kind === 'freeCard') {
+      const inv = sanitizePowers(picker.powerUps, picker.junior)
+      if (totalHandCount(inv) < MAX_HAND_SIZE) {
+        const [card] = drawMysteryCards(s.gameMode)
+        if (card) {
+          inv[card] += 1
+          picker.powerUps = inv
+          const meta = SHOP_BY_ID[card]
+          banners.push({
+            icon: '🎁',
+            text: `BONUS TILE! ${picker.name} scored ${meta.icon} ${meta.name}!`,
+            tone: 'boost',
+          })
+        }
+      } else {
+        picker.coins = (picker.coins ?? startingCoins(picker.junior)) + 250
+        banners.push({
+          icon: '🪙',
+          text: `BONUS TILE! Hand full — ${picker.name} gets +250 coins!`,
+          tone: 'boost',
+        })
+      }
+    } else if (kind === 'tax') {
+      picker.score -= HAZARD_TAX_CASH
+      banners.push({
+        icon: '💸',
+        text: `TAX HAZARD! ${picker.name} stepped on a -$${HAZARD_TAX_CASH} trap!`,
+        tone: 'mischief',
+      })
+    } else if (kind === 'sticky') {
+      if (s.gameMode === 'wager') {
+        if (!s.cluePowers.halved.includes(picker.id)) s.cluePowers.halved.push(picker.id)
+        banners.push({
+          icon: '✂️',
+          text: `HAZARD TILE! ${picker.name}'s wager is cut in HALF!`,
+          tone: 'mischief',
+        })
+      } else {
+        s.cluePowers.freezeOnOpen = {
+          ...(s.cluePowers.freezeOnOpen ?? {}),
+          [picker.id]: HAZARD_FREEZE_MS,
+        }
+        banners.push({
+          icon: '❄️',
+          text: `STICKY BUZZER! ${picker.name} is frozen for 2.5s!`,
+          tone: 'mischief',
+        })
+      }
+    } else if (kind === 'robinHood') {
+      const others = s.players.filter((p) => p.id !== picker.id)
+      const pool = others.length > 0 ? others : [picker]
+      const minScore = Math.min(...pool.map((p) => p.score))
+      const beneficiary = pool.find((p) => p.score === minScore)!
+      beneficiary.coins = (beneficiary.coins ?? startingCoins(beneficiary.junior)) + 200
+      banners.push({
+        icon: '🏹',
+        text: `ROBIN HOOD! ${picker.name} gifted +200 coins to ${beneficiary.name}!`,
+        tone: 'mischief',
+      })
+    }
+  }
+
+  if (banners.length > 0) {
+    const primary = banners[banners.length - 1]!
+    s.boardBanner = { id: nanoid(6), ...primary }
+  }
+
+  if (s.gameMode === 'wager') {
+    s.dailyDouble = null
+    s.buzzer = null
+    ctx.clearTimer()
+    s.wagerClue = {
+      stage: 'wager',
+      difficulty: at.clue + 1,
+      wagers: {},
+      wagerReady: [],
+      wagerBy: {},
+      responses: {},
+      responseBy: {},
+      marks: {},
+    }
+  } else if (clue.dailyDouble && s.players.length > 0) {
+    s.wagerClue = null
+    s.dailyDouble = {
+      stage: 'wager',
+      playerId: picker?.id ?? s.players[0]!.id,
+      wager: 0,
+    }
+    s.buzzer = null
+    ctx.clearTimer()
+  } else {
+    s.wagerClue = null
+    s.dailyDouble = null
+    const now = Date.now()
+    const initialFreezes: Record<string, number> = {}
+    if (s.autoOpenBuzzers && s.cluePowers.freezeOnOpen) {
+      for (const [id, ms] of Object.entries(s.cluePowers.freezeOnOpen)) {
+        if (ms > 0) initialFreezes[id] = now + ms
+      }
+      s.cluePowers.freezeOnOpen = {}
+    }
+    s.buzzer = {
+      open: s.autoOpenBuzzers,
+      winnerId: null,
+      lockedOut: [],
+      frozenUntil: initialFreezes,
+      frozenBy: {},
+    }
+    if (s.autoOpenBuzzers) {
+      ctx.setTimer(s.settings.buzzOpenSec * 1000, now)
+    } else {
+      ctx.clearTimer()
+    }
+  }
+  return true
 }
 
 export const startingScore = (mode: GameMode, settings: GameSettings) =>
@@ -209,6 +439,10 @@ export const blankGame = (): GameState => ({
   wagerClue: null,
   cluePowers: null,
   lastSkippedIds: [],
+  traps: [],
+  boardBanner: null,
+  lastMysteryDraw: {},
+  pickHijacked: false,
   settings: { ...DEFAULT_SETTINGS },
   boardId: null,
   final: null,
@@ -226,26 +460,30 @@ export const newGame = (
   dailyDoubles = true,
   startNow = false,
   difficulty: GameState['difficulty'] = 'all',
+  boardSpaces = true,
 ): GameState => {
   const dealt = assembleBoard(startNow, difficulty)
-  const rounds = dealt?.rounds ?? sampleRounds()
+  let rounds = dealt?.rounds ?? sampleRounds()
+  if (dailyDoubles) rounds = placeDailyDoubles(rounds)
+  if (boardSpaces) rounds = placeHiddenSpaces(rounds)
   return {
     ...blankGame(),
     phase: startNow ? 'board' : 'lobby',
     difficulty,
-    rounds: dailyDoubles ? placeDailyDoubles(rounds) : rounds,
+    rounds,
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
   }
 }
 
-/** Reset session state while preserving roster (reset scores/powers) and host preferences. */
+/** Reset session state while preserving roster (reset scores/coins/powers) and host preferences. */
 export const resetSession = (s: GameState, overrides: Partial<GameState> = {}): GameState => {
   const settings = { ...s.settings }
   const initScore = startingScore(s.gameMode, settings)
   const players = s.players.map((p) => ({
     ...p,
     score: initScore,
+    coins: startingCoins(p.junior),
     powerUps: startingPowers(p.junior),
   }))
   return {
@@ -300,6 +538,16 @@ export const reopenBuzzers = (
   }
 
   buzzer.open = anyoneLeft
+  // Apply any queued ❄️ Freeze 3s / 💣 Trap / ❄️ Sticky buzzer freezes the instant buzzers open!
+  if (buzzer.open && s.cluePowers?.freezeOnOpen) {
+    const pending = s.cluePowers.freezeOnOpen
+    const nextFrozen = { ...(buzzer.frozenUntil ?? {}) }
+    for (const [id, ms] of Object.entries(pending)) {
+      if (ms > 0) nextFrozen[id] = Math.max(nextFrozen[id] ?? 0, now + ms)
+    }
+    buzzer.frozenUntil = nextFrozen
+    s.cluePowers.freezeOnOpen = {}
+  }
   s.buzzer = buzzer
   if (buzzer.open) {
     const dur =

@@ -8,6 +8,7 @@ import {
   fillTierCategories,
   starsFor,
 } from './rules.js'
+import { drawMysteryCards, shopItemsForMode } from './shop.js'
 import { makeHintPattern, wagerClueCap, wagerSquareCap, type CatalogEntry } from './types.js'
 
 describe('shared rules & helpers', () => {
@@ -141,7 +142,45 @@ describe('shared rules & helpers', () => {
       amount: 500,
     })
     assert.equal(parseClientMsg({ t: 'wager:bet', playerId: 'p1', amount: 'five hundred' }), null)
+    assert.deepEqual(parseClientMsg({ t: 'shop:buy', playerId: 'p1', itemId: 'mystery' }), {
+      t: 'shop:buy',
+      playerId: 'p1',
+      itemId: 'mystery',
+    })
+    assert.deepEqual(parseClientMsg({ t: 'power:trap', playerId: 'p1', cat: 2, clue: 3 }), {
+      t: 'power:trap',
+      playerId: 'p1',
+      cat: 2,
+      clue: 3,
+    })
+    assert.deepEqual(parseClientMsg({ t: 'power:hijack', playerId: 'p1', cat: 0, clue: 4 }), {
+      t: 'power:hijack',
+      playerId: 'p1',
+      cat: 0,
+      clue: 4,
+    })
     assert.equal(parseClientMsg({ t: 'nonexistent:msg' }), null)
     assert.equal(parseClientMsg(null), null)
+  })
+
+  it('weights Mystery Box tiers and excludes Classic-only Freeze from Wager Mode', () => {
+    assert.equal(shopItemsForMode('wager').some((i) => i.id === 'freeze'), false)
+    assert.equal(shopItemsForMode('classic').some((i) => i.id === 'freeze'), true)
+    assert.equal(drawMysteryCards('classic', () => 0.1).length, 1) // Low
+    assert.equal(drawMysteryCards('classic', () => 0.5).length, 1) // Mid
+    assert.equal(drawMysteryCards('classic', () => 0.85).length, 1) // High/Top
+    assert.equal(drawMysteryCards('classic', () => 0.98).length, 2) // Double drop!
+    // Value Shift multiplier scales both Classic delta and Wager table caps
+    assert.equal(
+      computeClassicDelta(
+        400,
+        true,
+        { halved: false, doubled: false, shielded: false, junior: false, juniorHalfPenalty: true },
+        1.5,
+      ),
+      600,
+    )
+    assert.equal(wagerSquareCap(2, 0, 1.5), 1500)
+    assert.equal(wagerSquareCap(2, 0, 0.5), 500)
   })
 })

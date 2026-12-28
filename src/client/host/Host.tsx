@@ -7,12 +7,13 @@ import { useCountdown } from '../lib/useCountdown.js'
 import { useFreezeClock } from '../lib/useFreezeClock.js'
 import { useWakeLock } from '../lib/useWakeLock.js'
 import { fillTierCategories } from '../../shared/rules.js'
+import { MAX_HAND_SIZE, totalHandCount } from '../../shared/shop.js'
 import { activeBoard, ROUND_NAMES, type GameState } from '../../shared/types.js'
 import { BoardBuilder } from './components/BoardBuilder.js'
 import { BoardPreviewPanel } from './components/BoardPreviewPanel.js'
 import { DailyDoubleHostPanel } from './components/DailyDoubleHostPanel.js'
 import { FinalPanel } from './components/FinalPanel.js'
-import { PowerBadges } from './components/PowerBadges.js'
+import { CluePowerBadges, PowerBadges } from './components/PowerBadges.js'
 import { SettingsPanel } from './components/SettingsPanel.js'
 import { WagerHostPanel } from './components/WagerHostPanel.js'
 import './host.css'
@@ -218,7 +219,13 @@ export default function Host() {
     : null
   const isTeams = state.teamMode
   const isWager = state.gameMode === 'wager'
+  const shopActive = isWager || (state.settings?.classicPowerUps ?? true)
   const initScore = isWager ? (state.settings?.startingBankroll ?? 2000) : 0
+  const classicMult = state.cluePowers?.valueMultiplier ?? 1
+  const classicShifted = active ? Math.round(active.value * classicMult) : 0
+  const classicShiftPct = Math.round((classicMult - 1) * 100)
+  const classicShiftLabel =
+    classicShiftPct > 0 ? `+${classicShiftPct}%` : `−${Math.abs(classicShiftPct)}%`
   const frozenNowList = buzzer
     ? state.players.filter((p) => (buzzer.frozenUntil?.[p.id] ?? 0) > freezeNow + serverOffset)
     : []
@@ -252,6 +259,14 @@ export default function Host() {
       {error && (
         <div className="status bad" role="alert">
           {error}
+        </div>
+      )}
+      {state.boardBanner && state.phase !== 'lobby' && !state.final && (
+        <div className={`host-banner ${state.boardBanner.tone}`} role="status">
+          <span className="host-banner-icon" aria-hidden="true">
+            {state.boardBanner.icon}
+          </span>
+          <span className="host-banner-text">{state.boardBanner.text}</span>
         </div>
       )}
 
@@ -297,7 +312,20 @@ export default function Host() {
         />
       ) : active ? (
         <div className="clue-card">
-          <div className="meta">{activeCategory} — ${active.value}</div>
+          <div className="meta">
+            {activeCategory} —{' '}
+            {classicMult !== 1 ? (
+              <>
+                <span className="val-strike">${active.value}</span> →{' '}
+                <span className={classicMult > 1 ? 'val-up' : 'val-down'}>
+                  ${classicShifted} ({classicShiftLabel})
+                </span>
+              </>
+            ) : (
+              `$${active.value}`
+            )}
+          </div>
+          <CluePowerBadges powers={state.cluePowers} players={state.players} />
           <div className="prompt">{active.prompt}</div>
           <div className="answer">
             <div className="label">Answer</div>
@@ -615,6 +643,7 @@ export default function Host() {
         {state.players.map((p) => {
           const members = onlineMembers[p.id] ?? []
           const memberSummary = formatMembers(members)
+          const handCount = totalHandCount(p.powerUps)
           return (
             <div className="player-row" key={p.id}>
               <div className="who">
@@ -627,7 +656,21 @@ export default function Host() {
                     {memberSummary ? `👥 ${memberSummary}` : 'No phones connected'}
                   </div>
                 )}
-                <div className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</div>
+                <div className="sc-line">
+                  <span className={`sc${p.score < 0 ? ' neg' : ''}`}>{money(p.score)}</span>
+                  {shopActive && (
+                    <>
+                      <span className="coin-pill" title="Brawl Coins">
+                        🪙 {p.coins ?? 0}
+                      </span>
+                      {handCount > 0 && (
+                        <span className="hand-pill" title="Power-up cards in hand">
+                          🃏 {handCount}/{MAX_HAND_SIZE}
+                        </span>
+                      )}
+                    </>
+                  )}
+                </div>
               </div>
               <button
                 type="button"

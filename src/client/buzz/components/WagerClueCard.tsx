@@ -49,9 +49,10 @@ export function WagerClueCard({
   onPlaySound: () => void
   send: (m: ClientMsg) => void
 }) {
-  const tableCap = wagerSquareCap(wagerClue.difficulty, round)
-  const minBet = wagerClueMin(me.score, wagerClue.difficulty, round)
-  const cap = wagerClueCap(me.score, wagerClue.difficulty, round)
+  const mult = powers?.valueMultiplier ?? 1
+  const tableCap = wagerSquareCap(wagerClue.difficulty, round, mult)
+  const minBet = wagerClueMin(me.score, wagerClue.difficulty, round, mult)
+  const cap = wagerClueCap(me.score, wagerClue.difficulty, round, mult)
   const cappedByTable = me.score > tableCap
   const isSkipped = !!powers?.skipped.includes(me.id)
   const isHalved = !!powers?.halved.includes(me.id)
@@ -74,6 +75,10 @@ export function WagerClueCard({
   useEffect(() => {
     if (serverBet !== undefined) setBetAmount(serverBet)
   }, [serverBet])
+
+  useEffect(() => {
+    setBetAmount((prev) => (prev > cap ? cap : prev))
+  }, [cap])
 
   const addChip = (delta: number) => {
     navigator.vibrate?.(12)
@@ -185,6 +190,14 @@ export function WagerClueCard({
     <main className="stage final-card">
       <div className="kicker">🎰 Wager · {starsFor(wagerClue.difficulty)} · Max {money(tableCap)}</div>
       <div className="final-cat">{category}</div>
+
+      {(mult !== 1 || powers?.swapped) && (
+        <div className="clue-mod-badges">
+          {mult > 1 && <span className="mod-badge up">📊 +50%</span>}
+          {mult < 1 && <span className="mod-badge down">📊 −50%</span>}
+          {powers?.swapped && <span className="mod-badge swap">🔄 Swapped</span>}
+        </div>
+      )}
 
       {isHalved && (
         <div className="sabotage-note">✂️ Someone cut your wager in HALF on this clue!</div>
@@ -362,6 +375,7 @@ export function WagerClueCard({
           powers={powers}
           lastSkippedIds={lastSkippedIds}
           phase={wagerClue.stage === 'wager' ? 'wager-pre' : 'wager-post'}
+          gameMode="wager"
           lockedOut={false}
           ddPlayerId={null}
           onPlaySound={onPlaySound}

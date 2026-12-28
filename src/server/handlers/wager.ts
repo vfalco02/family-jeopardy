@@ -18,10 +18,11 @@ export const handleWager = (
       const player = s.players.find((p) => p.id === msg.playerId)
       if (!player || !Number.isFinite(msg.amount)) return false
       if (s.cluePowers?.skipped.includes(player.id)) return false
+      const mult = s.cluePowers?.valueMultiplier ?? 1
       const amount = clamp(
         Math.round(msg.amount),
-        wagerClueMin(player.score, s.wagerClue.difficulty, s.round),
-        wagerClueCap(player.score, s.wagerClue.difficulty, s.round),
+        wagerClueMin(player.score, s.wagerClue.difficulty, s.round, mult),
+        wagerClueCap(player.score, s.wagerClue.difficulty, s.round, mult),
       )
       const by = s.teamMode ? msg.by?.trim().slice(0, 20) || '' : ''
       const alreadyReady = s.wagerClue.wagerReady.includes(player.id)
@@ -77,17 +78,21 @@ export const handleWager = (
       if (from !== 'host' || !s.active || !s.wagerClue) return false
       ctx.snapshot()
       if (s.wagerClue.stage === 'results') {
-        ctx.closeActive()
+        const correctIds = Object.entries(s.wagerClue.marks)
+          .filter(([, ok]) => ok)
+          .map(([id]) => id)
+        ctx.closeActive(correctIds)
         return true
       }
       const next = WAGER_STAGES[WAGER_STAGES.indexOf(s.wagerClue.stage) + 1]
       if (!next) return false
+      const mult = s.cluePowers?.valueMultiplier ?? 1
       if (next === 'clue') {
         // Ensure every non-skipped player has at least the minimum bet locked in.
         for (const p of s.players) {
           if (s.cluePowers?.skipped.includes(p.id)) continue
           if (!(p.id in s.wagerClue.wagers)) {
-            s.wagerClue.wagers[p.id] = wagerClueMin(p.score, s.wagerClue.difficulty, s.round)
+            s.wagerClue.wagers[p.id] = wagerClueMin(p.score, s.wagerClue.difficulty, s.round, mult)
           }
         }
         ctx.clearTimer()
@@ -103,7 +108,8 @@ export const handleWager = (
             continue
           }
           const rawWager =
-            s.wagerClue.wagers[p.id] ?? wagerClueMin(p.score, s.wagerClue.difficulty, s.round)
+            s.wagerClue.wagers[p.id] ??
+            wagerClueMin(p.score, s.wagerClue.difficulty, s.round, mult)
           const delta = computeWagerDelta(rawWager, s.wagerClue.marks[p.id], scoringModsFor(s, p))
           p.score += delta
           deltas[p.id] = delta

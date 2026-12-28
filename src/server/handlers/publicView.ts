@@ -9,9 +9,9 @@ import { clueAt, FINAL_STAGES } from './context.js'
 const revealedFrom = (stage: FinalStage, from: FinalStage) =>
   FINAL_STAGES.indexOf(stage) >= FINAL_STAGES.indexOf(from)
 
-/** Board & player clients get everything except the answers (plus a private hint if unlocked). */
+/** Board & player clients get everything except the answers (plus private hint/traps/mystery). */
 export const publicView = (s: GameState, forPlayerId?: string | null): PublicState => {
-  const { bankFinal: _withheld, ...rest } = s
+  const { bankFinal: _withheld, traps, lastMysteryDraw, ...rest } = s
   const activeClueObj = s.active ? clueAt(s, s.active) : null
   const hidePrompt = s.dailyDouble?.stage === 'wager' || s.wagerClue?.stage === 'wager'
   const showRevealedAnswer = !!(activeClueObj && (s.answerRevealed || s.wagerClue?.stage === 'results'))
@@ -22,6 +22,12 @@ export const publicView = (s: GameState, forPlayerId?: string | null): PublicSta
     s.cluePowers?.hinted.includes(forPlayerId)
       ? makeHintPattern(activeClueObj.answer)
       : null
+  const myTraps = forPlayerId
+    ? (traps ?? [])
+        .filter((t) => t.round === s.round && t.byId === forPlayerId)
+        .map(({ cat, clue }) => ({ cat, clue }))
+    : []
+  const myMystery = forPlayerId ? (lastMysteryDraw?.[forPlayerId] ?? null) : null
 
   const fin = s.final
   const revealedIds = fin?.revealedIds ?? []
@@ -102,6 +108,8 @@ export const publicView = (s: GameState, forPlayerId?: string | null): PublicSta
     ...rest,
     revealedAnswer: showRevealedAnswer ? activeClueObj!.answer : null,
     myHint,
+    myTraps,
+    myMystery,
     // Keep staged lobby boards private to the host until the game actually starts.
     rounds:
       s.phase === 'lobby'

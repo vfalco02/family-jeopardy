@@ -1,6 +1,12 @@
 import { nanoid } from 'nanoid'
 import type { ClientMsg } from '../shared/protocol.js'
 import {
+  CLUE_PARTICIPATION_COINS,
+  CORRECT_BONUS_COINS,
+  JUNIOR_PARTICIPATION_COINS,
+  startingCoins,
+} from '../shared/shop.js'
+import {
   activeBoard,
   isRoundComplete,
   startingPowers,
@@ -12,6 +18,7 @@ import {
   blankGame,
   clueAt,
   placeDailyDoubles,
+  placeHiddenSpaces,
   reopenBuzzers,
   resetSession,
   sanitizePowers,
@@ -24,6 +31,7 @@ import {
 import { handleFinal } from './handlers/final.js'
 import { handleLobby } from './handlers/lobby.js'
 import { handlePowers } from './handlers/powers.js'
+import { handleShop } from './handlers/shop.js'
 import { handleWager } from './handlers/wager.js'
 
 export { newGame } from './handlers/context.js'
@@ -31,7 +39,7 @@ export { publicView } from './handlers/publicView.js'
 
 const UNDO_DEPTH = 20
 
-const HANDLERS = [handleClassic, handleWager, handlePowers, handleFinal, handleLobby] as const
+const HANDLERS = [handleClassic, handleWager, handlePowers, handleShop, handleFinal, handleLobby] as const
 
 export class Game {
   // A real deal happens at boot only when there is no session to restore.
@@ -48,7 +56,7 @@ export class Game {
       snapshot: () => self.snapshot(),
       setTimer: (durationMs, now) => self.setTimer(durationMs, now),
       clearTimer: () => self.clearTimer(),
-      closeActive: () => self.closeActive(),
+      closeActive: (correctPlayerIds) => self.closeActive(correctPlayerIds),
       reopenBuzzers: (opts) => reopenBuzzers(self.ctx, opts),
       installBoard: (board, startNow) => self.installBoard(board, startNow),
       resetSession: (overrides) => {
@@ -72,12 +80,14 @@ export class Game {
     // resetSession uses blankGame (not newGame): newGame deals from the bank
     // and marks those categories played, which would burn a random 12 every
     // time the host installs a board they chose themselves.
+    let rounds =
+      settings.dailyDoubles && gameMode === 'classic'
+        ? placeDailyDoubles(board.rounds)
+        : board.rounds
+    if (settings.boardSpaces) rounds = placeHiddenSpaces(rounds)
     this.state = resetSession(this.state, {
       phase: startNow ? 'board' : 'lobby',
-      rounds:
-        settings.dailyDoubles && gameMode === 'classic'
-          ? placeDailyDoubles(board.rounds)
-          : board.rounds,
+      rounds,
       boardId: board.id,
       bankFinal: board.final ?? null,
     })
@@ -98,6 +108,10 @@ export class Game {
       ...state,
       players: (state.players ?? []).map((p) => ({
         ...p,
+        coins:
+          typeof p.coins === 'number' && Number.isFinite(p.coins)
+            ? Math.max(0, Math.round(p.coins))
+            : startingCoins(!!p.junior),
         junior: !!p.junior,
         powerUps: sanitizePowers(p.powerUps, !!p.junior),
       })),
@@ -116,6 +130,10 @@ export class Game {
       wagerClue: state.wagerClue ?? null,
       cluePowers: state.cluePowers ?? null,
       lastSkippedIds: state.lastSkippedIds ?? [],
+      traps: state.traps ?? [],
+      boardBanner: state.boardBanner ?? null,
+      lastMysteryDraw: state.lastMysteryDraw ?? {},
+      pickHijacked: state.pickHijacked ?? false,
       settings,
       final: state.final
         ? {
@@ -146,6 +164,7 @@ export class Game {
       id,
       name,
       score: startingScore(this.state.gameMode, this.state.settings),
+      coins: startingCoins(false),
       junior: false,
       powerUps: startingPowers(false),
     })
@@ -196,11 +215,17 @@ export class Game {
     return true
   }
 
-  private closeActive() {
+  private closeActive(correctPlayerIds: string[] = []) {
     const s = this.state
     if (!s.active) return
     const clue = clueAt(s, s.active)
     if (clue) clue.played = true
+    const winners = new Set(correctPlayerIds)
+    for (const p of s.players) {
+      const base = p.junior ? JUNIOR_PARTICIPATION_COINS : CLUE_PARTICIPATION_COINS
+      const bonus = winners.has(p.id) ? CORRECT_BONUS_COINS : 0
+      p.coins = (p.coins ?? startingCoins(p.junior)) + base + bonus
+    }
     s.lastSkippedIds = [...(s.cluePowers?.skipped ?? [])]
     s.active = null
     s.answerRevealed = false
@@ -208,6 +233,7 @@ export class Game {
     s.dailyDouble = null
     s.wagerClue = null
     s.cluePowers = null
+    s.pickHijacked = false
     this.clearTimer()
     // A finished board pauses at roundEnd so the host can announce Double
     // Jeopardy; only the last round drops straight through to done.

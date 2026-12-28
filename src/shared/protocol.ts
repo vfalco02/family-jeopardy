@@ -1,3 +1,4 @@
+import type { ShopItemId } from './shop.js'
 import type {
   CatalogEntry,
   CatalogFinal,
@@ -40,8 +41,14 @@ export type ClientMsg =
   | { t: 'game:difficulty'; difficulty: GameDifficulty }
   /** Toggle ⭐ Junior tier on a player/team (half miss-penalty + Mischief & extra Boost cards). */
   | { t: 'player:junior'; id: string; junior: boolean }
-  /** Play a power-up or mischief card on the currently open clue. */
-  | { t: 'power:use'; playerId: string; kind: PowerUpKind; targetId?: string }
+  /** Play a power-up or sabotage card on the currently open clue. */
+  | { t: 'power:use'; playerId: string; kind: PowerUpKind; targetId?: string; shift?: 'up' | 'down' }
+  /** Buy a power-up, sabotage, or Mystery Box from the Brawl Coin Shop. */
+  | { t: 'shop:buy'; playerId: string; itemId: ShopItemId }
+  /** Secretly plant a 💣 Board Trap on an unplayed square in the current round. */
+  | { t: 'power:trap'; playerId: string; cat: number; clue: number }
+  /** Play 🔀 Hijack Pick on the board screen to open any unplayed square immediately. */
+  | { t: 'power:hijack'; playerId: string; cat: number; clue: number }
   /** Lock in a player/team's bet on the open clue in Wager Mode. */
   | { t: 'wager:bet'; playerId: string; amount: number; by?: string }
   /** Submit a player/team's answer on the open clue in Wager Mode. */

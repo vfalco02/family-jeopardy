@@ -1,7 +1,31 @@
 import { z } from 'zod'
 import type { ClientMsg } from './protocol.js'
 
-const powerUpKind = z.enum(['hint', 'shield', 'double', 'skip', 'halve'])
+const powerUpKind = z.enum([
+  'hint',
+  'freeze',
+  'valueShift',
+  'shield',
+  'swap',
+  'halve',
+  'double',
+  'trap',
+  'hijack',
+  'skip',
+])
+const shopItemId = z.enum([
+  'hint',
+  'freeze',
+  'valueShift',
+  'shield',
+  'swap',
+  'halve',
+  'double',
+  'trap',
+  'hijack',
+  'skip',
+  'mystery',
+])
 const gameMode = z.enum(['classic', 'wager'])
 const gameDifficulty = z.enum(['all', 'family', 'adult', 'extreme'])
 
@@ -19,6 +43,7 @@ const settingsPatch = z
     wagerAnswerSec: z.number(),
     juniorHalfPenalty: z.boolean(),
     classicPowerUps: z.boolean(),
+    boardSpaces: z.boolean(),
   })
   .partial()
 
@@ -58,7 +83,11 @@ const otherMsgSchema = z.discriminatedUnion('t', [
     playerId: z.string(),
     kind: powerUpKind,
     targetId: z.string().optional(),
+    shift: z.enum(['up', 'down']).optional(),
   }),
+  z.object({ t: z.literal('shop:buy'), playerId: z.string(), itemId: shopItemId }),
+  z.object({ t: z.literal('power:trap'), playerId: z.string(), cat: z.number(), clue: z.number() }),
+  z.object({ t: z.literal('power:hijack'), playerId: z.string(), cat: z.number(), clue: z.number() }),
   z.object({
     t: z.literal('wager:bet'),
     playerId: z.string(),
