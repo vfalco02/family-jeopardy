@@ -290,7 +290,7 @@ export default function Board() {
     state.players.every((p) => buzzer.lockedOut.includes(p.id))
 
   return (
-    <div className="screen">
+    <div className={`screen${state.players.length > 4 ? ' many-players' : ''}`}>
       <div className="top-strip">
         <div className="brand-group">
           <span className="brand-bolt">⚡</span>

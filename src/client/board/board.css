@@ -151,18 +151,22 @@ body {
 
 .grid {
   flex: 1;
+  min-width: 0;
+  min-height: 0;
   display: grid;
-  grid-template-columns: repeat(var(--cols), 1fr);
-  grid-template-rows: 1.18fr repeat(var(--rows), 1fr);
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1.15fr) repeat(var(--rows), minmax(0, 1fr));
   gap: 0.72rem;
 }
 
 .cell {
+  min-width: 0;
+  min-height: 0;
   display: grid;
   place-items: center;
   text-align: center;
   border-radius: 0.9rem;
-  padding: 0.45rem;
+  padding: 0.35rem 0.45rem;
   position: relative;
   transition: transform 130ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 130ms ease, background-color 130ms ease;
 }
@@ -188,9 +192,50 @@ body {
 .val-num {
   font-family: var(--font-display);
   font-size: 2.95rem;
+  line-height: 1;
   letter-spacing: -0.02em;
   color: var(--col-color, var(--yellow));
   text-shadow: 0.16rem 0.16rem 0 #000000;
+}
+
+/* Compact vertical rhythm when 5–8 players use the 2-row scoreboard so the grid never overlaps .scores. */
+.screen.many-players {
+  padding: 2vh 2.6vw 2.2vh;
+  gap: 0.8rem;
+}
+
+.screen.many-players .top-strip {
+  padding: 0.55rem 1.25rem;
+}
+
+.screen.many-players .board-panel {
+  padding: 0.7rem;
+}
+
+.screen.many-players .grid {
+  gap: 0.55rem;
+}
+
+.screen.many-players .cell {
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.78rem;
+}
+
+.screen.many-players .cell.category {
+  font-size: 1.2rem;
+}
+
+.screen.many-players .val-num {
+  font-size: 2.55rem;
+}
+
+.screen.many-players .val-stars {
+  font-size: 1.65rem;
+}
+
+.screen.many-players .val-cap {
+  font-size: 0.82rem;
+  margin-top: -0.2rem;
 }
 
 .tile-dot {
