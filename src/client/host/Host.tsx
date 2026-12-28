@@ -367,20 +367,42 @@ export default function Host() {
                       </button>
                     </div>
                   ) : allTried ? (
-                    <div className="status" style={{ padding: 0 }}>
-                      Everyone already tried this clue.
-                    </div>
-                  ) : (
                     <>
-                      {countdown.active && countdown.expired && (
-                        <div className="status bad" style={{ padding: 0 }}>
-                          ⏰ Buzz-in time&apos;s up — tap “Nobody got it” or re-open buzzers
-                        </div>
-                      )}
-                      <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
-                        🔔 Open buzzers
+                      <div className="status" style={{ padding: 0 }}>
+                        Everyone already tried this clue.
+                      </div>
+                      <button
+                        className="advance"
+                        style={{ width: '100%' }}
+                        onClick={() => send({ t: 'pass' })}
+                      >
+                        Nobody got it — reveal answer
                       </button>
                     </>
+                  ) : countdown.active && countdown.expired ? (
+                    <>
+                      <div className="status bad" style={{ padding: 0 }}>
+                        ⏰ Buzz-in time&apos;s up!
+                      </div>
+                      <button
+                        className="advance"
+                        style={{ width: '100%' }}
+                        onClick={() => send({ t: 'pass' })}
+                      >
+                        Nobody got it — reveal answer
+                      </button>
+                      <button
+                        className="ghost"
+                        style={{ width: '100%' }}
+                        onClick={() => send({ t: 'buzz:open' })}
+                      >
+                        🔔 Re-open buzzers
+                      </button>
+                    </>
+                  ) : (
+                    <button className="advance" style={{ width: '100%' }} onClick={() => send({ t: 'buzz:open' })}>
+                      🔔 Open buzzers
+                    </button>
                   )}
                   {!buzzWinner && frozenNowList.length > 0 && (
                     <div className="frozen-note">
