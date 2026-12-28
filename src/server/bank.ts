@@ -139,23 +139,59 @@ const categoryFreshness = (cat: BankCategory, usage: Usage) => {
   return { freshSets, freshClues, totalClues: cat.clues.length }
 }
 
-export const loadBank = (): Bank => {
-  const bank: Bank = { categories: [], finals: [] }
-  const extraClues = runtimeClues()
-  const dirs = extraClues === BUILTIN_CLUES ? [BUILTIN_CLUES] : [BUILTIN_CLUES, extraClues]
-  for (const dir of dirs) {
-    let files: string[]
+const LEVEL_DIRS = new Set<CategoryLevel>(['family', 'adult', 'extreme'])
+
+/** Recursively collect all `.json` files under `dir`, sorted deterministically. */
+export const collectClueFiles = (dir: string): { path: string; folderLevel?: CategoryLevel }[] => {
+  const out: { path: string; folderLevel?: CategoryLevel }[] = []
+  const walk = (cur: string, inheritedLevel?: CategoryLevel) => {
+    let entries
     try {
-      files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
+      entries = readdirSync(cur, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))
     } catch {
-      continue
+      return
     }
-    for (const file of files) {
-      const pack = JSON.parse(readFileSync(resolve(dir, file), 'utf8'))
-      bank.categories.push(...(pack.categories ?? []))
-      bank.finals.push(...(pack.finals ?? []))
+    for (const entry of entries) {
+      const full = resolve(cur, entry.name)
+      if (entry.isDirectory()) {
+        const nextLevel = LEVEL_DIRS.has(entry.name as CategoryLevel)
+          ? (entry.name as CategoryLevel)
+          : inheritedLevel
+        walk(full, nextLevel)
+      } else if (entry.isFile() && entry.name.endsWith('.json')) {
+        out.push({ path: full, ...(inheritedLevel ? { folderLevel: inheritedLevel } : {}) })
+      }
     }
   }
+  walk(dir)
+  return out
+}
+
+let cachedBank: { key: string; bank: Bank } | null = null
+
+export const clearBankCache = () => {
+  cachedBank = null
+}
+
+export const loadBank = (): Bank => {
+  const extraClues = runtimeClues()
+  const cacheKey = `${BUILTIN_CLUES}|${extraClues}`
+  if (cachedBank && cachedBank.key === cacheKey) return cachedBank.bank
+
+  const bank: Bank = { categories: [], finals: [] }
+  const dirs = extraClues === BUILTIN_CLUES ? [BUILTIN_CLUES] : [BUILTIN_CLUES, extraClues]
+  for (const dir of dirs) {
+    for (const { path, folderLevel } of collectClueFiles(dir)) {
+      const pack = JSON.parse(readFileSync(path, 'utf8'))
+      for (const cat of pack.categories ?? []) {
+        bank.categories.push(folderLevel && !cat.level ? { ...cat, level: folderLevel } : cat)
+      }
+      for (const fin of pack.finals ?? []) {
+        bank.finals.push(folderLevel && !fin.level ? { ...fin, level: folderLevel } : fin)
+      }
+    }
+  }
+  cachedBank = { key: cacheKey, bank }
   return bank
 }
 
@@ -258,6 +294,7 @@ export const saveBankPack = (filename: string, pack: Bank): string => {
   mkdirSync(dir, { recursive: true })
   const dest = resolve(dir, filename)
   writeFileSync(dest, JSON.stringify(pack, null, 2))
+  clearBankCache()
   return dest
 }
 

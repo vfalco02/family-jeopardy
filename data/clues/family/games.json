@@ -1,0 +1,479 @@
+{
+  "categories": [
+    {
+      "title": "BOARD GAME NIGHT",
+      "tier": 1,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In this property game you can land on Boardwalk or go straight to jail.",
+          "answer": "Monopoly",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This game's pieces include a king, a queen, and eight pawns per side.",
+          "answer": "Chess",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Players spell words on a 15-by-15 grid for points in this tile game.",
+          "answer": "Scrabble",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this mystery game you accuse someone in the ballroom with the candlestick.",
+          "answer": "Clue",
+          "acceptable": [
+            "Cluedo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Japanese number puzzle fills a nine-by-nine grid without repeating a digit.",
+          "answer": "Sudoku",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Played on the same 64-square board as chess, this diagonal-jumping classic rewards any piece that reaches the opposite back row by crowning it a 'king.'",
+          "answer": "Checkers",
+          "acceptable": [
+            "draughts"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Armed with metal tweezers, players carefully pull goofy ailments like 'writer's cramp' and 'funny bone' from Cavity Sam without lighting up his buzzing red nose.",
+          "answer": "Operation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rolling attack and defense dice across a 42-territory world map, players try to take over entire continents like Australia and South America in this classic strategy game.",
+          "answer": "Risk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First created by Milton Bradley in 1860, this classic was updated a century later with a rainbow spinner and little plastic cars packed with pink and blue pegs.",
+          "answer": "The Game of Life",
+          "acceptable": [
+            "Life"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "One of the oldest board games still played today, this two-player race moves 15 checkers per side across 24 narrow triangles called points using dice and a doubling cube.",
+          "answer": "Backgammon",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MINECRAFT WORLD",
+      "tier": 1,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This green explosive mob hisses right before it blows up.",
+          "answer": "A creeper",
+          "acceptable": [
+            "Creeper"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "You mine this black-speckled stone to get the fuel for torches.",
+          "answer": "Coal",
+          "acceptable": [
+            "Coal ore"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The strongest common tool material in the game, found deep underground.",
+          "answer": "Diamond",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This fiery red dimension is reached by building a portal of obsidian.",
+          "answer": "The Nether",
+          "acceptable": [
+            "Nether"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This tall black mob teleports and hates being looked at.",
+          "answer": "An Enderman",
+          "acceptable": [
+            "Enderman"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Combine four wooden planks in a 2-by-2 square to build this essential 3-by-3 workstation used to forge tools and gear.",
+          "answer": "Crafting table",
+          "acceptable": [
+            "A crafting table",
+            "Workbench"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built from four pale metallic blocks topped with a carved pumpkin, this towering, poppy-offering guardian defends villages from hostile mobs.",
+          "answer": "Iron Golem",
+          "acceptable": [
+            "An Iron Golem"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mined underground as a glowing crimson dust, this power-carrying mineral acts like wiring for pistons, lamps, and secret doors.",
+          "answer": "Redstone",
+          "acceptable": [
+            "Redstone dust"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Defeating this soaring boss in the End dimension leaves behind a one-of-a-kind egg atop the exit portal and triggers the scrolling End Poem.",
+          "answer": "The Ender Dragon",
+          "acceptable": [
+            "Ender Dragon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Found inside floating End Ships near End Cities, these rare beetle-inspired wings let players glide across the sky—and boost using fireworks.",
+          "answer": "Elytra",
+          "acceptable": [
+            "An elytra",
+            "Elytras"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MODERN VIDEO GAMES",
+      "tier": 1,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Launched in 2006, this massive online platform lets players build and share millions of virtual worlds and spend a currency called Robux.",
+          "answer": "Roblox",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Crewmates fix spaceship wiring and slam the Emergency Meeting button to vote out a sabotaging Impostor in this hit social-deduction game.",
+          "answer": "Among Us",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Psyonix's wildly popular 2015 esports staple mixes arcade soccer with boosted stunt driving using giant rocket-powered cars.",
+          "answer": "Rocket League",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this colorful Nintendo shooter series, squid-like kids called Inklings race to cover more arena turf in neon paint than the other team.",
+          "answer": "Splatoon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Players solve mind-bending Aperture Science rooms with a wormhole-making gun—watched by witty AI GLaDOS—in this beloved 2007 Valve puzzle game.",
+          "answer": "Portal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Launched by King in 2012, this blockbuster match-three mobile game challenges players to clear boards with striped sweets and color bombs.",
+          "answer": "Candy Crush Saga",
+          "acceptable": [
+            "Candy Crush"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Brightly colored, jelly-bean-shaped contestants tumble across giant obstacle courses chasing a golden crown in this bouncy 2020 battle royale.",
+          "answer": "Fall Guys",
+          "acceptable": [
+            "Fall Guys: Ultimate Knockout"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Armed with glowing red and blue blades in virtual reality, players slice incoming colored blocks right on the rhythm in this hit VR music game.",
+          "answer": "Beat Saber",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Hand-drawn to echo 1930s rubber-hose cartoons, this challenging 2017 run-and-gun game takes players across jazzy Inkwell Isle to face towering bosses.",
+          "answer": "Cuphead",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Made by the tiny Adelaide studio Team Cherry, this atmospheric 2017 indie game sends a silent bug beneath Dirtmouth into the ruined kingdom of Hallownest.",
+          "answer": "Hollow Knight",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "GAME WORLDS",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Players race karts and throw shells in this Nintendo series.",
+          "answer": "Mario Kart",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This blue hedgehog runs at supersonic speed for Sega.",
+          "answer": "Sonic",
+          "acceptable": [
+            "Sonic the Hedgehog"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this farming game you inherit your grandfather's run-down plot in Stardew Valley.",
+          "answer": "Stardew Valley",
+          "acceptable": [
+            "Stardew"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Nintendo series has villagers, a raccoon landlord, and a mounting debt.",
+          "answer": "Animal Crossing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Released in 1985, this arcade puzzle of falling blocks came out of the Soviet Union.",
+          "answer": "Tetris",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Floating brick blocks, green warp pipes, and polka-dot-capped Toad citizens fill this whimsical realm ruled by Princess Peach.",
+          "answer": "The Mushroom Kingdom",
+          "acceptable": [
+            "Mushroom Kingdom"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Trainers leave Pallet Town to earn eight gym badges across this original Pokémon region modeled on the area around Tokyo.",
+          "answer": "Kanto",
+          "acceptable": [
+            "Kanto region",
+            "The Kanto region"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Checkerboard dirt cliffs, swaying palm trees, and giant loop-de-loops define this tropical opening stage from the first Sega Sonic game.",
+          "answer": "Green Hill Zone",
+          "acceptable": [
+            "Green Hill"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Containing provinces like Skyrim, Morrowind, and Cyrodiil, this sprawling continent is the main setting of Bethesda's 'Elder Scrolls' series.",
+          "answer": "Tamriel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ringed by eight massive Mako reactors, this circular, two-tiered industrial metropolis is the iconic opening city of 'Final Fantasy VII'.",
+          "answer": "Midgar",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "NINTENDO CLASSICS",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Mario's taller, green-capped younger brother hunts ghosts in 'Luigi's Mansion'.",
+          "answer": "Luigi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This round pink Nintendo hero inhales enemies to copy their powers.",
+          "answer": "Kirby",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.",
+          "answer": "Donkey Kong",
+          "acceptable": [
+            "DK"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.",
+          "answer": "Super Smash Bros.",
+          "acceptable": [
+            "Smash Bros",
+            "Super Smash Brothers",
+            "Smash"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.",
+          "answer": "Metroid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This cheerful green dinosaur uses a sticky tongue to gulp enemies, flutter-jumps in his own adventures, and debuted carrying Mario across Dinosaur Land.",
+          "answer": "Yoshi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched in March 2017, this hybrid console docks beside your TV or plays on the go with detachable Joy-Con controllers.",
+          "answer": "Nintendo Switch",
+          "acceptable": [
+            "The Nintendo Switch",
+            "Switch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ace pilot Fox McCloud leads Falco, Peppy, and Slippy aboard Arwing jets across the Lylat System in this classic Nintendo rail-shooter series.",
+          "answer": "Star Fox",
+          "acceptable": [
+            "Starfox"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Displaying stereoscopic 3D graphics solely in harsh red and black LEDs, this notorious 1995 tabletop system was discontinued in Japan after just five months.",
+          "answer": "Virtual Boy",
+          "acceptable": [
+            "The Virtual Boy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded in Kyoto in 1889, Nintendo spent its earliest decades crafting these traditional Japanese playing cards whose name translates to 'flower cards'.",
+          "answer": "Hanafuda",
+          "acceptable": [
+            "Hanafuda cards"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "VIDEO GAMES",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This mustachioed Nintendo plumber keeps rescuing Princess Peach.",
+          "answer": "Mario",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this block-building game you mine, craft, and try not to meet a creeper.",
+          "answer": "Minecraft",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pikachu and Charizard come from this Nintendo franchise about catching creatures.",
+          "answer": "Pokémon",
+          "acceptable": [
+            "Pokemon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This green-clad hero of Hyrule carries the Master Sword against Ganon.",
+          "answer": "Link",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A hundred players drop onto an island and build ramps in this battle royale.",
+          "answer": "Fortnite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this pioneering 1972 table-tennis arcade hit, two simple paddles volley a square ball across a black screen.",
+          "answer": "Pong",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shopkeepers, quest-givers, and townsfolk controlled by the computer rather than a gamer are known by this three-letter acronym.",
+          "answer": "NPC",
+          "acceptable": [
+            "Non-player character",
+            "An NPC",
+            "Non-playable character"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First released in February 2000, this life-simulation franchise lets players build homes, pick careers, and guide virtual people speaking Simlish.",
+          "answer": "The Sims",
+          "acceptable": [
+            "Sims"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Blending the names of two classic exploration series, this genre locks interconnected maps behind abilities like double-jumps and grappling hooks.",
+          "answer": "Metroidvania",
+          "acceptable": [
+            "Metroidvanias"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after a cartoon predator who hangs in midair before plummeting, this brief grace window lets platformer players still jump for a few frames after leaving a ledge.",
+          "answer": "Coyote time",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

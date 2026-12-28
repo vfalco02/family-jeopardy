@@ -1,0 +1,98 @@
+{
+  "categories": [
+    {
+      "title": "MYTHIC CREATURES",
+      "tier": 2,
+      "topic": "myth",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This white horse with a single spiral horn appears across European legend.",
+          "answer": "A unicorn",
+          "acceptable": [
+            "Unicorn"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This bird bursts into flame and is reborn from its own ashes.",
+          "answer": "A phoenix",
+          "acceptable": [
+            "Phoenix"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Greek myth's snake-haired Medusa was one of these three sisters.",
+          "answer": "The Gorgons",
+          "acceptable": [
+            "Gorgons",
+            "Gorgon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This creature has the head and wings of an eagle and the body of a lion.",
+          "answer": "A griffin",
+          "acceptable": [
+            "Griffin",
+            "Gryphon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Half horse and half human, these beings tutored Greek heroes.",
+          "answer": "Centaurs",
+          "acceptable": [
+            "Centaur"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Greek myth, this snow-white winged horse struck his hoof on Mount Helicon to spark the spring Hippocrene and later carried Bellerophon through the skies.",
+          "answer": "Pegasus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Described in ancient Greek legend as breathing fire, this hybrid monster combined a lion's head, a goat's head rising from its back, and a serpent for a tail.",
+          "answer": "The Chimera",
+          "acceptable": [
+            "Chimera",
+            "A chimera"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Medieval European bestiaries hailed this dreaded reptile as the 'king of serpents,' claiming it hatched from a rooster's egg and could slay with a single glance.",
+          "answer": "A basilisk",
+          "acceptable": [
+            "Basilisk",
+            "The basilisk"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Scottish, Irish, and Faroese folklore, these gentle shapeshifters swim the oceans as seals before shedding their glossy pelts to walk on land as humans.",
+          "answer": "Selkies",
+          "acceptable": [
+            "Selkie",
+            "A selkie",
+            "The selkies"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Persia's epic Shahnameh, this gigantic, wise bird had watched the world's destruction three times over and raised the abandoned baby Zal in her mountain nest.",
+          "answer": "The Simurgh",
+          "acceptable": [
+            "Simurgh",
+            "Simorgh"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -1,0 +1,398 @@
+{
+  "categories": [
+    {
+      "title": "BROADWAY BOUND",
+      "tier": 1,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Long before Dorothy lands in Oz, green-skinned Elphaba and bubbly Glinda room together at Shiz University in this hit musical.",
+          "answer": "Wicked",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Lin-Manuel Miranda blended hip-hop, R&B, and show tunes to dramatize the life of the 'ten-dollar Founding Father' in this 2015 sensation.",
+          "answer": "Hamilton",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When its chandelier finally came down for good on April 16, 2023, this Andrew Lloyd Webber hit closed after a record 13,981 Broadway performances.",
+          "answer": "The Phantom of the Opera",
+          "acceptable": [
+            "Phantom of the Opera"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Leonard Bernstein and Stephen Sondheim shifted Shakespeare's 'Romeo and Juliet' to 1950s Manhattan with rival gangs called the Jets and the Sharks in this musical.",
+          "answer": "West Side Story",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Anaïs Mitchell became the first woman to solo-write the book, music, and lyrics for a Best Musical Tony winner with this 2019 folk-jazz retelling of Orpheus and Eurydice.",
+          "answer": "Hadestown",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Packing classics like 'Do-Re-Mi' and 'My Favorite Things,' this Rodgers and Hammerstein favorite puts an Austrian governess in charge of seven singing von Trapp kids.",
+          "answer": "The Sound of Music",
+          "acceptable": [
+            "Sound of Music"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adapted from Victor Hugo's sprawling French novel, this sweeping sung-through blockbuster traces former convict Jean Valjean across decades in France.",
+          "answer": "Les Misérables",
+          "acceptable": [
+            "Les Mis",
+            "Les Miserables"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set in 1962 Baltimore, this exuberant 2003 Tony Best Musical winner follows dance-loving teen Tracy Turnblad onto 'The Corny Collins Show' as she fights to integrate it.",
+          "answer": "Hairspray",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stephen Sondheim and James Lapine tangle Cinderella, Little Red Riding Hood, Jack, and Rapunzel into a childless baker's quest in this witty 1987 musical.",
+          "answer": "Into the Woods",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Inspired by Georges Seurat's pointillist painting of a Sunday afternoon by the Seine, this Stephen Sondheim and James Lapine masterpiece won the 1985 Pulitzer Prize for Drama.",
+          "answer": "Sunday in the Park with George",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CHART-TOPPING HITS",
+      "tier": 1,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Pharrell Williams scored an upbeat Oscar-nominated smash for 'Despicable Me 2' with this sunny, clap-along 2013 anthem.",
+          "answer": "Happy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Lil Nas X recruited Billy Ray Cyrus on a country-rap remix of this viral hit that topped the Billboard Hot 100 for a record 19 weeks in 2019.",
+          "answer": "Old Town Road",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Weeknd's pulsing '80s-synth jam from 2019 became the first song ever to spend 90 weeks on the Billboard Hot 100.",
+          "answer": "Blinding Lights",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A 16-year-old Lorde won Grammy Song of the Year and ruled the Hot 100 for nine straight weeks with this minimalist 2013 debut single.",
+          "answer": "Royals",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Taking a record-breaking 59 weeks to climb to No. 1 on the Hot 100 in 2022, this dreamy Glass Animals hit briefly held the chart's longest-run mark at 91 weeks.",
+          "answer": "Heat Waves",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mark Ronson tapped Bruno Mars to front this brassy throwback groove that ruled the Billboard Hot 100 for 14 consecutive weeks in 2015.",
+          "answer": "Uptown Funk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "André 3000 urged listeners to 'shake it like a Polaroid picture' on this infectious Outkast smash that spent nine weeks atop the Hot 100 starting in late 2003.",
+          "answer": "Hey Ya!",
+          "acceptable": [
+            "Hey Ya"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Guitarist Carlos Santana teamed with Matchbox Twenty singer Rob Thomas on this sizzling 1999 Latin-rock hit that topped the Hot 100 for 12 weeks.",
+          "answer": "Smooth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Weaving Luiz Bonfá's guitar piece 'Seville' with a xylophone motif echoing 'Baa, Baa, Black Sheep,' Gotye and Kimbra topped the Hot 100 for eight weeks in 2012 with this breakup anthem.",
+          "answer": "Somebody That I Used to Know",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Holding the Billboard Hot 100 longevity record at 16 consecutive weeks for over two decades, this heartfelt 1995-96 duet paired Mariah Carey with Boyz II Men.",
+          "answer": "One Sweet Day",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MUSICAL NOTES",
+      "tier": 2,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A standard piano has 88 of these, black and white.",
+          "answer": "Keys",
+          "acceptable": [
+            "Key"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This deaf German composer wrote nine symphonies, including the Ninth with its 'Ode to Joy'.",
+          "answer": "Beethoven",
+          "acceptable": [
+            "Ludwig van Beethoven"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A standard orchestra is led by this person holding a baton.",
+          "answer": "The conductor",
+          "acceptable": [
+            "Conductor"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This four-piece band from Liverpool recorded 'Hey Jude' and 'Let It Be'.",
+          "answer": "The Beatles",
+          "acceptable": [
+            "Beatles"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Italian word on sheet music tells a player to perform very quietly.",
+          "answer": "Pianissimo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A song or instrumental piece written to be performed by exactly two musicians goes by this name.",
+          "answer": "A duet",
+          "acceptable": [
+            "Duet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Musicians switch on this ticking, pyramid-shaped or digital gadget to hold a rock-steady beat while practicing.",
+          "answer": "A metronome",
+          "acceptable": [
+            "Metronome"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shaped like an ornate letter G curling around the second line from the bottom, this clef marks higher-pitched notes on a musical staff.",
+          "answer": "The treble clef",
+          "acceptable": [
+            "Treble clef",
+            "G clef",
+            "The G clef"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Resembling a dot tucked beneath a curved arc like a watchful eye, this Italian symbol instructs players to hold a note longer than its written value.",
+          "answer": "A fermata",
+          "acceptable": [
+            "Fermata"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the Italian word for 'stolen,' this expressive technique lets a performer subtly stretch and speed up the phrasing around the underlying pulse.",
+          "answer": "Rubato",
+          "acceptable": [
+            "Tempo rubato"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "POP MUSIC ICONS",
+      "tier": 2,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Fans known as Swifties packed stadiums worldwide for her record-breaking Eras Tour.",
+          "answer": "Taylor Swift",
+          "acceptable": [
+            "Swift"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the King of Pop, he popularized the moonwalk and released 'Thriller'.",
+          "answer": "Michael Jackson",
+          "acceptable": [
+            "Jackson"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as the King of Rock and Roll, he made Graceland famous and recorded 'Jailhouse Rock'.",
+          "answer": "Elvis Presley",
+          "acceptable": [
+            "Elvis"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This superstar singer from Houston rose to fame in Destiny's Child before releasing 'Lemonade'.",
+          "answer": "Beyoncé",
+          "acceptable": [
+            "Beyonce"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Swedish quartet won Eurovision in 1974 and recorded 'Dancing Queen' and 'Mamma Mia'.",
+          "answer": "ABBA",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After dominating radio with 'Umbrella' and 'Diamonds,' this Barbadian superstar headlined the 2023 Super Bowl Halftime Show and built the Fenty Beauty empire.",
+          "answer": "Rihanna",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Showcasing a four-octave range and a half-mic-stand strut on 'Bohemian Rhapsody,' this Zanzibar-born Queen frontman famously stole the show at Live Aid in 1985.",
+          "answer": "Freddie Mercury",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Credited with playing 27 instruments on his 1978 debut 'For You,' this fiercely prolific Minneapolis visionary later won an Oscar for 'Purple Rain.'",
+          "answer": "Prince",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Partnering with producer Timbaland on futuristic tracks like 'Work It' and 'Get Ur Freak On,' this Virginia trailblazer became the first female rapper inducted into the Rock and Roll Hall of Fame in 2023.",
+          "answer": "Missy Elliott",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After fronting Iceland's alt-rock band The Sugarcubes, this avant-garde art-pop visionary wore a famous swan dress to the 2001 Oscars and starred in 'Dancer in the Dark.'",
+          "answer": "Björk",
+          "acceptable": [
+            "Bjork"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ROCK & HIP-HOP FIRSTS",
+      "tier": 2,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Held on Max Yasgur's dairy farm in Bethel, New York in August 1969, this three-day music festival drew roughly 400,000 fans to see Jimi Hendrix and Santana.",
+          "answer": "Woodstock",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built over the groove of Chic's 'Good Times,' this trio's 1979 track 'Rapper's Delight' became the first hip-hop single to enter the Billboard Top 40.",
+          "answer": "The Sugarhill Gang",
+          "acceptable": [
+            "Sugarhill Gang"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "On August 11, 1973, this 'Father of Hip-Hop' debuted his break-looping 'merry-go-round' turntable technique at a party on Sedgwick Avenue in the Bronx.",
+          "answer": "DJ Kool Herc",
+          "acceptable": [
+            "Kool Herc",
+            "Clive Campbell"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "With his 2017 album 'DAMN.,' this Compton rapper made history in 2018 by winning the first Pulitzer Prize for Music outside classical or jazz.",
+          "answer": "Kendrick Lamar",
+          "acceptable": [
+            "Lamar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hailed as the 'Godmother of Rock and Roll,' this gospel singer tore up 1940s stages on electric guitar and directly inspired Chuck Berry, Elvis, and Little Richard.",
+          "answer": "Sister Rosetta Tharpe",
+          "acceptable": [
+            "Rosetta Tharpe"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Launching at 12:01 a.m. on August 1, 1981, this cable channel kicked off the 24-hour music video era by airing The Buggles' 'Video Killed the Radio Star.'",
+          "answer": "MTV",
+          "acceptable": [
+            "Music Television"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Scoring hip-hop's first multi-platinum album ('Raising Hell') and first Rolling Stone cover in 1986, this Queens trio bridged rap and rock alongside Aerosmith on 'Walk This Way.'",
+          "answer": "Run-DMC",
+          "acceptable": [
+            "Run-D.M.C.",
+            "Run DMC"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At the 41st Grammys in 1999, this Fugees alum took home five trophies—and her solo debut became the very first hip-hop album to win Album of the Year.",
+          "answer": "Lauryn Hill",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cut in Memphis in 1951 by Jackie Brenston and Ike Turner's Kings of Rhythm with a torn speaker cone adding gritty fuzz, this tribute to an Oldsmobile is widely hailed as the first rock and roll record.",
+          "answer": "Rocket 88",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Released by Grandmaster Flash and the Furious Five in 1982, this groundbreaking track became the first hip-hop recording added to the Library of Congress's National Recording Registry in 2002.",
+          "answer": "The Message",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

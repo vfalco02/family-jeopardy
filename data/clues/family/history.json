@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "title": "PIRATE SEAS",
+      "tier": 1,
+      "topic": "history",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Pirates flew this black flag with a skull and crossbones.",
+          "answer": "The Jolly Roger",
+          "acceptable": [
+            "Jolly Roger"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "An X on this kind of document marks buried treasure.",
+          "answer": "A map",
+          "acceptable": [
+            "Map",
+            "Treasure map"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This pirate captain with a famously dark beard terrorized the Caribbean.",
+          "answer": "Blackbeard",
+          "acceptable": [
+            "Edward Teach"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The lookout on a ship watched from this basket high on the mast.",
+          "answer": "The crow's nest",
+          "acceptable": [
+            "Crow's nest"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Robert Louis Stevenson's pirate novel about Jim Hawkins goes by this name.",
+          "answer": "Treasure Island",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A classic pirate costume staple, this cloth covering over one eye may actually have helped real sailors keep one eye adapted to dark cabins belowdecks.",
+          "answer": "An eyepatch",
+          "acceptable": [
+            "Eyepatch",
+            "Eye patch",
+            "An eye patch"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Using a magnetized needle that swings toward north, this handheld navigation tool kept ships on course across featureless open seas.",
+          "answer": "A compass",
+          "acceptable": [
+            "Compass"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spanish silver coins valued at eight reales were often sliced into wedge-shaped bits to make change, inspiring this famous pirate-treasure nickname.",
+          "answer": "Pieces of eight",
+          "acceptable": [
+            "Piece of eight"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sailing under a government permit called a letter of marque, this kind of \"legal pirate\" was authorized to raid enemy merchant ships during wartime.",
+          "answer": "A privateer",
+          "acceptable": [
+            "Privateer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Notorious in the 1600s as the \"wickedest city on Earth,\" this bustling Jamaican pirate hub largely slipped underwater during a catastrophic 1692 earthquake.",
+          "answer": "Port Royal",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

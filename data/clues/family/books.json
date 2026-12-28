@@ -1,0 +1,401 @@
+{
+  "categories": [
+    {
+      "title": "FAIRY TALES",
+      "tier": 1,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Leaving a glass slipper behind at the royal ball leads a prince right to her.",
+          "answer": "Cinderella",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Locked in a tall tower, she lets down her impossibly long hair so visitors can climb up.",
+          "answer": "Rapunzel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This wooden puppet's nose grows longer every time he tells a lie.",
+          "answer": "Pinocchio",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This tiny trickster spins straw into gold in exchange for a miller's daughter's firstborn child.",
+          "answer": "Rumpelstiltskin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "These two German brothers collected and published 'Hansel and Gretel' and 'Sleeping Beauty'.",
+          "answer": "The Brothers Grimm",
+          "acceptable": [
+            "Brothers Grimm",
+            "Grimm",
+            "Grimm brothers"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After biting a poisoned apple offered by a disguised queen, this fairest princess sleeps inside a glass coffin until awakened.",
+          "answer": "Snow White",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Wearing a bright crimson cloak on the way to Grandmother's house, she asks why her visitor has such big teeth.",
+          "answer": "Little Red Riding Hood",
+          "acceptable": [
+            "Red Riding Hood"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In this classic fable, two careless brothers build flimsy straw and stick homes while the third relies on sturdy bricks to outsmart a hungry wolf.",
+          "answer": "The Three Little Pigs",
+          "acceptable": [
+            "Three Little Pigs"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After tasting three bowls of porridge and testing three chairs, this curious intruder falls fast asleep inside Baby Bear's bed.",
+          "answer": "Goldilocks",
+          "acceptable": [
+            "Goldilocks and the Three Bears"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 19th-century Danish storyteller penned original fairy tales including 'The Ugly Duckling' and 'The Emperor's New Clothes'.",
+          "answer": "Hans Christian Andersen",
+          "acceptable": [
+            "Andersen"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To prove she is true royalty, a rain-soaked visitor endures a sleepless night atop twenty mattresses concealing one tiny legume in this tale.",
+          "answer": "The Princess and the Pea",
+          "acceptable": [
+            "Princess and the Pea"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After charming rats out of Hamelin with his music, this colorful flute player leads the town's children away when officials break their promise to pay.",
+          "answer": "The Pied Piper",
+          "acceptable": [
+            "Pied Piper",
+            "The Pied Piper of Hamelin",
+            "Pied Piper of Hamelin"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This 17th-century French writer published 'Tales of Mother Goose' in 1697, bringing readers 'Puss in Boots' and Cinderella's glass slipper.",
+          "answer": "Charles Perrault",
+          "acceptable": [
+            "Perrault"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Slavic folklore, this sharp-toothed forest witch soars through the woods in a mortar and dwells in a hut perched on chicken legs.",
+          "answer": "Baba Yaga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Never actually reaching their intended city, a donkey, dog, cat, and rooster scare robbers from a forest cottage by stacking atop one another in this Grimm tale.",
+          "answer": "The Bremen Town Musicians",
+          "acceptable": [
+            "Bremen Town Musicians",
+            "Town Musicians of Bremen"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HOGWARTS 101",
+      "tier": 1,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This hat sorts new students into their houses.",
+          "answer": "The Sorting Hat",
+          "acceptable": [
+            "Sorting Hat"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Harry's two best friends are Ron Weasley and this clever witch.",
+          "answer": "Hermione Granger",
+          "acceptable": [
+            "Hermione"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Players chase the golden snitch in this airborne sport.",
+          "answer": "Quidditch",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This kindly bearded wizard is headmaster for most of the series.",
+          "answer": "Albus Dumbledore",
+          "acceptable": [
+            "Dumbledore"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A witch or wizard's shape-shifting protector against Dementors is called this.",
+          "answer": "A Patronus",
+          "acceptable": [
+            "Patronus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Hagrid buys this snowy owl in Diagon Alley as Harry Potter's eleventh birthday present.",
+          "answer": "Hedwig",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Decorated in scarlet and gold with a lion emblem, this Hogwarts house prizes bravery, daring, and chivalry.",
+          "answer": "Gryffindor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This warm-hearted half-giant serves as Hogwarts' Keeper of Keys and Grounds before also teaching Care of Magical Creatures.",
+          "answer": "Rubeus Hagrid",
+          "acceptable": [
+            "Hagrid"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This loyal house-elf wins his freedom from the Malfoy family after Harry slips a sock inside a diary that Lucius Malfoy tosses right to him.",
+          "answer": "Dobby",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Students warm up with foaming mugs of this sweet, butterscotch-flavored drink at the Three Broomsticks pub in Hogsmeade.",
+          "answer": "Butterbeer",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Passed from the Weasley twins to Harry, this charmed parchment exposes every Hogwarts hallway and moving footprint once you 'solemnly swear' you're up to no good.",
+          "answer": "The Marauder's Map",
+          "acceptable": [
+            "Marauder's Map",
+            "Marauders Map"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also nicknamed Liquid Luck, this molten-gold potion grants extraordinary fortune for a stretch—and Harry wins a tiny vial from Professor Slughorn.",
+          "answer": "Felix Felicis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Kept inside Dumbledore's office, this shallow stone basin lets witches and wizards siphon off memories and step right inside them to watch the past.",
+          "answer": "The Pensieve",
+          "acceptable": [
+            "Pensieve"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Arriving in a powder-blue carriage pulled by giant winged horses, Madame Maxime leads students from this French wizarding academy to the Triwizard Tournament.",
+          "answer": "Beauxbatons",
+          "acceptable": [
+            "Beauxbatons Academy",
+            "Beauxbatons Academy of Magic"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On Dobby's tip in the novels, Harry swallows this slimy aquatic plant to sprout gills and webbed limbs during the Triwizard Tournament's second task.",
+          "answer": "Gillyweed",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "STORYBOOK HEROES",
+      "tier": 1,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This honey-loving bear lives in the Hundred Acre Wood with Piglet and Tigger.",
+          "answer": "Winnie-the-Pooh",
+          "acceptable": [
+            "Winnie the Pooh",
+            "Pooh"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This boy who refuses to grow up flies to Neverland alongside Tinker Bell.",
+          "answer": "Peter Pan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Roald Dahl created this brilliant young bookworm who discovers she can move objects with her mind.",
+          "answer": "Matilda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Four siblings step through an old wardrobe into a snowy magical kingdom in this C.S. Lewis series.",
+          "answer": "The Chronicles of Narnia",
+          "acceptable": [
+            "Narnia",
+            "The Lion, the Witch and the Wardrobe"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This sharp Victorian detective lives at 221B Baker Street with his partner Dr. Watson.",
+          "answer": "Sherlock Holmes",
+          "acceptable": [
+            "Holmes"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Brought to the big city by the Man with the Yellow Hat, this famously mischievous, tailless little monkey can't resist peeking into everything.",
+          "answer": "Curious George",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Disobeying his mother's strict warning, this blue-jacketed bunny slips into Mr. McGregor's garden to nibble lettuces, French beans, and radishes in Beatrix Potter's 1902 classic.",
+          "answer": "Peter Rabbit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Astrid Lindgren created this freckled girl in mismatched stockings who is strong enough to lift a horse and shares Villa Villekulla with her monkey, Mr. Nilsson.",
+          "answer": "Pippi Longstocking",
+          "acceptable": [
+            "Pippi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sent to Green Gables by mistake when Matthew and Marilla Cuthbert asked for a farm boy, this imaginative redhead wins over Avonlea on Prince Edward Island.",
+          "answer": "Anne Shirley",
+          "acceptable": [
+            "Anne of Green Gables",
+            "Anne"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Eleven-year-old Harriet M. Welsch fills secret composition notebooks with blunt observations of her Manhattan classmates in this classic 1964 Louise Fitzhugh novel.",
+          "answer": "Harriet the Spy",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "YOUNG ADULT SHELF",
+      "tier": 1,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Jeff Kinney's illustrated hit series follows middle-schooler Greg Heffley surviving cafeteria drama, the Cheese Touch, and chaotic family trips.",
+          "answer": "Diary of a Wimpy Kid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In R.J. Palacio's uplifting bestseller, fifth-grader Auggie Pullman enters a mainstream school for the first time and inspires classmates to 'choose kind.'",
+          "answer": "Wonder",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Wrongly accused of stealing sneakers, Stanley Yelnats must dig one five-foot-deep trench every day at Camp Green Lake in this Louis Sachar novel.",
+          "answer": "Holes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At age twelve, Jonas is chosen as the Receiver of Memory in a seemingly perfect, colorless society in this Lois Lowry dystopian novel.",
+          "answer": "The Giver",
+          "acceptable": [
+            "Giver"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "S.E. Hinton was still a teenager when she wrote this 1967 novel following Ponyboy Curtis and the Greasers' rivalry with the wealthy Socs.",
+          "answer": "The Outsiders",
+          "acceptable": [
+            "Outsiders"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Veronica Roth's dystopian Chicago, teenagers take an aptitude test before choosing among five factions—Abnegation, Amity, Candor, Dauntless, and Erudite.",
+          "answer": "Divergent",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After a small plane crashes in the Canadian wilderness, thirteen-year-old Brian Robeson survives with little more than his grit and this title tool by Gary Paulsen.",
+          "answer": "Hatchet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Guided across the cosmos by Mrs. Whatsit, Mrs. Who, and Mrs. Which, Meg Murry journeys to save her missing father in Madeleine L'Engle's 1962 sci-fi classic.",
+          "answer": "A Wrinkle in Time",
+          "acceptable": [
+            "Wrinkle in Time"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as 'Northern Lights' in the U.K., Philip Pullman's fantasy follows Lyra Belacqua heading far north with her daemon Pantalaimon and an armored bear.",
+          "answer": "The Golden Compass",
+          "acceptable": [
+            "Golden Compass"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Winner of the 1979 Newbery Medal, this Ellen Raskin puzzle mystery gathers sixteen heirs living in Sunset Towers to compete for a $200 million fortune.",
+          "answer": "The Westing Game",
+          "acceptable": [
+            "Westing Game"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

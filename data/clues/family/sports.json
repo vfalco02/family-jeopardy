@@ -1,0 +1,213 @@
+{
+  "categories": [
+    {
+      "title": "SPORTS BALL",
+      "tier": 1,
+      "topic": "sports",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "You score in this sport by putting a ball through a hoop ten feet off the floor.",
+          "answer": "Basketball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A hat trick means scoring three of these in one game of hockey or soccer.",
+          "answer": "Goals",
+          "acceptable": [
+            "Goal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Held every four years, these games use a logo of five interlocking rings.",
+          "answer": "The Olympics",
+          "acceptable": [
+            "Olympics",
+            "The Olympic Games"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In baseball, three strikes gives the batter one of these.",
+          "answer": "A strikeout",
+          "acceptable": [
+            "Strikeout"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Every four years this tournament crowns the champion nation of soccer.",
+          "answer": "The World Cup",
+          "acceptable": [
+            "World Cup"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Knocking down all ten pins with your very first roll earns a strike in this classic alley sport.",
+          "answer": "Bowling",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A soccer referee flashes this brightly colored rectangle to eject a player for a serious foul.",
+          "answer": "Red card",
+          "acceptable": [
+            "A red card"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for its California inventor, this hefty rink machine shaves, sweeps, and floods the ice between hockey periods.",
+          "answer": "Zamboni",
+          "acceptable": [
+            "Zamboni machine",
+            "Ice resurfacer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A basketball player who posts at least ten in three stat categories—such as points, rebounds, and assists—achieves this standout line.",
+          "answer": "Triple-double",
+          "acceptable": [
+            "A triple-double",
+            "Triple double"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In rugby union, eight forwards from each team bind together heads-down and shove for possession in this packed restart.",
+          "answer": "Scrum",
+          "acceptable": [
+            "A scrum",
+            "Scrummage"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "THE SPORTING LIFE",
+      "tier": 2,
+      "topic": "sports",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This sport is played on ice with sticks and a puck.",
+          "answer": "Hockey",
+          "acceptable": [
+            "Ice hockey"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A score of zero in tennis goes by this word.",
+          "answer": "Love",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In American football, crossing into the end zone is worth this many points.",
+          "answer": "Six",
+          "acceptable": [
+            "6"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This basketball player wore number 23 and won six championships in Chicago.",
+          "answer": "Michael Jordan",
+          "acceptable": [
+            "Jordan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This term for one under par in golf is named after a bird.",
+          "answer": "Birdie",
+          "acceptable": [
+            "A birdie"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Players try to sink a dimpled ball into 18 numbered cups using clubs and as few strokes as possible in this sport.",
+          "answer": "Golf",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Competitors draw a curved bow and fire fletched arrows toward concentric colored rings in this ancient target sport.",
+          "answer": "Archery",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hockey players whistled for tripping or hooking must serve two or five minutes inside this cramped glass enclosure nicknamed the 'sin bin.'",
+          "answer": "Penalty box",
+          "acceptable": [
+            "The penalty box"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Athletes wielding a foil, épée, or sabre duel along a narrow strip called a piste in this fast-footed Olympic combat sport.",
+          "answer": "Fencing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Testing three endurance skills back to back without a break, this race combines swimming, cycling, and running.",
+          "answer": "Triathlon",
+          "acceptable": [
+            "A triathlon"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Open-wheel drivers race at over 200 mph on circuits like Monaco, Silverstone, and Suzuka in this premier international auto-racing series.",
+          "answer": "Formula One",
+          "acceptable": [
+            "Formula 1",
+            "F1"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Inside a raised clay ring called a dohyo, wrestlers known as rikishi try to force rivals out of bounds or to the ground in this centuries-old Japanese sport.",
+          "answer": "Sumo",
+          "acceptable": [
+            "Sumo wrestling"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Played inside a three-walled court called a fronton, this blistering Basque game uses a curved wicker basket to sling a hard ball past 150 mph.",
+          "answer": "Jai alai",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Completing horse racing's 1973 Triple Crown, this legendary chestnut colt stormed the Belmont Stakes to win by an astonishing 31 lengths.",
+          "answer": "Secretariat",
+          "acceptable": [
+            "Big Red"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the Scottish Highland Games, competitors flip a heavy tapered tree trunk 16 to 20 feet long end over end, aiming for a '12 o'clock' landing rather than distance.",
+          "answer": "Caber toss",
+          "acceptable": [
+            "The caber toss",
+            "Tossing the caber"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

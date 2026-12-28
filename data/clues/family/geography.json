@@ -1,0 +1,355 @@
+{
+  "categories": [
+    {
+      "title": "AROUND THE WORLD",
+      "tier": 1,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Kangaroos and koalas live in the wild only on this country-sized continent.",
+          "answer": "Australia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This South American river shares its name with the rainforest around it.",
+          "answer": "The Amazon",
+          "acceptable": [
+            "Amazon",
+            "Amazon River"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mount Everest sits on the border of China and this country.",
+          "answer": "Nepal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stretching across northern Africa, it is the largest hot desert on Earth.",
+          "answer": "The Sahara",
+          "acceptable": [
+            "Sahara",
+            "Sahara Desert"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Made of more than 17,000 islands, this country has its capital at Jakarta.",
+          "answer": "Indonesia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This European country is home to the Eiffel Tower, the Louvre, and the Arc de Triomphe.",
+          "answer": "France",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tacos, mariachi music, and the ancient city of Chichén Itzá all hail from this country just south of the U.S.",
+          "answer": "Mexico",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nearly all of this North African country's population lives along the fertile valley and delta of the Nile River.",
+          "answer": "Egypt",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sitting more than 1,400 feet below sea level between Jordan and Israel, this super-salty lake makes swimmers float effortlessly.",
+          "answer": "The Dead Sea",
+          "acceptable": [
+            "Dead Sea"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sitting right on the Mid-Atlantic Ridge, this volcanic Nordic island nation generates virtually all of its electricity from geothermal and hydroelectric power.",
+          "answer": "Iceland",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "FLAGS OF THE WORLD",
+      "tier": 1,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This country's flag shows a red maple leaf between two red bands.",
+          "answer": "Canada",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A red circle on a white field is the flag of this Asian country.",
+          "answer": "Japan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This country's flag has 50 stars for its states.",
+          "answer": "The United States",
+          "acceptable": [
+            "United States",
+            "USA",
+            "America"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Green, white and orange stripes make the flag of this island nation west of Britain.",
+          "answer": "Ireland",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The Union Jack and four red stars of the Southern Cross make up this Pacific nation's flag.",
+          "answer": "New Zealand",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the Union Jack, this country's flag combines the crosses of St. George, St. Andrew, and St. Patrick.",
+          "answer": "The United Kingdom",
+          "acceptable": [
+            "United Kingdom",
+            "UK",
+            "Britain",
+            "Great Britain"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its white flag centers on a red-and-blue circle surrounded by four black sets of bars called trigrams.",
+          "answer": "South Korea",
+          "acceptable": [
+            "Republic of Korea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Along with Vatican City, this Alpine nation is one of only two sovereign countries whose national flag is a perfect square.",
+          "answer": "Switzerland",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Adopted in 1994, this nation's bold flag uses a green Y-shape alongside black, gold, red, white, and blue — six colors in all.",
+          "answer": "South Africa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Divided diagonally into yellow and orange, this Himalayan kingdom's flag features Druk, a white dragon clutching jewels in its claws.",
+          "answer": "Bhutan",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MAP OF THE U.S.A.",
+      "tier": 1,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This sunny state at the far southeast is shaped like a long peninsula.",
+          "answer": "Florida",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The Statue of Liberty stands in the harbor of this city.",
+          "answer": "New York City",
+          "acceptable": [
+            "New York"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This state is the largest by area and was bought from Russia in 1867.",
+          "answer": "Alaska",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This mile-deep canyon in Arizona was carved by the Colorado River.",
+          "answer": "The Grand Canyon",
+          "acceptable": [
+            "Grand Canyon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Four presidents' faces are carved into this South Dakota mountain.",
+          "answer": "Mount Rushmore",
+          "acceptable": [
+            "Rushmore"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the Lone Star State, it is the second-largest U.S. state by both area and population.",
+          "answer": "Texas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This West Coast state holds more people than any other and is home to Hollywood and Silicon Valley.",
+          "answer": "California",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bordering Minnesota, Wisconsin, and Michigan, this is the largest of the five Great Lakes by surface area.",
+          "answer": "Lake Superior",
+          "acceptable": [
+            "Superior"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Rocky Mountain state has the highest average elevation of any U.S. state — even its lowest point sits above 3,300 feet.",
+          "answer": "Colorado",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This New England state is the only one in the country that shares a border with just one other U.S. state — New Hampshire.",
+          "answer": "Maine",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "OCEANS & ISLANDS",
+      "tier": 1,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This ocean separates North America from Europe.",
+          "answer": "The Atlantic Ocean",
+          "acceptable": [
+            "Atlantic",
+            "Atlantic Ocean",
+            "The Atlantic"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Penguins and research stations occupy this frozen continent at the bottom of the globe.",
+          "answer": "Antarctica",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Lemurs live in the wild only on this large island off the southeastern coast of Africa.",
+          "answer": "Madagascar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Charles Darwin studied giant tortoises and finches on this volcanic island chain off Ecuador.",
+          "answer": "The Galápagos Islands",
+          "acceptable": [
+            "Galapagos",
+            "Galapagos Islands",
+            "The Galapagos"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Located in the western Pacific, this trench is the deepest known spot in Earth's oceans.",
+          "answer": "The Mariana Trench",
+          "acceptable": [
+            "Mariana Trench",
+            "Marianas Trench"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bordered by Africa, Asia, and Australia, this is the warmest and third-largest of Earth's five oceans.",
+          "answer": "The Indian Ocean",
+          "acceptable": [
+            "Indian Ocean"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Surrounding the North Pole, this is the smallest and shallowest of the world's five oceans.",
+          "answer": "The Arctic Ocean",
+          "acceptable": [
+            "Arctic Ocean"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Only about 90 miles south of Key West, Florida, this is the largest island by area in the Caribbean Sea.",
+          "answer": "Cuba",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Blue Mountain coffee, reggae music, and sprinters like Usain Bolt all hail from this Caribbean island nation.",
+          "answer": "Jamaica",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Encircling Antarctica, this chilly body of water was formally recognized by National Geographic as Earth's fifth ocean in 2021.",
+          "answer": "The Southern Ocean",
+          "acceptable": [
+            "Southern Ocean",
+            "Antarctic Ocean",
+            "The Antarctic Ocean"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separated from mainland Australia by the Bass Strait, this roughly heart-shaped island state is famed for a fierce carnivorous marsupial named after it.",
+          "answer": "Tasmania",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Second only to Greenland in size among the world's islands, it is split between Indonesia on the west and an independent country on the east.",
+          "answer": "New Guinea",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Part of Chile though more than 2,000 miles west of its coast, this isolated Pacific island is famed for its massive stone moai statues.",
+          "answer": "Easter Island",
+          "acceptable": [
+            "Rapa Nui"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Midway between mainland Norway and the North Pole, this icy Arctic archipelago is home to Longyearbyen and the Global Seed Vault.",
+          "answer": "Svalbard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dubbed the 'Galápagos of the Indian Ocean,' this remote Yemeni island is home to bizarre umbrella-shaped dragon's blood trees.",
+          "answer": "Socotra",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

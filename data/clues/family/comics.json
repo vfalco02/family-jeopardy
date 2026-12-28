@@ -1,0 +1,344 @@
+{
+  "categories": [
+    {
+      "title": "COMICS & MANGA",
+      "tier": 1,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Created by Jim Davis in 1978, this plump orange tabby loathes Mondays, teases Odie, and lives for lasagna.",
+          "answer": "Garfield",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dav Pilkey's wildly popular graphic novel series stars a part-canine, part-police-officer hero who protects the city alongside a cat named Petey.",
+          "answer": "Dog Man",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During its ten-year newspaper run by Bill Watterson, this beloved comic strip chronicled an imaginative six-year-old boy and his witty stuffed tiger.",
+          "answer": "Calvin and Hobbes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Guinness World Records honors this Eiichiro Oda pirate epic—led by stretchy captain Monkey D. Luffy—as the best-selling manga series of all time.",
+          "answer": "One Piece",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Drawn by Belgian cartoonist Hergé beginning in 1929, this quiff-haired young reporter circles the globe with his loyal white wire fox terrier, Snowy.",
+          "answer": "Tintin",
+          "acceptable": [
+            "The Adventures of Tintin"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sporting an orange jumpsuit and a metal headband, Masashi Kishimoto's loud, ramen-loving ninja strives to become Hokage in this hit manga series.",
+          "answer": "Naruto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Caught for generations in a cheerful love triangle with Betty Cooper and Veronica Lodge at Riverdale High, this freckled redhead headlines a classic American comic.",
+          "answer": "Archie",
+          "acceptable": [
+            "Archie Andrews",
+            "Archie Comics"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Cartoonist Gary Larson stuffed this iconic single-panel newspaper comic with bewildered scientists, nerdy kids, and upright cows shouting 'Car.'",
+          "answer": "The Far Side",
+          "acceptable": [
+            "Far Side"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Naoko Takeuchi in 1991, a klutzy schoolgirl transforms into this tiara-wearing lunar guardian alongside four teammates and a talking black cat named Luna.",
+          "answer": "Sailor Moon",
+          "acceptable": [
+            "Pretty Guardian Sailor Moon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created by René Goscinny and Albert Uderzo in 1959, this winged-helmeted Gaul sips magic potion brewed by Getafix to outwit Julius Caesar's legions.",
+          "answer": "Asterix",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "SUPERHERO SCHOOL",
+      "tier": 1,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This caped hero from Krypton is faster than a speeding bullet.",
+          "answer": "Superman",
+          "acceptable": [
+            "Clark Kent"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This hero fights crime in Gotham City and has no superpowers at all.",
+          "answer": "Batman",
+          "acceptable": [
+            "Bruce Wayne"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Amazon princess carries a golden lasso that forces people to tell the truth.",
+          "answer": "Wonder Woman",
+          "acceptable": [
+            "Diana"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Batman's young partner goes by this bird's name.",
+          "answer": "Robin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This bald professor runs a school for mutants in the X-Men stories.",
+          "answer": "Professor X",
+          "acceptable": [
+            "Charles Xavier",
+            "Professor Xavier"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A beloved member of the Guardians of the Galaxy, this tree-like alien hero speaks almost exclusively using the same three-word phrase.",
+          "answer": "Groot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Powered by Pym Particles in a specialized suit, this Marvel hero shrinks down to insect size—or grows toweringly tall—while keeping full strength.",
+          "answer": "Ant-Man",
+          "acceptable": [
+            "Scott Lang",
+            "Hank Pym"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Robin leads this upbeat young DC superhero team alongside Starfire, Cyborg, Raven, and shape-shifting Beast Boy.",
+          "answer": "Teen Titans",
+          "acceptable": [
+            "The Teen Titans"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Able to bend and control any metal with his mind, this helmet-wearing mutant is the longtime rival and frenemy of Professor X.",
+          "answer": "Magneto",
+          "acceptable": [
+            "Erik Lehnsherr",
+            "Max Eisenhardt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hidden in the icy Arctic, this gleaming crystalline sanctuary serves as Superman's secret hideout and museum of Kryptonian history.",
+          "answer": "The Fortress of Solitude",
+          "acceptable": [
+            "Fortress of Solitude"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DC COMICS WORLD",
+      "tier": 2,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This Scarlet Speedster taps into the Speed Force to outrun lightning.",
+          "answer": "The Flash",
+          "acceptable": [
+            "Flash",
+            "Barry Allen"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.",
+          "answer": "The Joker",
+          "acceptable": [
+            "Joker"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Atlantean hero commands sea creatures and wields a golden trident.",
+          "answer": "Aquaman",
+          "acceptable": [
+            "Arthur Curry"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Glowing green fragments of Superman's destroyed home planet drain his powers.",
+          "answer": "Kryptonite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Members of this intergalactic police force create solid emerald constructs using willpower rings.",
+          "answer": "The Green Lantern Corps",
+          "acceptable": [
+            "Green Lantern",
+            "Green Lanterns"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bald billionaire genius and head of LexCorp, this scheming industrialist has spent decades as Superman's greatest earthly rival.",
+          "answer": "Lex Luthor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Once a psychiatrist at Arkham Asylum, this mallet-swinging DC antihero fell for the Joker before striking out on her own.",
+          "answer": "Harley Quinn",
+          "acceptable": [
+            "Harleen Quinzel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shrouded by magic and hidden from the modern world, this mythic island nation is home to the Amazons and Wonder Woman.",
+          "answer": "Themyscira",
+          "acceptable": [
+            "Paradise Island"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ruling the fiery industrial world of Apokolips, this stone-skinned DC tyrant hunts the Anti-Life Equation and fires zigzagging Omega Beams.",
+          "answer": "Darkseid",
+          "acceptable": [
+            "Uxas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting in 1960's 'The Brave and the Bold' No. 28 against the original Justice League, this giant mind-controlling alien starfish spawns smaller copies that latch onto faces.",
+          "answer": "Starro",
+          "acceptable": [
+            "Starro the Conqueror"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MARVEL DEEP CUTS",
+      "tier": 2,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Bruce Banner turns into this green giant when he gets angry.",
+          "answer": "The Hulk",
+          "acceptable": [
+            "Hulk"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This master archer never misses and goes by a bird's name.",
+          "answer": "Hawkeye",
+          "acceptable": [
+            "Clint Barton"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Doctor Strange guards the Time Stone inside this amulet.",
+          "answer": "The Eye of Agamotto",
+          "acceptable": [
+            "Eye of Agamotto"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This raccoon and a tree named Groot fly with the Guardians of the Galaxy.",
+          "answer": "Rocket",
+          "acceptable": [
+            "Rocket Raccoon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This shape-shifting alien race first appeared in Fantastic Four and later in Secret Invasion.",
+          "answer": "The Skrulls",
+          "acceptable": [
+            "Skrulls",
+            "Skrull"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This gruff Canadian X-Men mutant heals at superhuman speed and pops retractable metal claws from between his knuckles.",
+          "answer": "Wolverine",
+          "acceptable": [
+            "Logan",
+            "James Howlett"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Blinded as a boy in a toxic-waste accident, this Hell's Kitchen lawyer patrols the rooftops by night using heightened radar-like senses.",
+          "answer": "Daredevil",
+          "acceptable": [
+            "Matt Murdock"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often blue-skinned and locked in a centuries-long war with the Skrulls, this militaristic alien empire counts Ronan the Accuser and Yon-Rogg among its ranks.",
+          "answer": "The Kree",
+          "acceptable": [
+            "Kree"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Marvel Comics and the Disney+ series 'What If...?', this bald, ancient cosmic being observes alternate realities while sworn never to interfere.",
+          "answer": "The Watcher",
+          "acceptable": [
+            "Uatu",
+            "Uatu the Watcher"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced in 'Giant-Size X-Men' No. 1 in 1975 as a sentient island that traps the original team, this living landmass was reborn in 2019 as a sovereign mutant nation.",
+          "answer": "Krakoa",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

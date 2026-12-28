@@ -1,0 +1,464 @@
+{
+  "categories": [
+    {
+      "title": "ANIMAL PLANET",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "The male of this big African cat grows a thick mane around his head.",
+          "answer": "The lion",
+          "acceptable": [
+            "Lion"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This black-and-white bird cannot fly, but it swims and huddles in Antarctica.",
+          "answer": "The penguin",
+          "acceptable": [
+            "Penguin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This lizard is famous for changing color to match its surroundings.",
+          "answer": "The chameleon",
+          "acceptable": [
+            "Chameleon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The fastest animal on land, it can hit 70 miles an hour in short bursts.",
+          "answer": "The cheetah",
+          "acceptable": [
+            "Cheetah"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "It spends its days in African rivers, and its closest living relative is the whale.",
+          "answer": "The hippopotamus",
+          "acceptable": [
+            "Hippo",
+            "Hippopotamus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Moving in family packs across northern forests and tundra, this largest wild member of the dog family communicates across miles with haunting choruses of howls.",
+          "answer": "The gray wolf",
+          "acceptable": [
+            "wolf",
+            "a wolf",
+            "grey wolf"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as caribou in North America, this Arctic-dwelling herd animal is the only species of deer in which females regularly grow antlers too.",
+          "answer": "The reindeer",
+          "acceptable": [
+            "caribou",
+            "a caribou"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The largest cat in the Americas, this golden, rosette-spotted swimmer packs a bite so strong it can pierce straight through a turtle's shell.",
+          "answer": "The jaguar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Roaming a handful of sun-baked islands in Indonesia, this heavy-bodied predator—which can top 150 pounds—is the world's largest living lizard.",
+          "answer": "The Komodo dragon",
+          "acceptable": [
+            "Komodo dragon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sporting a bony helmet called a casque and three-toed feet tipped with dagger-like inner claws, this tall, flightless blue-necked bird roams the rainforests of New Guinea and northern Australia.",
+          "answer": "The cassowary",
+          "acceptable": [
+            "cassowary",
+            "a cassowary"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "BUGS & CRAWLIES",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "These insects live in colonies with a queen and make honey.",
+          "answer": "Bees",
+          "acceptable": [
+            "Bee",
+            "Honeybees"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This red beetle with black spots is considered good luck.",
+          "answer": "A ladybug",
+          "acceptable": [
+            "Ladybug",
+            "Ladybird"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spiders have this many legs.",
+          "answer": "Eight",
+          "acceptable": [
+            "8"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This insect's back legs let it jump and it is famous for chirping at night.",
+          "answer": "A cricket",
+          "acceptable": [
+            "Cricket"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The hard outer shell that protects an insect's body is called this.",
+          "answer": "An exoskeleton",
+          "acceptable": [
+            "Exoskeleton"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Strong enough to lift many times its own body weight, this tiny colony insect leaves invisible chemical trails on the ground to lead its nestmates straight to spilled snacks.",
+          "answer": "An ant",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the way it folds its spiked front legs as if kneeling in devotion, this camouflaged green hunter can turn its triangular head 180 degrees to spot prey.",
+          "answer": "A praying mantis",
+          "acceptable": [
+            "mantis",
+            "a mantis"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tireless insect rolls animal waste into neat balls larger than itself to feed its young and recycle nutrients into the soil.",
+          "answer": "A dung beetle",
+          "acceptable": [
+            "Dung beetle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Spending either 13 or 17 years feeding on tree roots underground, the periodical kind of this loud summer insect finally emerges all at once to sing from the treetops.",
+          "answer": "A cicada",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Derived from the Greek word for 'cut into'—a nod to insects' segmented bodies—this branch of zoology is the scientific study of insects.",
+          "answer": "Entomology",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "DINOSAUR DAYS",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This three-horned dinosaur had a huge bony frill around its neck.",
+          "answer": "Triceratops",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The name of this famous predator means 'tyrant lizard king'.",
+          "answer": "Tyrannosaurus rex",
+          "acceptable": [
+            "T. rex",
+            "T-rex"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This plated dinosaur had four sharp spikes on the end of its tail.",
+          "answer": "Stegosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Scientists who dig up and study dinosaur bones work in this field.",
+          "answer": "Paleontology",
+          "acceptable": [
+            "Paleontologist"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Most scientists now agree that birds are the living descendants of this group of dinosaurs.",
+          "answer": "Theropods",
+          "acceptable": [
+            "Theropod"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made famous by the movies as man-sized pack hunters, the real version of this feathered Mongolian predator was only about the size of a large turkey.",
+          "answer": "Velociraptor",
+          "acceptable": [
+            "a velociraptor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its Greek name means 'arm lizard' because its front legs were longer than its back legs, giving this towering plant-eater a gentle giraffe-like slope toward the treetops.",
+          "answer": "Brachiosaurus",
+          "acceptable": [
+            "a brachiosaurus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Though it shared the skies with dinosaurs, this winged Mesozoic reptile—whose largest species rivaled a small plane in wingspan—wasn't actually a dinosaur at all.",
+          "answer": "A pterosaur",
+          "acceptable": [
+            "pterosaurs",
+            "pterodactyl"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Longer head-to-tail than T. rex and sporting a huge sail along its back, this sharp-snouted, fish-eating predator of North Africa hunted rivers during the Cretaceous.",
+          "answer": "Spinosaurus",
+          "acceptable": [
+            "a spinosaurus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sitting squarely between the Triassic and the Cretaceous, this middle period of the Mesozoic Era—named for limestone mountains along the French-Swiss border—was home to Stegosaurus and Allosaurus.",
+          "answer": "The Jurassic",
+          "acceptable": [
+            "Jurassic",
+            "Jurassic period",
+            "The Jurassic period"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UNDER THE SEA",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This sea creature has five arms and can regrow one it loses.",
+          "answer": "A starfish",
+          "acceptable": [
+            "Starfish",
+            "Sea star"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Clownfish shelter safely among the stinging arms of this sea animal.",
+          "answer": "A sea anemone",
+          "acceptable": [
+            "Sea anemone",
+            "Anemone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Australia's Great Barrier one of these is the largest living structure on Earth.",
+          "answer": "Reef",
+          "acceptable": [
+            "Coral reef",
+            "The Great Barrier Reef"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This shelled sea creature can snap its claws and walks sideways.",
+          "answer": "A crab",
+          "acceptable": [
+            "Crab"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dolphins and whales find their way by making sounds and listening for echoes, called this.",
+          "answer": "Echolocation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Equipped with three hearts, blue blood, and a doughnut-shaped brain, this clever eight-armed sea creature can squeeze its boneless body through openings the size of its beak.",
+          "answer": "An octopus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Clinging to seagrass with a curly, grasping tail, this tiny upright-swimming fish flips the script on parenting—the father carries the eggs in a brood pouch until they hatch.",
+          "answer": "A seahorse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Drifting on ocean currents without a brain, heart, or bones, this translucent, bell-shaped creature trails stinging tentacles and has floated in Earth's seas for over 500 million years.",
+          "answer": "A jellyfish",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "One of the smartest mammals in the sea, this playful toothed whale sleeps with just half of its brain at a time so it can swim up to breathe through its blowhole.",
+          "answer": "A dolphin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hauling up onto Arctic ice floes, this whiskered marine mammal uses tusks up to three feet long to pull itself out of the water and scrape open breathing holes.",
+          "answer": "A walrus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Gliding smoothly like an underwater kite with wingspans topping 20 feet, this gentle filter feeder is a close cousin of sharks and holds the biggest brain of any fish.",
+          "answer": "A manta ray",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sporting eyes the size of dinner plates—among the biggest in the animal kingdom—this elusive ten-limbed mollusk inspired centuries of sailor legends about sea monsters.",
+          "answer": "A giant squid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Crunching algae off coral reefs with a fused, beak-like mouth, this colorful tropical fish helps create white-sand beaches—and often sleeps wrapped inside a protective mucus bubble.",
+          "answer": "A parrotfish",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Packing spring-loaded, club-like claws that strike at over 50 miles per hour underwater—so fast they create popping bubbles that briefly flash with light—this rainbow-colored crustacean sees with 12 to 16 types of color receptors.",
+          "answer": "A mantis shrimp",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Thought to have vanished alongside the dinosaurs 66 million years ago, this lobe-finned 'living fossil' fish stunned scientists when a live specimen turned up off South Africa in 1938.",
+          "answer": "A coelacanth",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "WINTER WONDERLAND",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This huge white Arctic bear has black skin under its fur to soak up warmth.",
+          "answer": "A polar bear",
+          "acceptable": [
+            "Polar bear"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every one of these falling ice crystals forms with six sides and a unique pattern.",
+          "answer": "A snowflake",
+          "acceptable": [
+            "Snowflake"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This slow-moving river of compacted snow and ice carves deep valleys over centuries.",
+          "answer": "A glacier",
+          "acceptable": [
+            "Glacier"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Glowing curtains of green and purple light dancing across polar night skies are called this.",
+          "answer": "The Northern Lights",
+          "acceptable": [
+            "Northern Lights",
+            "Aurora borealis",
+            "Aurora"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bears, groundhogs, and hedgehogs survive freezing winters by entering this deep energy-saving sleep.",
+          "answer": "Hibernation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When melting snow drips off a sunny roof edge and refreezes in chilly air, it builds one of these pointy hanging spears of ice.",
+          "answer": "An icicle",
+          "acceptable": [
+            "Icicle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This small northern canine typically trades its brown summer coat for snowy white fur in winter, and its stubby ears help hold in body heat.",
+          "answer": "An arctic fox",
+          "acceptable": [
+            "Arctic fox"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In the United States, the National Weather Service reserves this fierce storm name for falling or blowing snow with winds of at least 35 mph and visibility under a quarter mile lasting three hours or more.",
+          "answer": "A blizzard",
+          "acceptable": [
+            "Blizzard"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Beneath vast stretches of Alaska, Canada, and Siberia lies this layer of soil, rock, and sediment that stays at or below freezing for at least two consecutive years.",
+          "answer": "Permafrost",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Water vapor can skip the liquid phase on freezing nights, turning straight into feathery white crystals known as this frost, from an Old English word meaning 'gray' or 'aged.'",
+          "answer": "Hoarfrost",
+          "acceptable": [
+            "Hoar frost"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

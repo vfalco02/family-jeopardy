@@ -1,0 +1,174 @@
+{
+  "categories": [
+    {
+      "title": "BRANDS & LOGOS",
+      "tier": 1,
+      "topic": "misc",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A cheerful white miniature bull terrier named Bullseye serves as the mascot for this retail giant known for its concentric red-and-white logo.",
+          "answer": "Target",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Combining the French word for chalk with 'ola,' Edwin Binney's wife Alice coined this brand name for a nickel eight-pack of wax crayons introduced in 1903.",
+          "answer": "Crayola",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Founded in Seattle's Pike Place Market in 1971, this coffeehouse chain picked a mythical twin-tailed siren as its green-and-white emblem.",
+          "answer": "Starbucks",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Swedish furniture giant's name is an acronym combining founder Ingvar Kamprad's initials with his family farm and home parish, Elmtaryd and Agunnaryd.",
+          "answer": "IKEA",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To get early motorists driving farther and wearing out treads, two French brothers launched this tire company's red travel guide—now famed for three-star restaurants—in 1900.",
+          "answer": "Michelin",
+          "acceptable": [
+            "Michelin Guide",
+            "The Michelin Guide"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Evolving from two neon-trimmed roadside curves first built at a Phoenix franchise in 1953, this fast-food giant's bright yellow 'M' logo is famed worldwide as the Golden Arches.",
+          "answer": "McDonald's",
+          "acceptable": [
+            "McDonalds"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Designed by Lindon Leader in 1994, this courier's bold purple-and-orange wordmark hides a sleek white arrow between the uppercase E and lowercase x.",
+          "answer": "FedEx",
+          "acceptable": [
+            "Federal Express"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The 'BR' emblem of this ice cream chain uses contrasting pink strokes to hide the number 31, celebrating a different flavor for every day of the month.",
+          "answer": "Baskin-Robbins",
+          "acceptable": [
+            "Baskin Robbins"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Taking its name from the Japanese word for the Pleiades star cluster, this automaker features six silver stars on its dark blue oval badge.",
+          "answer": "Subaru",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched in New York in 1960 by Reuben and Rose Mattus, this premium ice cream brand uses an invented Danish-sounding name and originally put a map of Denmark on its carton.",
+          "answer": "Häagen-Dazs",
+          "acceptable": [
+            "Haagen-Dazs",
+            "Haagen Dazs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ART & ARCHITECTURE",
+      "tier": 2,
+      "topic": "misc",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Built for the 1889 World's Fair, this iron lattice tower is the most famous landmark in Paris.",
+          "answer": "The Eiffel Tower",
+          "acceptable": [
+            "Eiffel Tower"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dutch painter Vincent van Gogh painted this swirling night sky scene over a village.",
+          "answer": "The Starry Night",
+          "acceptable": [
+            "Starry Night"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This famous Italian bell tower tilts noticeably to one side because of soft ground underneath.",
+          "answer": "The Leaning Tower of Pisa",
+          "acceptable": [
+            "Leaning Tower of Pisa",
+            "Tower of Pisa"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Michelangelo spent four years painting biblical scenes across the ceiling of this Vatican chapel.",
+          "answer": "The Sistine Chapel",
+          "acceptable": [
+            "Sistine Chapel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Spanish artist co-founded Cubism and painted the anti-war masterpiece 'Guernica'.",
+          "answer": "Pablo Picasso",
+          "acceptable": [
+            "Picasso"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Painted by Norwegian artist Edvard Munch in 1893, this expressionist icon shows a wide-eyed figure clutching its face beneath a blood-red sky.",
+          "answer": "The Scream",
+          "acceptable": [
+            "Scream"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Designed by Danish architect Jørn Utzon and opened in 1973, this harborfront landmark's gleaming white concrete 'shells' resemble billowing sails.",
+          "answer": "Sydney Opera House",
+          "acceptable": [
+            "The Sydney Opera House"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Begun in Barcelona in 1882 and championed by Antoni Gaudí, this towering basilica blends Gothic spires with soaring tree-like columns inside.",
+          "answer": "Sagrada Família",
+          "acceptable": [
+            "Sagrada Familia",
+            "La Sagrada Família",
+            "La Sagrada Familia"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Completed in the late 1930s for the Kaufmann family in rural Pennsylvania, this cantilevered Frank Lloyd Wright house stretches dramatically right over a rushing waterfall.",
+          "answer": "Fallingwater",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed the 'Queen of the Curve' for sweeping structures like London's Aquatics Centre, this Iraqi-British visionary became the first woman to win the Pritzker Architecture Prize in 2004.",
+          "answer": "Zaha Hadid",
+          "acceptable": [
+            "Hadid"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

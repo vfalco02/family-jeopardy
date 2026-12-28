@@ -1,0 +1,325 @@
+{
+  "categories": [
+    {
+      "title": "CODE & SILICON",
+      "tier": 2,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "When you open a game or type a document, your computer keeps active working data in this speedy temporary memory whose three-letter acronym clears out when power shuts off.",
+          "answer": "RAM",
+          "acceptable": [
+            "Random-access memory",
+            "Random access memory"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Demonstrated at Bell Labs in December 1947 by Bardeen, Brattain, and Shockley, this tiny solid-state switch replaced bulky vacuum tubes and launched modern electronics.",
+          "answer": "The transistor",
+          "acceptable": [
+            "Transistor",
+            "Transistors",
+            "A transistor"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First sketched out in 1965 by Intel co-founder Gordon Moore, this famous observation notes that the number of transistors on a microchip roughly doubles about every two years.",
+          "answer": "Moore's Law",
+          "acceptable": [
+            "Moore's law",
+            "Moores law"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A pioneer on Harvard's Mark I in the 1940s, this U.S. Navy rear admiral nicknamed \"Amazing Grace\" created an early compiler and championed English-like code such as COBOL.",
+          "answer": "Grace Hopper",
+          "acceptable": [
+            "Hopper",
+            "Admiral Grace Hopper"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often nicknamed the \"phone book of the internet,\" this decentralized system created in 1983 translates human-friendly addresses like nasa.gov into numbered IP addresses.",
+          "answer": "DNS",
+          "acceptable": [
+            "Domain Name System",
+            "The Domain Name System"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Short for Universal Serial Bus, this plug-and-play port standard replaced a tangle of mismatched printer, keyboard, and camera cables starting in the 1990s.",
+          "answer": "USB",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Originally built to render thousands of video-game pixels at once, this massively parallel microchip—known by a three-letter acronym—now also powers modern AI training.",
+          "answer": "A GPU",
+          "acceptable": [
+            "GPU",
+            "graphics processing unit",
+            "a graphics processing unit"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Started as a hobby kernel by a Finnish university student and symbolized by a penguin named Tux, this open-source operating system runs most of the world's web servers and supercomputers.",
+          "answer": "Linux",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This classic seven-bit encoding standard turns text into numbers computers can store, mapping capital 'A' to 65 and the spacebar to 32.",
+          "answer": "ASCII",
+          "acceptable": [
+            "American Standard Code for Information Interchange"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In his MIT master's thesis, this American mathematician linked Boolean logic to electrical switches, and his landmark 1948 paper founding information theory popularized the word 'bit.'",
+          "answer": "Claude Shannon",
+          "acceptable": [
+            "Shannon"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CODES & COMPUTERS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Computers store everything using only these two digits.",
+          "answer": "0 and 1",
+          "acceptable": [
+            "Zero and one",
+            "Binary"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Eight bits together make up one of these.",
+          "answer": "A byte",
+          "acceptable": [
+            "Byte"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This British mathematician cracked the Enigma code and helped invent computer science.",
+          "answer": "Alan Turing",
+          "acceptable": [
+            "Turing"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A mistake in a program goes by this insect's name.",
+          "answer": "A bug",
+          "acceptable": [
+            "Bug"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This language, named after a snake, is one of the most popular for beginners.",
+          "answer": "Python",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This 19th-century telegraph system encodes letters as short dots and long dashes, turning the distress call SOS into three dots, three dashes, and three dots.",
+          "answer": "Morse code",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Like a precise recipe for sorting socks or picking your next song, this term names a step-by-step set of instructions a computer follows to solve a problem.",
+          "answer": "An algorithm",
+          "acceptable": [
+            "algorithm"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Web browsers build headings, paragraphs, and hyperlinks by reading angle-bracketed tags written in this four-letter markup language.",
+          "answer": "HTML",
+          "acceptable": [
+            "HyperText Markup Language"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named after a construction barrier meant to stop blazes from spreading, this network security tool inspects incoming and outgoing traffic to block unwanted access.",
+          "answer": "A firewall",
+          "acceptable": [
+            "firewall"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pronounced like paper money, this speedy temporary storage area keeps copies of frequently accessed files or web pages so your device doesn't have to fetch them again.",
+          "answer": "A cache",
+          "acceptable": [
+            "cache"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a Roman dictator who shifted letters three spots down the alphabet to hide military dispatches, this simple code turns A into D and B into E.",
+          "answer": "A Caesar cipher",
+          "acceptable": [
+            "Caesar cipher",
+            "shift cipher",
+            "a shift cipher"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Like Russian nesting dolls opening to reveal smaller copies inside, this programming technique solves a problem by having a function call itself until it hits a base case.",
+          "answer": "Recursion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Web designers write pure red as #FF0000 using this base-16 number system, which counts from 0 to 9 before borrowing the letters A through F.",
+          "answer": "Hexadecimal",
+          "acceptable": [
+            "hex",
+            "base 16",
+            "base-16"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Long nicknamed 'the unbreakable cipher,' this polyalphabetic code uses a repeating keyword and a grid of shifted alphabets to defeat simple letter-frequency attacks.",
+          "answer": "The Vigenère cipher",
+          "acceptable": [
+            "Vigenère cipher",
+            "Vigenere cipher",
+            "the Vigenere cipher"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In computer science, expressions like O(n log n) and O(n²) belong to this system for describing how an algorithm's runtime or memory scales as inputs grow huge.",
+          "answer": "Big O notation",
+          "acceptable": [
+            "Big-O notation",
+            "Big O",
+            "Big-O"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "HOW STUFF WORKS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This kitchen appliance heats food quickly by vibrating water molecules with invisible waves.",
+          "answer": "A microwave",
+          "acceptable": [
+            "Microwave",
+            "Microwave oven"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Satellites orbiting Earth pinpoint your phone's location on a map using this three-letter system.",
+          "answer": "GPS",
+          "acceptable": [
+            "Global Positioning System"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Panels mounted on rooftops turn sunlight directly into electricity using silicon cells called these.",
+          "answer": "Solar panels",
+          "acceptable": [
+            "Solar cells",
+            "Photovoltaic cells",
+            "Solar panel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ships and submarines bounce sound pulses through water to map the ocean floor using this technology.",
+          "answer": "Sonar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after a 10th-century Danish king, this short-range wireless tech connects headphones to phones.",
+          "answer": "Bluetooth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This wall-mounted climate gadget senses your room's temperature—traditionally with a coiled bimetallic strip—and clicks the heater or air conditioner on and off.",
+          "answer": "A thermostat",
+          "acceptable": [
+            "thermostat"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built-in microphones sample steady engine rumbles and play back an upside-down sound wave to cancel them out in these travel-friendly gadgets.",
+          "answer": "Noise-canceling headphones",
+          "acceptable": [
+            "noise cancelling headphones",
+            "active noise cancellation",
+            "ANC headphones"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Undersea internet cables beam pulses of laser light across oceans by trapping them inside hair-thin glass strands through total internal reflection, a technology called this.",
+          "answer": "Fiber optics",
+          "acceptable": [
+            "fiber optic cables",
+            "optical fiber",
+            "optical fibers",
+            "fibre optics"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Instead of using a glowing heating coil, this magnet-powered kitchen range sends an alternating magnetic field into iron or steel pans so the cookware heats itself via eddy currents.",
+          "answer": "An induction stove",
+          "acceptable": [
+            "induction stove",
+            "induction cooktop",
+            "induction range",
+            "induction cooking",
+            "induction"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a 19th-century British physicist, this conductive shell or wire mesh redistributes electric charges on its exterior to block fields—the principle behind MRI-room shielding and RFID-blocking sleeves.",
+          "answer": "A Faraday cage",
+          "acceptable": [
+            "Faraday cage",
+            "Faraday shield"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

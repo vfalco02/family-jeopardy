@@ -1,0 +1,269 @@
+{
+  "categories": [
+    {
+      "title": "FAMOUS PENINSULAS",
+      "tier": 1,
+      "topic": "geography",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Shared mainly by Spain and Portugal, this southwestern European peninsula is separated from Africa by a narrow strait.",
+          "answer": "The Iberian Peninsula",
+          "acceptable": [
+            "Iberian Peninsula",
+            "Iberia"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Saudi Arabia takes up most of this massive West Asian landmass, the largest peninsula on Earth.",
+          "answer": "The Arabian Peninsula",
+          "acceptable": [
+            "Arabian Peninsula",
+            "Arabia"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separating the Gulf of Mexico from the Caribbean Sea, this mostly Mexican peninsula is dotted with natural sinkholes called cenotes.",
+          "answer": "The Yucatán Peninsula",
+          "acceptable": [
+            "Yucatán Peninsula",
+            "Yucatán",
+            "Yucatan Peninsula",
+            "Yucatan"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Denmark's mainland occupies most of this peninsula, which also extends south into northern Germany.",
+          "answer": "Jutland",
+          "acceptable": [
+            "The Jutland Peninsula",
+            "Jutland Peninsula"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching more than 750 miles along Russia's Far East between the Sea of Okhotsk and the Pacific Ocean, this peninsula bristles with active volcanoes.",
+          "answer": "Kamchatka",
+          "acceptable": [
+            "The Kamchatka Peninsula",
+            "Kamchatka Peninsula"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaped like a flexing arm off eastern Massachusetts, this sandy peninsula is a beloved New England summer vacation spot.",
+          "answer": "Cape Cod",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching roughly 760 miles south from the U.S. border, this long Mexican peninsula separates the Pacific Ocean from the Gulf of California.",
+          "answer": "Baja California",
+          "acceptable": [
+            "Baja Peninsula",
+            "The Baja Peninsula",
+            "Baja California Peninsula"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking its name from a Bulgarian mountain range, this southeastern European peninsula encompasses countries like Greece, Croatia, and Albania.",
+          "answer": "The Balkan Peninsula",
+          "acceptable": [
+            "Balkan Peninsula",
+            "The Balkans",
+            "Balkans"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Separating the Andaman Sea from the South China Sea, this long Southeast Asian landmass stretches south past Myanmar and Thailand down to the tip just north of Singapore.",
+          "answer": "The Malay Peninsula",
+          "acceptable": [
+            "Malay Peninsula"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Linked to mainland Greece at the Isthmus of Corinth, this southern peninsula was once home to ancient Sparta and Olympia.",
+          "answer": "The Peloponnese",
+          "acceptable": [
+            "Peloponnese",
+            "Peloponnesus",
+            "The Peloponnesus"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "STRAITS & CANALS",
+      "tier": 2,
+      "topic": "geography",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Opened in 1914, this roughly 50-mile waterway uses giant locks to lift ships between the Atlantic and Pacific Oceans.",
+          "answer": "The Panama Canal",
+          "acceptable": [
+            "Panama Canal"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Only about 8 miles wide at its narrowest point, this famous strait separates southern Spain from Morocco.",
+          "answer": "The Strait of Gibraltar",
+          "acceptable": [
+            "Strait of Gibraltar",
+            "Gibraltar Strait"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separating Asia from North America between Russia and Alaska, this strait honors a Danish-born explorer who sailed for Russia.",
+          "answer": "The Bering Strait",
+          "acceptable": [
+            "Bering Strait"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Dividing Europe and Asia right through Istanbul, this slender Turkish strait links the Black Sea to the Sea of Marmara.",
+          "answer": "The Bosphorus",
+          "acceptable": [
+            "Bosporus",
+            "The Bosporus",
+            "Bosphorus Strait",
+            "Strait of Istanbul"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "One of the world's busiest shipping lanes, this narrow passage runs between the Malay Peninsula and Sumatra, linking the Indian Ocean to the South China Sea.",
+          "answer": "The Strait of Malacca",
+          "acceptable": [
+            "Strait of Malacca",
+            "Malacca Strait"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Opened in 1869, this Egyptian waterway links the Mediterranean Sea to the Red Sea, sparing ships a trip around Africa.",
+          "answer": "The Suez Canal",
+          "acceptable": [
+            "Suez Canal"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Completed in 1825, this historic New York waterway connected Lake Erie to the Hudson River, turning New York City into an economic powerhouse.",
+          "answer": "The Erie Canal",
+          "acceptable": [
+            "Erie Canal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Navigated by a Portuguese-led expedition in 1520, this winding passage near the tip of South America links the Atlantic and Pacific Oceans.",
+          "answer": "The Strait of Magellan",
+          "acceptable": [
+            "Strait of Magellan"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Squeezing between Iran and the Arabian Peninsula, this strategic chokepoint carries roughly a fifth of the world's petroleum out of the Persian Gulf.",
+          "answer": "The Strait of Hormuz",
+          "acceptable": [
+            "Strait of Hormuz"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Opened in 1895 across northern Germany, this 61-mile waterway links the North Sea to the Baltic Sea and ranks among the world's busiest artificial canals.",
+          "answer": "The Kiel Canal",
+          "acceptable": [
+            "Kiel Canal"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TRICKY CAPITALS",
+      "tier": 2,
+      "topic": "geography",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Though Toronto is larger and Montreal is older, this Ontario city serves as the capital of Canada.",
+          "answer": "Ottawa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Created as a compromise between rival cities Sydney and Melbourne, this planned inland city is Australia's capital.",
+          "answer": "Canberra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Smaller than both Zurich and Geneva, this city along the Aare River serves as Switzerland's de facto capital.",
+          "answer": "Bern",
+          "acceptable": [
+            "Berne"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Purpose-built inland in the 1980s, this city officially replaced Lagos as the capital of Nigeria in 1991.",
+          "answer": "Abuja",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Renamed several times since becoming capital in 1997 — even spending three years as Nur-Sultan before reverting in 2022 — this planned city leads Kazakhstan.",
+          "answer": "Astana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Built from scratch in the shape of an airplane in the late 1950s, this inland city replaced Rio de Janeiro as Brazil's capital in 1960.",
+          "answer": "Brasília",
+          "acceptable": [
+            "Brasilia"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Though Istanbul is far larger and straddles two continents, this central Anatolian city has served as Turkey's capital since 1923.",
+          "answer": "Ankara",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Many travelers guess Casablanca or Marrakesh, yet this Atlantic coastal city has served as Morocco's capital since 1912.",
+          "answer": "Rabat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Roughly 300 miles south of larger Auckland, this windswept port city is the world's southernmost national capital.",
+          "answer": "Wellington",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After Hurricane Hattie devastated Belize City in 1961, this planned inland city was built to replace it as Belize's capital in 1970.",
+          "answer": "Belmopan",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

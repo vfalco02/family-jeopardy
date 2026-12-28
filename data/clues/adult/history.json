@@ -1,0 +1,708 @@
+{
+  "categories": [
+    {
+      "title": "CASTLES & KNIGHTS",
+      "tier": 1,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A water-filled ditch dug around a castle for defense.",
+          "answer": "A moat",
+          "acceptable": [
+            "Moat"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Knights wore this metal suit into battle.",
+          "answer": "Armor",
+          "acceptable": [
+            "Armour",
+            "A suit of armor"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Knights charged each other with long lances in this contest.",
+          "answer": "Jousting",
+          "acceptable": [
+            "A joust",
+            "Joust"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This legendary British king pulled a sword from a stone.",
+          "answer": "King Arthur",
+          "acceptable": [
+            "Arthur"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This heavy grated gate dropped down to block a castle's entrance.",
+          "answer": "A portcullis",
+          "acceptable": [
+            "Portcullis"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Hinged above a castle's moat, this heavy wooden plank entrance could be cranked up with chains to seal out approaching attackers.",
+          "answer": "A drawbridge",
+          "acceptable": [
+            "Drawbridge"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Before full suits of solid steel took over, warriors wore this flexible shirt knitted together from thousands of tiny interlocking metal rings.",
+          "answer": "Chain mail",
+          "acceptable": [
+            "Chainmail",
+            "Mail"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Painted across shields, tunics, and fluttering banners, this colorful personal emblem identified a knight's noble family on the battlefield.",
+          "answer": "A coat of arms",
+          "acceptable": [
+            "Coat of arms"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike a simple twisted-rope catapult, this medieval siege engine used a massive swinging counterweight to sling boulders high over castle walls.",
+          "answer": "A trebuchet",
+          "acceptable": [
+            "Trebuchet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sharing its name with a famous London arts center, this fortified outer tower guarded the narrow approach leading up to a castle's main gatehouse.",
+          "answer": "A barbican",
+          "acceptable": [
+            "Barbican"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ANCIENT EGYPT",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Egyptian rulers went by this title.",
+          "answer": "Pharaoh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This boy king's untouched tomb was found in 1922, packed with gold.",
+          "answer": "Tutankhamun",
+          "acceptable": [
+            "King Tut",
+            "Tut"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Egyptians preserved bodies by this drying-and-wrapping process.",
+          "answer": "Mummification",
+          "acceptable": [
+            "Mummifying",
+            "Embalming"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This giant statue near Giza has a lion's body and a human head.",
+          "answer": "The Sphinx",
+          "acceptable": [
+            "Sphinx",
+            "Great Sphinx"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The last active ruler of ancient Egypt, she allied with Rome and lost.",
+          "answer": "Cleopatra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ancient Egyptians sliced, pressed, and dried the stems of this tall reed growing along the Nile to craft early sheets for writing.",
+          "answer": "Papyrus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Modeled after a dung beetle symbolizing the rising sun and rebirth, this carved stone amulet was often placed over a mummy's heart.",
+          "answer": "A scarab",
+          "acceptable": [
+            "Scarab",
+            "Scarab beetle",
+            "A scarab beetle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During embalming, internal organs—the liver, lungs, stomach, and intestines—were sealed inside a set of four of these lidded vessels.",
+          "answer": "Canopic jars",
+          "acceptable": [
+            "Canopic jar"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "One of the few women to rule with the full titles of king, this 18th Dynasty pharaoh was often depicted wearing a ceremonial false beard and built a grand terraced temple at Deir el-Bahari.",
+          "answer": "Hatshepsut",
+          "acceptable": [
+            "Queen Hatshepsut",
+            "Pharaoh Hatshepsut"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Chancellor to King Djoser in the 27th century BCE, this polymath designed the Step Pyramid at Saqqara and was later deified as a god of medicine and healing.",
+          "answer": "Imhotep",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ANCIENT ROME",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Gladiators fought in this huge oval arena in Rome.",
+          "answer": "The Colosseum",
+          "acceptable": [
+            "Colosseum"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This general crossed the Rubicon and was later assassinated on the Ides of March.",
+          "answer": "Julius Caesar",
+          "acceptable": [
+            "Caesar"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Romans built these arched stone channels to carry water into their cities.",
+          "answer": "Aqueducts",
+          "acceptable": [
+            "Aqueduct"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Carthaginian general marched elephants over the Alps to attack Rome.",
+          "answer": "Hannibal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rome's first emperor took this name, meaning 'revered one'.",
+          "answer": "Augustus",
+          "acceptable": [
+            "Caesar Augustus",
+            "Octavian"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Draped in careful folds over one shoulder from a giant semicircle of wool, this formal white garment marked male citizens in Roman public life.",
+          "answer": "A toga",
+          "acceptable": [
+            "Toga"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "According to Rome's founding legend, these twin brothers were nursed by a she-wolf before a fierce quarrel decided whose name the new city would carry.",
+          "answer": "Romulus and Remus",
+          "acceptable": [
+            "Romulus & Remus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rebuilt under Emperor Hadrian, this Roman temple still boasts the world's largest unreinforced concrete dome, lit by a round ceiling opening called an oculus.",
+          "answer": "The Pantheon",
+          "acceptable": [
+            "Pantheon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Widely regarded as Rome's greatest orator, this statesman and lawyer delivered blistering Senate speeches exposing the Catiline conspiracy in 63 BCE.",
+          "answer": "Cicero",
+          "acceptable": [
+            "Marcus Tullius Cicero"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After splitting administration into the four-ruler Tetrarchy in 293 CE, this emperor voluntarily abdicated in 305 and retired to a palace in modern-day Croatia to grow cabbages.",
+          "answer": "Diocletian",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ANCIENT WORLDS",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "These seafaring warriors and explorers sailed longships out of Scandinavia over a thousand years ago.",
+          "answer": "The Vikings",
+          "acceptable": [
+            "Vikings",
+            "Viking"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Ancient Greeks hid soldiers inside this giant hollow wooden gift to sneak into Troy.",
+          "answer": "The Trojan Horse",
+          "acceptable": [
+            "Trojan Horse"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Inca built this famous stone mountain city high in the Andes of Peru.",
+          "answer": "Machu Picchu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This ancient network of overland trade routes linked China with the Mediterranean world.",
+          "answer": "The Silk Road",
+          "acceptable": [
+            "Silk Road"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Buried to guard China's first emperor, thousands of life-sized clay soldiers are known by this name.",
+          "answer": "The Terracotta Army",
+          "acceptable": [
+            "Terracotta Army",
+            "Terracotta Warriors",
+            "Terra-cotta Army"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crowning the Acropolis above Athens, this grand marble temple honored the Greek goddess of wisdom with stately rows of Doric columns.",
+          "answer": "The Parthenon",
+          "acceptable": [
+            "Parthenon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike its artistic rival Athens, this famously disciplined Greek city-state raised its boys from age seven in strict military barracks.",
+          "answer": "Sparta",
+          "acceptable": [
+            "Ancient Sparta"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Celebrated as one of the Seven Wonders of the Ancient World, these lush tiered terraces in Mesopotamia were traditionally credited to King Nebuchadnezzar II.",
+          "answer": "The Hanging Gardens of Babylon",
+          "acceptable": [
+            "Hanging Gardens of Babylon",
+            "Hanging Gardens"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nicknamed the \"Rose City,\" this ancient Nabataean trading center in modern-day Jordan features monuments like the Treasury carved straight into pink sandstone cliffs.",
+          "answer": "Petra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At this Yucatán archaeological site, the stepped pyramid of El Castillo casts triangular shadows resembling a slithering serpent down its northern stairs on each equinox.",
+          "answer": "Chichén Itzá",
+          "acceptable": [
+            "Chichen Itza"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sumerian scribes pressed blunt reed styluses into damp clay tablets to produce this earliest known writing system, whose name literally means \"wedge-shaped.\"",
+          "answer": "Cuneiform",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Carved onto a tall black stone stele in the 18th century BCE, this Babylonian law code famously popularized the principle of \"an eye for an eye.\"",
+          "answer": "The Code of Hammurabi",
+          "acceptable": [
+            "Code of Hammurabi",
+            "Hammurabi's Code"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Thriving on the island of Crete long before classical Greece, this seafaring Bronze Age civilization built a sprawling palace at Knossos decorated with bull-leaping frescoes.",
+          "answer": "The Minoans",
+          "acceptable": [
+            "Minoan civilization",
+            "Minoans"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built around 2500 BCE in the Indus Valley of modern-day Pakistan, this planned brick metropolis boasted covered street drains and a waterproofed pool called the Great Bath.",
+          "answer": "Mohenjo-daro",
+          "acceptable": [
+            "Mohenjo Daro"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Begun by Darius I around 518 BCE in modern-day Iran, this ceremonial Persian capital showcased the colossal Apadana audience hall before burning during Alexander the Great's campaign in 330 BCE.",
+          "answer": "Persepolis",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "PRESIDENTS & LEADERS",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This civil rights leader gave the 'I Have a Dream' speech in 1963.",
+          "answer": "Martin Luther King Jr.",
+          "acceptable": [
+            "MLK",
+            "Martin Luther King"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This South African leader spent 27 years in prison and then became president.",
+          "answer": "Nelson Mandela",
+          "acceptable": [
+            "Mandela"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This British prime minister led the country through the Second World War.",
+          "answer": "Winston Churchill",
+          "acceptable": [
+            "Churchill"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This leader's nonviolent campaign helped India win independence in 1947.",
+          "answer": "Mahatma Gandhi",
+          "acceptable": [
+            "Gandhi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Elected four times, he led the U.S. through the Depression and most of World War II.",
+          "answer": "Franklin D. Roosevelt",
+          "acceptable": [
+            "FDR",
+            "Roosevelt",
+            "Franklin Roosevelt"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This energetic 26th U.S. president championed national parks, busted corporate trusts, and even inspired the nickname of a cuddly stuffed bear.",
+          "answer": "Theodore Roosevelt",
+          "acceptable": [
+            "Teddy Roosevelt"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In May 1961, this youngest elected U.S. president challenged the nation to land a person on the Moon and return them safely before the decade ended.",
+          "answer": "John F. Kennedy",
+          "acceptable": [
+            "JFK",
+            "Kennedy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ascending the British throne at age 18 in 1837, this monarch lent her name to an entire era and reigned for more than 63 years.",
+          "answer": "Queen Victoria",
+          "acceptable": [
+            "Victoria"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Known as \"El Libertador,\" this Caracas-born general led independence campaigns across northern South America that helped free Colombia, Venezuela, Ecuador, and Peru.",
+          "answer": "Simón Bolívar",
+          "acceptable": [
+            "Simon Bolivar",
+            "Bolivar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After the Ottoman Empire collapsed, this military leader founded the modern Republic of Turkey in 1923 and introduced sweeping reforms that replaced Arabic script with a Latin-based alphabet.",
+          "answer": "Mustafa Kemal Atatürk",
+          "acceptable": [
+            "Ataturk",
+            "Atatürk",
+            "Mustafa Kemal",
+            "Mustafa Kemal Ataturk"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "U.S. HISTORY",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "He was the first president of the United States.",
+          "answer": "George Washington",
+          "acceptable": [
+            "Washington"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Adopted on July 4, 1776, it announced that the colonies were free of Britain.",
+          "answer": "The Declaration of Independence",
+          "acceptable": [
+            "Declaration of Independence"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "He gave the Gettysburg Address and led the country through the Civil War.",
+          "answer": "Abraham Lincoln",
+          "acceptable": [
+            "Lincoln"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Bought from France in 1803, this stretch of land doubled the size of the country.",
+          "answer": "The Louisiana Purchase",
+          "acceptable": [
+            "Louisiana Purchase"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1955 she refused to give up her bus seat in Montgomery, Alabama.",
+          "answer": "Rosa Parks",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Cast in London in 1752 and silenced by its famous crack in 1846, this Philadelphia bronze bell bears a biblical inscription reading \"Proclaim Liberty Throughout All the Land.\"",
+          "answer": "The Liberty Bell",
+          "acceptable": [
+            "Liberty Bell"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A gift from France dedicated in 1886, this towering copper landmark in New York Harbor holds a glowing torch high in her raised right hand.",
+          "answer": "The Statue of Liberty",
+          "acceptable": [
+            "Statue of Liberty"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Drafted in Philadelphia in 1787 and opening with \"We the People,\" this supreme law of the United States replaced the weaker Articles of Confederation.",
+          "answer": "The U.S. Constitution",
+          "acceptable": [
+            "The Constitution",
+            "Constitution",
+            "United States Constitution"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Using coded terms like \"conductors\" and \"stations,\" this secret 19th-century network helped enslaved people escape to freedom in the North and Canada.",
+          "answer": "The Underground Railroad",
+          "acceptable": [
+            "Underground Railroad"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Completed in 1869 when a golden spike was driven at Promontory Summit, Utah, this railway finally linked America's east and west coasts.",
+          "answer": "The Transcontinental Railroad",
+          "acceptable": [
+            "Transcontinental Railroad"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born into slavery in Maryland, this famed orator and writer founded the abolitionist newspaper The North Star and advised Abraham Lincoln during the Civil War.",
+          "answer": "Frederick Douglass",
+          "acceptable": [
+            "Douglass"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Organized in upstate New York in July 1848 by Elizabeth Cady Stanton, Lucretia Mott, and local abolitionists, this landmark gathering issued the \"Declaration of Sentiments\" for women's rights.",
+          "answer": "The Seneca Falls Convention",
+          "acceptable": [
+            "Seneca Falls Convention",
+            "Seneca Falls"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Brokered in 1820 to preserve Senate balance, this agreement admitted Maine as a free state alongside a new slave state and drew a boundary along latitude 36°30′ north.",
+          "answer": "The Missouri Compromise",
+          "acceptable": [
+            "Missouri Compromise"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Passed by the Confederation Congress in 1787, this landmark law laid out the path to statehood for lands north of the Ohio River and prohibited slavery across that territory.",
+          "answer": "The Northwest Ordinance",
+          "acceptable": [
+            "Northwest Ordinance"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Signed by President Herbert Hoover in 1930 despite a petition signed by 1,028 economists, this protectionist law raised duties on over 20,000 imported goods and deepened the Great Depression.",
+          "answer": "The Smoot-Hawley Tariff",
+          "acceptable": [
+            "Smoot-Hawley Tariff",
+            "Smoot-Hawley Tariff Act",
+            "Hawley-Smoot Tariff"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WORLD HISTORY",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In 1789 citizens of Paris stormed this fortress-prison, igniting the French Revolution.",
+          "answer": "The Bastille",
+          "acceptable": [
+            "Bastille"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Venetian merchant traveled to Asia in the 1200s and wrote a famous account of Kublai Khan's court.",
+          "answer": "Marco Polo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This cultural rebirth began in Italy in the 1300s and produced Leonardo da Vinci and Michelangelo.",
+          "answer": "The Renaissance",
+          "acceptable": [
+            "Renaissance"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed in England in 1215, this historic charter placed legal limits on a king's power.",
+          "answer": "The Magna Carta",
+          "acceptable": [
+            "Magna Carta"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1519 Ferdinand Magellan launched the first expedition to do this all the way around Earth.",
+          "answer": "Circumnavigate",
+          "acceptable": [
+            "Sail around the world",
+            "Circumnavigate the globe",
+            "Circumnavigation"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A teenage peasant girl from northeastern France, she rallied royal troops in 1429 to lift the siege of Orléans during the Hundred Years' War.",
+          "answer": "Joan of Arc",
+          "acceptable": [
+            "Saint Joan of Arc",
+            "St. Joan of Arc"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Ignited by the 1957 launch of Sputnik, this tense Cold War contest between the U.S. and Soviet Union reached a triumphant climax with the 1969 Moon landing.",
+          "answer": "The Space Race",
+          "acceptable": [
+            "Space Race"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 17th- and 18th-century European intellectual movement championed reason, science, and individual liberty through thinkers like Voltaire and John Locke.",
+          "answer": "The Age of Enlightenment",
+          "acceptable": [
+            "The Enlightenment",
+            "Enlightenment"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "King Philip II sent roughly 130 warships in this massive 1588 fleet to invade England, only for agile defenders and fierce North Atlantic storms to scatter it.",
+          "answer": "The Spanish Armada",
+          "acceptable": [
+            "Spanish Armada"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Decades before Vasco da Gama sailed around Africa, this Ming Dynasty admiral led seven monumental \"treasure fleet\" voyages across the Indian Ocean to East Africa between 1405 and 1433.",
+          "answer": "Zheng He",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

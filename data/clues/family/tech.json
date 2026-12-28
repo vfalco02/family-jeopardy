@@ -1,0 +1,201 @@
+{
+  "categories": [
+    {
+      "title": "CLICK & CONNECT",
+      "tier": 1,
+      "topic": "tech",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Created in Japan in 1999 by Shigetaka Kurita for mobile phones, these colorful keyboard icons take their name from Japanese words meaning \"picture\" and \"character.\"",
+          "answer": "Emoji",
+          "acceptable": [
+            "Emojis"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every device connected to the internet gets one of these unique numbered addresses, named for the \"Internet Protocol\" that routes data to the right spot.",
+          "answer": "An IP address",
+          "acceptable": [
+            "IP address",
+            "IP"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Today they open restaurant menus everywhere, yet this two-dimensional square barcode was invented in 1994 by a Toyota subsidiary to track car parts on the factory floor.",
+          "answer": "A QR code",
+          "acceptable": [
+            "QR code",
+            "Quick Response code",
+            "QR"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Chosen by programmer Ray Tomlinson in 1971 to separate a user from a host in the first network email, this curly symbol once helped merchants write prices like \"10 apples ___ 5¢.\"",
+          "answer": "The at sign",
+          "acceptable": [
+            "At sign",
+            "@",
+            "The @ sign",
+            "At symbol",
+            "The at symbol"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented by Lou Montulli at Netscape in 1994 so websites could remember your shopping cart, this tasty-sounding browser file took its name from a UNIX term with the word \"magic\" in front.",
+          "answer": "A cookie",
+          "acceptable": [
+            "Cookie",
+            "Cookies",
+            "HTTP cookie",
+            "Web cookie",
+            "Browser cookie"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Borrowed from the pound key on push-button phones, this grid-shaped symbol was proposed on Twitter in 2007 to tag posts by topic so anyone can search for them.",
+          "answer": "A hashtag",
+          "acceptable": [
+            "hashtag"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Despite a popular myth, this wireless home-internet brand doesn't stand for 'Wireless Fidelity'—consultants coined it in 1999 as a catchy pun on 'Hi-Fi.'",
+          "answer": "Wi-Fi",
+          "acceptable": [
+            "WiFi",
+            "wi-fi"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unwanted junk email owes its nickname to a classic 1970 Monty Python diner sketch in which Vikings sing a chorus repeating the name of this canned meat.",
+          "answer": "Spam",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Developed by Carnegie Mellon researchers in the early 2000s, this seven-letter acronym names those squiggly-text boxes and 'click every traffic light' tests that prove you aren't a bot.",
+          "answer": "A CAPTCHA",
+          "acceptable": [
+            "CAPTCHA"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Disguised as an urgent email or text from a bank or friend, this online scam tries to trick people into handing over passwords or personal data.",
+          "answer": "Phishing",
+          "acceptable": [
+            "A phishing scam"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TRANSPORTATION",
+      "tier": 1,
+      "topic": "tech",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This two-wheeled vehicle is powered by pedaling.",
+          "answer": "A bicycle",
+          "acceptable": [
+            "Bicycle",
+            "Bike"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Trains run along these parallel metal lines.",
+          "answer": "Tracks",
+          "acceptable": [
+            "Rails",
+            "Train tracks"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This vehicle takes off straight up using spinning blades on top.",
+          "answer": "A helicopter",
+          "acceptable": [
+            "Helicopter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This underground railway is called the Tube in London.",
+          "answer": "The subway",
+          "acceptable": [
+            "Subway",
+            "Metro",
+            "Underground"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Boats are lifted between water levels of different heights by these.",
+          "answer": "Locks",
+          "acceptable": [
+            "A lock",
+            "Lock"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Engineered to dive beneath ocean waves and travel underwater, this sleek naval vessel can peek back above the surface through a periscope.",
+          "answer": "A submarine",
+          "acceptable": [
+            "submarine",
+            "sub"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Running on a regular schedule, this flat-decked boat shuttles passengers—and often whole lines of cars—back and forth across a harbor, river, or sound.",
+          "answer": "A ferry",
+          "acceptable": [
+            "ferry",
+            "ferryboat"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Steered along Venice's narrow canals by a standing boatman wielding one long oar, this slender flat-bottomed wooden boat is traditionally painted glossy black.",
+          "answer": "A gondola",
+          "acceptable": [
+            "gondola",
+            "gondolas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Riding on a cushion of pressurized air trapped inside a flexible rubber skirt, this amphibious vehicle skims smoothly over water, ice, mud, or flat land.",
+          "answer": "A hovercraft",
+          "acceptable": [
+            "hovercraft"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Short for 'magnetic levitation,' this ultra-fast passenger train glides without wheels touching a rail—letting Shanghai's airport line top 260 miles per hour.",
+          "answer": "A maglev",
+          "acceptable": [
+            "maglev",
+            "maglev train",
+            "magnetic levitation train"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

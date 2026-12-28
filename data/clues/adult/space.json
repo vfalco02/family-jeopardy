@@ -1,0 +1,232 @@
+{
+  "categories": [
+    {
+      "title": "SPACE EXPLORERS",
+      "tier": 2,
+      "topic": "space",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This rover has been exploring Mars since landing in 2012.",
+          "answer": "Curiosity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Astronauts live and work aboard this orbiting laboratory, abbreviated ISS.",
+          "answer": "The International Space Station",
+          "acceptable": [
+            "ISS",
+            "International Space Station"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This American became the first woman in space in 1983.",
+          "answer": "Sally Ride",
+          "acceptable": [
+            "Ride"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Launched in 1977, these twin probes have now left the solar system.",
+          "answer": "Voyager",
+          "acceptable": [
+            "The Voyagers",
+            "Voyager 1 and 2"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This infrared observatory, launched in 2021, succeeded Hubble as NASA's flagship telescope.",
+          "answer": "The James Webb Space Telescope",
+          "acceptable": [
+            "James Webb",
+            "JWST",
+            "Webb"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shortly after Neil Armstrong stepped onto the Moon in July 1969, this Apollo 11 Lunar Module pilot followed him down the ladder as the second person on the lunar surface.",
+          "answer": "Buzz Aldrin",
+          "acceptable": [
+            "Aldrin",
+            "Edwin Aldrin"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Riding Friendship 7 in February 1962, this former Marine pilot became the first American to orbit Earth—and flew back into space at age 77 aboard the shuttle Discovery.",
+          "answer": "John Glenn",
+          "acceptable": [
+            "Glenn"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Twenty years before Sally Ride flew for NASA, this Soviet cosmonaut spent nearly three days aboard Vostok 6 in June 1963 as the first woman in space.",
+          "answer": "Valentina Tereshkova",
+          "acceptable": [
+            "Tereshkova"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Working as a 'human computer' at NASA, this mathematician—played by Taraji P. Henson in 'Hidden Figures'—calculated trajectories for America's earliest crewed flights and Apollo 11.",
+          "answer": "Katherine Johnson",
+          "acceptable": [
+            "Johnson"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Comparing glass photo plates with a blink comparator at Arizona's Lowell Observatory in 1930, this 24-year-old astronomer discovered Pluto.",
+          "answer": "Clyde Tombaugh",
+          "acceptable": [
+            "Tombaugh"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "STARS & GALAXIES",
+      "tier": 2,
+      "topic": "space",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Earth and our entire solar system live inside this spiral galaxy.",
+          "answer": "The Milky Way",
+          "acceptable": [
+            "Milky Way",
+            "Milky Way galaxy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This region of space has gravity so strong that not even light can escape it.",
+          "answer": "A black hole",
+          "acceptable": [
+            "Black hole"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Seen from Earth, this event happens when the Moon passes directly in front of the Sun.",
+          "answer": "A solar eclipse",
+          "acceptable": [
+            "Solar eclipse",
+            "Eclipse"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Astronomers measure interstellar distances using this unit, the distance light travels in twelve months.",
+          "answer": "A light-year",
+          "acceptable": [
+            "Light-year",
+            "Light year"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The bright, explosive death of a massive star is called this.",
+          "answer": "A supernova",
+          "acceptable": [
+            "Supernova"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Occurring during a full moon when the Moon slides into Earth's shadow, this sky event often turns our neighbor a coppery 'blood moon' red.",
+          "answer": "A lunar eclipse",
+          "acceptable": [
+            "lunar eclipse",
+            "blood moon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ancient skywatchers connected bright stars like dot-to-dot pictures, and astronomers today recognize 88 official star patterns known by this name.",
+          "answer": "A constellation",
+          "acceptable": [
+            "constellation",
+            "constellations"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nearly 13.8 billion years ago, our entire expanding universe began with this sudden, super-hot expansion of space, time, and energy.",
+          "answer": "The Big Bang",
+          "acceptable": [
+            "Big Bang"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Taking its name from the Latin word for 'cloud,' this glowing cosmic expanse of gas and dust often serves as a nursery where new stars are born.",
+          "answer": "A nebula",
+          "acceptable": [
+            "nebula",
+            "nebulae",
+            "nebulas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shining in the constellation Canis Major, this dazzling blue-white star—nicknamed the Dog Star—is the brightest star in Earth's night sky.",
+          "answer": "Sirius",
+          "acceptable": [
+            "The Dog Star",
+            "Dog Star"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "More than 5,000 of these distant worlds, such as the rocky planets around TRAPPIST-1, have been confirmed orbiting stars outside our own solar system.",
+          "answer": "An exoplanet",
+          "acceptable": [
+            "exoplanet",
+            "exoplanets",
+            "extrasolar planet"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sitting a little over four light-years away, this bright triple-star system includes Proxima Centauri, the closest known star to our Sun.",
+          "answer": "Alpha Centauri",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Making up roughly 27 percent of the universe's mass and energy, this invisible stuff neither emits nor absorbs light, yet astronomers detect it through its gravitational pull on galaxies.",
+          "answer": "Dark matter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First noticed in 1967 by graduate student Jocelyn Bell, this rapidly spinning, magnetized neutron star sweeps beams of radio waves past Earth like a cosmic lighthouse.",
+          "answer": "A pulsar",
+          "acceptable": [
+            "pulsar",
+            "pulsars"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Short for 'parallax of one arcsecond,' this astronomical distance unit equals about 3.26 light-years—even if Han Solo made it sound like a unit of time.",
+          "answer": "A parsec",
+          "acceptable": [
+            "parsec",
+            "parsecs"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

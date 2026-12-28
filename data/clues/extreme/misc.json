@@ -1,0 +1,240 @@
+{
+  "categories": [
+    {
+      "title": "ARCHITECTURAL TERMS",
+      "tier": 2,
+      "topic": "misc",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Carved like stone monsters along medieval Gothic rooflines, these spooky cathedral sculptures actually function as rainwater spouts.",
+          "answer": "Gargoyle",
+          "acceptable": [
+            "A gargoyle",
+            "Gargoyles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Common at Buddhist temples across China, Japan, and Korea, this multi-tiered tower features upturned, layered eaves on every story.",
+          "answer": "Pagoda",
+          "acceptable": [
+            "A pagoda"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Fitted last at the very crown of a masonry arch, this wedge-shaped block locks every surrounding stone safely into place.",
+          "answer": "Keystone",
+          "acceptable": [
+            "A keystone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This exterior arched stone brace leaps across open air to absorb sideways thrust, letting Gothic cathedrals like Notre-Dame soar with vast stained glass.",
+          "answer": "Flying buttress",
+          "acceptable": [
+            "A flying buttress",
+            "Flying buttresses"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Six sculpted marble maidens act as supporting columns on the south porch of the Erechtheion on Athens's Acropolis, exemplifying this architectural term.",
+          "answer": "Caryatid",
+          "acceptable": [
+            "Caryatids",
+            "A caryatid"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Once the open central courtyard of an ancient Roman home, this word now describes a soaring, glass-roofed lobby inside modern hotels and malls.",
+          "answer": "Atrium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rising alongside traditional mosques, this tall, slender tower often features a wraparound balcony from which the call to prayer is sounded.",
+          "answer": "Minaret",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Literally Latin for 'eye', this circular opening crowns the dome of Rome's Pantheon, letting both sunlight and occasional rain drop straight to the marble floor.",
+          "answer": "Oculus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rising above neighboring side-aisle roofs, this elevated wall section is lined with tall windows designed to flood a cathedral nave with natural daylight.",
+          "answer": "Clerestory",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Masterfully scaled at Istanbul's Hagia Sophia, this curved, triangular stone surface transitions smoothly from a square base of four arches up to a circular dome.",
+          "answer": "Pendentive",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ART MOVEMENTS",
+      "tier": 2,
+      "topic": "misc",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Andy Warhol's soup cans and Roy Lichtenstein's comic-book dots defined this bold 1950s and '60s movement lifted from mass media and consumer culture.",
+          "answer": "Pop art",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Quick, visible brushstrokes capturing fleeting outdoor light gave this French movement its name, taken from an 1872 Monet painting of Le Havre harbor.",
+          "answer": "Impressionism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Melting pocket watches by Salvador Dalí and floating bowler hats by René Magritte typify this dream-fueled movement launched in Paris in the 1920s.",
+          "answer": "Surrealism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Celebrated for sinuous 'whiplash' curves and botanical flourishes, this turn-of-the-century style shines in Alphonse Mucha's posters and Hector Guimard's Paris Métro entrances.",
+          "answer": "Art Nouveau",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded by Walter Gropius in Weimar in 1919, this influential German school sought to unite fine art, craft, and mass-producible modern architecture.",
+          "answer": "Bauhaus",
+          "acceptable": [
+            "The Bauhaus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sleek vertical lines, sunbursts, and gleaming chrome define this Jazz Age design style crowning New York's Chrysler Building and the Empire State Building.",
+          "answer": "Art Deco",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Georges Seurat pioneered this painstaking technique, applying thousands of tiny dots of pure color side by side so the viewer's eye blends them from afar.",
+          "answer": "Pointillism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Centered in postwar New York, this bold movement encompassed both Jackson Pollock's energetic drip paintings and Mark Rothko's glowing blocks of color.",
+          "answer": "Abstract Expressionism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A shocked French critic nicknamed Henri Matisse and André Derain 'wild beasts' at a 1905 Paris exhibition, coining the name for this explosively colorful movement.",
+          "answer": "Fauvism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Meaning 'the Style' in Dutch, this 1917 movement championed by Piet Mondrian pared painting down to horizontal and vertical black lines, white space, and the three primary colors.",
+          "answer": "De Stijl",
+          "acceptable": [
+            "Neoplasticism"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MONEY MATTERS",
+      "tier": 2,
+      "topic": "misc",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This currency is used across most of the European Union.",
+          "answer": "The euro",
+          "acceptable": [
+            "Euro"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The Japanese currency goes by this three-letter name.",
+          "answer": "Yen",
+          "acceptable": [
+            "The yen"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Before money existed, people swapped goods directly in this kind of trade.",
+          "answer": "Barter",
+          "acceptable": [
+            "Bartering"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This digital currency was invented in 2009 by someone called Satoshi Nakamoto.",
+          "answer": "Bitcoin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This word describes prices rising over time so money buys less.",
+          "answer": "Inflation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Represented by a stylized letter L for the Latin word 'libra', this official British currency is the world's oldest still in continuous use.",
+          "answer": "Pound sterling",
+          "acceptable": [
+            "The pound",
+            "Pound",
+            "British pound",
+            "Sterling"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Instead of growing only on your starting deposit, your savings snowball faster under this method that calculates returns on both principal and past returns.",
+          "answer": "Compound interest",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Common during home purchases, this legal arrangement lets a neutral third party hold funds safely until both buyer and seller meet every agreed condition.",
+          "answer": "Escrow",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Taking its name from the Latin for 'let it be done', this modern type of money holds value by government decree rather than being backed by gold or silver.",
+          "answer": "Fiat currency",
+          "acceptable": [
+            "Fiat money",
+            "Fiat"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the French for 'judgment', this finance strategy profits by simultaneously buying an asset cheaply in one market and selling it for more in another.",
+          "answer": "Arbitrage",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

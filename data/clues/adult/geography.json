@@ -1,0 +1,402 @@
+{
+  "categories": [
+    {
+      "title": "NATIONAL PARKS",
+      "tier": 1,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "America's very first national park, established in 1872, is home to the world-famous geyser Old Faithful.",
+          "answer": "Yellowstone",
+          "acceptable": [
+            "Yellowstone National Park"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "El Capitan and Half Dome are towering granite landmarks inside this California national park.",
+          "answer": "Yosemite",
+          "acceptable": [
+            "Yosemite National Park"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Virgin River carved the dramatic sandstone cliffs of this Utah park, one of the state's 'Mighty Five.'",
+          "answer": "Zion",
+          "acceptable": [
+            "Zion National Park"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Set mostly on Maine's Mount Desert Island, this was established in 1919 as the first U.S. national park east of the Mississippi River.",
+          "answer": "Acadia",
+          "acceptable": [
+            "Acadia National Park"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Accessible only by boat or seaplane west of Key West, this Florida park protects the massive 19th-century fortress called Fort Jefferson.",
+          "answer": "Dry Tortugas",
+          "acceptable": [
+            "Dry Tortugas National Park"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The largest subtropical wilderness in the United States, this sprawling southern Florida park protects sawgrass marshes, mangroves, and alligators.",
+          "answer": "Everglades",
+          "acceptable": [
+            "The Everglades",
+            "Everglades National Park"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Over 2,000 natural sandstone spans — including the iconic Delicate Arch — rise across this eastern Utah national park.",
+          "answer": "Arches",
+          "acceptable": [
+            "Arches National Park"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Home to Badwater Basin — the lowest point in North America at 282 feet below sea level — this is the hottest, driest U.S. national park.",
+          "answer": "Death Valley",
+          "acceptable": [
+            "Death Valley National Park"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Located in south-central Kentucky, this park protects over 400 miles of surveyed passageways — the longest known cave system on Earth.",
+          "answer": "Mammoth Cave",
+          "acceptable": [
+            "Mammoth Cave National Park"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This rugged Michigan island park in Lake Superior is closed all winter and hosts the world's longest-running predator-prey study, tracking wolves and moose.",
+          "answer": "Isle Royale",
+          "acceptable": [
+            "Isle Royale National Park"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ASIA ON THE MAP",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This is the most populous country in the world and its capital is Beijing.",
+          "answer": "China",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Southeast Asian country is home to Angkor Wat.",
+          "answer": "Cambodia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Gobi Desert stretches across northern China and this landlocked country.",
+          "answer": "Mongolia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This tiny island nation at the tip of the Malay Peninsula is both a city and a country.",
+          "answer": "Singapore",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This inland sea between Europe and Asia is the largest lake on Earth.",
+          "answer": "The Caspian Sea",
+          "acceptable": [
+            "Caspian Sea",
+            "Caspian"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Once known as Siam, this Southeast Asian kingdom is famous for golden temples, pad thai, and its bustling capital Bangkok.",
+          "answer": "Thailand",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Shaped like an elongated 'S' along the South China Sea, this Southeast Asian nation has its capital at Hanoi.",
+          "answer": "Vietnam",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often called the 'Teardrop of India,' this island nation just southeast of India is world-famous for Ceylon tea.",
+          "answer": "Sri Lanka",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Asia's largest island — and the third-largest on Earth — is divided politically among three nations: Indonesia, Malaysia, and Brunei.",
+          "answer": "Borneo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Occupying the eastern half of an island north of Australia, this nation became Asia's youngest sovereign country in 2002.",
+          "answer": "Timor-Leste",
+          "acceptable": [
+            "East Timor"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "EUROPEAN CITIES",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This city's canals are crossed by more than 400 bridges and it has no roads.",
+          "answer": "Venice",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The Acropolis and the Parthenon stand above this Greek capital.",
+          "answer": "Athens",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This German capital was split by a wall until 1989.",
+          "answer": "Berlin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Gaudi's unfinished Sagrada Familia rises over this Spanish city.",
+          "answer": "Barcelona",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Czech capital on the Vltava river is known as the city of a hundred spires.",
+          "answer": "Prague",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Big Ben chimes beside the River Thames in this British capital, also home to Buckingham Palace.",
+          "answer": "London",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the Eternal City, this Italian capital surrounds the independent nation of Vatican City.",
+          "answer": "Rome",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famous for its semicircular canal rings, countless bicycles, and the Rijksmuseum, this city is the capital of the Netherlands.",
+          "answer": "Amsterdam",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Built across seven hills where the Tagus River meets the Atlantic, this Portuguese capital is famous for its rattling yellow trams.",
+          "answer": "Lisbon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded by the Knights of St. John in 1566, this fortified Mediterranean port is the capital of Malta and the smallest capital in the EU by area.",
+          "answer": "Valletta",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "RIVERS & MOUNTAINS",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This mountain range separates France from Spain.",
+          "answer": "The Pyrenees",
+          "acceptable": [
+            "Pyrenees"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The longest river in the United States shares its name with a state.",
+          "answer": "The Missouri River",
+          "acceptable": [
+            "Missouri"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Japan's tallest mountain is this snow-capped volcano near Tokyo.",
+          "answer": "Mount Fuji",
+          "acceptable": [
+            "Fuji"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This African river's name means 'great river' and it plunges over Victoria Falls.",
+          "answer": "The Zambezi",
+          "acceptable": [
+            "Zambezi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tanzania's highest point is this free-standing volcano, snow-capped despite the equator.",
+          "answer": "Mount Kilimanjaro",
+          "acceptable": [
+            "Kilimanjaro"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mont Blanc and the Matterhorn tower over this iconic mountain range that stretches across eight European countries.",
+          "answer": "The Alps",
+          "acceptable": [
+            "Alps"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching roughly 3,000 miles from New Mexico up into western Canada, this major range forms much of North America's Continental Divide.",
+          "answer": "The Rocky Mountains",
+          "acceptable": [
+            "Rocky Mountains",
+            "The Rockies",
+            "Rockies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Passing through four capitals — including Vienna, Budapest, and Belgrade — this river touches ten European countries on its way to the Black Sea.",
+          "answer": "The Danube",
+          "acceptable": [
+            "Danube",
+            "Danube River",
+            "The Danube River"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born on the Tibetan Plateau, this roughly 2,700-mile Southeast Asian river flows past Phnom Penh and forms a vast rice-growing delta in southern Vietnam.",
+          "answer": "The Mekong",
+          "acceptable": [
+            "Mekong",
+            "Mekong River",
+            "The Mekong River"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rising 22,837 feet in western Argentina's Andes, this peak is the tallest mountain in the world outside of Asia.",
+          "answer": "Aconcagua",
+          "acceptable": [
+            "Mount Aconcagua"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SOUTH AMERICA",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Famous for Carnival in Rio de Janeiro, this is the largest country in South America.",
+          "answer": "Brazil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching more than 2,600 miles down the western coast, this long narrow country borders the Pacific.",
+          "answer": "Chile",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This country takes its name from the imaginary line around Earth's middle that runs right through it.",
+          "answer": "Ecuador",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This large coastal capital of Peru shares its name with a pale green bean.",
+          "answer": "Lima",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching across northern Chile, this plateau is the driest non-polar desert on Earth.",
+          "answer": "The Atacama Desert",
+          "acceptable": [
+            "Atacama",
+            "Atacama Desert"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The ancient Inca citadel of Machu Picchu sits high in the mountains of this South American nation.",
+          "answer": "Peru",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for Christopher Columbus, this South American country is the only one with coastlines on both the Pacific Ocean and the Caribbean Sea.",
+          "answer": "Colombia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tucked between Brazil and Argentina on the Río de la Plata, this small nation hosted and won the very first FIFA World Cup in 1930.",
+          "answer": "Uruguay",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Straddling the border of Peru and Bolivia at over 12,500 feet above sea level, this is the world's highest navigable lake for large vessels.",
+          "answer": "Lake Titicaca",
+          "acceptable": [
+            "Titicaca"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formerly known as Dutch Guiana, this small nation on South America's northern coast is the only sovereign country outside Europe where Dutch is the official language.",
+          "answer": "Suriname",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

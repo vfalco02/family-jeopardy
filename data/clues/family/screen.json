@@ -1,0 +1,972 @@
+{
+  "categories": [
+    {
+      "title": "ANIMATED HITS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This grumpy green ogre just wants to be left alone in his swamp with Donkey.",
+          "answer": "Shrek",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.",
+          "answer": "The Minions",
+          "acceptable": [
+            "Minions",
+            "Minion"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.",
+          "answer": "How to Train Your Dragon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.",
+          "answer": "Zootopia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.",
+          "answer": "Spider-Man: Into the Spider-Verse",
+          "acceptable": [
+            "Into the Spider-Verse",
+            "Spider-Verse"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ariel trades her voice to sea witch Ursula for a pair of human legs—with help from crab Sebastian and fish Flounder—in this 1989 Disney Renaissance classic.",
+          "answer": "The Little Mermaid",
+          "acceptable": [
+            "Little Mermaid"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Grumpy woolly mammoth Manny, clumsy sloth Sid, and saber-toothed tiger Diego team up to return a lost human baby in this 2002 Blue Sky Studios smash.",
+          "answer": "Ice Age",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Robotics prodigy Hiro Hamada teams up with Baymax, a gentle inflatable healthcare companion built by his late brother, in the futuristic city of San Fransokyo.",
+          "answer": "Big Hero 6",
+          "acceptable": [
+            "Big Hero Six"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Voiced by Will Ferrell, a giant blue-headed supervillain finally defeats his rival Metro Man—then grows bored and creates a new hero to fight—in this 2010 DreamWorks comedy.",
+          "answer": "Megamind",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Still the highest-grossing stop-motion animated film ever made, this 2000 Aardman comedy follows spirited hen Ginger and fast-talking rooster Rocky hatching a daring escape from Mrs. Tweedy's farm.",
+          "answer": "Chicken Run",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "DISNEY & NICK SHOWS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This joyful Australian cartoon follows a young Blue Heeler pup, her little sister Bingo, and their imaginative parents.",
+          "answer": "Bluey",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "By day she is ordinary teen Miley Stewart, and by night she puts on a blonde wig to perform as a pop superstar.",
+          "answer": "Hannah Montana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carly Shay, Sam Puckett, and Freddie Benson host a wildly popular comedy webcast from a Seattle apartment in this Nickelodeon hit.",
+          "answer": "iCarly",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Twins Dipper and Mabel Pines spend their summer solving weird supernatural mysteries at their Grunkle Stan's Mystery Shack.",
+          "answer": "Gravity Falls",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tommy Pickles, Chuckie Finster, and bossy cousin Angelica go on big backyard adventures in this classic 1990s Nicktoon.",
+          "answer": "Rugrats",
+          "acceptable": [
+            "The Rugrats"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ten-year-old Timmy Turner gets every wish granted by his bumbling fairy godparents Cosmo and Wanda—usually disguised as goldfish—in this long-running Nickelodeon cartoon.",
+          "answer": "The Fairly OddParents",
+          "acceptable": [
+            "Fairly OddParents",
+            "The Fairly Odd Parents",
+            "Fairly Odd Parents"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Selena Gomez plays Alex Russo, who competes with her brothers Justin and Max at a Manhattan sub shop to become the family wizard, in this Disney Channel sitcom.",
+          "answer": "Wizards of Waverly Place",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Between cheerleading practices, a red-haired teen saves the world with best friend Ron Stoppable and his naked mole-rat Rufus in this Disney Channel animated hit.",
+          "answer": "Kim Possible",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This classic 1990s Nicktoon follows a football-headed fourth-grader living with his grandparents in a Hillwood boarding house alongside best friend Gerald and secret admirer Helga.",
+          "answer": "Hey Arnold!",
+          "acceptable": [
+            "Hey Arnold"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this acclaimed Disney Channel fantasy series, human teen Luz Noceda steps through a portal into the Boiling Isles and learns magic from rebellious witch Eda Clawthorne.",
+          "answer": "The Owl House",
+          "acceptable": [
+            "Owl House"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MODERN ANIMATION",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A spirited Polynesian teen sails across the ocean with demigod Maui to restore the stolen heart of Te Fiti.",
+          "answer": "Moana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Mirabel is the only member of the magical Madrigal family without a gift in this vibrant Colombian Disney musical.",
+          "answer": "Encanto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "An ordinary construction worker named Emmet discovers he is the Special in a plastic brick world where everything is awesome.",
+          "answer": "The Lego Movie",
+          "acceptable": [
+            "Lego Movie"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Bob and Helen Parr try to raise their super-powered kids quietly in the suburbs before being pulled back into hero work.",
+          "answer": "The Incredibles",
+          "acceptable": [
+            "Incredibles"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The last trash-compacting robot left on an abandoned Earth falls for a sleek probe named EVE and follows her into space.",
+          "answer": "WALL-E",
+          "acceptable": [
+            "Wall E"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dapper koala theater owner Buster Moon stages a lively vocal competition to save his historic venue in this 2016 Illumination musical featuring a shy elephant and a punk porcupine.",
+          "answer": "Sing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Count Dracula runs a lavish monster-only resort where his teenage daughter Mavis falls for a clueless human backpacker named Jonathan in this 2012 Sony franchise starter.",
+          "answer": "Hotel Transylvania",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shipwrecked on an uninhabited island, a helper unit named Roz learns to live alongside wildlife and raises an orphaned gosling named Brightbill in this acclaimed 2024 DreamWorks hit.",
+          "answer": "The Wild Robot",
+          "acceptable": [
+            "Wild Robot"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A lone warrior journeys across the fractured kingdom of Kumandra to find a quirky water dragon named Sisu and banish the shadowy Druun in this 2021 Disney adventure.",
+          "answer": "Raya and the Last Dragon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Netflix's first Oscar-nominated animated feature, this 2019 2D gem sends spoiled postman Jesper to the frozen island town of Smeerensburg, where he sparks the legend of Santa Claus.",
+          "answer": "Klaus",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MOVIE SIDEKICKS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This cheerful snowman from 'Frozen' loves warm hugs and somehow dreams of relaxing on a sunny beach in summer.",
+          "answer": "Olaf",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Voiced by Eddie Murphy, this nonstop-talking equine tags along on Shrek's quest and promises to make waffles in the morning.",
+          "answer": "Donkey",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing over seven feet tall, this loyal Wookiee co-pilots the Millennium Falcon alongside Han Solo.",
+          "answer": "Chewbacca",
+          "acceptable": [
+            "Chewie"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This upbeat blue tang fish suffers from short-term memory loss yet helps Marlin swim all the way to Sydney to find his son.",
+          "answer": "Dory",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Voiced by Eddie Murphy, this tiny red guardian dragon tries to help Mulan pass as a soldier in the Imperial Army.",
+          "answer": "Mushu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dusting the Darling children with pixie dust so they can soar past the second star to the right, this feisty fairy zips everywhere with Peter Pan.",
+          "answer": "Tinker Bell",
+          "acceptable": [
+            "Tinkerbell",
+            "Tink"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Speaking only in chirps, beeps, and whistles, this resourceful blue-and-white astromech droid projects Princess Leia's hologram beside C-3PO.",
+          "answer": "R2-D2",
+          "acceptable": [
+            "Artoo",
+            "Artoo-Detoo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Simply called Sam by his closest companions, this devoted Shire gardener refuses to leave Frodo Baggins and carries him up the slopes of Mount Doom.",
+          "answer": "Samwise Gamgee",
+          "acceptable": [
+            "Sam",
+            "Sam Gamgee"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Though technically Yzma's muscular henchman, this spinach-puff-baking guy who can converse with squirrels steals nearly every scene in 'The Emperor's New Groove.'",
+          "answer": "Kronk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sporting a New York Yankees cap in 'Indiana Jones and the Temple of Doom,' this quick-thinking kid ties wooden blocks to his shoes to drive the getaway car.",
+          "answer": "Short Round",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "PIXAR PICTURES",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Woody and Buzz Lightyear star in this Pixar series.",
+          "answer": "Toy Story",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A clownfish father searches the ocean for his son in this film.",
+          "answer": "Finding Nemo",
+          "acceptable": [
+            "Nemo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this film an old man flies his house away using thousands of balloons.",
+          "answer": "Up",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Joy, Sadness, Anger, Fear and Disgust run a girl's mind in this film.",
+          "answer": "Inside Out",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A boy enters the Land of the Dead during Dia de los Muertos in this film.",
+          "answer": "Coco",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Cocky rookie racer Lightning McQueen gets sidetracked in the sleepy Route 66 town of Radiator Springs—and meets rusty tow truck Mater—in this 2006 Pixar hit.",
+          "answer": "Cars",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Fuzzy blue Sulley and one-eyed Mike Wazowski power the city of Monstropolis with kids' screams until a giggling toddler nicknamed Boo slips through a closet door.",
+          "answer": "Monsters, Inc.",
+          "acceptable": [
+            "Monsters Inc",
+            "Monsters Incorporated"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dreaming of French haute cuisine, a gifted rodent named Remy directs clumsy garbage boy Linguini around a Paris kitchen by tugging strands of his hair.",
+          "answer": "Ratatouille",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rebellious Scottish princess and archer Merida accidentally transforms her mother, Queen Elinor, into a bear with a witch's spell in this 2012 Pixar adventure.",
+          "answer": "Brave",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After falling down a New York manhole right before his dream jazz gig, middle-school band teacher Joe Gardner fights to reunite his spirit with his body in this 2020 Oscar winner.",
+          "answer": "Soul",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "SATURDAY CARTOONS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This yellow sponge lives in a pineapple under the sea.",
+          "answer": "SpongeBob SquarePants",
+          "acceptable": [
+            "SpongeBob"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Phineas builds summer inventions with this stepbrother while their platypus fights evil.",
+          "answer": "Ferb",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A boy named Finn and a stretchy dog named Jake explore the Land of Ooo in this show.",
+          "answer": "Adventure Time",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Aang is the last Airbender in this Nickelodeon series.",
+          "answer": "Avatar: The Last Airbender",
+          "acceptable": [
+            "Avatar"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this Cartoon Network show, a boy inherits his mother's gem and her powers.",
+          "answer": "Steven Universe",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Eccentric teacher Ms. Frizzle and her pet chameleon Liz whisk elementary students on wild science field trips aboard a shape-shifting yellow vehicle in this beloved series.",
+          "answer": "The Magic School Bus",
+          "acceptable": [
+            "Magic School Bus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sugar, spice, and everything nice—plus an accidental dash of Chemical X—created crime-fighting kindergarteners Blossom, Bubbles, and Buttercup on this Cartoon Network hit.",
+          "answer": "The Powerpuff Girls",
+          "acceptable": [
+            "Powerpuff Girls"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named after four Renaissance artists, these pizza-loving reptilian heroes battle Shredder from the sewers of New York City.",
+          "answer": "Teenage Mutant Ninja Turtles",
+          "acceptable": [
+            "TMNT",
+            "Ninja Turtles"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Slackers Mordecai, a blue jay, and Rigby, a raccoon, work as park groundskeepers whose lazy shortcuts spiral into absurd supernatural chaos in this 2010–2017 Cartoon Network series.",
+          "answer": "Regular Show",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Created by Genndy Tartakovsky, this 2001 Cartoon Network series—revived in 2017—follows a Japanese prince flung into the distant future by the shape-shifting demon Aku.",
+          "answer": "Samurai Jack",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "TOON TIME",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This Disney mouse first appeared on screen in 'Steamboat Willie'.",
+          "answer": "Mickey Mouse",
+          "acceptable": [
+            "Mickey"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This coyote never catches the Road Runner despite endless gadgets.",
+          "answer": "Wile E. Coyote",
+          "acceptable": [
+            "The coyote",
+            "Wile E"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 'Kung Fu Panda' this clumsy panda becomes the Dragon Warrior.",
+          "answer": "Po",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 'Avatar: The Last Airbender' this flying six-legged bison carries Aang.",
+          "answer": "Appa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this Studio Ghibli film a girl named Chihiro works in a bathhouse for spirits.",
+          "answer": "Spirited Away",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Chomping on a carrot, this wisecracking Looney Tunes rabbit famously greets Elmer Fudd and Yosemite Sam by asking what's up, Doc.",
+          "answer": "Bugs Bunny",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In exchange for namesake dog treats, this cowardly Great Dane teams up with Shaggy and Mystery Inc. to unmask spooky villains.",
+          "answer": "Scooby-Doo",
+          "acceptable": [
+            "Scooby"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known to his alien creator as Experiment 626, this mischievous blue troublemaker poses as a shelter dog adopted in Hawaii by a girl named Lilo.",
+          "answer": "Stitch",
+          "acceptable": [
+            "Experiment 626"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Aardman's Oscar-winning shorts 'The Wrong Trousers' and 'A Close Shave,' this silent, knitting beagle repeatedly rescues his cheese-loving inventor owner, Wallace.",
+          "answer": "Gromit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Brad Bird's 1999 animated debut set in 1957 Maine, nine-year-old Hogarth Hughes befriends this towering, 50-foot metal robot who idolizes Superman.",
+          "answer": "The Iron Giant",
+          "acceptable": [
+            "Iron Giant"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "First paired together by William Hanna and Joseph Barbera in 1940, this cat-and-mouse duo spent decades chasing each other through nearly wordless shorts.",
+          "answer": "Tom and Jerry",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Though owned by Charlie Brown, this imaginative white beagle prefers typing novels atop his red doghouse or soaring as a World War I Flying Ace.",
+          "answer": "Snoopy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Every night on this 1990s cartoon spinoff, two lab mice scheme to take over the world, though one is a genius and the other mostly squeaks 'Narf.'",
+          "answer": "Pinky and the Brain",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created by Genndy Tartakovsky for Cartoon Network, this series follows a boy genius hiding a vast high-tech workshop behind his bedroom bookshelf from his meddling sister Dee Dee.",
+          "answer": "Dexter's Laboratory",
+          "acceptable": [
+            "Dexter's Lab"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Elijah Wood voices Wirt, a shy teen wandering the autumn woods of the Unknown with his frog-carrying little brother Greg, in this 10-episode 2014 Cartoon Network miniseries.",
+          "answer": "Over the Garden Wall",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MARVEL AT THE MOVIES",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Tony Stark's polite AI assistant in the early Iron Man and Avengers films goes by this name.",
+          "answer": "J.A.R.V.I.S.",
+          "acceptable": [
+            "JARVIS",
+            "Jarvis"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The glowing blue cube fought over in 'Captain America' and 'The Avengers' hides the Space Stone and goes by this name.",
+          "answer": "The Tesseract",
+          "acceptable": [
+            "Tesseract"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Forged on Nidavellir with a handle made from Groot's arm, this battle-axe replaces Mjolnir in 'Avengers: Infinity War'.",
+          "answer": "Stormbreaker",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 'Avengers: Age of Ultron', Ultron lifts the capital city of this fictional Eastern European country into the sky.",
+          "answer": "Sokovia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To claim the Soul Stone in 'Avengers: Infinity War', Thanos travels to this desolate planet guarded by the Red Skull.",
+          "answer": "Vormir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Deposited in Wakanda by an ancient meteor, this shock-absorbing metal powers Shuri's inventions and weaves right into Black Panther's suit.",
+          "answer": "Vibranium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In the iconic post-credits scene of 2012's 'The Avengers', the exhausted heroes sit in total silence eating this rotating-spit Middle Eastern meal.",
+          "answer": "Shawarma",
+          "acceptable": [
+            "Shawarma Palace"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Surrounded by wormholes and ruled by the eccentric Grandmaster, this chaotic trash planet hosts the arena where Thor battles Hulk in 'Thor: Ragnarok'.",
+          "answer": "Sakaar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In the 'Guardians of the Galaxy' films, the Collector displays his vast museum inside this lawless mining outpost built within the disembodied head of a Celestial.",
+          "answer": "Knowhere",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Played by Peter Dinklage in 'Avengers: Infinity War', this giant dwarf king forged both Thanos's Infinity Gauntlet and Thor's battle-axe Stormbreaker.",
+          "answer": "Eitri",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Forged to channel the combined power of all six Infinity Stones, this oversized golden glove fits snugly over Thanos's left hand.",
+          "answer": "The Infinity Gauntlet",
+          "acceptable": [
+            "Infinity Gauntlet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sporting a signature black eyepatch and long leather coat, Samuel L. Jackson portrays this sharp spy director who launches the Avengers Initiative.",
+          "answer": "Nick Fury",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Voiced with breezy Kiwi humor by director Taika Waititi, this friendly rock-skinned gladiator debuts in 'Thor: Ragnarok' and jokes about printing enough revolution pamphlets.",
+          "answer": "Korg",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Disguised as an ordinary orange tabby named Goose in 'Captain Marvel,' this alien species conceals pocket-dimension tentacles inside its mouth.",
+          "answer": "Flerken",
+          "acceptable": [
+            "A Flerken",
+            "Flerkens"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after Peter Quill's childhood crush from 'Who's the Boss?,' this orange-and-blue M-class starship carries the Guardians of the Galaxy into deep space across their first two films.",
+          "answer": "The Milano",
+          "acceptable": [
+            "Milano"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MARVEL UNIVERSE",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Bitten by a radioactive spider, this teenager swings between New York skyscrapers.",
+          "answer": "Spider-Man",
+          "acceptable": [
+            "Spiderman",
+            "Peter Parker"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Trapped in a cave, Tony Stark builds the first suit of armor and becomes this hero.",
+          "answer": "Iron Man",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Asgardian swings the hammer Mjolnir and calls down lightning.",
+          "answer": "Thor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "T'Challa rules this hidden African nation, the world's only source of vibranium.",
+          "answer": "Wakanda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This purple titan gathers all six Infinity Stones and snaps his fingers.",
+          "answer": "Thanos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Enhanced by the Super Soldier Serum during World War II, this patriotic Avenger wields a nearly indestructible star-spangled circular shield.",
+          "answer": "Captain America",
+          "acceptable": [
+            "Steve Rogers",
+            "Cap"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A former spy turned founding Avenger, this red-haired hero fights with electro-shock wrist gauntlets nicknamed her 'Bite'.",
+          "answer": "Black Widow",
+          "acceptable": [
+            "Natasha Romanoff"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Led on screen for years by Nick Fury, this Marvel peacekeeping agency's acronym stands for Strategic Homeland Intervention, Enforcement and Logistics Division.",
+          "answer": "S.H.I.E.L.D.",
+          "acceptable": [
+            "SHIELD"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Guarded by Doctor Strange at 177A Bleecker Street in Greenwich Village, this three-story mystical townhouse shields Earth from interdimensional threats.",
+          "answer": "The Sanctum Sanctorum",
+          "acceptable": [
+            "Sanctum Sanctorum",
+            "New York Sanctum"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nestled in the Carpathian Mountains near neighboring Symkaria, this isolated fictional European country is ruled by Doctor Doom.",
+          "answer": "Latveria",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After a car crash damages his hands, this former neurosurgeon trains at Kamar-Taj to master the mystic arts as Earth's Sorcerer Supreme.",
+          "answer": "Doctor Strange",
+          "acceptable": [
+            "Dr. Strange",
+            "Stephen Strange"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wielding chaos magic and reality-bending hex powers, Marvel's Wanda Maximoff fights beside her twin brother Quicksilver under this alias.",
+          "answer": "Scarlet Witch",
+          "acceptable": [
+            "The Scarlet Witch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as the Devourer of Worlds, this colossal cosmic being dispatches heralds like the Silver Surfer to hunt down planets that can feed his hunger.",
+          "answer": "Galactus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Distinct from Wakanda's vibranium, this nearly indestructible fictional alloy coats Wolverine's skeleton and claws—and, in classic comics, Ultron's outer shell.",
+          "answer": "Adamantium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Once concealed in the Himalayas and later relocated to the Blue Area of the Moon, this advanced Marvel Comics city serves as the royal capital of Black Bolt and the Inhumans.",
+          "answer": "Attilan",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MOVIE VILLAINS",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Breathing heavily through a black mask, this Sith Lord delivers one of cinema's biggest twists on Cloud City.",
+          "answer": "Darth Vader",
+          "acceptable": [
+            "Vader",
+            "Anakin Skywalker"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This scheming black-maned lion teams up with hyenas to steal Pride Rock from his brother Mufasa.",
+          "answer": "Scar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born Tom Riddle, this dark wizard is so feared across the wizarding world that most people refuse to speak his name.",
+          "answer": "Lord Voldemort",
+          "acceptable": [
+            "Voldemort",
+            "He-Who-Must-Not-Be-Named"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "With towering black horns and a pet raven, this dark fairy curses Princess Aurora to prick her finger on a spinning wheel.",
+          "answer": "Maleficent",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Appearing as a giant flaming eye atop Barad-dûr, this Dark Lord of Mordor forged the One Ring to rule Middle-earth.",
+          "answer": "Sauron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Obsessed with black-and-white fur coats, this flamboyant, wealthy Disney socialite schemes to kidnap a litter of spotted puppies.",
+          "answer": "Cruella de Vil",
+          "acceptable": [
+            "Cruella"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With a writhing beard of octopus tentacles, this captain of the Flying Dutchman keeps his beating heart locked inside the Dead Man's Chest.",
+          "answer": "Davy Jones",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Once rejected as Mr. Incredible's overeager young fanboy, this spiky-haired tech genius builds Omnidroids and declares that when everyone's super, no one will be.",
+          "answer": "Syndrome",
+          "acceptable": [
+            "Buddy Pine"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Armed with a cabinet of animal potions and goofy henchman Kronk, this scheming royal advisor accidentally turns Emperor Kuzco into a llama.",
+          "answer": "Yzma",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Alan Rickman's feature film debut, this suave German mastermind poses as a terrorist at Los Angeles's Nakatomi Plaza to steal $640 million in bearer bonds.",
+          "answer": "Hans Gruber",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "VIDEO GAME MOVIES",
+      "tier": 2,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Chris Pratt voices a Brooklyn plumber sucked down a green warp pipe into the Mushroom Kingdom in this 2023 animated smash.",
+          "answer": "The Super Mario Bros. Movie",
+          "acceptable": [
+            "Super Mario Bros Movie",
+            "Super Mario Bros.",
+            "Super Mario"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Jim Carrey plays mustachioed villain Dr. Robotnik chasing a super-fast blue hedgehog across small-town Montana.",
+          "answer": "Sonic the Hedgehog",
+          "acceptable": [
+            "Sonic"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ryan Reynolds voices a coffee-loving, deerstalker-wearing yellow creature who teams up with a boy to find his missing dad.",
+          "answer": "Detective Pikachu",
+          "acceptable": [
+            "Pokemon Detective Pikachu",
+            "Pokémon Detective Pikachu"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A tired arcade villain jumps between games like Sugar Rush trying to win a hero's medal so he won't be hated anymore.",
+          "answer": "Wreck-It Ralph",
+          "acceptable": [
+            "Wreck It Ralph"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A night security guard at an abandoned pizza restaurant discovers its haunted animatronic mascots come alive after midnight.",
+          "answer": "Five Nights at Freddy's",
+          "acceptable": [
+            "FNAF",
+            "Five Nights at Freddys"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Jack Black plays a blocky-world veteran named Steve alongside Jason Momoa in this 2025 live-action comedy based on the bestselling sandbox game.",
+          "answer": "A Minecraft Movie",
+          "acceptable": [
+            "Minecraft Movie"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Jason Sudeikis voices a temperamental crimson bird protecting his island's eggs from sneaky green pigs in this 2016 animated hit.",
+          "answer": "The Angry Birds Movie",
+          "acceptable": [
+            "Angry Birds",
+            "Angry Birds Movie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tom Holland stars as a young Nathan Drake teaming up with Mark Wahlberg's Sully to hunt Ferdinand Magellan's lost gold in this 2022 adventure.",
+          "answer": "Uncharted",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Directed by Neill Blomkamp, this 2023 true-story drama follows teen gamer Jann Mardenborough going from PlayStation sim-racing to real Nissan race cars.",
+          "answer": "Gran Turismo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Set between the gleaming city of Piltover and its gritty undercity Zaun, this Netflix animated series adapted from 'League of Legends' won the Emmy for Outstanding Animated Program twice, in 2022 and 2025.",
+          "answer": "Arcane",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

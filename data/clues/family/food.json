@@ -1,0 +1,474 @@
+{
+  "categories": [
+    {
+      "title": "BREAKFAST TABLE",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "These flat round cakes are cooked on a griddle and stacked with syrup.",
+          "answer": "Pancakes",
+          "acceptable": [
+            "Pancake"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Maple syrup is boiled down from the sap of this tree.",
+          "answer": "The maple tree",
+          "acceptable": [
+            "Maple",
+            "Maple tree"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This breakfast drink is squeezed from a citrus fruit and is full of vitamin C.",
+          "answer": "Orange juice",
+          "acceptable": [
+            "OJ"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Eggs cooked and stirred in a pan until fluffy are called this.",
+          "answer": "Scrambled",
+          "acceptable": [
+            "Scrambled eggs"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This breakfast grain is rolled flat and cooked into porridge.",
+          "answer": "Oats",
+          "acceptable": [
+            "Oatmeal",
+            "Oat"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Cooked between two hinged metal plates, these crispy golden cakes come stamped with a checkerboard of deep pockets for syrup.",
+          "answer": "Waffles",
+          "acceptable": [
+            "belgian waffles"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crisped in a skillet until it sizzles, these smoky cured strips of pork often sit right beside eggs on a classic diner plate.",
+          "answer": "Bacon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Warm sliced bread in a pop-up appliance until it turns golden and crunchy, and it earns this simple morning name.",
+          "answer": "Toast",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Baked into a gooey spiral and drizzled with thick white icing, this spicy sweet bun makes mall food courts smell irresistible.",
+          "answer": "Cinnamon roll",
+          "acceptable": [
+            "cinnamon bun"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Despite its geographic name, this custard-dipped sliced bread is known in France as 'pain perdu,' meaning 'lost bread.'",
+          "answer": "French toast",
+          "acceptable": [
+            "pain perdu"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Grated or shredded from potatoes and crisped in butter or oil, this golden diner side dish gets its name from its chopped-up pieces.",
+          "answer": "Hash browns",
+          "acceptable": [
+            "hashbrowns"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This rich brunch classic stacks Canadian bacon and a poached egg on a toasted English muffin, crowned with warm hollandaise sauce.",
+          "answer": "Eggs Benedict",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Renamed by John Harvey Kellogg after a rival trademarked 'granula,' this crunchy oat-and-nut blend has evolved into a favorite yogurt-parfait topper.",
+          "answer": "Granola",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Popular across North Africa and the Middle East, this vibrant skillet breakfast poaches eggs right inside a spiced sauce of tomatoes, peppers, and onions.",
+          "answer": "Shakshuka",
+          "acceptable": [
+            "shakshouka"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This traditional Mexican morning dish simmers fried corn tortilla quarters in red or green salsa, then tops them with crema, cheese, and eggs.",
+          "answer": "Chilaquiles",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "FRUITS & VEGGIES",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This orange root vegetable is a favorite of both rabbits and snowmen.",
+          "answer": "Carrot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bunches of these small green or purple fruits are dried to make raisins.",
+          "answer": "Grapes",
+          "acceptable": [
+            "Grape"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Botanically a fruit, this red ingredient is the base of ketchup and pizza sauce.",
+          "answer": "Tomato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cutting into this vegetable releases a gas that makes cooks cry.",
+          "answer": "Onion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This spiky tropical fruit grows from the ground on a low plant, not on a tree.",
+          "answer": "Pineapple",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nicknamed 'little trees' by kids, this crunchy green vegetable is actually a tight cluster of edible flower buds.",
+          "answer": "Broccoli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "More than 90 percent H2O, this giant picnic fruit hides bright pink flesh inside a striped green rind.",
+          "answer": "Watermelon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rich in healthy fats and once called an 'alligator pear' for its bumpy skin, this creamy green fruit holds a single huge pit.",
+          "answer": "Avocado",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called an aubergine in Britain and a brinjal in South Asia, this glossy purple nightshade got its American name from early small white varieties.",
+          "answer": "Eggplant",
+          "acceptable": [
+            "aubergine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Treated like a fruit in spring pies and British crumbles, this tart crimson stalk is technically a vegetable whose green leaves are toxic to eat.",
+          "answer": "Rhubarb",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "IN THE KITCHEN",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.",
+          "answer": "Corn",
+          "acceptable": [
+            "Maize"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Italian favorite is a flat round of dough baked with sauce and cheese on top.",
+          "answer": "Pizza",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Chocolate is made from the roasted beans of this tropical tree.",
+          "answer": "Cacao",
+          "acceptable": [
+            "Cocoa",
+            "The cacao tree"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Japanese dish rolls rice and raw fish up in a sheet of seaweed.",
+          "answer": "Sushi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Worth more per ounce than gold, this spice is the hand-picked threads of a crocus flower.",
+          "answer": "Saffron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Churned from cream, this rich yellow spread melts over warm toast and helps baked cookies turn golden.",
+          "answer": "Butter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sold in papery white heads made of individual cloves, this pungent member of the onion family is said to keep vampires away.",
+          "answer": "Garlic",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for its quick sweeping motion, this handheld tool uses curved wire loops to beat eggs and whip cream fluffy.",
+          "answer": "A whisk",
+          "acceptable": [
+            "whisk"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "One of the world's costliest spices after saffron, this sweet flavoring comes from the cured seed pods of a climbing tropical orchid.",
+          "answer": "Vanilla",
+          "acceptable": [
+            "vanilla bean"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Grated fresh into eggnog and cream sauces, this warm spice shares its tropical evergreen seed with mace, which forms the lacy red coating around it.",
+          "answer": "Nutmeg",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "SNACK ATTACK",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Movie theaters smell like this puffed-up snack heated until the kernels burst.",
+          "answer": "Popcorn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Baked into a twisted knot and sprinkled with coarse salt, this snack comes both soft and crunchy.",
+          "answer": "A pretzel",
+          "acceptable": [
+            "Pretzel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This green Mexican dip is mashed together from ripe avocados, lime, and salt.",
+          "answer": "Guacamole",
+          "acceptable": [
+            "Guac"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Campers sandwich a roasted marshmallow and chocolate between two graham crackers to make this treat.",
+          "answer": "A s'more",
+          "acceptable": [
+            "S'more",
+            "Smore",
+            "S'mores",
+            "Smores"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This creamy Middle Eastern dip is blended from chickpeas, tahini, lemon juice, and olive oil.",
+          "answer": "Hummus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Tex-Mex party platter piles warm tortilla chips high with melted cheese, jalapeños, and salsa.",
+          "answer": "Nachos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sold in bright cartons as 'the snack that smiles back,' these cheesy crackers are shaped like tiny orange swimmers.",
+          "answer": "Goldfish",
+          "acceptable": [
+            "goldfish crackers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hikers pack this energizing handful of peanuts, raisins, and chocolate pieces, often abbreviated with the four letters G-O-R-P.",
+          "answer": "Trail mix",
+          "acceptable": [
+            "gorp"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Legend says an annoyed chef in Saratoga Springs, New York, sliced spuds paper-thin and fried them crisp to invent this salty bagged favorite.",
+          "answer": "Potato chips",
+          "acceptable": [
+            "crisps",
+            "saratoga chips"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Their bright orange powder is trademarked under the name 'Cheetle'—recognized by Dictionary.com—and their mascot is a cool cheetah named Chester.",
+          "answer": "Cheetos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Steamed inside bright green fuzzy pods and sprinkled with flaky sea salt, these young soybeans are a popular appetizer at Japanese restaurants.",
+          "answer": "Edamame",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Served cool beside pita or grilled skewers, this tangy Greek dip blends thick strained yogurt with grated cucumber, garlic, and dill.",
+          "answer": "Tzatziki",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Its name comes from 'charqui,' a Quechua word for dried meat; hikers chew on these smoky, dehydrated strips for portable protein.",
+          "answer": "Jerky",
+          "acceptable": [
+            "beef jerky"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after the Italian word for 'little oranges,' these crisp Sicilian street snacks are stuffed risotto balls coated in breadcrumbs and fried golden.",
+          "answer": "Arancini",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Similar to hummus but smoky instead of nutty, this silky Levantine dip swaps chickpeas for fire-roasted eggplant blended with tahini, lemon, and garlic.",
+          "answer": "Baba ghanoush",
+          "acceptable": [
+            "baba ganoush",
+            "baba ghanouj"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SWEET TREATS",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This frozen dessert comes in cones, cups and sundaes.",
+          "answer": "Ice cream",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "You blow out these on top of a birthday cake.",
+          "answer": "Candles",
+          "acceptable": [
+            "Candle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "These small cakes in paper cups wear a swirl of frosting.",
+          "answer": "Cupcakes",
+          "acceptable": [
+            "Cupcake"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This sticky sweet is pulled and twisted, and 'taffy' is one kind.",
+          "answer": "Candy",
+          "acceptable": [
+            "Taffy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This French pastry is folded and rolled many times to make it flaky and crescent-shaped.",
+          "answer": "A croissant",
+          "acceptable": [
+            "Croissant"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Baked in a square pan and cut into fudgy rectangles, these dense chocolate treats sometimes come studded with walnuts.",
+          "answer": "Brownies",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spun onto a paper cone inside a whirling heated drum, this airy carnival cloud dissolves almost instantly on your tongue.",
+          "answer": "Cotton candy",
+          "acceptable": [
+            "candy floss",
+            "fairy floss"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Piped through a star-shaped nozzle into hot oil and rolled in cinnamon sugar, this ridged Spanish fried-dough stick is often dipped in thick hot chocolate.",
+          "answer": "A churro",
+          "acceptable": [
+            "churros"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Layered with mascarpone cheese and espresso-soaked ladyfingers, this Italian dessert gets its name from a phrase meaning 'pick me up' or 'cheer me up.'",
+          "answer": "Tiramisu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With a crisp meringue shell, pillowy center, and fresh fruit topping, this airy dessert claimed by both Australia and New Zealand honors a famous Russian ballerina.",
+          "answer": "Pavlova",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -1,0 +1,94 @@
+{
+  "categories": [
+    {
+      "title": "ROCKS, FAULTS & TIME",
+      "tier": 2,
+      "topic": "nature",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "When volcanic rock cools so rapidly it forms no crystals, it hardens into this glossy, jet-black glass once flaked into razor-sharp arrowheads.",
+          "answer": "Obsidian",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Greek for \"all Earth,\" this ancient supercontinent packed almost every landmass together around 250 million years ago before breaking apart.",
+          "answer": "Pangaea",
+          "acceptable": [
+            "Pangea"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hanging like stony icicles from limestone cave ceilings, these formations grow downward drop by mineral-rich drop—just keep the \"C\" for ceiling in mind.",
+          "answer": "Stalactites",
+          "acceptable": [
+            "Stalactite",
+            "A stalactite"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Devised by a German mineralogist in 1812, this 1-to-10 scratch scale puts soft talc at the bottom, quartz at 7, and diamond at the top.",
+          "answer": "The Mohs scale",
+          "acceptable": [
+            "Mohs scale",
+            "Mohs hardness scale",
+            "Mohs"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "At this dramatic type of plate boundary, a denser slab of oceanic crust sinks beneath a lighter continent into the mantle, carving deep trenches and fueling volcanic arcs like the Cascades.",
+          "answer": "A subduction zone",
+          "acceptable": [
+            "Subduction zone",
+            "Subduction"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Packed with tiny air bubbles left behind by frothy volcanic lava, this pale, spongy rock is so light that fresh pieces actually float on water.",
+          "answer": "Pumice",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching roughly 800 miles through California, this famous transform fault marks the sliding boundary between the Pacific and North American plates.",
+          "answer": "The San Andreas Fault",
+          "acceptable": [
+            "San Andreas Fault",
+            "San Andreas"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for their three-lobed lengthwise body plan, these extinct armored marine arthropods ruled Paleozoic seas for nearly 270 million years.",
+          "answer": "Trilobites",
+          "acceptable": [
+            "Trilobite"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Rare in Earth's crust yet far more abundant in asteroids, a worldwide spike of this silvery-white element in 66-million-year-old clay helped uncover the dinosaur-killing impact.",
+          "answer": "Iridium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Discovered in 1909 when a Croatian seismologist noticed earthquake waves abruptly sped up, this tongue-twisting boundary separates Earth's crust from its denser mantle.",
+          "answer": "The Mohorovičić discontinuity",
+          "acceptable": [
+            "Mohorovicic discontinuity",
+            "The Moho",
+            "Moho"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

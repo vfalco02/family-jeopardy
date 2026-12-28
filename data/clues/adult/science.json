@@ -1,0 +1,336 @@
+{
+  "categories": [
+    {
+      "title": "COLORS & LIGHT",
+      "tier": 1,
+      "topic": "science",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Mixing red and yellow paint gives you this color.",
+          "answer": "Orange",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rain and sunshine together can bend light into this arc of seven colors.",
+          "answer": "A rainbow",
+          "acceptable": [
+            "Rainbow"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Red, yellow and blue are known as these kinds of colors, because you cannot mix them from others.",
+          "answer": "Primary colors",
+          "acceptable": [
+            "Primary"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This triangle of glass splits white light into a spread of colors.",
+          "answer": "A prism",
+          "acceptable": [
+            "Prism"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The sky looks blue because air scatters short wavelengths, an effect named for this British physicist.",
+          "answer": "Rayleigh",
+          "acceptable": [
+            "Lord Rayleigh",
+            "Rayleigh scattering"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mix blue and yellow paint together, or look at healthy grass and tree leaves powered by chlorophyll, and you get this color.",
+          "answer": "Green",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When your body steps between a bright flashlight and the sidewalk, blocking the rays creates this dark outline matching your shape.",
+          "answer": "A shadow",
+          "acceptable": [
+            "Shadow"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Peep into this twisting tube lined with angled mirrors and watch tumbling glass beads multiply into symmetrical bursts of color.",
+          "answer": "A kaleidoscope",
+          "acceptable": [
+            "Kaleidoscope"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whereas mixing lots of paint colors yields murky brown or black, blending red, green, and blue beams of light at full strength produces this bright color.",
+          "answer": "White",
+          "acceptable": [
+            "White light"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sitting just past violet at the short-wavelength end of visible light, these invisible rays from the sun cause sunburns—and help bees spot patterns on flowers.",
+          "answer": "Ultraviolet",
+          "acceptable": [
+            "UV",
+            "UV light",
+            "Ultraviolet light",
+            "Ultraviolet rays",
+            "UV rays"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Short for 'light amplification by stimulated emission of radiation,' this tightly focused beam sends light waves marching in step and in a single color.",
+          "answer": "A laser",
+          "acceptable": [
+            "Laser"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Using chemical reactions inside their own bodies, creatures from deep-sea anglerfish to glowing crystal jellyfish produce this eerie 'living light.'",
+          "answer": "Bioluminescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Along with light-sensitive rods for dim vision, the human retina holds millions of these color-detecting cells—tuned most strongly to red, green, or blue light.",
+          "answer": "Cone cells",
+          "acceptable": [
+            "Cones",
+            "Cone"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Peacock feathers, soap bubbles, and blue Morpho butterfly wings owe their shimmering color shifts not to pigment alone, but to light waves interfering with microscopic structures in this effect.",
+          "answer": "Iridescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Glare-cutting sunglasses block horizontally vibrating light waves bouncing off water or roads, putting this optical property to work.",
+          "answer": "Polarization",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CELLS & GENES",
+      "tier": 2,
+      "topic": "science",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This twisted ladder molecule carries the instructions for building a living thing.",
+          "answer": "DNA",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often called the powerhouse of the cell, this part makes its energy.",
+          "answer": "Mitochondria",
+          "acceptable": [
+            "Mitochondrion"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Plants make their own food from sunlight through this process.",
+          "answer": "Photosynthesis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Austrian monk worked out how traits pass on by breeding pea plants.",
+          "answer": "Gregor Mendel",
+          "acceptable": [
+            "Mendel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Green plant cells contain this pigment, which absorbs light for photosynthesis.",
+          "answer": "Chlorophyll",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Found in eukaryotic cells, this membrane-bound organelle houses the cell's DNA and acts as its control center.",
+          "answer": "The nucleus",
+          "acceptable": [
+            "nucleus",
+            "cell nucleus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A typical human body cell packs its DNA into 46 of these thread-like structures, inherited in 23 pairs—half from each parent.",
+          "answer": "Chromosomes",
+          "acceptable": [
+            "a chromosome",
+            "chromosome"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike mitosis, which creates two identical body cells, this two-stage cell division halves the chromosome count to produce haploid cells for sexual reproduction.",
+          "answer": "Meiosis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This British chemist supervised the 1952 X-ray diffraction work at King's College London that produced Photo 51, a key clue to DNA's double-helix shape.",
+          "answer": "Rosalind Franklin",
+          "acceptable": [
+            "Franklin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In messenger RNA, one of these three-nucleotide sequences specifies a single amino acid or signals the cell to stop building a protein chain.",
+          "answer": "A codon",
+          "acceptable": [
+            "codon",
+            "codons"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CHEMISTRY SET",
+      "tier": 2,
+      "topic": "science",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Two hydrogen atoms and one oxygen atom make this everyday molecule.",
+          "answer": "Water",
+          "acceptable": [
+            "H2O"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This chart arranges all the known elements by atomic number.",
+          "answer": "The periodic table",
+          "acceptable": [
+            "Periodic table"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Vinegar and lemon juice are examples of these sour substances.",
+          "answer": "Acids",
+          "acceptable": [
+            "Acid"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Polish-French scientist won Nobel Prizes in both physics and chemistry.",
+          "answer": "Marie Curie",
+          "acceptable": [
+            "Curie"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The symbol Au on the periodic table stands for this precious metal.",
+          "answer": "Gold",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Soap and baking soda are examples of these slippery, bitter-tasting substances that sit opposite acids on the pH scale.",
+          "answer": "Bases",
+          "acceptable": [
+            "a base",
+            "base"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When iron reacts with oxygen and moisture over time, it forms this flaky reddish-brown coating made of iron oxides.",
+          "answer": "Rust",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the German chemist who popularized it in the 1850s, this lab tool burns gas with an adjustable air supply to produce a hot, clean flame.",
+          "answer": "A Bunsen burner",
+          "acceptable": [
+            "Bunsen burner"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Frozen carbon dioxide goes by this frosty nickname because it skips the liquid phase and turns straight into a gas at room temperature.",
+          "answer": "Dry ice",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In a chemical reaction, this type of substance lowers the energy barrier and speeds things along without being used up itself.",
+          "answer": "A catalyst",
+          "acceptable": [
+            "catalyst"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carbon-12 and carbon-14 are examples of these variants of the same element, which share a proton count but differ in their number of neutrons.",
+          "answer": "Isotopes",
+          "acceptable": [
+            "an isotope",
+            "isotope"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Chemists count vast crowds of atoms using this SI unit, which equals exactly 6.02214076 × 10²³ particles—not a burrowing lawn pest.",
+          "answer": "A mole",
+          "acceptable": [
+            "mole"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this classic lab technique, you drip a solution of known concentration from a burette into an unknown sample until an indicator shifts color.",
+          "answer": "Titration",
+          "acceptable": [
+            "a titration"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often called the father of modern chemistry, this 18th-century French scientist named oxygen and hydrogen and proved mass is conserved in chemical reactions.",
+          "answer": "Antoine Lavoisier",
+          "acceptable": [
+            "Lavoisier"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a French chemist, this principle predicts that if you disturb a reaction at equilibrium—by altering pressure, heat, or concentration—it shifts to counteract the change.",
+          "answer": "Le Chatelier's principle",
+          "acceptable": [
+            "Le Chatelier principle"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

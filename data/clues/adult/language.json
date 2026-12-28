@@ -1,0 +1,341 @@
+{
+  "categories": [
+    {
+      "title": "DOUBLE DOUBLES",
+      "tier": 2,
+      "topic": "language",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Often inflated with helium for birthday parties, this floating party favorite contains two doubled-letter pairs—one of consonants, one of vowels.",
+          "answer": "Balloon",
+          "acceptable": [
+            "A balloon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the color of the hooded brown robes worn by Capuchin friars, this frothy espresso-and-milk drink doubles two separate consonants in its Italian name.",
+          "answer": "Cappuccino",
+          "acceptable": [
+            "A cappuccino"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This famously misspelled verb meaning to provide lodging or adapt to someone's needs pairs two different doubled consonants near its middle.",
+          "answer": "Accommodate",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Derived from the Latin words for 'thousand' and 'year,' this noun for a ten-century span packs two separate doubled-consonant pairs.",
+          "answer": "Millennium",
+          "acceptable": [
+            "A millennium"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This office specialist who logs a business's daily financial ledgers bears the most familiar unhyphenated English word with three back-to-back doubled-letter pairs.",
+          "answer": "Bookkeeper",
+          "acceptable": [
+            "A bookkeeper"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known for its bandit eye mask and ringed tail, this clever nocturnal mammal doubles both a consonant and a vowel in its seven-letter name.",
+          "answer": "Raccoon",
+          "acceptable": [
+            "A raccoon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Able to leap impressive distances across summer lawns, this green garden insect pairs two separate doubled-consonant clusters.",
+          "answer": "Grasshopper",
+          "acceptable": [
+            "A grasshopper"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "As the old joke goes, a camel is just a horse designed by one of these—a planning group whose spelling packs three separate doubled-letter pairs.",
+          "answer": "Committee",
+          "acceptable": [
+            "A committee"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Not Miami or Orlando, this Florida state capital actually packs three separate doubled-letter pairs into its 11-letter name.",
+          "answer": "Tallahassee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Borrowed from French for 'one who knows,' this term for a discerning expert in fine food or art contains two separate doubled-consonant pairs.",
+          "answer": "Connoisseur",
+          "acceptable": [
+            "A connoisseur"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PLAYING WITH WORDS",
+      "tier": 2,
+      "topic": "language",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Words like 'racecar' and 'kayak' that read the same forwards and backwards go by this name.",
+          "answer": "Palindromes",
+          "acceptable": [
+            "A palindrome",
+            "Palindrome"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Words with opposite meanings, like 'hot' and 'cold', are called these.",
+          "answer": "Antonyms",
+          "acceptable": [
+            "An antonym",
+            "Antonym"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rearranging the letters of 'listen' to spell 'silent' creates one of these.",
+          "answer": "An anagram",
+          "acceptable": [
+            "Anagram"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Words like 'buzz', 'splash', and 'sizzle' that imitate the sound they describe are examples of this.",
+          "answer": "Onomatopoeia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Repeating the same starting consonant sound, as in 'Peter Piper picked', is this literary device.",
+          "answer": "Alliteration",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Words with nearly identical meanings—like 'joyful' and 'cheerful,' or 'rapid' and 'quick'—go by this term.",
+          "answer": "Synonyms",
+          "acceptable": [
+            "Synonym",
+            "A synonym"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Groan-worthy jokes like 'Time flies like an arrow; fruit flies like a banana' rely on this playful type of double-meaning wordplay.",
+          "answer": "Pun",
+          "acceptable": [
+            "A pun",
+            "Puns"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Describing a sprinter as moving 'like a cheetah' or sleeping 'as snug as a bug' uses this comparison built around 'like' or 'as.'",
+          "answer": "Simile",
+          "acceptable": [
+            "A simile"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Both NASA and SCUBA qualify as this kind of pronounceable word formed from the opening letters of a longer phrase.",
+          "answer": "Acronym",
+          "acceptable": [
+            "An acronym",
+            "Acronyms"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pairing two clashing words side by side—as in 'jumbo shrimp,' 'deafening silence,' or 'open secret'—creates this figure of speech.",
+          "answer": "Oxymoron",
+          "acceptable": [
+            "An oxymoron",
+            "Oxymorons"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Exclaiming 'I told you a million times' or 'this backpack weighs a ton' illustrates this Greek-named literary exaggeration.",
+          "answer": "Hyperbole",
+          "acceptable": [
+            "A hyperbole"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Typing-test classic 'The quick brown fox jumps over the lazy dog' is this kind of sentence containing all 26 letters of the alphabet.",
+          "answer": "Pangram",
+          "acceptable": [
+            "A pangram",
+            "Pangrams"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Accidentally swapping opening sounds—like saying 'a crushing blow' for 'a blushing crow'—is named for a famously absent-minded Oxford college warden.",
+          "answer": "Spoonerism",
+          "acceptable": [
+            "A spoonerism",
+            "Spoonerisms"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ernest Vincent Wright's 1939 novel 'Gadsby'—over 50,000 words written without a single letter 'E'—is a famous feat of this constrained-writing form.",
+          "answer": "Lipogram",
+          "acceptable": [
+            "A lipogram",
+            "Lipograms"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Words like 'dust' (to add or wipe off powder) and 'cleave' (to split apart or cling tight) bear this term for words that act as their own opposite.",
+          "answer": "Contronym",
+          "acceptable": [
+            "A contronym",
+            "Auto-antonym",
+            "An auto-antonym",
+            "Janus word",
+            "A Janus word"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WORD ORIGINS",
+      "tier": 2,
+      "topic": "language",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This word for a big lizard comes from Greek words meaning 'terrible lizard'.",
+          "answer": "Dinosaur",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "'Sandwich' is named after an English earl who held this title and wanted to eat while playing cards.",
+          "answer": "The Earl of Sandwich",
+          "acceptable": [
+            "Earl of Sandwich",
+            "An earl"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The word 'robot' entered English from a 1920s play written in this language.",
+          "answer": "Czech",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "'Muscle' comes from a Latin word meaning this small animal, because a flexed arm looks like one moving under the skin.",
+          "answer": "Mouse",
+          "acceptable": [
+            "A mouse",
+            "Little mouse"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This word for a huge success comes from an old term for a smash hit at the box office.",
+          "answer": "Blockbuster",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This word for a language's entire set of letters comes directly from the first two letters of the Greek writing system.",
+          "answer": "Alphabet",
+          "acceptable": [
+            "An alphabet"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Our name for a lava-erupting mountain comes from Vulcan, the Roman god of fire and forging.",
+          "answer": "Volcano",
+          "acceptable": [
+            "A volcano"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This everyday word for regular paycheck earnings traces back to a Latin term—rooted in 'sal'—meaning a salt allowance.",
+          "answer": "Salary",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Many kids start the morning with a bowl of this grain food named for Ceres, the Roman goddess of agriculture.",
+          "answer": "Cereal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During the Black Death, Venetian ships waited offshore to stop disease, giving English this isolation word from an Italian phrase for 'forty days.'",
+          "answer": "Quarantine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ending a chess match with this call borrows from Persian 'shāh māt,' originally meaning 'the king is helpless' rather than dead.",
+          "answer": "Checkmate",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In a 1754 letter, Horace Walpole coined this word for a lucky accidental discovery after a fairy tale about three princes from an old name for Sri Lanka.",
+          "answer": "Serendipity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This verb for organizing a refusal to buy or deal with someone honors an English land agent shunned by his neighbors in Ireland in 1880.",
+          "answer": "Boycott",
+          "acceptable": [
+            "To boycott"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This term for a dark cut-paper profile portrait recalls a penny-pinching 1759 French finance minister whose surname became slang for anything done on the cheap.",
+          "answer": "Silhouette",
+          "acceptable": [
+            "A silhouette"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Later overshadowed by hypnosis, this spellbinding verb derives from the surname of the German doctor who promoted 'animal magnetism' in 18th-century Paris.",
+          "answer": "Mesmerize",
+          "acceptable": [
+            "Mesmerise",
+            "To mesmerize"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

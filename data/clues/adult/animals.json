@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "title": "ODD ANIMAL KINGDOM",
+      "tier": 2,
+      "topic": "animals",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This duck-billed, beaver-tailed Australian mammal breaks almost every mammalian rule: it lays eggs, senses electricity underwater, and males even sport venomous ankle spurs.",
+          "answer": "The platypus",
+          "acceptable": [
+            "Platypus",
+            "A platypus",
+            "Duck-billed platypus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Nicknamed the \"unicorn of the sea,\" this Arctic whale grows a spiral tusk up to 10 feet long that is actually an overgrown upper-left canine tooth.",
+          "answer": "The narwhal",
+          "acceptable": [
+            "Narwhal",
+            "A narwhal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This permanently aquatic Mexican salamander keeps its feathery gills into adulthood and can regrow lost limbs, heart tissue, and even parts of its brain.",
+          "answer": "The axolotl",
+          "acceptable": [
+            "Axolotl",
+            "An axolotl"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Covered from head to tail in overlapping keratin scales, this shy mammal of Africa and Asia curls into an armored ball when threatened.",
+          "answer": "The pangolin",
+          "acceptable": [
+            "Pangolin",
+            "A pangolin",
+            "Pangolins"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Microscopic eight-legged extremophiles nicknamed \"moss piglets,\" these tough invertebrates can dry into a dormant \"tun\" state and survive extreme radiation, deep cold, and the vacuum of space.",
+          "answer": "Tardigrades",
+          "acceptable": [
+            "Tardigrade",
+            "A tardigrade",
+            "Water bear",
+            "Water bears"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Along with its cousin the platypus, this spiny, ant-eating resident of Australia and New Guinea is one of the only two types of egg-laying mammals, or monotremes, on Earth.",
+          "answer": "The echidna",
+          "acceptable": [
+            "echidna",
+            "an echidna"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This stout, burrowing Australian marsupial sports a backward-facing pouch so dirt won't bury its joey—and is famously the only animal known to produce cube-shaped poop.",
+          "answer": "The wombat",
+          "acceptable": [
+            "wombat",
+            "a wombat"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Standing nearly five feet tall in East African swamps, this solemn, prehistoric-looking bird carries a massive, clog-shaped bill and greets mates with booming, rapid-fire bill-clattering.",
+          "answer": "The shoebill",
+          "acceptable": [
+            "shoebill",
+            "a shoebill",
+            "shoebill stork"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Native to the windswept steppes of Central Asia, this unusual mammal sports a bulbous, trunk-like nose that warms freezing air in winter and filters out swirling dust in summer.",
+          "answer": "The saiga antelope",
+          "acceptable": [
+            "saiga",
+            "a saiga"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Living only in New Zealand, this reptile resembles a lizard but is the last survivor of an ancient lineage over 200 million years old—complete with a light-sensing 'third eye' atop its skull.",
+          "answer": "The tuatara",
+          "acceptable": [
+            "tuatara",
+            "a tuatara"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

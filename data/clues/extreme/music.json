@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "title": "MUSIC THEORY LAB",
+      "tier": 2,
+      "topic": "music",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Borrowed from the Italian word for 'time,' this musical term describes the speed of a piece and is commonly measured in beats per minute.",
+          "answer": "Tempo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A small dot placed directly above or below a notehead instructs musicians to play in this crisp, short, detached Italian style.",
+          "answer": "Staccato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "From the Italian word meaning 'like a harp,' this technique plays the individual notes of a chord one after another instead of simultaneously.",
+          "answer": "Arpeggio",
+          "acceptable": [
+            "An arpeggio"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "By placing accents on weak or unexpected off-beats, this rhythmic device powers the unmistakable groove of jazz, funk, and reggae.",
+          "answer": "Syncopation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Spanning three whole steps—like the C-to-F-sharp jump that opens 'The Simpsons' theme—this eerie interval was once nicknamed 'the devil in music.'",
+          "answer": "Tritone",
+          "acceptable": [
+            "A tritone",
+            "Augmented fourth",
+            "Diminished fifth"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Spanning eight lettered notes from one pitch up to another with double its frequency, this interval links a low C straight to the next higher C.",
+          "answer": "An octave",
+          "acceptable": [
+            "Octave"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sounding three or more distinct pitches at the exact same moment produces one of these, supplying the rich harmony underneath a melody.",
+          "answer": "A chord",
+          "acceptable": [
+            "Chord"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Looking like a tiny tilted hashtag placed just left of a notehead, this accidental lifts a pitch upward by exactly one half-step.",
+          "answer": "A sharp",
+          "acceptable": [
+            "Sharp",
+            "Sharp sign"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Arranged like a 12-hour clock with C major perched at noon, this classic diagram maps the relationships between all 12 major and minor key signatures.",
+          "answer": "The circle of fifths",
+          "acceptable": [
+            "Circle of fifths"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Climbing from D to the next D using only white keys produces this mellow, minor-leaning mode heard in 'Scarborough Fair' and Miles Davis's 'So What.'",
+          "answer": "The Dorian mode",
+          "acceptable": [
+            "Dorian mode",
+            "Dorian"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -1,0 +1,44 @@
+{
+  "categories": [],
+  "finals": [
+    {
+      "category": "ANCIENT WONDERS",
+      "level": "extreme",
+      "prompt": "Completed around 280 B.C., this giant bronze statue of the sun god Helios stood on a Greek island for just over half a century before an earthquake toppled it.",
+      "answer": "The Colossus of Rhodes",
+      "acceptable": [
+        "Colossus of Rhodes"
+      ]
+    },
+    {
+      "category": "HISTORY OF SCIENCE",
+      "level": "extreme",
+      "prompt": "In 1869, this Russian chemist left deliberate gaps in his groundbreaking table, accurately predicting the density and atomic weight of elements like gallium and germanium years before they were discovered.",
+      "answer": "Dmitri Mendeleev",
+      "acceptable": [
+        "Mendeleev",
+        "Dmitry Mendeleev",
+        "Mendeleyev"
+      ]
+    },
+    {
+      "category": "SPACE FIRSTS",
+      "level": "extreme",
+      "prompt": "In 1961 this Soviet cosmonaut became the first human to travel into space.",
+      "answer": "Yuri Gagarin",
+      "acceptable": [
+        "Gagarin"
+      ]
+    },
+    {
+      "category": "WONDERS OF NATURE",
+      "level": "extreme",
+      "prompt": "On the border of Argentina and Brazil, this horseshoe of 275 waterfalls dwarfs Niagara.",
+      "answer": "Iguazu Falls",
+      "acceptable": [
+        "Iguazu",
+        "Iguacu Falls"
+      ]
+    }
+  ]
+}

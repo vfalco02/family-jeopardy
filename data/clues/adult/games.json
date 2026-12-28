@@ -1,0 +1,235 @@
+{
+  "categories": [
+    {
+      "title": "AROUND THE TABLETOP",
+      "tier": 1,
+      "topic": "games",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "You have to shout the Spanish-inspired title of this colorful shedding card game when you play down to your very last card.",
+          "answer": "Uno",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Pulled straight from the Swahili word for 'build,' this party game challenges players to slide wooden blocks from a tower without toppling it.",
+          "answer": "Jenga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Players roll five six-sided dice up to three times a turn to score full houses, large straights, and five-of-a-kind in this classic Milton Bradley game.",
+          "answer": "Yahtzee",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "On a modular hexagonal island, players trade sheep, wheat, brick, ore, and lumber to build settlements and hold the Longest Road in this modern hit.",
+          "answer": "Catan",
+          "acceptable": [
+            "Settlers of Catan",
+            "The Settlers of Catan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed by Alan R. Moon, this 2004 Spiel des Jahres winner has players collect colored cards to lay plastic railway tracks across North America.",
+          "answer": "Ticket to Ride",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created in 1948 by Eleanor Abbott in a San Diego hospital, this colorful kids' board game skips dice—players draw cards to travel past the Peppermint Forest to King Kandy's castle.",
+          "answer": "Candy Land",
+          "acceptable": [
+            "Candyland"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hiding five plastic fleet pieces behind a folding screen, players call out grid coordinates like 'B-7' hoping to hear 'Hit!' in this classic naval guessing game.",
+          "answer": "Battleship",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shaking 16 lettered cubes inside a four-by-four plastic tray, players race a three-minute sand timer to list connected words in this speedy tabletop favorite.",
+          "answer": "Boggle",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this 2016 Spiel des Jahres winner designed by Vlaada Chvátil, two rival spymasters give one-word clues so teammates spot the right grid cards while dodging the hidden assassin.",
+          "answer": "Codenames",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a walled medieval city in southern France, this 2001 Spiel des Jahres tile-laying hit has players place little wooden 'meeples' as knights, monks, farmers, or thieves.",
+          "answer": "Carcassonne",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "COIN-OP CLASSICS",
+      "tier": 2,
+      "topic": "games",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Inspired by a pizza missing a slice, this 1980 Namco arcade star gobbled dots through a neon maze while evading Blinky, Pinky, Inky, and Clyde.",
+          "answer": "Pac-Man",
+          "acceptable": [
+            "Pacman"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tomohiro Nishikado's 1978 Taito shooter became such a sensation in Japan that it sparked famous urban legends of a 100-yen coin shortage.",
+          "answer": "Space Invaders",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this 1981 Konami arcade favorite, players dodge highway traffic and hop across river logs and diving turtles to reach five cozy lily-pad homes.",
+          "answer": "Frogger",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Namco's 1981 follow-up to 'Galaxian' lets alien bosses pull your ship up with a tractor beam—and reward a daring rescue with a double-wide dual fighter.",
+          "answer": "Galaga",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Animated by former Disney director Don Bluth, this 1983 LaserDisc arcade sensation challenged players to guide clumsy knight Dirk the Daring with split-second inputs.",
+          "answer": "Dragon's Lair",
+          "acceptable": [
+            "Dragons Lair"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Using buttons instead of a joystick to rotate, thrust, fire, and jump to hyperspace, players blasted glowing white vector-graphics space rocks into smaller chunks in this 1979 Atari hit.",
+          "answer": "Asteroids",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Hopping around an isometric pyramid of colored cubes while dodging a purple snake named Coily, this orange Gottlieb mascot blurted comic-strip gibberish like '@!#?@!' when caught.",
+          "answer": "Q*bert",
+          "acceptable": [
+            "Qbert",
+            "Q-bert"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Co-created by Dona Bailey—a trailblazing woman programmer at Atari—this 1981 trackball shooter challenged players to clear a mushroom field as a segmented bug wound downward.",
+          "answer": "Centipede",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Using a bicycle-handlebar controller in Atari's mid-1980s coin-op hit, players chose Easy Street, Middle Road, or Hard Way to toss newspapers while dodging dogs, breakdancers, and tornadoes.",
+          "answer": "Paperboy",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed by Eugene Jarvis for Williams Electronics in 1981, this notoriously tough side-scrolling shooter paired a top-of-screen radar scanner with smart bombs to rescue tiny humanoids from alien Landers.",
+          "answer": "Defender",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "DEEP GAMING LORE",
+      "tier": 2,
+      "topic": "games",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Players repeatedly return to this sprawling fantasy kingdom to protect Princess Zelda and the golden Triforce from the villain Ganon.",
+          "answer": "Hyrule",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Founded in 1972 by Nolan Bushnell and Ted Dabney, this pioneering California company launched 'Pong' and the wood-paneled 2600 home console.",
+          "answer": "Atari",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Popularized by 'Contra' to unlock 30 lives, this iconic 10-input cheat sequence begins with pressing Up twice and finishes with B, A.",
+          "answer": "Konami Code",
+          "acceptable": [
+            "The Konami Code"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This legendary Nintendo designer and producer created Mario, Zelda, Donkey Kong, and Pikmin—inspired largely by childhood explorations around Kyoto.",
+          "answer": "Shigeru Miyamoto",
+          "acceptable": [
+            "Miyamoto"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Designed by Ralph Baer and released in 1972, this first commercial home video game console shipped with static-cling plastic TV overlays to simulate backgrounds.",
+          "answer": "Magnavox Odyssey",
+          "acceptable": [
+            "Odyssey"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After a CD-ROM add-on partnership with Nintendo fell apart in the early 1990s, Sony pivoted and launched this gray home console in 1994.",
+          "answer": "PlayStation",
+          "acceptable": [
+            "Sony PlayStation",
+            "The PlayStation",
+            "PS1",
+            "PSX"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched by Valve in 2003, this dominant digital storefront and launcher hosts tens of thousands of PC games and famous seasonal sales.",
+          "answer": "Steam",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Surfing along Cinnabar Island's eastern shore in 'Pokémon Red' and 'Blue' could summon this glitchy species notorious for adding 128 to the quantity of your sixth bag item.",
+          "answer": "MissingNo.",
+          "acceptable": [
+            "MissingNo",
+            "Missing Number"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "To slip his name into a game when Atari refused developer credits, Warren Robinett hid a secret room inside this 1980 Atari 2600 title—one of gaming's earliest Easter eggs.",
+          "answer": "Adventure",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built with an analog computer and a laboratory oscilloscope by physicist William Higinbotham, this 1958 Brookhaven exhibit is hailed as one of the earliest video games.",
+          "answer": "Tennis for Two",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -1,0 +1,636 @@
+{
+  "categories": [
+    {
+      "title": "GRIDIRON LINGO",
+      "tier": 1,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In football, crossing the opponent's goal line with the ball—or catching it inside the end zone—earns this six-point score.",
+          "answer": "Touchdown",
+          "acceptable": [
+            "A touchdown",
+            "TD"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When an offense stalls short of the end zone, the kicker can boot the ball between the yellow uprights for this three-point play.",
+          "answer": "Field goal",
+          "acceptable": [
+            "A field goal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The defense earns this rare two-point score by tackling the ball carrier in their own end zone or blocking a punt out the back of it.",
+          "answer": "Safety",
+          "acceptable": [
+            "A safety"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Quarterbacks shout coded words at the line of scrimmage to call this last-second change to the play before the ball is snapped.",
+          "answer": "Audible",
+          "acceptable": [
+            "An audible"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this classic trick play, a quarterback hands off to a running back who immediately pitches it back so the QB can throw deep downfield.",
+          "answer": "Flea flicker",
+          "acceptable": [
+            "A flea flicker"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Lining up directly behind the center, this offensive leader calls the plays, takes the snap, and fires passes downfield.",
+          "answer": "Quarterback",
+          "acceptable": [
+            "QB"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a defender snatches an opponent's forward pass out of midair before it hits the turf, the offense suffers this costly turnover.",
+          "answer": "Interception",
+          "acceptable": [
+            "An interception",
+            "Pick"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a German word meaning 'lightning,' this aggressive defensive scheme sends extra linebackers or backs charging at the passer.",
+          "answer": "Blitz",
+          "acceptable": [
+            "A blitz"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A passer fakes a handoff to freeze linebackers before pulling the ball back to throw downfield in this deceptive offensive tactic.",
+          "answer": "Play-action",
+          "acceptable": [
+            "Play-action pass",
+            "Play action"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Skilled punters try to angle kicks out of bounds near the opponent's one-to-five-yard line, trapping the offense in this ominously nicknamed spot.",
+          "answer": "Coffin corner",
+          "acceptable": [
+            "The coffin corner"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RACKET & NET",
+      "tier": 1,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In tennis and pickleball, this three-letter word describes a legal serve that lands in bounds without the receiver touching it.",
+          "answer": "Ace",
+          "acceptable": [
+            "An ace"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Badminton players swat this lightweight, cone-shaped projectile—traditionally made with 16 goose feathers—back and forth over the net.",
+          "answer": "Shuttlecock",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Booming across neighborhood parks, this paddle sport uses a perforated plastic ball and forbids volleying inside a zone nicknamed 'the kitchen.'",
+          "answer": "Pickleball",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In tennis and table tennis, this call grants a server a free do-over when the ball clips the top of the net and still lands in the right box.",
+          "answer": "Let",
+          "acceptable": [
+            "A let",
+            "Let serve"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Worn in a contrasting jersey color, this back-row volleyball defensive specialist may not block or attack above the height of the net.",
+          "answer": "Libero",
+          "acceptable": [
+            "A libero"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Played on a nine-by-five-foot surface with small rubber-coated paddles and a light plastic ball, this Olympic sport also goes by a bouncy nickname.",
+          "answer": "Table tennis",
+          "acceptable": [
+            "Ping-pong",
+            "Ping pong"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a tennis game reaches 40-all, players enter this tied score where someone must win two consecutive points to take the game.",
+          "answer": "Deuce",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inside a four-walled court, two players take turns slamming a small hollow rubber ball against the front wall in this speedy sport named like a gourd.",
+          "answer": "Squash",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Adding 4.5 feet of extra width along each sideline of a tennis court, this narrow strip only comes into play during two-on-two matches.",
+          "answer": "Doubles alley",
+          "acceptable": [
+            "Alley",
+            "The alley",
+            "Tramline",
+            "Tramlines"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented in Acapulco in 1969 by Enrique Corcuera, this booming doubles sport uses tennis-style scoring and solid perforated paddles on a court where glass walls stay in play.",
+          "answer": "Padel",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "BASEBALL DIAMOND",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Hitting a fair ball over the outfield fence lets the batter jog around all the bases for one of these.",
+          "answer": "A home run",
+          "acceptable": [
+            "Home run",
+            "Homer"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A standard major league baseball game lasts this many innings unless it is tied.",
+          "answer": "Nine",
+          "acceptable": [
+            "9",
+            "9 innings",
+            "Nine innings"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A home run hit when all three bases are loaded scores four runs and is called this.",
+          "answer": "A grand slam",
+          "acceptable": [
+            "Grand slam"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 1947 he broke Major League Baseball's color barrier wearing number 42 for the Brooklyn Dodgers.",
+          "answer": "Jackie Robinson",
+          "acceptable": [
+            "Robinson"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed 'The Bambino' and 'The Sultan of Swat', this slugger hit 714 career home runs.",
+          "answer": "Babe Ruth",
+          "acceptable": [
+            "Ruth",
+            "George Herman Ruth"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Outfitted in chest padding behind home plate, this official calls balls, strikes, safe, and out.",
+          "answer": "Umpire",
+          "acceptable": [
+            "An umpire",
+            "Ump"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Defensive magic like the classic shortstop-to-second-to-first '6-4-3' wipes out two runners on a single batted ball in this play.",
+          "answer": "Double play",
+          "acceptable": [
+            "A double play",
+            "Twin killing"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Towering 37 feet and 2 inches above left field at Boston's Fenway Park, this famous wall turns routine flies into wild caroms.",
+          "answer": "Green Monster",
+          "acceptable": [
+            "The Green Monster"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Between May and July of 1941, this Yankees center fielder hit safely in 56 consecutive games, crafting baseball's most storied streak.",
+          "answer": "Joe DiMaggio",
+          "acceptable": [
+            "DiMaggio"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On October 8, 1956, this Yankees right-hander retired all 27 Brooklyn Dodgers he faced to throw the only perfect game in World Series history.",
+          "answer": "Don Larsen",
+          "acceptable": [
+            "Larsen"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "GOLD MEDAL GREATS",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "By the end of Paris 2024, this American gymnastics powerhouse owned seven Olympic gold medals and five official signature moves named in her honor.",
+          "answer": "Simone Biles",
+          "acceptable": [
+            "Biles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With nine gold medals and 14 overall through Paris 2024, this freestyle swimming standout became the most decorated female Olympian in U.S. history.",
+          "answer": "Katie Ledecky",
+          "acceptable": [
+            "Ledecky"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed 'The Flying Tomato,' this American snowboarder captured halfpipe gold in Turin 2006, Vancouver 2010, and PyeongChang 2018.",
+          "answer": "Shaun White",
+          "acceptable": [
+            "White"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Oregon State engineering student revolutionized track and field at Mexico City 1968 by leaping over the high-jump bar backward, headfirst, for gold.",
+          "answer": "Dick Fosbury",
+          "acceptable": [
+            "Fosbury"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "At Lake Placid 1980, this American speed skater swept every distance from 500 to 10,000 meters—still the only athlete to win five individual golds at one Winter Games.",
+          "answer": "Eric Heiden",
+          "acceptable": [
+            "Heiden"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Along with 23 Grand Slam singles titles, this American tennis icon captured one Olympic singles gold in 2012 and three doubles golds alongside her sister Venus.",
+          "answer": "Serena Williams",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A face of U.S. women's soccer, this prolific forward won Olympic gold in 1996 and 2004 alongside FIFA Women's World Cup titles in 1991 and 1999.",
+          "answer": "Mia Hamm",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Dominating both sprints and the long jump, this American track star collected nine Olympic gold medals across four Games from 1984 to 1996.",
+          "answer": "Carl Lewis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Representing Sweden, this Louisiana-born pole vaulter cleared 6.25 meters for a world record while defending his Olympic crown at Paris 2024.",
+          "answer": "Armand Duplantis",
+          "acceptable": [
+            "Mondo Duplantis",
+            "Duplantis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Winning nine Olympic golds and 18 total medals in gymnastics from 1956 to 1964, this Soviet legend held the all-time medal record for 48 years until Michael Phelps broke it in 2012.",
+          "answer": "Larisa Latynina",
+          "acceptable": [
+            "Latynina"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "OLYMPIC MOMENTS",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "The modern Olympic Games were revived in 1896 in this country.",
+          "answer": "Greece",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This American swimmer has won more Olympic gold medals than anyone.",
+          "answer": "Michael Phelps",
+          "acceptable": [
+            "Phelps"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Olympic flame is carried to the host city in this event before the Games.",
+          "answer": "The torch relay",
+          "acceptable": [
+            "Torch relay",
+            "The relay"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In gymnastics a perfect routine was once scored as this number.",
+          "answer": "10",
+          "acceptable": [
+            "Ten",
+            "A perfect 10"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Romanian gymnast scored the first perfect 10 in Olympic history in 1976.",
+          "answer": "Nadia Comaneci",
+          "acceptable": [
+            "Comaneci"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Making its Olympic debut at Paris 2024, this acrobatic street dance style crowned B-boy and B-girl medalists at Place de la Concorde.",
+          "answer": "Breakdancing",
+          "acceptable": [
+            "Breaking",
+            "Break dancing"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Featuring Hall of Famers like Magic Johnson, Larry Bird, and Michael Jordan, this U.S. basketball squad cruised through Barcelona 1992 by an average margin of 43.8 points.",
+          "answer": "Dream Team",
+          "acceptable": [
+            "The Dream Team"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When it opened the 2022 Winter Games, this Asian capital became the first city in history to host both the Summer and Winter Olympics.",
+          "answer": "Beijing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This French educator and historian founded the International Olympic Committee in 1894 and championed the revival of the modern Games two years later.",
+          "answer": "Pierre de Coubertin",
+          "acceptable": [
+            "Baron Pierre de Coubertin",
+            "Coubertin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sitting in the shadow of Mont Blanc, this French Alpine resort town hosted the very first Winter Olympic Games, opening in January 1924.",
+          "answer": "Chamonix",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "TRACK & FIELD",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A marathon covers this many miles, rounded to the nearest whole number.",
+          "answer": "26",
+          "acceptable": [
+            "26 miles",
+            "26.2",
+            "26.2 miles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Jamaican sprinter set world records in the 100m and 200m that still stand.",
+          "answer": "Usain Bolt",
+          "acceptable": [
+            "Bolt"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this event athletes clear a bar using a long flexible pole.",
+          "answer": "Pole vault",
+          "acceptable": [
+            "The pole vault"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Four runners hand off a baton in this kind of race.",
+          "answer": "A relay",
+          "acceptable": [
+            "Relay",
+            "Relay race"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This American won four gold medals at the 1936 Berlin Olympics.",
+          "answer": "Jesse Owens",
+          "acceptable": [
+            "Owens"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Track sprinters leap over ten evenly spaced barriers per lane in the 100-meter, 110-meter, and 400-meter versions of this event.",
+          "answer": "Hurdles",
+          "acceptable": [
+            "Hurdling",
+            "The hurdles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Athletes sprint down a runway and hurl this sleek, spear-like shaft as far as possible down a grass sector.",
+          "answer": "Javelin",
+          "acceptable": [
+            "Javelin throw",
+            "The javelin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Modeled on an ancient Greek event immortalized in bronze sculpture, this throwing contest sends a heavy, saucer-shaped plate spinning across the field.",
+          "answer": "Discus",
+          "acceptable": [
+            "Discus throw",
+            "The discus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Challenging runners with 28 barriers and seven water jumps, the 3,000-meter Olympic version of this race demands stamina and leaping skill.",
+          "answer": "Steeplechase",
+          "acceptable": [
+            "The steeplechase",
+            "3,000-meter steeplechase",
+            "3000m steeplechase"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On May 6, 1954, at Oxford's Iffley Road Track, this British medical student ran 3:59.4 to become the first person to break the four-minute mile.",
+          "answer": "Roger Bannister",
+          "acceptable": [
+            "Bannister",
+            "Sir Roger Bannister"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TROPHIES & TITLES",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "First awarded in 1893, this oldest North American pro sports trophy lets every winning player enjoy a personal 24-hour 'day' with it during the offseason.",
+          "answer": "Stanley Cup",
+          "acceptable": [
+            "The Stanley Cup"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Awarded each April to the winner of the Masters Tournament, this prized garment may leave Augusta National's grounds for just one year.",
+          "answer": "Green Jacket",
+          "acceptable": [
+            "The Green Jacket",
+            "Masters Green Jacket"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This three-word nickname refers to the 1980 Olympic upset in which U.S. college hockey players stunned the four-time defending gold-medalist Soviet Union.",
+          "answer": "Miracle on Ice",
+          "acceptable": [
+            "The Miracle on Ice"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Officially called The Golf Champion Trophy, this silver ewer has been presented since 1873 to the winner of golf's oldest major, The Open Championship.",
+          "answer": "Claret Jug",
+          "acceptable": [
+            "The Claret Jug"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Overcoming 5,000-to-1 preseason odds under manager Claudio Ranieri, this English club shocked the soccer world by winning the 2015–16 Premier League title.",
+          "answer": "Leicester City",
+          "acceptable": [
+            "Leicester City FC",
+            "Leicester"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crafted each year by Tiffany & Co. in sterling silver, this Super Bowl trophy honors the legendary coach who led Green Bay to the first two titles.",
+          "answer": "Vince Lombardi Trophy",
+          "acceptable": [
+            "Lombardi Trophy",
+            "The Lombardi Trophy",
+            "The Vince Lombardi Trophy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cast in bronze showing a ball carrier throwing a stiff-arm, this coveted prize has honored college football's most outstanding player since 1935.",
+          "answer": "Heisman Trophy",
+          "acceptable": [
+            "Heisman",
+            "The Heisman",
+            "The Heisman Trophy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Depicting a basketball above a rim and net, this gold-plated NBA championship prize honors the commissioner who oversaw the 1976 ABA–NBA merger.",
+          "answer": "Larry O'Brien Trophy",
+          "acceptable": [
+            "The Larry O'Brien Trophy",
+            "Larry O'Brien Championship Trophy",
+            "Larry O'Brien"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Standing over five feet four inches tall in sterling silver, this Indianapolis 500 prize adds a sculpted likeness of each May winner's face—a tradition begun in 1936.",
+          "answer": "Borg-Warner Trophy",
+          "acceptable": [
+            "The Borg-Warner Trophy",
+            "Borg Warner Trophy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After Australia stunned England at The Oval in 1882, a mock obituary mourned English cricket's demise, inspiring this rivalry and its tiny terracotta urn kept at Lord's.",
+          "answer": "The Ashes",
+          "acceptable": [
+            "Ashes"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

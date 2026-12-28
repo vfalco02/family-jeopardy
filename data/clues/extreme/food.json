@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "title": "CULINARY TERMS",
+      "tier": 2,
+      "topic": "food",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Italian for 'to the tooth,' this two-word phrase describes pasta cooked until it stays pleasantly firm when bitten.",
+          "answer": "Al dente",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Borrowed from French, this knife cut slices carrots, celery, or bell peppers into crisp, uniform strips the size of matchsticks.",
+          "answer": "Julienne",
+          "acceptable": [
+            "Julienne cut"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Meaning 'under vacuum' in French, this precision cooking method seals food in a bag and warms it slowly in a temperature-controlled water bath.",
+          "answer": "Sous-vide",
+          "acceptable": [
+            "Sous vide"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "One of Escoffier's five French mother sauces, this velvety white sauce thickens milk with a butter-and-flour roux and forms the base of classic lasagna and macaroni and cheese sauces.",
+          "answer": "Béchamel",
+          "acceptable": [
+            "Bechamel",
+            "Béchamel sauce",
+            "Bechamel sauce"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a French chemist, this high-heat browning process between amino acids and sugars creates the savory crust on seared steaks and toasted bread.",
+          "answer": "Maillard reaction",
+          "acceptable": [
+            "The Maillard reaction"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "From the French verb meaning 'to jump,' this quick cooking method tosses food over high heat in a shallow pan with a little oil or butter.",
+          "answer": "Sauté",
+          "acceptable": [
+            "saute",
+            "sautéing",
+            "sauteing"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This two-step method first sears meat in hot fat to build flavor, then finishes it slowly inside a covered pot with a modest amount of liquid.",
+          "answer": "Braise",
+          "acceptable": [
+            "braising"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Literally 'putting in place,' this French kitchen phrase describes chopping, measuring, and lining up every ingredient before you ever turn on a burner.",
+          "answer": "Mise en place",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "French for 'little ribbons,' this delicate cutting technique stacks leafy herbs like basil, rolls them tightly, and slices them into wispy strips.",
+          "answer": "Chiffonade",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Often paired with rich roast duck, this tangy French sweet-and-sour sauce is made by caramelizing sugar and deglazing the pan with vinegar.",
+          "answer": "Gastrique",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

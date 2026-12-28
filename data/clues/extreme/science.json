@@ -1,0 +1,386 @@
+{
+  "categories": [
+    {
+      "title": "LAB BENCH BASICS",
+      "tier": 1,
+      "topic": "science",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "When a puddle disappears on a sunny sidewalk without boiling, liquid water is slowly turning into invisible gas through this process.",
+          "answer": "Evaporation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Used by chemists and gardeners alike, this 0-to-14 scale places pure water right in the middle at 7, lemon juice near 2, and baking soda solution above 8.",
+          "answer": "The pH scale",
+          "acceptable": [
+            "pH",
+            "pH scale"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Massive steel ships stay afloat thanks to this upward force equal to the weight of the water they push aside, famously explained by Archimedes.",
+          "answer": "Buoyancy",
+          "acceptable": [
+            "Buoyant force",
+            "Archimedes' principle",
+            "Archimedes principle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sound intensity is measured on this logarithmic unit named after the inventor of the telephone, so adding 10 units makes a sound ten times as intense.",
+          "answer": "A decibel",
+          "acceptable": [
+            "Decibel",
+            "Decibels",
+            "dB"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Always read a water-filled glass graduated cylinder at eye level from the very bottom of this curved surface created by adhesion and surface tension.",
+          "answer": "The meniscus",
+          "acceptable": [
+            "Meniscus",
+            "A meniscus"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Set a chilly soda can outside on a humid afternoon and beads of water quickly coat the metal, formed by this change from gas to liquid.",
+          "answer": "Condensation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Biologists grow colonies of bacteria and fungi on thin layers of nutrient agar inside this shallow circular glass or plastic plate.",
+          "answer": "A Petri dish",
+          "acceptable": [
+            "Petri dish"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Equal to an object's mass divided by its volume, this property explains why a steel marble sinks right down while a cork of the same size bobs on top.",
+          "answer": "Density",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tall, narrow, and marked with milliliter lines along its side, this lab tube measures liquid volumes much more accurately than a beaker.",
+          "answer": "A graduated cylinder",
+          "acceptable": [
+            "Graduated cylinder"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Spinning test tubes at thousands of revolutions per minute, this lab machine separates mixtures like blood into layers by density.",
+          "answer": "A centrifuge",
+          "acceptable": [
+            "Centrifuge"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ELEMENTARY, REALLY",
+      "tier": 2,
+      "topic": "science",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Second-lightest element on the periodic table—and spotted in sunlight in 1868 before anyone isolated it on Earth—this noble gas lifts party balloons.",
+          "answer": "Helium",
+          "acceptable": [
+            "He"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With atomic number 6, this versatile element forms the backbone of all known life on Earth and shows up as both slippery graphite and sparkling diamond.",
+          "answer": "Carbon",
+          "acceptable": [
+            "C"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking the symbol Na from Latin natrium, this soft silvery metal fizzes wildly in water yet pairs safely with chlorine to season your fries.",
+          "answer": "Sodium",
+          "acceptable": [
+            "Na"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sitting in the halogen column at atomic number 35, this reddish-brown substance is the only nonmetal—and one of just two elements—that is liquid at room temperature.",
+          "answer": "Bromine",
+          "acceptable": [
+            "Br"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nearly twice as dense as lead at about 22.6 grams per cubic centimeter, this bluish-white platinum-group metal named for its pungent oxide is the densest naturally occurring element.",
+          "answer": "Osmium",
+          "acceptable": [
+            "Os"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Drawing its symbol Fe from the Latin ferrum, this sturdy metal forms most of Earth's core and helps hemoglobin give your blood its red color.",
+          "answer": "Iron",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This noble gas at atomic number 10 lends its name to bright storefront signs, though pure tubes of it naturally glow only reddish-orange.",
+          "answer": "Neon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking the symbol Cu from a Latin name tied to Cyprus, this reddish conductor of electricity was alloyed with tin to forge the Bronze Age.",
+          "answer": "Copper",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sitting at atomic number 31 just below aluminum, this silvery metal stays solid on a cool table yet famously melts in the warmth of your hand at about 86°F.",
+          "answer": "Gallium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from the Greek word for 'artificial,' atomic number 43 is the lightest element with no stable isotopes and the first produced synthetically before traces were found in nature.",
+          "answer": "Technetium",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "FORCES & MOTION",
+      "tier": 2,
+      "topic": "science",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This force pulls everything on Earth toward the ground.",
+          "answer": "Gravity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This force slows things down when two surfaces rub together.",
+          "answer": "Friction",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "He described three laws of motion and was supposedly inspired by a falling apple.",
+          "answer": "Isaac Newton",
+          "acceptable": [
+            "Newton"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Newton's third law says every action has an equal and opposite one of these.",
+          "answer": "Reaction",
+          "acceptable": [
+            "A reaction"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This property of an object resists any change in its motion.",
+          "answer": "Inertia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This invisible force makes opposite poles attract and like poles repel, pulling iron objects and aligning a compass needle north.",
+          "answer": "Magnetism",
+          "acceptable": [
+            "magnetic force",
+            "a magnetic force"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A seesaw and a crowbar are both examples of this simple machine, which pivots around a fixed point called a fulcrum.",
+          "answer": "A lever",
+          "acceptable": [
+            "lever"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike plain speed, this vector quantity measures both how fast an object travels and the direction it is heading.",
+          "answer": "Velocity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Calculated by multiplying an object's mass by its velocity, this 'quantity of motion' makes a rolling bowling ball far harder to stop than a tennis ball.",
+          "answer": "Momentum",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Swing a bucket of water in a circle and this center-seeking net force pulls the bucket inward, keeping it on a curved path instead of flying straight off.",
+          "answer": "Centripetal force",
+          "acceptable": [
+            "centripetal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When air resistance pushing up on a skydiver balances gravity pulling down, the diver stops speeding up and falls at this maximum constant speed.",
+          "answer": "Terminal velocity",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a 17th-century English polymath who sparred with Newton, this law states that within its elastic limit, the force needed to stretch or compress a spring is proportional to the distance.",
+          "answer": "Hooke's law",
+          "acceptable": [
+            "Hooke law"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This 18th-century Swiss scientist's principle links faster-flowing fluids to lower pressure, helping explain atomizers, carburetors, and curving baseballs.",
+          "answer": "Bernoulli's principle",
+          "acceptable": [
+            "Bernoulli principle",
+            "Bernoulli's law"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Because Earth spins faster at the equator than near the poles, this apparent deflection bends winds to the right in the Northern Hemisphere and sets hurricanes spinning.",
+          "answer": "The Coriolis effect",
+          "acceptable": [
+            "Coriolis effect",
+            "Coriolis force",
+            "the Coriolis force"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Watch a spinning top wobble so its tilted axis slowly traces a circle; this gyroscopic motion also makes Earth's axis complete a loop roughly every 26,000 years.",
+          "answer": "Precession",
+          "acceptable": [
+            "axial precession"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "GENES & MICROBES",
+      "tier": 2,
+      "topic": "science",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Every living cell relies on these tiny protein-building factories to read messenger instructions and link amino acids into chains.",
+          "answer": "Ribosomes",
+          "acceptable": [
+            "Ribosome",
+            "A ribosome"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike its famous double-helix cousin DNA, this genetic molecule is typically single-stranded and swaps the base thymine for uracil.",
+          "answer": "RNA",
+          "acceptable": [
+            "Ribonucleic acid"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Borrowed from bacterial immune defenses, this gene-editing toolkit—short for \"clustered regularly interspaced short palindromic repeats\"—acts like programmable molecular scissors.",
+          "answer": "CRISPR",
+          "acceptable": [
+            "CRISPR-Cas9",
+            "CRISPR/Cas9"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Most of a woodland mushroom's living mass actually stretches underground as this vast, spiderweb-like network of fungal threads called hyphae.",
+          "answer": "Mycelium",
+          "acceptable": [
+            "A mycelium"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Earned Elizabeth Blackburn, Carol Greider, and Jack Szostak the 2009 Nobel Prize, these repeating caps at the ends of chromosomes shield DNA like plastic tips on shoelaces.",
+          "answer": "Telomeres",
+          "acceptable": [
+            "Telomere",
+            "A telomere"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bakers depend on this single-celled fungus to munch on sugars and release carbon dioxide gas, turning flat dough into airy loaves.",
+          "answer": "Yeast",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Packed inside a protein shell called a capsid, this microscopic agent cannot reproduce on its own and must hijack a living host cell to make copies.",
+          "answer": "A virus",
+          "acceptable": [
+            "virus",
+            "viruses"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shaped a bit like an Apollo lunar lander with spidery legs, this specialized type of virus infects and multiplies inside bacteria.",
+          "answer": "A bacteriophage",
+          "acceptable": [
+            "bacteriophage",
+            "phage",
+            "a phage"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Separate from a bacterium's main chromosome, this small circular loop of DNA can carry traits like antibiotic resistance and serves as a workhorse tool in genetic engineering.",
+          "answer": "A plasmid",
+          "acceptable": [
+            "plasmid",
+            "plasmids"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Championed by biologist Lynn Margulis, this theory explains how mitochondria and chloroplasts evolved from free-living bacteria engulfed by ancient host cells.",
+          "answer": "Endosymbiosis",
+          "acceptable": [
+            "endosymbiotic theory",
+            "the endosymbiotic theory",
+            "symbiogenesis"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

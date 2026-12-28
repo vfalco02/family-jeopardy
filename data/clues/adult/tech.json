@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "title": "GREAT INVENTIONS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "The Wright brothers made the first powered flight in one of these in 1903.",
+          "answer": "An airplane",
+          "acceptable": [
+            "Airplane",
+            "Aeroplane",
+            "Plane"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alexander Graham Bell is credited with inventing this device for talking at a distance.",
+          "answer": "The telephone",
+          "acceptable": [
+            "Telephone",
+            "Phone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Serbian-American inventor championed alternating current against Edison.",
+          "answer": "Nikola Tesla",
+          "acceptable": [
+            "Tesla"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Johannes Gutenberg's press used this reusable technology to print books quickly.",
+          "answer": "Movable type",
+          "acceptable": [
+            "The printing press",
+            "Printing press"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This scientist accidentally discovered penicillin on a moldy dish in 1928.",
+          "answer": "Alexander Fleming",
+          "acceptable": [
+            "Fleming"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After picking stubborn burdock burrs off his clothes and his dog's fur during an Alpine hike, Swiss engineer George de Mestral invented this hook-and-loop fastener.",
+          "answer": "Velcro",
+          "acceptable": [
+            "hook-and-loop fastener",
+            "hook and loop"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "French physician René Laennec first improvised this medical listening tool from a rolled-up sheet of paper so he could hear a patient's heartbeat more clearly.",
+          "answer": "The stethoscope",
+          "acceptable": [
+            "stethoscope"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At a New York exposition in 1854, Elisha Otis had an assistant cut the rope on a platform he stood on—shouting 'All safe!' as his brake saved this invention, making skyscrapers practical.",
+          "answer": "The safety elevator",
+          "acceptable": [
+            "elevator",
+            "an elevator",
+            "the elevator",
+            "safety elevator"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First developed to keep French wine from turning sour before later being applied to milk, this gentle heat-treatment process is named for a 19th-century chemist who tamed spoilage microbes.",
+          "answer": "Pasteurization",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unveiled in France in 1804, this automated silk-weaving machine read patterns from chains of punched cards, later inspiring Charles Babbage and early computing.",
+          "answer": "The Jacquard loom",
+          "acceptable": [
+            "Jacquard loom",
+            "Jacquard machine"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

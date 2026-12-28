@@ -1,0 +1,335 @@
+{
+  "categories": [
+    {
+      "title": "MYTHIC PLACES",
+      "tier": 1,
+      "topic": "myth",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In Greek myth, the twelve major gods ruled from glittering palaces atop this highest mountain in Greece.",
+          "answer": "Mount Olympus",
+          "acceptable": [
+            "Olympus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First described by Plato, this advanced island civilization supposedly sank beneath the waves in a single day and night.",
+          "answer": "Atlantis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spanish explorers scoured South America for this fabled 'City of Gold,' a legend inspired by a gold-dusted Muisca ruler.",
+          "answer": "El Dorado",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Arthurian legend, this misty 'Isle of Apples' is where Excalibur was forged and where King Arthur was taken to heal after his final battle.",
+          "answer": "Avalon",
+          "acceptable": [
+            "Isle of Avalon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "James Hilton's 1933 novel Lost Horizon introduced this peaceful, hidden Tibetan valley where residents age extraordinarily slowly.",
+          "answer": "Shangri-La",
+          "acceptable": [
+            "Shangri La"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Arthurian legend, King Arthur held court alongside the Knights of the Round Table at this gleaming royal castle.",
+          "answer": "Camelot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Norse mythology, Odin and his fellow deities lived in the lofty halls of this celestial fortress high above the mortal world.",
+          "answer": "Asgard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Inspired by Kublai Khan's real summer capital of Shangdu, Samuel Taylor Coleridge's poem Kubla Khan immortalized this wondrous land of a 'stately pleasure-dome.'",
+          "answer": "Xanadu",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Greek poets imagined this sunlit paradise far beyond the cold breath of the North Wind, Boreas, where blessed mortals lived for a thousand years.",
+          "answer": "Hyperborea",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Mapped in the Atlantic west of Ireland for centuries, this phantom island of Irish legend was said to stay cloaked in mist except for one day every seven years.",
+          "answer": "Hy-Brasil",
+          "acceptable": [
+            "Hy Brasil",
+            "Hy-Breasal",
+            "I-Brasil"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TRICKSTER TALES",
+      "tier": 1,
+      "topic": "myth",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Long before starring in a hit Disney movie, this Polynesian demigod was celebrated in folklore for lassoing the sun and fishing up islands.",
+          "answer": "Maui",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In West African and Caribbean folklore, this witty trickster takes the form of a spider and wins ownership of all the world's stories.",
+          "answer": "Anansi",
+          "acceptable": [
+            "Kwaku Anansi",
+            "Ananse"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In the 16th-century Chinese novel Journey to the West, this mischievous immortal primate wields a magic size-changing staff.",
+          "answer": "The Monkey King",
+          "acceptable": [
+            "Monkey King",
+            "Sun Wukong"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In many Native American traditions, this adaptable prairie trickster steals fire, scatters the stars, and plays pranks on gods and mortals alike.",
+          "answer": "Coyote",
+          "acceptable": [
+            "The Coyote"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known in German folklore as Reineke, this sly woodland creature outwits lions, wolves, and bears in medieval tales that inspired Chaucer and Goethe.",
+          "answer": "Reynard the Fox",
+          "acceptable": [
+            "Reynard",
+            "Reineke"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Popularized by Charles Perrault, this cunning French fairy-tale cat dons leather footwear and outwits both a king and an ogre to make his poor master rich.",
+          "answer": "Puss in Boots",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In many Pacific Northwest Indigenous myths, this clever black bird steals the sun, moon, and stars from a selfish chief to bring light to the world.",
+          "answer": "Raven",
+          "acceptable": [
+            "The Raven"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also known in English folklore as Robin Goodfellow, this playful sprite tricks travelers and famously sparks romantic mix-ups in Shakespeare's A Midsummer Night's Dream.",
+          "answer": "Puck",
+          "acceptable": [
+            "Robin Goodfellow"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A beloved 13th-century Anatolian wise fool in Turkish folklore, he is famously pictured riding his donkey backward and offering cheeky, clever replies to puzzled villagers.",
+          "answer": "Nasreddin Hodja",
+          "acceptable": [
+            "Nasreddin",
+            "Nasrettin Hoca",
+            "Mullah Nasruddin",
+            "Nasruddin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This legendary German peasant prankster, whose surname translates to 'owl-mirror,' lent French the word 'espiègle' for mischievous.",
+          "answer": "Till Eulenspiegel",
+          "acceptable": [
+            "Til Eulenspiegel",
+            "Eulenspiegel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "GODS BEYOND GREECE",
+      "tier": 2,
+      "topic": "myth",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Often depicted with a falcon's head crowned by a solar disk, this supreme Egyptian sun god sailed across the sky each day in a sacred barque.",
+          "answer": "Ra",
+          "acceptable": [
+            "Re",
+            "Amun-Ra"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Easily recognized by his elephant head and fondness for sweets, this Hindu deity is revered as the remover of obstacles.",
+          "answer": "Ganesha",
+          "acceptable": [
+            "Ganesh",
+            "Ganapati"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Aztecs revered this deity of wind, learning, and wisdom, often depicted as a bright serpent adorned with emerald feathers.",
+          "answer": "Quetzalcoatl",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Japan's Shinto tradition, this sun goddess is the mythical ancestor of the imperial line and was once lured out of a cave with a mirror.",
+          "answer": "Amaterasu",
+          "acceptable": [
+            "Amaterasu-ōmikami",
+            "Amaterasu Omikami"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The ancient Sumerians worshipped this clever god of freshwater, wisdom, and crafts, known to the later Babylonians as Ea.",
+          "answer": "Enki",
+          "acceptable": [
+            "Ea"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Hawaiian mythology, this fiery goddess of volcanoes and lightning created the islands and makes her home in Kilauea's Halemaʻumaʻu crater.",
+          "answer": "Pele",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Romans honored this two-faced god of doorways, beginnings, and transitions, whose forward- and backward-looking visage gave January its name.",
+          "answer": "Janus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Worshipped by the Inca at Cusco's gold-lined Coricancha temple, this sun god is popularly linked to the golden 'Sun of May' on the flags of Argentina and Uruguay.",
+          "answer": "Inti",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Yoruba tradition, this thunder-and-lightning orisha—deified as a fierce early king of the Oyo Empire—wields a double-headed axe called an oshe.",
+          "answer": "Shango",
+          "acceptable": [
+            "Sango"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Supreme Slavic god of thunder and lightning, he was linked to sacred oak trees, swung a battle-axe from his sky chariot, and clashed endlessly with the underworld god Veles.",
+          "answer": "Perun",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "UNDERWORLD LORE",
+      "tier": 2,
+      "topic": "myth",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In Greek myth, this three-headed dog guards the gates of the underworld to keep departed souls from escaping.",
+          "answer": "Cerberus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Greek spirits crossed into the land of the dead by paying this grim ferryman a coin placed beneath the tongue.",
+          "answer": "Charon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The daughter of Demeter, she became queen of the Greek underworld after eating pomegranate seeds during her stay below.",
+          "answer": "Persephone",
+          "acceptable": [
+            "Proserpina",
+            "Kore"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Norse myth, Loki's daughter — described as half flesh-colored and half blue-black — shares her name with the cold realm of the dead she rules.",
+          "answer": "Hel",
+          "acceptable": [
+            "Helheim",
+            "Hela"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ancient Egyptian souls traveled through this vast underworld realm, where their hearts were weighed against the feather of Ma'at.",
+          "answer": "Duat",
+          "acceptable": [
+            "Tuat"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Brother to Zeus and Poseidon, this Greek god drew the shadowy realm of the dead as his kingdom and owned a cap that turned its wearer invisible.",
+          "answer": "Hades",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Greek myth, even the Olympian gods feared to break a solemn oath sworn upon the dark waters of this boundary river of the underworld.",
+          "answer": "The River Styx",
+          "acceptable": [
+            "Styx",
+            "River Styx",
+            "The Styx"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Often depicted with green skin and gripping the royal crook and flail, this ancient Egyptian lord judged the dead after his devoted wife restored him to life.",
+          "answer": "Osiris",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In the Maya epic Popol Vuh, the Hero Twins Hunahpu and Xbalanque outwit the Lords of Death inside this underworld known as the 'Place of Fright.'",
+          "answer": "Xibalba",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ringed by a river of black water patrolled by a sacred swan, this Finnish underworld from the Kalevala inspired a haunting Jean Sibelius tone poem.",
+          "answer": "Tuonela",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

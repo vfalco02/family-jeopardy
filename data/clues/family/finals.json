@@ -1,0 +1,252 @@
+{
+  "categories": [],
+  "finals": [
+    {
+      "category": "AMERICAN SYMBOLS",
+      "level": "family",
+      "prompt": "This bird was chosen as the national emblem of the United States in 1782.",
+      "answer": "The bald eagle",
+      "acceptable": [
+        "Bald eagle",
+        "Eagle"
+      ]
+    },
+    {
+      "category": "ANCIENT MONUMENTS",
+      "level": "family",
+      "prompt": "Built on Salisbury Plain in England over 4,000 years ago, this prehistoric ring of massive standing stones aligns with the summer solstice sunrise.",
+      "answer": "Stonehenge",
+      "acceptable": []
+    },
+    {
+      "category": "ANIMAL RECORDS",
+      "level": "family",
+      "prompt": "The fastest animal of any kind, it reaches over 200 miles an hour in a hunting dive.",
+      "answer": "The peregrine falcon",
+      "acceptable": [
+        "Peregrine falcon",
+        "Falcon"
+      ]
+    },
+    {
+      "category": "ANIMATED CLASSICS",
+      "level": "family",
+      "prompt": "Featuring songs like 'Be Our Guest' and a live-action remake starring Emma Watson, this 1991 Disney film became the first animated movie ever nominated for Best Picture at the Oscars.",
+      "answer": "Beauty and the Beast",
+      "acceptable": []
+    },
+    {
+      "category": "AVIATION FIRSTS",
+      "level": "family",
+      "prompt": "In 1932 she became the first woman to fly solo nonstop across the Atlantic Ocean.",
+      "answer": "Amelia Earhart",
+      "acceptable": [
+        "Earhart"
+      ]
+    },
+    {
+      "category": "BOX OFFICE RECORDS",
+      "level": "family",
+      "prompt": "Painted pink from head to toe, this 2023 summer phenomenon starring Margot Robbie and Ryan Gosling earned over $1.4 billion to become the highest-grossing movie ever directed solely by a woman.",
+      "answer": "Barbie",
+      "acceptable": []
+    },
+    {
+      "category": "BRIGHT IDEAS",
+      "level": "family",
+      "prompt": "Thomas Edison spent years perfecting this invention, which replaced candles and gas lamps in ordinary homes.",
+      "answer": "The light bulb",
+      "acceptable": [
+        "Light bulb",
+        "The lightbulb"
+      ]
+    },
+    {
+      "category": "CHILDREN'S BOOKS",
+      "level": "family",
+      "prompt": "In this classic novel by Lewis Carroll, a curious girl falls down a rabbit hole into a world of talking cards and a grinning cat.",
+      "answer": "Alice's Adventures in Wonderland",
+      "acceptable": [
+        "Alice in Wonderland"
+      ]
+    },
+    {
+      "category": "CLASSIC TOYS",
+      "level": "family",
+      "prompt": "Invented in Denmark, these interlocking plastic bricks take their name from words meaning 'play well'.",
+      "answer": "LEGO",
+      "acceptable": [
+        "Lego bricks"
+      ]
+    },
+    {
+      "category": "CULINARY ORIGINS",
+      "level": "family",
+      "prompt": "Often assumed to honor an ancient Roman ruler, this restaurant classic of romaine lettuce, croutons, Parmesan, and a tangy egg-based dressing was actually created in Tijuana, Mexico on July 4, 1924.",
+      "answer": "Caesar salad",
+      "acceptable": [
+        "A Caesar salad",
+        "Caesar"
+      ]
+    },
+    {
+      "category": "EXPLORERS",
+      "level": "family",
+      "prompt": "Sponsored by Spain in 1492, he reached the Caribbean while looking for a westward route to Asia.",
+      "answer": "Christopher Columbus",
+      "acceptable": [
+        "Columbus"
+      ]
+    },
+    {
+      "category": "FAMOUS BRIDGES",
+      "level": "family",
+      "prompt": "Spanning the strait into San Francisco Bay, this suspension bridge is painted a bright orange-red called International Orange.",
+      "answer": "The Golden Gate Bridge",
+      "acceptable": [
+        "Golden Gate Bridge",
+        "Golden Gate"
+      ]
+    },
+    {
+      "category": "FAMOUS PAINTINGS",
+      "level": "family",
+      "prompt": "Leonardo da Vinci painted this small portrait, famous for its ambiguous smile.",
+      "answer": "The Mona Lisa",
+      "acceptable": [
+        "Mona Lisa"
+      ]
+    },
+    {
+      "category": "FAMOUS SHIPS",
+      "level": "family",
+      "prompt": "Called unsinkable, this ocean liner struck an iceberg on its first voyage in 1912.",
+      "answer": "The Titanic",
+      "acceptable": [
+        "Titanic"
+      ]
+    },
+    {
+      "category": "GIANTS OF NATURE",
+      "level": "family",
+      "prompt": "It is the largest animal that has ever lived on Earth — bigger than any dinosaur.",
+      "answer": "The blue whale",
+      "acceptable": [
+        "Blue whale",
+        "Whale"
+      ]
+    },
+    {
+      "category": "GREAT WALLS",
+      "level": "family",
+      "prompt": "Built over centuries to keep out northern invaders, it winds thousands of miles across Asia.",
+      "answer": "The Great Wall of China",
+      "acceptable": [
+        "Great Wall of China",
+        "The Great Wall"
+      ]
+    },
+    {
+      "category": "INVENTIVE MINDS",
+      "level": "family",
+      "prompt": "This American founding father flew a kite in a thunderstorm and invented the lightning rod.",
+      "answer": "Benjamin Franklin",
+      "acceptable": [
+        "Ben Franklin",
+        "Franklin"
+      ]
+    },
+    {
+      "category": "ISLANDS",
+      "level": "family",
+      "prompt": "The largest island on Earth, it is mostly covered in ice and is governed by Denmark.",
+      "answer": "Greenland",
+      "acceptable": []
+    },
+    {
+      "category": "OCEAN GIANTS",
+      "level": "family",
+      "prompt": "Despite its fierce-sounding name, this spotted creature is the largest fish in the ocean and eats only tiny plankton.",
+      "answer": "The whale shark",
+      "acceptable": [
+        "Whale shark"
+      ]
+    },
+    {
+      "category": "READING LIST",
+      "level": "family",
+      "prompt": "E.B. White wrote this novel about a pig named Wilbur saved by a clever spider.",
+      "answer": "Charlotte's Web",
+      "acceptable": []
+    },
+    {
+      "category": "THE ANIMAL WORLD",
+      "level": "family",
+      "prompt": "This African animal is the tallest in the world and has the same number of neck bones as a human.",
+      "answer": "The giraffe",
+      "acceptable": [
+        "Giraffe"
+      ]
+    },
+    {
+      "category": "THE ELEMENTS",
+      "level": "family",
+      "prompt": "It is the lightest and most abundant element in the universe, and it fuels the Sun.",
+      "answer": "Hydrogen",
+      "acceptable": []
+    },
+    {
+      "category": "THE FIFTY STATES",
+      "level": "family",
+      "prompt": "This state joined last, in 1959, and is the only one made entirely of islands.",
+      "answer": "Hawaii",
+      "acceptable": []
+    },
+    {
+      "category": "THE NIGHT SKY",
+      "level": "family",
+      "prompt": "Sailors navigated the northern seas for centuries by spotting this bright star at the tip of the Little Dipper's handle.",
+      "answer": "Polaris",
+      "acceptable": [
+        "The North Star",
+        "North Star"
+      ]
+    },
+    {
+      "category": "THE SEVEN SEAS",
+      "level": "family",
+      "prompt": "Covering about a third of the planet, it is the largest ocean on Earth.",
+      "answer": "The Pacific Ocean",
+      "acceptable": [
+        "Pacific",
+        "The Pacific"
+      ]
+    },
+    {
+      "category": "WORLD CAPITALS",
+      "level": "family",
+      "prompt": "Home to the Louvre and the Seine River, this European capital is nicknamed the City of Light.",
+      "answer": "Paris",
+      "acceptable": []
+    },
+    {
+      "category": "WORLD LANDMARKS",
+      "level": "family",
+      "prompt": "An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.",
+      "answer": "The Taj Mahal",
+      "acceptable": [
+        "Taj Mahal"
+      ]
+    },
+    {
+      "category": "WORLD RIVERS",
+      "level": "family",
+      "prompt": "Flowing through eleven countries, it is the longest river in Africa and ancient Egypt grew up along it.",
+      "answer": "The Nile",
+      "acceptable": [
+        "Nile",
+        "Nile River"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {
+      "title": "BOTANY IN BLOOM",
+      "tier": 1,
+      "topic": "nature",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Every spring, a dandelion's yellow flower turns into a fluffy white puffball loaded with parachute-equipped ones of these, ready to drift on the breeze.",
+          "answer": "Seeds",
+          "acceptable": [
+            "Seed",
+            "A seed"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rather than producing flowers or cones, these feathery green forest plants reproduce using microscopic spores tucked on the undersides of their fronds.",
+          "answer": "Ferns",
+          "acceptable": [
+            "Fern",
+            "A fern"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Native only to boggy wetlands in North and South Carolina, this famous carnivorous plant waits for two bumps on its trigger hairs within about 20 seconds before snapping shut.",
+          "answer": "The Venus flytrap",
+          "acceptable": [
+            "Venus flytrap",
+            "A Venus flytrap"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the \"upside-down tree\" because its bare branches resemble roots, this wide-trunked tree of Africa and Madagascar stores thousands of gallons of water inside its trunk.",
+          "answer": "The baobab",
+          "acceptable": [
+            "Baobab",
+            "Baobabs",
+            "A baobab"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dotting mostly the undersides of leaves, these microscopic pores—each flanked by a pair of guard cells—open to let carbon dioxide in and release oxygen and water vapor.",
+          "answer": "Stomata",
+          "acceptable": [
+            "Stoma",
+            "A stoma"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This soft, velvety green plant has no true roots or flowers and often carpets shady forest rocks and fallen logs.",
+          "answer": "Moss",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Young buds of this tall yellow garden giant tilt from east to west to follow the sun across the sky, while mature blooms usually stay facing east.",
+          "answer": "A sunflower",
+          "acceptable": [
+            "Sunflower"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Flowers brew this sweet, sugary liquid inside special glands to reward hummingbirds, bees, and butterflies for visiting.",
+          "answer": "Nectar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike snapping traps, this carnivorous plant lures insects onto a slippery rim so they tumble into a hollow, liquid-filled leaf to be digested.",
+          "answer": "A pitcher plant",
+          "acceptable": [
+            "Pitcher plant"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Paired with food-carrying phloem in a plant's vascular system, this woody tissue forms tiny pipes that pull water and dissolved minerals upward from roots to leaves.",
+          "answer": "Xylem",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "WEATHER OR NOT",
+      "tier": 1,
+      "topic": "nature",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Divide the seconds between seeing this giant sky spark and hearing its boom by five to estimate miles away—its channel heats the air hotter than the sun's surface.",
+          "answer": "Lightning",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When warm air cools overnight, excess moisture condenses into these tiny morning droplets clinging to blades of grass—or turns to frost below freezing.",
+          "answer": "Dew",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike sleet, which freezes into pellets before landing, this icy hazard gets tossed up and down inside tall storm clouds, adding onion-like layers before falling hard.",
+          "answer": "Hail",
+          "acceptable": [
+            "Hailstones",
+            "Hailstone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named from the Greek word for \"wind,\" this spinning-cup weather instrument measures wind speed.",
+          "answer": "An anemometer",
+          "acceptable": [
+            "Anemometer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Devised by a British Royal Navy officer and future rear admiral in 1805, this 0-to-12 scale links wind speed to observable signs like ripples on water, swaying branches, and breaking waves.",
+          "answer": "The Beaufort scale",
+          "acceptable": [
+            "Beaufort scale",
+            "Beaufort"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When a thick cloud forms right along the ground instead of high overhead, blanketing streets and hills, it goes by this three-letter name.",
+          "answer": "Fog",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as a typhoon in the western Pacific, this giant rotating tropical storm earns a different name when it forms over the North Atlantic or northeastern Pacific.",
+          "answer": "A hurricane",
+          "acceptable": [
+            "Hurricane"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Driving dramatic wet and dry seasons across South Asia, this seasonal wind reversal brings torrential summer rains off the Indian Ocean.",
+          "answer": "A monsoon",
+          "acceptable": [
+            "Monsoon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Classic versions used stretched strands of human hair that lengthen in damp air, making this weather instrument a simple way to measure humidity.",
+          "answer": "A hygrometer",
+          "acceptable": [
+            "Hygrometer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named by Peruvian fishers for the season around Christmas, this climate pattern warms surface waters in the central and eastern tropical Pacific, reshaping global weather every few years.",
+          "answer": "El Niño",
+          "acceptable": [
+            "El Nino"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

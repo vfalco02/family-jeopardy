@@ -1,0 +1,398 @@
+{
+  "categories": [
+    {
+      "title": "AMERICAN REVOLUTION",
+      "tier": 1,
+      "topic": "history",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "On December 16, 1773, disguised colonists tossed 342 chests of cargo into a harbor during this fiery protest.",
+          "answer": "The Boston Tea Party",
+          "acceptable": [
+            "Boston Tea Party"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In April 1775, this Boston silversmith rode through the night to warn colonists that British troops were heading toward Concord.",
+          "answer": "Paul Revere",
+          "acceptable": [
+            "Revere"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The Continental Army endured a harsh 1777–1778 winter encampment at this Pennsylvania site northwest of Philadelphia.",
+          "answer": "Valley Forge",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Published in January 1776, Thomas Paine's best-selling pamphlet arguing for independence bore this two-word title.",
+          "answer": "Common Sense",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The 1781 British surrender at Yorktown effectively ended major fighting, sealing defeat for this British general.",
+          "answer": "Charles Cornwallis",
+          "acceptable": [
+            "Cornwallis",
+            "Lord Cornwallis"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Reigning over Great Britain from 1760 to 1820, this stubborn monarch watched his kingdom lose the thirteen American colonies.",
+          "answer": "King George III",
+          "acceptable": [
+            "George III"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Prepared to grab their muskets and muster at a moment's notice, these elite Massachusetts militia volunteers earned this speedy nickname.",
+          "answer": "The Minutemen",
+          "acceptable": [
+            "Minutemen",
+            "Minuteman"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ralph Waldo Emerson immortalized \"the shot heard round the world\" fired during the opening April 1775 clashes at these two Massachusetts towns.",
+          "answer": "Lexington and Concord",
+          "acceptable": [
+            "Lexington & Concord",
+            "Battles of Lexington and Concord"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This decisive 1777 Patriot victory in upstate New York proved colonists could defeat a British field army, convincing France to openly join the war as an ally.",
+          "answer": "The Battle of Saratoga",
+          "acceptable": [
+            "Battle of Saratoga",
+            "Saratoga"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Arriving in 1778, this Prussian officer drilled the battered Continental Army at Valley Forge into a disciplined force and penned its standardized training manual.",
+          "answer": "Baron von Steuben",
+          "acceptable": [
+            "Von Steuben",
+            "Friedrich Wilhelm von Steuben",
+            "Steuben"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TURNING POINTS",
+      "tier": 1,
+      "topic": "history",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In 1989, jubilant crowds tore down this Cold War barrier that had divided a German city for 28 years.",
+          "answer": "The Berlin Wall",
+          "acceptable": [
+            "Berlin Wall"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In January 1848, James W. Marshall's shiny discovery at Sutter's Mill sparked this massive migration to the West Coast.",
+          "answer": "The California Gold Rush",
+          "acceptable": [
+            "California Gold Rush",
+            "Gold Rush"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Beginning in late 18th-century Britain, this shift from hand tools to steam-powered factory machines transformed daily life worldwide.",
+          "answer": "The Industrial Revolution",
+          "acceptable": [
+            "Industrial Revolution"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 1066, William, Duke of Normandy, defeated England's King Harold II at this decisive battle.",
+          "answer": "The Battle of Hastings",
+          "acceptable": [
+            "Battle of Hastings",
+            "Hastings"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This 1868 political upheaval ended centuries of shogun rule in Japan and launched the nation's rapid modernization.",
+          "answer": "The Meiji Restoration",
+          "acceptable": [
+            "Meiji Restoration"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Orville and Wilbur Wright ushered in the age of powered aviation on December 17, 1903, along windy dunes near this North Carolina town.",
+          "answer": "Kitty Hawk",
+          "acceptable": [
+            "Kill Devil Hills"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In July 1969, this historic spaceflight carried the Eagle lunar module to the Sea of Tranquility, delivering humanity's first footsteps on another world.",
+          "answer": "Apollo 11",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sparked in 1517 when Martin Luther challenged the sale of indulgences in Wittenberg, this sweeping movement permanently split Western Christianity.",
+          "answer": "The Protestant Reformation",
+          "acceptable": [
+            "The Reformation",
+            "Reformation",
+            "Protestant Reformation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ending Napoleon Bonaparte's dramatic Hundred Days comeback on June 18, 1815, British-led Allied and Prussian forces defeated him at this battle in modern-day Belgium.",
+          "answer": "The Battle of Waterloo",
+          "acceptable": [
+            "Waterloo",
+            "Battle of Waterloo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Historians use this two-word term for the post-1492 global swap of crops like potatoes, corn, and tomatoes—alongside horses and livestock—between the Eastern and Western Hemispheres.",
+          "answer": "The Columbian Exchange",
+          "acceptable": [
+            "Columbian Exchange"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "EMPIRES OF OLD",
+      "tier": 2,
+      "topic": "history",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Centered in Peru's Andes Mountains, this empire built stone-fitted citadels and kept records without writing by using knotted strings called quipus.",
+          "answer": "The Inca Empire",
+          "acceptable": [
+            "Inca",
+            "Incas",
+            "Inca Empire",
+            "The Incas"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Centered in modern-day Turkey, this empire kept its glittering capital at Constantinople for more than a thousand years until 1453.",
+          "answer": "The Byzantine Empire",
+          "acceptable": [
+            "Byzantine Empire",
+            "Byzantium",
+            "Eastern Roman Empire"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1324, this West African empire's wealthy ruler Mansa Musa gave away so much gold on his pilgrimage to Mecca that prices tumbled in Cairo.",
+          "answer": "The Mali Empire",
+          "acceptable": [
+            "Mali Empire",
+            "Mali"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Growing out of coastal cities like Tyre and Sidon, this ancient seafaring civilization became famed for purple dye and an alphabet later adapted by the Greeks.",
+          "answer": "Phoenicia",
+          "acceptable": [
+            "The Phoenicians",
+            "Phoenicians",
+            "Phoenician Empire"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Based at Hattusa in central Anatolia, this Bronze Age empire fought Ramesses II to a stalemate at Kadesh, yielding one of history's earliest surviving peace treaties.",
+          "answer": "The Hittite Empire",
+          "acceptable": [
+            "Hittites",
+            "The Hittites",
+            "Hittite Empire",
+            "Hittite"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Spanning over 600 years from its heartland in modern-day Turkey, this empire captured Constantinople in 1453 and reached its height under Suleiman the Magnificent.",
+          "answer": "The Ottoman Empire",
+          "acceptable": [
+            "Ottoman Empire",
+            "The Ottomans"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Centered at island capital Tenochtitlán on Lake Texcoco, this Mesoamerican empire engineered fertile artificial island gardens called chinampas before falling to Spanish-led forces in 1521.",
+          "answer": "The Aztec Empire",
+          "acceptable": [
+            "Aztec Empire",
+            "The Aztecs",
+            "Aztecs"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Uniting nomadic tribes across the Eurasian steppe in 1206, Genghis Khan launched this realm, which expanded into the largest contiguous land empire in history.",
+          "answer": "The Mongol Empire",
+          "acceptable": [
+            "Mongol Empire",
+            "The Mongols",
+            "Mongols"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founded by Babur in 1526, this dynasty ruled much of the Indian subcontinent and commissioned architectural masterpieces including Agra's Taj Mahal and Delhi's Red Fort.",
+          "answer": "The Mughal Empire",
+          "acceptable": [
+            "Mughal Empire",
+            "The Mughals",
+            "Mughals"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Trading ivory and gold between Rome and India from the Red Sea coast, this ancient empire in modern-day Ethiopia and Eritrea erected towering granite obelisks and minted its own gold coins.",
+          "answer": "The Aksumite Empire",
+          "acceptable": [
+            "Kingdom of Aksum",
+            "The Kingdom of Aksum",
+            "Aksum",
+            "Axum",
+            "Aksumite Empire",
+            "Axumite Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TREATIES & PACTS",
+      "tier": 2,
+      "topic": "history",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Signed in 1919 inside a French palace's Hall of Mirrors, this treaty officially ended World War I between Germany and the Allied Powers.",
+          "answer": "The Treaty of Versailles",
+          "acceptable": [
+            "Treaty of Versailles",
+            "Versailles Treaty"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Drafted aboard a wooden ship in Cape Cod harbor in 1620, this brief agreement established self-government for the Plymouth colonists.",
+          "answer": "The Mayflower Compact",
+          "acceptable": [
+            "Mayflower Compact"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Brokered by President Jimmy Carter in 1978, these accords paved the way for a historic peace treaty between Egypt and Israel.",
+          "answer": "The Camp David Accords",
+          "acceptable": [
+            "Camp David Accords",
+            "Camp David"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed in 1494, this treaty divided newly claimed lands outside Europe between Spain and Portugal along an Atlantic meridian line.",
+          "answer": "The Treaty of Tordesillas",
+          "acceptable": [
+            "Treaty of Tordesillas",
+            "Tordesillas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Concluded in 1648 in Münster and Osnabrück, this pair of treaties ended the Thirty Years' War and reshaped European ideas of national sovereignty.",
+          "answer": "The Peace of Westphalia",
+          "acceptable": [
+            "Peace of Westphalia",
+            "Treaty of Westphalia",
+            "Treaties of Westphalia",
+            "Westphalia"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Signed in Washington, D.C., in 1949, this Western defense alliance binds member nations to treat an attack on one as an attack on all.",
+          "answer": "NATO",
+          "acceptable": [
+            "North Atlantic Treaty Organization",
+            "The North Atlantic Treaty Organization"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First adopted in Switzerland in 1864 and expanded after World War II, these international agreements set humanitarian rules protecting civilians and prisoners in wartime.",
+          "answer": "The Geneva Conventions",
+          "acceptable": [
+            "Geneva Conventions",
+            "Geneva Convention",
+            "The Geneva Convention"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Adopted by nearly 200 nations at COP21 in December 2015, this global climate accord set a goal of keeping warming well below 2°C above pre-industrial levels.",
+          "answer": "The Paris Agreement",
+          "acceptable": [
+            "Paris Climate Accord",
+            "The Paris Climate Accord",
+            "Paris Accord",
+            "The Paris Climate Agreement"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed in Belgium on Christmas Eve 1814, this pact officially ended the War of 1812—before news could cross the Atlantic in time to halt the Battle of New Orleans.",
+          "answer": "The Treaty of Ghent",
+          "acceptable": [
+            "Treaty of Ghent"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Also called the Pact of Paris, this idealistic 1928 treaty—named for a U.S. secretary of state and a French foreign minister—pledged nations to renounce war as an instrument of national policy.",
+          "answer": "The Kellogg-Briand Pact",
+          "acceptable": [
+            "Kellogg-Briand Pact",
+            "Pact of Paris"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

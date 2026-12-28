@@ -1,0 +1,143 @@
+{
+  "categories": [
+    {
+      "title": "INSTRUMENT CHECK",
+      "tier": 1,
+      "topic": "music",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "You strum or pluck the six strings of this popular instrument.",
+          "answer": "A guitar",
+          "acceptable": [
+            "Guitar"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "You hit these round stretched skins with sticks to keep the beat in a band.",
+          "answer": "Drums",
+          "acceptable": [
+            "A drum",
+            "Drum",
+            "Drum set"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This small wooden string instrument is tucked under the chin and played with a bow.",
+          "answer": "A violin",
+          "acceptable": [
+            "Violin",
+            "Fiddle"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This brass instrument with three valves is famous in jazz and marching bands.",
+          "answer": "A trumpet",
+          "acceptable": [
+            "Trumpet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hawaii is famous for this small, four-stringed instrument whose name means 'jumping flea'.",
+          "answer": "A ukulele",
+          "acceptable": [
+            "Ukulele"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Held sideways beside the player's face, this bright-sounding silver woodwind sings when air is blown across an oval lip hole.",
+          "answer": "A flute",
+          "acceptable": [
+            "Flute"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Shaken or tapped against a hand, this handheld percussion frame gets its jingle from pairs of tiny metal discs called zills around the rim.",
+          "answer": "A tambourine",
+          "acceptable": [
+            "Tambourine"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Though crafted from gleaming brass, this curvy jazz staple invented in Belgium in the 1840s counts as a woodwind because it uses a single cane reed.",
+          "answer": "A saxophone",
+          "acceptable": [
+            "Saxophone",
+            "Sax",
+            "A sax"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Concert players pluck 47 colorful strings and press seven foot pedals on this tall, triangular orchestral favorite.",
+          "answer": "A harp",
+          "acceptable": [
+            "Harp"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Larger than a viola yet smaller than a double bass, this warm-voiced string instrument rests on the floor via an endpin tucked between the player's knees.",
+          "answer": "A cello",
+          "acceptable": [
+            "Cello",
+            "Violoncello"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Musicians squeeze an air bag beneath one arm to keep drones humming steadily on this iconic Scottish woodwind.",
+          "answer": "Bagpipes",
+          "acceptable": [
+            "The bagpipes",
+            "Bagpipe",
+            "A bagpipe"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the squeezebox, this portable bellows-driven instrument pairs piano keys or buttons with tiny vibrating metal reeds inside.",
+          "answer": "An accordion",
+          "acceptable": [
+            "Accordion"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Stretched straight out, a single F version of this coiled orchestral brass instrument would run about 12 feet long, though players tuck one hand right inside its wide bell.",
+          "answer": "A French horn",
+          "acceptable": [
+            "French horn",
+            "Horn",
+            "A horn"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented by a Russian physicist in 1920, this eerie electronic instrument is played without being touched—just by waving hands near two metal antennas.",
+          "answer": "A theremin",
+          "acceptable": [
+            "Theremin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Built with a gourd resonator, movable curved frets, and shimmering sympathetic strings underneath, this long-necked lute anchors classic North Indian music.",
+          "answer": "A sitar",
+          "acceptable": [
+            "Sitar"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

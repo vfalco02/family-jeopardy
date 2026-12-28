@@ -1,0 +1,83 @@
+{
+  "categories": [
+    {
+      "title": "CLASSIC NOVELS",
+      "tier": 2,
+      "topic": "books",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Still 18 when she began writing it in 1816, Mary Shelley subtitled this gothic tale of a scientist and his creation 'The Modern Prometheus.'",
+          "answer": "Frankenstein",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Narrated by Scout Finch, Harper Lee's 1960 Pulitzer winner follows her lawyer father Atticus defending a wrongly accused man in Maycomb, Alabama.",
+          "answer": "To Kill a Mockingbird",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In F. Scott Fitzgerald's Jazz Age classic, narrator Nick Carraway sees his mysterious West Egg neighbor reach toward a glowing green light across the bay.",
+          "answer": "The Great Gatsby",
+          "acceptable": [
+            "Great Gatsby"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Franz Kafka's 1915 novella, dutiful traveling salesman Gregor Samsa wakes up one morning inexplicably transformed into a monstrous insect.",
+          "answer": "The Metamorphosis",
+          "acceptable": [
+            "Metamorphosis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Published in 1967, Gabriel García Márquez's magical-realist masterpiece chronicles seven generations of the Buendía family in the fictional town of Macondo.",
+          "answer": "One Hundred Years of Solitude",
+          "acceptable": [
+            "100 Years of Solitude"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Jane Austen's 1813 romance, witty Elizabeth Bennet trades sharp words with reserved Mr. Darcy before misgivings fade at his estate, Pemberley.",
+          "answer": "Pride and Prejudice",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Opening with 'Call me Ishmael', Herman Melville's 1851 epic follows the whaling ship Pequod and Captain Ahab's relentless chase of a giant white whale.",
+          "answer": "Moby-Dick",
+          "acceptable": [
+            "Moby Dick"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Wrongly jailed in the island fortress Château d'If, sailor Edmond Dantès escapes to claim hidden treasure and plot revenge in this Alexandre Dumas classic.",
+          "answer": "The Count of Monte Cristo",
+          "acceptable": [
+            "Count of Monte Cristo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Chinua Achebe's landmark 1958 novel follows proud Igbo wrestler Okonkwo as European missionaries and colonial rule reach the village of Umuofia.",
+          "answer": "Things Fall Apart",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ralph Ellison's 1952 National Book Award winner centers on an unnamed narrator living in a Harlem basement illuminated by exactly 1,369 light bulbs.",
+          "answer": "Invisible Man",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

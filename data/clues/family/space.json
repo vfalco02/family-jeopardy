@@ -1,0 +1,251 @@
+{
+  "categories": [
+    {
+      "title": "BLAST OFF!",
+      "tier": 1,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Kids make wishes on these glowing streaks in the night sky, which aren't stars at all—they're tiny bits of space rock burning up in Earth's atmosphere.",
+          "answer": "A meteor",
+          "acceptable": [
+            "Meteors",
+            "Shooting star",
+            "A shooting star",
+            "Falling star"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Easy to spot thanks to a distinctive three-star belt, this bright winter constellation depicts a mythical Greek hunter.",
+          "answer": "Orion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In July 1969, Buzz Aldrin and Neil Armstrong landed at a smooth, dark basalt plain on the Moon whose peaceful English name sounds watery despite having no liquid water.",
+          "answer": "The Sea of Tranquility",
+          "acceptable": [
+            "Sea of Tranquility",
+            "Mare Tranquillitatis"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First achieved by Soviet cosmonaut Alexei Leonov for 12 minutes outside Voskhod 2 in March 1965, this risky chore outside a spacecraft has an everyday strolling nickname.",
+          "answer": "A spacewalk",
+          "acceptable": [
+            "Spacewalk",
+            "EVA",
+            "Extravehicular activity"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Visible to the naked eye under dark skies roughly 2.5 million light-years away, this giant spiral neighbor is the closest major galaxy to our Milky Way.",
+          "answer": "Andromeda",
+          "acceptable": [
+            "The Andromeda Galaxy",
+            "Andromeda Galaxy",
+            "M31"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Coming from Greek words meaning 'star sailor,' this job title belongs to a person trained to travel and work in space.",
+          "answer": "An astronaut",
+          "acceptable": [
+            "astronaut"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Based at NASA's Johnson Space Center in Houston, this famous headquarters tracks spacecraft and talks crews safely through launches and landings.",
+          "answer": "Mission Control",
+          "acceptable": [
+            "NASA Mission Control"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built with protective layers to supply oxygen, block harsh radiation, and control temperature, this bulky outfit acts like a miniature spacecraft you can wear.",
+          "answer": "A spacesuit",
+          "acceptable": [
+            "spacesuit",
+            "space suit"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Instead of touching down on a runway, early Mercury, Gemini, and Apollo capsules floated under giant parachutes to make this soggy ocean landing.",
+          "answer": "Splashdown",
+          "acceptable": [
+            "a splashdown"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Jutting into the Atlantic on Florida's Space Coast, this historic cape gave its name to the launch site where Explorer 1 and America's first Mercury rockets lifted off.",
+          "answer": "Cape Canaveral",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "OUTER SPACE FACTS",
+      "tier": 1,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Famous for its wide rings of ice and rock, this gas giant is the sixth planet from the Sun.",
+          "answer": "Saturn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The largest planet in our solar system, it is home to the swirling Great Red Spot.",
+          "answer": "Jupiter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tiny cratered world is the closest planet to the Sun.",
+          "answer": "Mercury",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This icy visitor grows a glowing tail whenever its orbit swings close to the Sun.",
+          "answer": "A comet",
+          "acceptable": [
+            "Comet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Once called the ninth planet, this icy dwarf world orbits out in the Kuiper Belt.",
+          "answer": "Pluto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sitting roughly 93 million miles from Earth, this blazing yellow dwarf star holds more than 99 percent of our solar system's mass.",
+          "answer": "The Sun",
+          "acceptable": [
+            "Sun"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whipped by supersonic winds above 1,200 miles per hour, this deep-blue ice giant is the farthest recognized planet from the Sun.",
+          "answer": "Neptune",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Made up of seven bright stars inside the constellation Ursa Major, this familiar ladle-shaped pattern helps skywatchers point toward the North Star.",
+          "answer": "The Big Dipper",
+          "acceptable": [
+            "Big Dipper"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Standing roughly two and a half times taller than Mount Everest, this colossal Martian landmark is the largest volcano in the solar system.",
+          "answer": "Olympus Mons",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Covered in a smooth, crack-lined shell of ice, this moon of Jupiter likely hides a vast liquid saltwater ocean beneath its frozen crust.",
+          "answer": "Europa",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "THE SOLAR SYSTEM",
+      "tier": 1,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "It is Earth's only natural satellite.",
+          "answer": "The Moon",
+          "acceptable": [
+            "Moon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dusty and red, this neighbor of Earth is nicknamed the Red Planet.",
+          "answer": "Mars",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Almost exactly the size of Earth, it is the hottest planet in the solar system.",
+          "answer": "Venus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This belt of rocky leftovers orbits between Mars and Jupiter.",
+          "answer": "The asteroid belt",
+          "acceptable": [
+            "Asteroid belt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tipped over on its side, this ice giant rolls around the Sun like a barrel.",
+          "answer": "Uranus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Orbiting in the cozy 'Goldilocks zone' where liquid water can pool on its surface, this third planet from the Sun is the only world known to harbor life.",
+          "answer": "Earth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bowl-shaped and formed when space rocks slam into a solid surface, thousands of these dented pits pockmark the Moon and Mercury.",
+          "answer": "Craters",
+          "acceptable": [
+            "crater",
+            "a crater",
+            "impact craters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by astronomers as an official category in 2006, this smaller class of round world orbits the Sun without having cleared its neighborhood—like Pluto and Eris.",
+          "answer": "A dwarf planet",
+          "acceptable": [
+            "dwarf planet",
+            "dwarf planets"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Circling Jupiter, this icy world is the largest moon in our entire solar system—even wider across than the planet Mercury.",
+          "answer": "Ganymede",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Discovered in 1801 between Mars and Jupiter, this largest object in the asteroid belt is the only recognized dwarf planet in the inner solar system.",
+          "answer": "Ceres",
+          "acceptable": []
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

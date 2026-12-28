@@ -1,0 +1,62 @@
+{
+  "categories": [],
+  "finals": [
+    {
+      "category": "COMEDY INSTITUTIONS",
+      "level": "adult",
+      "prompt": "Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.",
+      "answer": "Saturday Night Live",
+      "acceptable": [
+        "SNL"
+      ]
+    },
+    {
+      "category": "FAMOUS INVENTORS",
+      "level": "adult",
+      "prompt": "A painter, sculptor, and engineer of the Italian Renaissance, he filled notebooks with early designs for flying machines and submarines.",
+      "answer": "Leonardo da Vinci",
+      "acceptable": [
+        "Da Vinci",
+        "Leonardo"
+      ]
+    },
+    {
+      "category": "GAMING MILESTONES",
+      "level": "adult",
+      "prompt": "Debuting in North America in 1989 with a greenish-gray screen and powered by four AA batteries, this iconic Nintendo handheld outlasted color rivals and launched bundled with a falling-block puzzle classic.",
+      "answer": "Game Boy",
+      "acceptable": [
+        "Nintendo Game Boy",
+        "The Game Boy"
+      ]
+    },
+    {
+      "category": "MUSIC HISTORY",
+      "level": "adult",
+      "prompt": "This Austrian child prodigy wrote his first symphony at eight and 'The Magic Flute' before dying at 35.",
+      "answer": "Mozart",
+      "acceptable": [
+        "Wolfgang Amadeus Mozart"
+      ]
+    },
+    {
+      "category": "STREAMING PHENOMENA",
+      "level": "adult",
+      "prompt": "Starring Anya Taylor-Joy as 1960s prodigy Beth Harmon, this 2020 Netflix miniseries sparked a massive real-world surge in chess set sales.",
+      "answer": "The Queen's Gambit",
+      "acceptable": [
+        "Queen's Gambit",
+        "Queens Gambit"
+      ]
+    },
+    {
+      "category": "TALL BUILDINGS",
+      "level": "adult",
+      "prompt": "Rising over half a mile in Dubai, it has been the tallest building in the world since 2010.",
+      "answer": "The Burj Khalifa",
+      "acceptable": [
+        "Burj Khalifa"
+      ]
+    }
+  ]
+}

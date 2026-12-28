@@ -3,7 +3,9 @@
  * Run it after hand-editing clues; a duplicate answer across packs is the
  * failure that actually happens, and it is invisible by eye.
  */
-import { bankStats, loadBank } from './bank.js'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { bankStats, collectClueFiles, loadBank } from './bank.js'
 import { normalizeAnswer } from './generate.js'
 
 const bank = loadBank()
@@ -12,6 +14,21 @@ const seenAnswer = new Map<string, string>()
 const seenTitle = new Set<string>()
 
 const VALID_LEVELS = new Set(['family', 'adult', 'extreme'])
+
+for (const { path, folderLevel } of collectClueFiles(resolve(import.meta.dirname, '../../data/clues'))) {
+  if (!folderLevel) continue
+  const pack = JSON.parse(readFileSync(path, 'utf8'))
+  for (const cat of pack.categories ?? []) {
+    if (cat.level && cat.level !== folderLevel) {
+      problems.push(`${cat.title}: level "${cat.level}" does not match folder "${folderLevel}/"`)
+    }
+  }
+  for (const fin of pack.finals ?? []) {
+    if (fin.level && fin.level !== folderLevel) {
+      problems.push(`final "${fin.category}": level "${fin.level}" does not match folder "${folderLevel}/"`)
+    }
+  }
+}
 
 for (const cat of bank.categories) {
   if (cat.clues.length < 5) problems.push(`${cat.title}: ${cat.clues.length} clues, needs at least 5`)

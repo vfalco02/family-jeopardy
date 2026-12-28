@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "title": "DEEP SPACE MISSIONS",
+      "tier": 2,
+      "topic": "space",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Touching down in Mars's Jezero Crater in February 2021, this car-sized NASA rover carried a pioneering little helicopter named Ingenuity.",
+          "answer": "Perseverance",
+          "acceptable": [
+            "Percy",
+            "Perseverance rover"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After a nine-year, three-billion-mile trip, this piano-sized NASA probe zoomed past Pluto in July 2015, beaming home the first close-ups of its heart-shaped icy plain.",
+          "answer": "New Horizons",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Orbiting Saturn for 13 years before plunging into its clouds in 2017, this joint NASA–European spacecraft deployed the Huygens lander onto Saturn's hazy moon Titan.",
+          "answer": "Cassini",
+          "acceptable": [
+            "Cassini-Huygens",
+            "Cassini orbiter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In September 2022, NASA deliberately slammed this vending-machine-sized spacecraft into the asteroid moonlet Dimorphos, shortening its orbit in humanity's first planetary-defense test.",
+          "answer": "DART",
+          "acceptable": [
+            "Double Asteroid Redirection Test"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for an Italian-French mathematician and astronomer, these five balanced gravitational parking spots include L2—about a million miles past Earth from the Sun—where the Webb telescope orbits.",
+          "answer": "Lagrange points",
+          "acceptable": [
+            "Lagrange point",
+            "Lagrangian points",
+            "Lagrangian point"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After an oxygen tank exploded en route to the Moon in 1970, this famously 'successful failure' mission looped around the Moon to bring its three astronauts safely home.",
+          "answer": "Apollo 13",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Beep-beeping down from orbit after its October 1957 launch by the Soviet Union, this beach-ball-sized sphere became humanity's first artificial satellite.",
+          "answer": "Sputnik",
+          "acceptable": [
+            "Sputnik 1"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a Roman goddess who could see through clouds, this solar-powered NASA spacecraft began orbiting Jupiter in July 2016 to study its hidden interior and fierce auroras.",
+          "answer": "Juno",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after an ancient carved stone from Egypt, this European Space Agency mission arrived at comet 67P in 2014 and dropped the bouncing lander Philae onto its surface.",
+          "answer": "Rosetta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 2020 this NASA probe scooped gravel from the asteroid Bennu, parachuted its sample capsule into Utah in September 2023, and then set off toward the asteroid Apophis.",
+          "answer": "OSIRIS-REx",
+          "acceptable": [
+            "OSIRIS-APEX",
+            "OSIRIS REx"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

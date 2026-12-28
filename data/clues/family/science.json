@@ -1,0 +1,478 @@
+{
+  "categories": [
+    {
+      "title": "BODY SHOP",
+      "tier": 1,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This fist-sized muscular organ pumps blood around your entire body day and night.",
+          "answer": "The heart",
+          "acceptable": [
+            "Heart"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This pair of spongy organs in your chest fills with air every time you breathe.",
+          "answer": "The lungs",
+          "acceptable": [
+            "Lungs",
+            "Lung"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tiny sensors on your tongue let you detect sweet, salty, sour, and bitter flavors.",
+          "answer": "Taste buds",
+          "acceptable": [
+            "Taste bud"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This strong cord at the back of your ankle is named after a legendary Greek warrior.",
+          "answer": "The Achilles tendon",
+          "acceptable": [
+            "Achilles tendon",
+            "Achilles"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This hard, shiny white outer layer covering your teeth is the strongest substance in your body.",
+          "answer": "Enamel",
+          "acceptable": [
+            "Tooth enamel"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This hard bony helmet surrounding your head is actually built from more than 20 separate bones fused together to shield your brain.",
+          "answer": "The skull",
+          "acceptable": [
+            "Skull"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This stretchy J-shaped pouch churns food with strong acid and enzymes, while a slick coat of mucus keeps it from digesting itself.",
+          "answer": "The stomach",
+          "acceptable": [
+            "Stomach"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running from your hip down to your knee, this thigh bone is the longest and strongest bone in the human body.",
+          "answer": "The femur",
+          "acceptable": [
+            "Femur",
+            "Thigh bone",
+            "Thighbone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This clear dome-shaped window covers the front of your eye and bends incoming light to help focus what you see.",
+          "answer": "The cornea",
+          "acceptable": [
+            "Cornea"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "No larger than a grain of rice, this tiny middle-ear bone shaped like a horseback rider's footrest is the smallest bone in the human body.",
+          "answer": "The stapes",
+          "acceptable": [
+            "Stapes",
+            "The stirrup",
+            "Stirrup"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PLANT LIFE",
+      "tier": 1,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This part of a plant grows underground and drinks up water.",
+          "answer": "The roots",
+          "acceptable": [
+            "Roots",
+            "Root"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rings inside a tree trunk tell you this about the tree.",
+          "answer": "Its age",
+          "acceptable": [
+            "Age",
+            "How old it is"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bees move this yellow powder between flowers so plants can make seeds.",
+          "answer": "Pollen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This desert plant stores water in a thick stem and wears spines.",
+          "answer": "A cactus",
+          "acceptable": [
+            "Cactus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The fastest-growing plant on Earth, some kinds shoot up nearly a meter a day.",
+          "answer": "Bamboo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This tough outer layer wraps around a tree trunk like armor, shielding the living tissue underneath from bugs, scrapes, and harsh weather.",
+          "answer": "Bark",
+          "acceptable": [
+            "Tree bark"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tulips, daffodils, and onions pack stored food inside one of these plump underground buds so they can wait out winter and sprout again in spring.",
+          "answer": "A bulb",
+          "acceptable": [
+            "Bulb"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Give a resting seed the right mix of warmth, water, and oxygen and it wakes up to push out its very first root in this process.",
+          "answer": "Germination",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Orchard growers join a branch cutting from a prized apple tree onto the rooted trunk of another tree in this clever horticultural technique.",
+          "answer": "Grafting",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Twisted high in California's White Mountains, Methuselah—more than 4,800 years old—is one of these ancient evergreens, among the longest-lived non-clonal organisms on Earth.",
+          "answer": "A bristlecone pine",
+          "acceptable": [
+            "Bristlecone pine",
+            "Great Basin bristlecone pine"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ROCKS & EARTH",
+      "tier": 1,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Molten rock that erupts out of a volcano and flows across the ground is called this.",
+          "answer": "Lava",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sudden shaking of the ground caused by shifting underground rock plates is called this.",
+          "answer": "An earthquake",
+          "acceptable": [
+            "Earthquake"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Preserved remains or prints of ancient plants and animals turned to stone are called these.",
+          "answer": "Fossils",
+          "acceptable": [
+            "Fossil",
+            "A fossil"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Before it reaches the surface as lava, molten rock underground goes by this name.",
+          "answer": "Magma",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Earth's rocky outer shell is broken into huge slowly moving slabs called these.",
+          "answer": "Tectonic plates",
+          "acceptable": [
+            "Plates",
+            "Plate tectonics"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Millions of tiny worn-down grains of quartz, rock, and crushed shells make up this loose stuff you pack into beach castles.",
+          "answer": "Sand",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Of Earth's main inner layers, this thin, rocky outer shell is the one we walk, build cities, and grow food on—even thinner proportionally than an apple's skin.",
+          "answer": "The crust",
+          "acceptable": [
+            "Crust",
+            "Earth's crust"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Over thousands of years, wind, rain, ice, and rushing rivers gradually wear away mountains and haul loose rock downhill in this process.",
+          "answer": "Erosion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Superheated underground water bursts skyward through narrow rock plumbing as a fountain of steam and spray in one of these natural wonders, like Yellowstone's Old Faithful.",
+          "answer": "A geyser",
+          "acceptable": [
+            "Geyser"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sculptors love carving gleaming white statues from this metamorphic rock, born deep underground when heat and pressure transform limestone.",
+          "answer": "Marble",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Curving like a giant horseshoe from New Zealand past Japan to South America, this Pacific Rim belt holds roughly three-quarters of Earth's active volcanoes.",
+          "answer": "The Ring of Fire",
+          "acceptable": [
+            "Ring of Fire",
+            "Pacific Ring of Fire"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sandstone, shale, and chalk all belong to this rock family, built layer by layer as sand, mud, and tiny shells compact and cement together over ages.",
+          "answer": "Sedimentary rock",
+          "acceptable": [
+            "Sedimentary",
+            "Sedimentary rocks"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Shining in brass-yellow cubes that fooled plenty of hopeful prospectors, the mineral nicknamed 'fool's gold' is iron disulfide—officially known by this one-word name.",
+          "answer": "Pyrite",
+          "acceptable": [
+            "Iron pyrite"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Churning slowly nearly 1,800 miles beneath our feet, this liquid layer of molten iron and nickel acts like a giant dynamo to generate Earth's protective magnetic field.",
+          "answer": "The outer core",
+          "acceptable": [
+            "Outer core"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Far wider than a simple volcanic crater, this huge bowl-shaped basin forms when a volcano collapses inward after a massive eruption empties its magma chamber—Oregon's Crater Lake fills one.",
+          "answer": "A caldera",
+          "acceptable": [
+            "Caldera"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WEATHER WATCH",
+      "tier": 1,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Frozen rain that falls as soft white flakes.",
+          "answer": "Snow",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This spinning column of air drops from a thundercloud to the ground.",
+          "answer": "A tornado",
+          "acceptable": [
+            "Tornado",
+            "Twister"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "You count the seconds after lightning to guess how far away this is.",
+          "answer": "Thunder",
+          "acceptable": [
+            "The storm"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This instrument measures how hot or cold the air is.",
+          "answer": "A thermometer",
+          "acceptable": [
+            "Thermometer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A hurricane's calm center goes by this body-part name.",
+          "answer": "The eye",
+          "acceptable": [
+            "Eye"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When air rushes from a region of high pressure toward low pressure—sometimes barely rustling leaves, sometimes flying a kite—you feel it as this.",
+          "answer": "Wind",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a region goes months or even years with far less rain or snow than usual, leaving reservoirs low and soil cracked, it's gripped by one of these dry spells.",
+          "answer": "A drought",
+          "acceptable": [
+            "Drought"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Forecasts report this sticky measure as a percentage, comparing how much water vapor the air holds to the maximum it can hold at that temperature.",
+          "answer": "Humidity",
+          "acceptable": [
+            "Relative humidity"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Racing west to east miles above the ground, this fast-moving ribbon of high-altitude wind steers storms across North America—and shaves time off eastbound flights.",
+          "answer": "The jet stream",
+          "acceptable": [
+            "Jet stream"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Towering miles high until its flat top spreads into a dramatic anvil shape, this dense storm cloud brews lightning, heavy downpours, hail, and even tornadoes.",
+          "answer": "Cumulonimbus",
+          "acceptable": [
+            "Cumulonimbus cloud",
+            "Cumulonimbus clouds",
+            "A cumulonimbus",
+            "A cumulonimbus cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "THE HUMAN BODY",
+      "tier": 2,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "An adult human skeleton contains 206 of these.",
+          "answer": "Bones",
+          "acceptable": [
+            "Bone"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Protected by the skull, this organ runs everything you think and do.",
+          "answer": "The brain",
+          "acceptable": [
+            "Brain"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Red blood cells carry this gas from your lungs out to the rest of your body.",
+          "answer": "Oxygen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Weighing about eight pounds, it is the largest organ of the human body.",
+          "answer": "The skin",
+          "acceptable": [
+            "Skin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The smallest bone in your body, the stirrup, sits inside this part of you.",
+          "answer": "The ear",
+          "acceptable": [
+            "Ear"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sitting in the upper-right abdomen, this largest internal organ filters your blood, stores reserve fuel, and makes bile to help digest fats.",
+          "answer": "The liver",
+          "acceptable": [
+            "liver"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Softer and more flexible than bone, this rubbery connective tissue shapes your outer ears and the tip of your nose while cushioning your joints.",
+          "answer": "Cartilage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Hiccups are sudden spasms of this dome-shaped sheet of muscle beneath your lungs that contracts and flattens every time you inhale.",
+          "answer": "The diaphragm",
+          "acceptable": [
+            "diaphragm"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Tucked beneath the back of the brain and literally meaning 'little brain' in Latin, this wrinkly region fine-tunes your balance, posture, and smooth movement.",
+          "answer": "The cerebellum",
+          "acceptable": [
+            "cerebellum"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Wrapped around nerve fibers like insulation on a wire, this fatty sheath lets signals jump rapidly down axons between tiny gaps called nodes of Ranvier.",
+          "answer": "Myelin",
+          "acceptable": [
+            "myelin sheath",
+            "the myelin sheath"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

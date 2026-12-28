@@ -1,0 +1,268 @@
+{
+  "categories": [
+    {
+      "title": "GREEK MYTHOLOGY",
+      "tier": 2,
+      "topic": "myth",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This god of the sea carries a three-pronged trident.",
+          "answer": "Poseidon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "He flew too close to the Sun on wings of wax and feathers.",
+          "answer": "Icarus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This goddess of wisdom sprang fully armored from the head of Zeus.",
+          "answer": "Athena",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Opening this woman's jar released every trouble into the world.",
+          "answer": "Pandora",
+          "acceptable": [
+            "Pandora's box"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This messenger god wore winged sandals and a winged helmet.",
+          "answer": "Hermes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After offering hospitality to Silenus, this legendary Phrygian ruler asked Dionysus for a wish that turned everything he touched—even his supper—into solid gold.",
+          "answer": "King Midas",
+          "acceptable": [
+            "Midas"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Born fully grown from sea foam near the island of Cyprus, this radiant Olympian goddess presided over love and beauty.",
+          "answer": "Aphrodite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The twin brother of Artemis, this golden Olympian governed music, poetry, prophecy, and medicine, and inspired the famous Oracle of Delphi.",
+          "answer": "Apollo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Defeated alongside his fellow Titans, this towering figure was sentenced by Zeus to bear the weight of the celestial heavens—inspiring the name of a bound book of maps.",
+          "answer": "Atlas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The master blacksmith of the Olympian gods, this craftsman forged thunderbolts for Zeus, armor for Achilles, and wondrous golden helpers in his fiery workshop.",
+          "answer": "Hephaestus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "When Theseus entered the Cretan labyrinth to face the Minotaur, this clever princess gifted him a ball of thread so he could trace his way safely back out.",
+          "answer": "Ariadne",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Apollo granted this Trojan princess the gift of true prophecy, yet cursed her so that no one would ever believe her desperate warnings about the wooden horse.",
+          "answer": "Cassandra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Punished for offending the gods, this king of Mount Sipylus stood in a pool beneath low-hanging fruit that always pulled away, giving English a word for teasing torment.",
+          "answer": "Tantalus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Abandoned on a mountainside as a baby and nursed by a she-bear, this swift Greek huntress only agreed to marry after Hippomenes outran her using three golden apples.",
+          "answer": "Atalanta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This blind prophet of Thebes warned kings across generations and famously kept his clear foresight even among the shades when Odysseus consulted him in the underworld.",
+          "answer": "Tiresias",
+          "acceptable": [
+            "Teiresias"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MYTHS & LEGENDS",
+      "tier": 2,
+      "topic": "myth",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "King of the Greek gods, he hurls lightning bolts from Mount Olympus.",
+          "answer": "Zeus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Greek strongman had to complete twelve labors.",
+          "answer": "Hercules",
+          "acceptable": [
+            "Heracles"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Half man and half bull, it prowled a labyrinth on the island of Crete.",
+          "answer": "The Minotaur",
+          "acceptable": [
+            "Minotaur"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Norse trickster is Thor's adopted brother and a constant problem.",
+          "answer": "Loki",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This jackal-headed Egyptian god guided the dead and weighed their hearts.",
+          "answer": "Anubis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Arthurian legend, this gleaming sword was presented to the king by the Lady of the Lake and cast back into the waters after his final battle.",
+          "answer": "Excalibur",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Famed for his quick wits, this king of Ithaca spent ten stormy years dodging Sirens, Cyclopes, and angry gods to sail home after the Trojan War.",
+          "answer": "Odysseus",
+          "acceptable": [
+            "Ulysses"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In one of the world's oldest surviving epics, this mighty king of ancient Uruk sets out on a quest for immortality after losing his close friend Enkidu.",
+          "answer": "Gilgamesh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In a beloved Japanese folktale, this boy born from a giant floating peach shares millet dumplings with a dog, monkey, and pheasant before sailing to Onigashima to battle ogres.",
+          "answer": "Momotaro",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originally named Setanta, this Irish Ulster Cycle hero wielded the barbed spear Gáe Bulg and earned his famous name after replacing a smith's lost guard dog.",
+          "answer": "Cú Chulainn",
+          "acceptable": [
+            "Cu Chulainn",
+            "Cuchulain",
+            "Cuchulainn"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NORSE MYTHOLOGY",
+      "tier": 2,
+      "topic": "myth",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "One-eyed and wise, he is the chief of the Norse gods.",
+          "answer": "Odin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This rainbow bridge connects Asgard to the world of humans.",
+          "answer": "Bifrost",
+          "acceptable": [
+            "The Bifrost"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Warriors who died bravely feasted in this great hall.",
+          "answer": "Valhalla",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This enormous ash tree holds all nine worlds in its branches and roots.",
+          "answer": "Yggdrasil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Norse myth calls the final battle that destroys and remakes the world by this name.",
+          "answer": "Ragnarok",
+          "acceptable": [
+            "Ragnarök"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Norse goddess of love, beauty, and magic rides across the heavens in a chariot pulled by two large cats and wears the glowing necklace Brísingamen.",
+          "answer": "Freya",
+          "acceptable": [
+            "Freyja"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With senses keen enough to hear grass growing, this watchman of the rainbow bridge Bifrost stands ready to blow his horn Gjallarhorn when Ragnarok arrives.",
+          "answer": "Heimdall",
+          "acceptable": [
+            "Heimdallr"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To bind this colossal wolf child of Loki, the Norse gods used Gleipnir, a silky ribbon forged from six impossible things including the sound of a cat's footsteps.",
+          "answer": "Fenrir",
+          "acceptable": [
+            "Fenris",
+            "Fenrisulfr"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Endowed with eight swift legs, this legendary gray stallion carries Odin across the nine realms—and even down to the gates of the underworld.",
+          "answer": "Sleipnir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This gossipy squirrel darts constantly up and down the World Tree Yggdrasil, relaying spiteful messages between an eagle in its crown and the serpent Nidhogg below.",
+          "answer": "Ratatoskr",
+          "acceptable": [
+            "Ratatosk"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

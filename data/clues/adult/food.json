@@ -1,0 +1,258 @@
+{
+  "categories": [
+    {
+      "title": "SAY CHEESE",
+      "tier": 1,
+      "topic": "food",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Traditionally made in southern Italy from water buffalo milk, this stretchy white cheese crowns a classic Neapolitan pizza Margherita.",
+          "answer": "Mozzarella",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Britain's most famous cheese takes its name from a Somerset village and gorge, where wheels were traditionally matured in cool limestone caves.",
+          "answer": "Cheddar",
+          "acceptable": [
+            "Cheddar cheese"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crumbled over cucumbers, tomatoes, and olives in a Greek salad, this tangy white cheese is cured in brine and made chiefly from sheep's milk.",
+          "answer": "Feta",
+          "acceptable": [
+            "Feta cheese"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a Dutch trading city and often wrapped in bright red or yellow wax, this semi-hard cow's milk cheese is pronounced closer to 'HOW-duh' in Dutch.",
+          "answer": "Gouda",
+          "acceptable": [
+            "Gouda cheese"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Protected under strict French law, this pungent blue-veined ewe's milk cheese must be aged inside the natural limestone caves of Mount Combalou.",
+          "answer": "Roquefort",
+          "acceptable": [
+            "Roquefort cheese"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bacteria release bubbles of carbon dioxide gas while this mild, nutty cheese ages, creating the iconic 'eyes' that cartoons love to draw.",
+          "answer": "Swiss cheese",
+          "acceptable": [
+            "swiss",
+            "emmental",
+            "emmentaler"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Grated snowy white over pasta and salads, the authentic Italian original of this hard aged cheese is officially called Parmigiano-Reggiano.",
+          "answer": "Parmesan",
+          "acceptable": [
+            "parmigiano",
+            "parmigiano-reggiano"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Crowned 'King of Cheeses' after diplomat Talleyrand served it at the 1815 Congress of Vienna, this soft French wheel wears a powdery white edible rind.",
+          "answer": "Brie",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Because of its unusually high melting point, this salty Cypriot cheese can be sliced thick and browned straight on a hot grill without turning into a puddle.",
+          "answer": "Halloumi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stamped with a zigzag basket-weave pattern along its rind, this firm Spanish sheep's-milk cheese comes from the arid plains immortalized by Don Quixote.",
+          "answer": "Manchego",
+          "acceptable": [
+            "queso manchego"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "THIRST QUENCHERS",
+      "tier": 1,
+      "topic": "food",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "The star of a classic float with vanilla ice cream, this fizzy dark soda originally got its flavor from sassafras bark.",
+          "answer": "Root beer",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Served over ice with a maraschino cherry, this bubbly pink mocktail mixes ginger ale or lemon-lime soda with grenadine and honors a 1930s child star.",
+          "answer": "Shirley Temple",
+          "acceptable": [
+            "A Shirley Temple"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This vivid green Japanese powdered tea is whisked with hot water in ceremonies and flavors lattes, pastries, and ice cream.",
+          "answer": "Matcha",
+          "acceptable": [
+            "Matcha tea",
+            "Matcha green tea"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This half-and-half blend of iced tea and lemonade bears the name of a Hall of Fame golfer who brought a thermos of it onto the course.",
+          "answer": "Arnold Palmer",
+          "acceptable": [
+            "An Arnold Palmer"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Valencia, Spain, this milky chilled beverage is pressed from tiger nuts, while Mexico's spiced version uses soaked white rice and cinnamon.",
+          "answer": "Horchata",
+          "acceptable": [
+            "Agua de horchata"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sold by entrepreneurial kids at cardboard driveway stands, this tart-sweet summer classic mixes fresh citrus juice with water and sugar.",
+          "answer": "Lemonade",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often crowned with a floating handful of mini marshmallows after sledding, this cozy winter mug warms you up with melted cocoa and milk.",
+          "answer": "Hot chocolate",
+          "acceptable": [
+            "hot cocoa",
+            "cocoa"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born in Taiwan in the 1980s, this chilled drink pairs sweetened milk tea with chewy dark tapioca pearls sipped through an oversized straw.",
+          "answer": "Bubble tea",
+          "acceptable": [
+            "boba",
+            "boba tea"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Hindi, this word simply means 'tea,' though in Western cafés it refers to a black tea simmered with milk, cardamom, ginger, and cinnamon.",
+          "answer": "Chai",
+          "acceptable": [
+            "masala chai",
+            "chai tea"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sipped through a filtered metal straw called a bombilla from a hollowed-out calabash gourd, this caffeinated herbal infusion is beloved in Argentina and Uruguay.",
+          "answer": "Yerba mate",
+          "acceptable": [
+            "mate"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WORLD CUISINE",
+      "tier": 1,
+      "topic": "food",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Folded tortillas filled with seasoned meat, cheese, and salsa are this Mexican favorite.",
+          "answer": "Tacos",
+          "acceptable": [
+            "A taco",
+            "Taco"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Long, thin Italian noodles often topped with marinara sauce and meatballs go by this name.",
+          "answer": "Spaghetti",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Steamed or pan-fried pockets of dough stuffed with meat or vegetables are known as these.",
+          "answer": "Dumplings",
+          "acceptable": [
+            "A dumpling",
+            "Dumpling",
+            "Potstickers"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Japanese noodle soup is served in a rich savory broth with scallions and a soft-boiled egg.",
+          "answer": "Ramen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Spanish rice dish is cooked in a wide shallow pan with saffron, vegetables, and seafood or chicken.",
+          "answer": "Paella",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike their folded cousin the taco, these hearty Mexican wraps roll rice, beans, and meat completely inside a large flour tortilla.",
+          "answer": "Burritos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tossed in a hot wok with rice noodles, egg, bean sprouts, tamarind sauce, and crushed peanuts, this tangy stir-fry is Thailand's signature street dish.",
+          "answer": "Pad Thai",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Served in a sizzling stone bowl, this colorful Korean dish's name literally means 'mixed rice,' stirring veggies, gochujang, beef, and an egg together at the table.",
+          "answer": "Bibimbap",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A national pride of Peru, this zesty coastal dish 'cooks' fresh raw fish without heat by marinating it in bright, acidic citrus juice.",
+          "answer": "Ceviche",
+          "acceptable": [
+            "cebiche",
+            "seviche"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This slow-simmered Moroccan stew of spiced meat, dried fruit, and olives shares its name with the tall conical earthenware pot it cooks in.",
+          "answer": "Tagine",
+          "acceptable": [
+            "tajine"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

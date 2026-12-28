@@ -1,0 +1,397 @@
+{
+  "categories": [
+    {
+      "title": "AT THE ZOO",
+      "tier": 1,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This grey animal has the largest ears and the longest nose at the zoo.",
+          "answer": "An elephant",
+          "acceptable": [
+            "Elephant"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "These pink birds stand on one leg and get their color from what they eat.",
+          "answer": "Flamingos",
+          "acceptable": [
+            "Flamingo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This great ape from Borneo has long orange hair.",
+          "answer": "An orangutan",
+          "acceptable": [
+            "Orangutan"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This reptile has a hard shell it can pull its head into.",
+          "answer": "A tortoise",
+          "acceptable": [
+            "Tortoise",
+            "Turtle"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This African animal is the heaviest land animal after the elephant, with one or two horns.",
+          "answer": "A rhinoceros",
+          "acceptable": [
+            "Rhinoceros",
+            "Rhino"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Often led by a broad-backed male called a silverback, this largest living great ape loves munching on stems, leaves, and fruit.",
+          "answer": "A gorilla",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The biggest member of the cat family, this orange-and-black striped hunter actually enjoys cooling off in zoo pools.",
+          "answer": "A tiger",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Humans share nearly 99 percent of their DNA with this clever African great ape, famous for using twigs to fish for termites.",
+          "answer": "A chimpanzee",
+          "acceptable": [
+            "chimp"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike true seals, this barking, flipper-clapping zoo favorite has tiny outer ear flaps and can walk on all four flippers.",
+          "answer": "A sea lion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Part of the mongoose family, this tiny southern African mammal stands bolt upright on watch duty to warn its mob of approaching hawks.",
+          "answer": "A meerkat",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed the 'ghost of the mountains,' this pale, spotted big cat uses its extra-thick tail for balance on icy cliffs and wraps it around its face for warmth.",
+          "answer": "A snow leopard",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Despite sharing half its name with a famous black-and-white bear, this fluffy, ring-tailed bamboo eater from the Himalayas is actually more closely related to raccoons and weasels.",
+          "answer": "A red panda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Native to South America and known as a surprisingly calm neighbor to birds and monkeys, this semi-aquatic creature is the world's largest living rodent.",
+          "answer": "A capybara",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Looking like a cross between a pig and a small elephant, this shy forest browser sports a short, flexible snout it can use like a snorkel while swimming.",
+          "answer": "A tapir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With velvety dark-brown fur and zebra-striped legs, this elusive rainforest dweller from the Democratic Republic of the Congo is the giraffe's only living relative.",
+          "answer": "An okapi",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CREATURE FEATURES",
+      "tier": 1,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This fluffy Australian marsupial gets almost all of its water from eucalyptus leaves and sleeps up to 18 to 22 hours a day.",
+          "answer": "A koala",
+          "acceptable": [
+            "Koala",
+            "Koala bear"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "To keep from drifting apart while napping on the ocean surface, these furry marine mammals often wrap themselves in kelp and hold paws.",
+          "answer": "Sea otters",
+          "acceptable": [
+            "Sea otter",
+            "Otter",
+            "Otters"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In many woodpeckers, the slender hyoid bone loops completely around the back of the skull to anchor and retract this extra-long, sticky organ.",
+          "answer": "Its tongue",
+          "acceptable": [
+            "Tongue",
+            "A tongue"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Found across the American Southwest, this speedy ground-dwelling cuckoo would rather sprint at up to 20 miles per hour than fly, and it really does hunt rattlesnakes.",
+          "answer": "A roadrunner",
+          "acceptable": [
+            "Roadrunner",
+            "Greater roadrunner"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unlike almost all other mammals, which have seven neck vertebrae, the three-toed variety of this slow-moving tree dweller can have as many as nine or ten—letting it swivel its head nearly 270 degrees.",
+          "answer": "A sloth",
+          "acceptable": [
+            "Sloth",
+            "Three-toed sloth",
+            "Sloths"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before firing a foul-smelling mist from glands near its tail, this black-and-white mammal stamps its front feet—or even does a handstand, if it's the spotted variety—as a fair warning.",
+          "answer": "A skunk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Millions of microscopic hair-like bristles called setae cover the toe pads of this tropical lizard, letting it sprint across smooth glass and hang upside down on ceilings without glue.",
+          "answer": "A gecko",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Iron packed into the enamel turns this dam-building rodent's constantly growing front teeth bright orange, helping them chew straight through tree trunks without wearing down.",
+          "answer": "A beaver",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nearly hairless and living in underground East African colonies with a queen, this wrinkled rodent feels almost no acid pain and can survive up to 18 minutes without oxygen.",
+          "answer": "A naked mole-rat",
+          "acceptable": [
+            "naked mole rat"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This nocturnal lemur from Madagascar taps on tree bark with an extra-thin, ball-and-socket middle finger, listening with oversized ears for the hollow echoes of hiding grubs.",
+          "answer": "An aye-aye",
+          "acceptable": [
+            "aye aye"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ON FOUR LEGS",
+      "tier": 1,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This striped African animal looks like a horse in pyjamas.",
+          "answer": "Zebra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A baby of this animal is a joey, and it carries it in a pouch.",
+          "answer": "Kangaroo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This desert animal stores fat, not water, in the hump on its back.",
+          "answer": "Camel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The black-and-white bear of the Chinese mountains eats almost nothing but bamboo.",
+          "answer": "Giant panda",
+          "acceptable": [
+            "Panda"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This South American relative of the camel is famous for spitting when annoyed.",
+          "answer": "Llama",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Measured in 'hands' of four inches each, this galloping farm animal can doze standing up thanks to a locking mechanism in its legs.",
+          "answer": "A horse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The largest living member of the deer family, this tall northern browser grows palm-shaped antlers that can span more than five feet across.",
+          "answer": "A moose",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built low to the ground with powerful digging claws and distinctive black-and-white facial markings, this member of the weasel family is known in North America for teaming up with coyotes to hunt.",
+          "answer": "A badger",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often mistakenly called an antelope, this tan-and-white North American sprinter is the Western Hemisphere's fastest land mammal, hitting speeds up to 55 miles per hour.",
+          "answer": "A pronghorn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Its name means 'earth pig' in Afrikaans, though this long-nosed, nocturnal African termite hunter isn't related to pigs at all—its closest kin include elephants and manatees.",
+          "answer": "An aardvark",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "TAKING FLIGHT",
+      "tier": 1,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This nocturnal bird can turn its head almost all the way around and says 'hoo'.",
+          "answer": "An owl",
+          "acceptable": [
+            "Owl"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This bright tropical bird is famous for mimicking human speech.",
+          "answer": "A parrot",
+          "acceptable": [
+            "Parrot"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "The only mammal capable of true powered flight, it hangs upside down to sleep.",
+          "answer": "A bat",
+          "acceptable": [
+            "Bat"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This tiny bird flaps its wings so fast that it hovers in midair and can even fly backward.",
+          "answer": "A hummingbird",
+          "acceptable": [
+            "Hummingbird"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "With a wingspan over ten feet, this huge seabird glides over the open ocean for hours without flapping.",
+          "answer": "An albatross",
+          "acceptable": [
+            "Albatross"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This forest bird uses stiff tail feathers as a prop and hammers tree trunks up to 20 times a second with its chisel-like beak to find bugs or claim territory.",
+          "answer": "A woodpecker",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before swallowing its catch, this coastal seabird scoops fish into an expandable throat pouch that can hold roughly three gallons of water—more than its own stomach.",
+          "answer": "A pelican",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its giant, rainbow-colored beak looks heavy, yet this tropical rainforest bird's bill is mostly hollow keratin filled with lightweight, foam-like bone.",
+          "answer": "A toucan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known for honking overhead in V-shaped flocks during spring and fall migrations, this brown-bodied waterfowl sports a crisp black neck and white chinstrap.",
+          "answer": "A Canada goose",
+          "acceptable": [
+            "Canadian goose",
+            "Canada geese"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Famous in folklore for delivering babies, this tall, long-legged wading bird builds massive rooftop stick nests and mostly communicates by clattering its bill.",
+          "answer": "A stork",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Equipped with four independently controlled wings, this hovering pond insect can dart forward, backward, and straight up—making it one of nature's deadliest aerial hunters.",
+          "answer": "A dragonfly",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Nicknamed the 'sea parrot,' this compact Atlantic seabird flaps its stubby wings both to fly through the air and to 'fly' underwater while chasing small fish.",
+          "answer": "A puffin",
+          "acceptable": [
+            "Atlantic puffin"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "With a wingspan around ten feet, the Andean species of this giant vulture is the world's largest flying bird by combined weight and wing area.",
+          "answer": "A condor",
+          "acceptable": [
+            "Andean condor"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Each year, this slender seabird zigzags from near the North Pole to Antarctica and back—a round-trip migration of roughly 44,000 miles, the longest of any known animal.",
+          "answer": "The Arctic tern",
+          "acceptable": [
+            "Arctic tern",
+            "an Arctic tern"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Scientists fitted tiny trackers on this sleek, scythe-winged relative of hummingbirds and discovered it can stay continuously airborne for up to ten months at a time without landing.",
+          "answer": "The common swift",
+          "acceptable": [
+            "swift",
+            "a swift"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

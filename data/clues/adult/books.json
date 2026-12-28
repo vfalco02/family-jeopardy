@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "title": "BOOKS & AUTHORS",
+      "tier": 2,
+      "topic": "books",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This bear from darkest Peru turns up at a London train station loving marmalade.",
+          "answer": "Paddington",
+          "acceptable": [
+            "Paddington Bear"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.",
+          "answer": "Dr. Seuss",
+          "acceptable": [
+            "Theodor Geisel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.",
+          "answer": "The Hunger Games",
+          "acceptable": [
+            "Hunger Games"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Bilbo Baggins leaves his hole to hunt dragon treasure in this Tolkien novel.",
+          "answer": "The Hobbit",
+          "acceptable": [
+            "Hobbit"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This author sent Percy Jackson to Camp Half-Blood.",
+          "answer": "Rick Riordan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Born in Portland, Maine, this bestselling author chilled millions with 'It' and 'The Shining'—and also wrote the novella behind 'The Shawshank Redemption'.",
+          "answer": "Stephen King",
+          "acceptable": [
+            "King"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This prolific British mystery author introduced readers to both fastidious Belgian detective Hercule Poirot and sharp-witted villager Miss Marple.",
+          "answer": "Agatha Christie",
+          "acceptable": [
+            "Christie"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born Eric Arthur Blair, this English novelist coined enduring phrases like 'Big Brother' and 'Newspeak' in his dystopian 1949 book '1984'.",
+          "answer": "George Orwell",
+          "acceptable": [
+            "Orwell"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 1993, this celebrated author of 'Song of Solomon' and 'Beloved' became the first Black woman to win the Nobel Prize in Literature.",
+          "answer": "Toni Morrison",
+          "acceptable": [
+            "Morrison"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This trailblazing American author created the archipelago magic of 'Earthsea' and the wintry world of Gethen in her 1969 classic 'The Left Hand of Darkness'.",
+          "answer": "Ursula K. Le Guin",
+          "acceptable": [
+            "Ursula Le Guin",
+            "Le Guin"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}
