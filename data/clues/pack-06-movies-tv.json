@@ -1,6 +1,6 @@
 {
   "categories": [
-    { "title": "80S & 90S BLOCKBUSTERS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "80S & 90S BLOCKBUSTERS", "tier": 1, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Eight-year-old Kevin McCallister defends his Chicago house from two clumsy burglars with paint cans and booby traps.","answer":"Home Alone","acceptable":[]},
       {"difficulty":2,"prompt":"Marty McFly accidentally drives Doc Brown's DeLorean to 1955 and has to make sure his parents fall in love.","answer":"Back to the Future","acceptable":[]},
       {"difficulty":3,"prompt":"A billionaire's island theme park goes haywire when cloned dinosaurs break out of their paddocks during a tropical storm.","answer":"Jurassic Park","acceptable":[]},
@@ -12,7 +12,7 @@
       {"difficulty":4,"prompt":"A grandfather reads his sick grandson a fairy tale featuring a fencing Spaniard, a gentle giant named Fezzik, the Dread Pirate Roberts, and inconceivable perils in this 1987 gem.","answer":"The Princess Bride","acceptable":["Princess Bride"]},
       {"difficulty":5,"prompt":"Saving their Astoria, Oregon neighborhood from foreclosure sends Mikey, Chunk, and their pals following pirate One-Eyed Willy's treasure map while dodging the Fratelli family in this 1985 classic.","answer":"The Goonies","acceptable":["Goonies"]}
     ]},
-    { "title": "2000S MOVIE FAVORITES", "tier": 1, "topic": "screen", "clues": [
+    { "title": "2000S MOVIE FAVORITES", "tier": 1, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Raised at the North Pole by Santa's helpers, Will Ferrell travels to New York City wearing green tights to find his real dad.","answer":"Elf","acceptable":[]},
       {"difficulty":2,"prompt":"Johnny Depp swaggers onto the big screen as eccentric Captain Jack Sparrow in this Disney swashbuckling adventure.","answer":"Pirates of the Caribbean","acceptable":["Pirates of the Caribbean: The Curse of the Black Pearl"]},
       {"difficulty":3,"prompt":"After moving from Africa to suburban Illinois, Cady Heron navigates a high school clique called the Plastics.","answer":"Mean Girls","acceptable":[]},
@@ -24,7 +24,7 @@
       {"difficulty":4,"prompt":"Denzel Washington stars as Coach Herman Boone, uniting a newly integrated 1971 Virginia high school football squad in Alexandria during an undefeated season.","answer":"Remember the Titans","acceptable":[]},
       {"difficulty":5,"prompt":"In this 2002 Steven Spielberg caper, Leonardo DiCaprio plays a young con artist posing as a Pan Am pilot, a doctor, and a prosecutor while dodging an FBI agent played by Tom Hanks.","answer":"Catch Me If You Can","acceptable":[]}
     ]},
-    { "title": "MODERN ANIMATION", "tier": 1, "topic": "screen", "clues": [
+    { "title": "MODERN ANIMATION", "tier": 1, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"A spirited Polynesian teen sails across the ocean with demigod Maui to restore the stolen heart of Te Fiti.","answer":"Moana","acceptable":[]},
       {"difficulty":2,"prompt":"Mirabel is the only member of the magical Madrigal family without a gift in this vibrant Colombian Disney musical.","answer":"Encanto","acceptable":[]},
       {"difficulty":3,"prompt":"An ordinary construction worker named Emmet discovers he is the Special in a plastic brick world where everything is awesome.","answer":"The Lego Movie","acceptable":["Lego Movie"]},
@@ -36,7 +36,7 @@
       {"difficulty":4,"prompt":"A lone warrior journeys across the fractured kingdom of Kumandra to find a quirky water dragon named Sisu and banish the shadowy Druun in this 2021 Disney adventure.","answer":"Raya and the Last Dragon","acceptable":[]},
       {"difficulty":5,"prompt":"Netflix's first Oscar-nominated animated feature, this 2019 2D gem sends spoiled postman Jesper to the frozen island town of Smeerensburg, where he sparks the legend of Santa Claus.","answer":"Klaus","acceptable":[]}
     ]},
-    { "title": "DISNEY & NICK SHOWS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "DISNEY & NICK SHOWS", "tier": 1, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This joyful Australian cartoon follows a young Blue Heeler pup, her little sister Bingo, and their imaginative parents.","answer":"Bluey","acceptable":[]},
       {"difficulty":2,"prompt":"By day she is ordinary teen Miley Stewart, and by night she puts on a blonde wig to perform as a pop superstar.","answer":"Hannah Montana","acceptable":[]},
       {"difficulty":3,"prompt":"Carly Shay, Sam Puckett, and Freddie Benson host a wildly popular comedy webcast from a Seattle apartment in this Nickelodeon hit.","answer":"iCarly","acceptable":[]},
@@ -48,7 +48,7 @@
       {"difficulty":4,"prompt":"This classic 1990s Nicktoon follows a football-headed fourth-grader living with his grandparents in a Hillwood boarding house alongside best friend Gerald and secret admirer Helga.","answer":"Hey Arnold!","acceptable":["Hey Arnold"]},
       {"difficulty":5,"prompt":"In this acclaimed Disney Channel fantasy series, human teen Luz Noceda steps through a portal into the Boiling Isles and learns magic from rebellious witch Eda Clawthorne.","answer":"The Owl House","acceptable":["Owl House"]}
     ]},
-    { "title": "90S & 2000S SITCOMS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "90S & 2000S SITCOMS", "tier": 1, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Six Manhattan twenty-somethings spend most of their free time on an orange couch inside a coffeehouse called Central Perk.","answer":"Friends","acceptable":[]},
       {"difficulty":2,"prompt":"After one little fight in West Philadelphia, a street-smart teenager moves in with his wealthy Uncle Phil and Aunt Viv in California.","answer":"The Fresh Prince of Bel-Air","acceptable":["Fresh Prince of Bel-Air","Fresh Prince"]},
       {"difficulty":3,"prompt":"Widowed dad Danny Tanner enlists his brother-in-law Jesse and best friend Joey to help raise his three daughters in San Francisco.","answer":"Full House","acceptable":[]},
@@ -60,7 +60,7 @@
       {"difficulty":4,"prompt":"A fussbudget Seattle radio psychiatrist shares his upscale apartment with his ex-cop father Martin, physical therapist Daphne, and a Jack Russell terrier named Eddie on this Emmy winner.","answer":"Frasier","acceptable":[]},
       {"difficulty":5,"prompt":"John Lithgow leads a crew of extraterrestrials disguised as the Solomon family in Rutherford, Ohio, posing as humans to study Earth life in this quirky 1990s sitcom.","answer":"3rd Rock from the Sun","acceptable":["Third Rock from the Sun"]}
     ]},
-    { "title": "STREAMING HITS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "STREAMING HITS", "tier": 1, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"A group of kids in 1980s Hawkins, Indiana team up with a psychokinetic girl named Eleven to battle monsters from the Upside Down.","answer":"Stranger Things","acceptable":[]},
       {"difficulty":2,"prompt":"Jenna Ortega stars as a deadpan psychic sleuth solving a monster mystery at Nevermore Academy in this Netflix hit.","answer":"Wednesday","acceptable":[]},
       {"difficulty":3,"prompt":"A helmeted bounty hunter named Din Djarin travels the Star Wars galaxy protecting a tiny green Force-sensitive child called Grogu.","answer":"The Mandalorian","acceptable":["Mandalorian"]},
@@ -72,7 +72,7 @@
       {"difficulty":4,"prompt":"Rachel Brosnahan stars as Midge, a quick-witted 1950s Upper West Side housewife who launches a stand-up comedy career with sharp-tongued manager Susie Myerson on this Prime Video hit.","answer":"The Marvelous Mrs. Maisel","acceptable":["Marvelous Mrs. Maisel","Mrs. Maisel"]},
       {"difficulty":5,"prompt":"This Apple TV+ alternate-history drama kicks off in 1969 when Soviet cosmonaut Alexei Leonov beats the U.S. to the Moon, keeping the space race alive for decades.","answer":"For All Mankind","acceptable":[]}
     ]},
-    { "title": "ICONIC TV FAMILIES", "tier": 1, "topic": "screen", "clues": [
+    { "title": "ICONIC TV FAMILIES", "tier": 1, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Homer, Marge, Bart, Lisa, and baby Maggie live at 742 Evergreen Terrace in the animated town of Springfield.","answer":"The Simpsons","acceptable":["Simpsons"]},
       {"difficulty":2,"prompt":"Three connected California households led by patriarch Jay Pritchett share mockumentary confessionals in this Emmy-winning sitcom.","answer":"Modern Family","acceptable":[]},
       {"difficulty":3,"prompt":"Bob and Linda Belcher run a quirky seaside restaurant with their kids Tina, Gene, and Louise—complete with punny daily specials.","answer":"Bob's Burgers","acceptable":[]},
@@ -84,7 +84,7 @@
       {"difficulty":4,"prompt":"Anthony Anderson and Tracee Ellis Ross play Dre and Bow Johnson raising Zoey, Junior, and twins Jack and Diane in an upscale Los Angeles neighborhood on this acclaimed ABC sitcom.","answer":"Black-ish","acceptable":["Blackish"]},
       {"difficulty":5,"prompt":"Narrated by Ron Howard, this cult-favorite sitcom follows level-headed Michael Bluth trying to hold together his eccentric family—and the money inside their frozen banana stand.","answer":"Arrested Development","acceptable":[]}
     ]},
-    { "title": "MOVIE SIDEKICKS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "MOVIE SIDEKICKS", "tier": 1, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This cheerful snowman from 'Frozen' loves warm hugs and somehow dreams of relaxing on a sunny beach in summer.","answer":"Olaf","acceptable":[]},
       {"difficulty":2,"prompt":"Voiced by Eddie Murphy, this nonstop-talking equine tags along on Shrek's quest and promises to make waffles in the morning.","answer":"Donkey","acceptable":[]},
       {"difficulty":3,"prompt":"Standing over seven feet tall, this loyal Wookiee co-pilots the Millennium Falcon alongside Han Solo.","answer":"Chewbacca","acceptable":["Chewie"]},
@@ -96,7 +96,7 @@
       {"difficulty":4,"prompt":"Though technically Yzma's muscular henchman, this spinach-puff-baking guy who can converse with squirrels steals nearly every scene in 'The Emperor's New Groove.'","answer":"Kronk","acceptable":[]},
       {"difficulty":5,"prompt":"Sporting a New York Yankees cap in 'Indiana Jones and the Temple of Doom,' this quick-thinking kid ties wooden blocks to his shoes to drive the getaway car.","answer":"Short Round","acceptable":[]}
     ]},
-    { "title": "WORKPLACE COMEDIES", "tier": 2, "topic": "screen", "clues": [
+    { "title": "WORKPLACE COMEDIES", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"A documentary crew films the everyday chaos of Dunder Mifflin's Scranton paper branch under regional manager Michael Scott.","answer":"The Office","acceptable":["Office"]},
       {"difficulty":2,"prompt":"Over-caffeinated optimist Leslie Knope tries to turn a giant pit into a public square in Pawnee, Indiana alongside gruff boss Ron Swanson.","answer":"Parks and Recreation","acceptable":["Parks and Rec","Parks & Rec"]},
       {"difficulty":3,"prompt":"Goofy NYPD detective Jake Peralta solves crimes with Amy Santiago and deadpan Captain Raymond Holt in the 99th Precinct.","answer":"Brooklyn Nine-Nine","acceptable":["Brooklyn 99"]},
@@ -108,7 +108,7 @@
       {"difficulty":4,"prompt":"Associates Amy Sosa, Jonah Simms, and rule-obsessed assistant manager Dina Fox deal with quirky shoppers inside St. Louis big-box branch Cloud 9 Store #1217 in this sitcom.","answer":"Superstore","acceptable":[]},
       {"difficulty":5,"prompt":"On this cult-favorite British Channel 4 sitcom, basement tech duo Roy and Moss work under computer-clueless boss Jen at London's Reynholm Industries.","answer":"The IT Crowd","acceptable":["IT Crowd"]}
     ]},
-    { "title": "SCI-FI & ACTION FLICKS", "tier": 2, "topic": "screen", "clues": [
+    { "title": "SCI-FI & ACTION FLICKS", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Tom Cruise plays hotshot Navy fighter pilot Pete 'Maverick' Mitchell in this 1986 blockbuster and its 2022 sequel.","answer":"Top Gun","acceptable":["Top Gun: Maverick"]},
       {"difficulty":2,"prompt":"James Cameron transports audiences to the lush alien moon of Pandora, where Jake Sully joins the tall blue Na'vi people.","answer":"Avatar","acceptable":[]},
       {"difficulty":3,"prompt":"Hacker Thomas Anderson takes the red pill, dodges bullets in slow motion, and learns reality is a machine-run simulation.","answer":"The Matrix","acceptable":["Matrix"]},
@@ -120,7 +120,7 @@
       {"difficulty":4,"prompt":"In Ridley Scott's moody 1982 neo-noir, Harrison Ford administers the Voight-Kampff empathy test to track down rogue bioengineered replicants.","answer":"Blade Runner","acceptable":[]},
       {"difficulty":5,"prompt":"Ethan Hawke borrows Jude Law's DNA to pursue spaceflight in this sleek 1997 thriller whose title uses only the four letters of DNA's nucleobases.","answer":"Gattaca","acceptable":[]}
     ]},
-    { "title": "MOVIE VILLAINS", "tier": 2, "topic": "screen", "clues": [
+    { "title": "MOVIE VILLAINS", "tier": 2, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Breathing heavily through a black mask, this Sith Lord delivers one of cinema's biggest twists on Cloud City.","answer":"Darth Vader","acceptable":["Vader","Anakin Skywalker"]},
       {"difficulty":2,"prompt":"This scheming black-maned lion teams up with hyenas to steal Pride Rock from his brother Mufasa.","answer":"Scar","acceptable":[]},
       {"difficulty":3,"prompt":"Born Tom Riddle, this dark wizard is so feared across the wizarding world that most people refuse to speak his name.","answer":"Lord Voldemort","acceptable":["Voldemort","He-Who-Must-Not-Be-Named"]},
@@ -132,7 +132,7 @@
       {"difficulty":4,"prompt":"Armed with a cabinet of animal potions and goofy henchman Kronk, this scheming royal advisor accidentally turns Emperor Kuzco into a llama.","answer":"Yzma","acceptable":[]},
       {"difficulty":5,"prompt":"In Alan Rickman's feature film debut, this suave German mastermind poses as a terrorist at Los Angeles's Nakatomi Plaza to steal $640 million in bearer bonds.","answer":"Hans Gruber","acceptable":[]}
     ]},
-    { "title": "MOVIE SOUNDTRACKS", "tier": 2, "topic": "screen", "clues": [
+    { "title": "MOVIE SOUNDTRACKS", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Idina Menzel belts out this Oscar-winning power ballad while Queen Elsa builds an ice palace on a mountainside.","answer":"Let It Go","acceptable":[]},
       {"difficulty":2,"prompt":"Aladdin and Jasmine sing this soaring duet while riding a magic carpet past the pyramids and over the clouds.","answer":"A Whole New World","acceptable":[]},
       {"difficulty":3,"prompt":"Celine Dion's soaring 1997 ballad became forever linked with Jack and Rose standing at the bow of a doomed ship.","answer":"My Heart Will Go On","acceptable":[]},
@@ -144,7 +144,7 @@
       {"difficulty":4,"prompt":"Simple Minds recorded this soaring 1985 finale song for 'The Breakfast Club', playing as John Bender pumps his fist triumphantly on the school's athletic field.","answer":"Don't You (Forget About Me)","acceptable":["Don't You Forget About Me"]},
       {"difficulty":5,"prompt":"Placed over the end credits of 1995's 'Batman Forever', this lush Seal ballad swept both Record and Song of the Year at the 1996 Grammy Awards.","answer":"Kiss from a Rose","acceptable":[]}
     ]},
-    { "title": "REALITY & GAME SHOWS", "tier": 2, "topic": "screen", "clues": [
+    { "title": "REALITY & GAME SHOWS", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Contestants spin a giant colorful dial, buy vowels, and solve hangman-style word puzzles while Vanna White flips the letters.","answer":"Wheel of Fortune","acceptable":[]},
       {"difficulty":2,"prompt":"Jeff Probst hosts this island competition where castaways outwit, outplay, and outlast each other at Tribal Council.","answer":"Survivor","acceptable":[]},
       {"difficulty":3,"prompt":"Celebrity vocalists perform disguised in elaborate head-to-toe costumes like a Peacock or Fox while judges guess who they are.","answer":"The Masked Singer","acceptable":["Masked Singer"]},
@@ -156,7 +156,7 @@
       {"difficulty":4,"prompt":"Four chefs race the clock to turn mystery baskets of four mismatched ingredients into an appetizer, entrée, and dessert while trying to avoid Ted Allen's blunt dismissal on this Food Network show.","answer":"Chopped","acceptable":[]},
       {"difficulty":5,"prompt":"On this cult-favorite British panel game, five comedians tackle absurd creative challenges judged by towering host Greg Davies and sidekick Alex Horne for a golden head trophy.","answer":"Taskmaster","acceptable":[]}
     ]},
-    { "title": "TV CATCHPHRASES", "tier": 2, "topic": "screen", "clues": [
+    { "title": "TV CATCHPHRASES", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Physicist Sheldon Cooper pops out of ball pits and punctuates his rare pranks with this one-word exclamation on 'The Big Bang Theory'.","answer":"Bazinga!","acceptable":["Bazinga"]},
       {"difficulty":2,"prompt":"Suspender-wearing neighbor Steve Urkel asks this four-word question every time he accidentally wrecks the Winslow house on 'Family Matters'.","answer":"Did I do that?","acceptable":["Did I do that"]},
       {"difficulty":3,"prompt":"House Stark repeats this ominous three-word motto throughout 'Game of Thrones' to warn of harsh times ahead.","answer":"Winter is coming","acceptable":[]},
@@ -168,7 +168,7 @@
       {"difficulty":4,"prompt":"Coach Eric Taylor fires up the Dillon Panthers high school football team with this inspiring six-word locker-room motto on 'Friday Night Lights'.","answer":"Clear eyes, full hearts, can't lose","acceptable":[]},
       {"difficulty":5,"prompt":"David Tennant's Tenth Doctor cheerfully shouts this hyphenated French exclamation meaning 'Let's go!' before leaping into adventure on 'Doctor Who'.","answer":"Allons-y!","acceptable":["Allons-y","Allons y"]}
     ]},
-    { "title": "HOLLYWOOD DIRECTORS", "tier": 2, "topic": "screen", "clues": [
+    { "title": "HOLLYWOOD DIRECTORS", "tier": 2, "topic": "screen", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"He directed 'Jaws', 'E.T.', 'Indiana Jones', and 'Jurassic Park', inventing the modern summer blockbuster along the way.","answer":"Steven Spielberg","acceptable":["Spielberg"]},
       {"difficulty":2,"prompt":"Known for striped gothic visuals and quirky outsiders, he directed 'Beetlejuice', 'Edward Scissorhands', and 'Charlie and the Chocolate Factory'.","answer":"Tim Burton","acceptable":["Burton"]},
       {"difficulty":3,"prompt":"This mind-bending British-American filmmaker directed 'The Dark Knight', 'Interstellar', and Best Picture winner 'Oppenheimer'.","answer":"Christopher Nolan","acceptable":["Nolan"]},
@@ -180,7 +180,7 @@
       {"difficulty":4,"prompt":"Merging fairy-tale wonder with handcrafted practical creatures, this Mexican director won Oscars for 'The Shape of Water' and his stop-motion 'Pinocchio.'","answer":"Guillermo del Toro","acceptable":["Del Toro"]},
       {"difficulty":5,"prompt":"After steering 'Harry Potter and the Prisoner of Azkaban' and 'Gravity,' this Mexican auteur personally won both Best Director and Best Cinematography Oscars for 2018's 'Roma.'","answer":"Alfonso Cuarón","acceptable":["Alfonso Cuaron","Cuaron"]}
     ]},
-    { "title": "VIDEO GAME MOVIES", "tier": 2, "topic": "screen", "clues": [
+    { "title": "VIDEO GAME MOVIES", "tier": 2, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Chris Pratt voices a Brooklyn plumber sucked down a green warp pipe into the Mushroom Kingdom in this 2023 animated smash.","answer":"The Super Mario Bros. Movie","acceptable":["Super Mario Bros Movie","Super Mario Bros.","Super Mario"]},
       {"difficulty":2,"prompt":"Jim Carrey plays mustachioed villain Dr. Robotnik chasing a super-fast blue hedgehog across small-town Montana.","answer":"Sonic the Hedgehog","acceptable":["Sonic"]},
       {"difficulty":3,"prompt":"Ryan Reynolds voices a coffee-loving, deerstalker-wearing yellow creature who teams up with a boy to find his missing dad.","answer":"Detective Pikachu","acceptable":["Pokemon Detective Pikachu","Pokémon Detective Pikachu"]},
@@ -194,9 +194,9 @@
     ]}
   ],
   "finals": [
-    {"category":"BOX OFFICE RECORDS","prompt":"Painted pink from head to toe, this 2023 summer phenomenon starring Margot Robbie and Ryan Gosling earned over $1.4 billion to become the highest-grossing movie ever directed solely by a woman.","answer":"Barbie","acceptable":[]},
-    {"category":"COMEDY INSTITUTIONS","prompt":"Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.","answer":"Saturday Night Live","acceptable":["SNL"]},
-    {"category":"ANIMATED CLASSICS","prompt":"Featuring songs like 'Be Our Guest' and a live-action remake starring Emma Watson, this 1991 Disney film became the first animated movie ever nominated for Best Picture at the Oscars.","answer":"Beauty and the Beast","acceptable":[]},
-    {"category":"STREAMING PHENOMENA","prompt":"Starring Anya Taylor-Joy as 1960s prodigy Beth Harmon, this 2020 Netflix miniseries sparked a massive real-world surge in chess set sales.","answer":"The Queen's Gambit","acceptable":["Queen's Gambit","Queens Gambit"]}
+    {"category":"BOX OFFICE RECORDS","level":"family","prompt":"Painted pink from head to toe, this 2023 summer phenomenon starring Margot Robbie and Ryan Gosling earned over $1.4 billion to become the highest-grossing movie ever directed solely by a woman.","answer":"Barbie","acceptable":[]},
+    {"category":"COMEDY INSTITUTIONS","level":"adult","prompt":"Broadcasting live from Studio 8H at 30 Rockefeller Plaza since 1975, this late-night sketch comedy show launched stars from Eddie Murphy and Adam Sandler to Tina Fey and Pete Davidson.","answer":"Saturday Night Live","acceptable":["SNL"]},
+    {"category":"ANIMATED CLASSICS","level":"family","prompt":"Featuring songs like 'Be Our Guest' and a live-action remake starring Emma Watson, this 1991 Disney film became the first animated movie ever nominated for Best Picture at the Oscars.","answer":"Beauty and the Beast","acceptable":[]},
+    {"category":"STREAMING PHENOMENA","level":"adult","prompt":"Starring Anya Taylor-Joy as 1960s prodigy Beth Harmon, this 2020 Netflix miniseries sparked a massive real-world surge in chess set sales.","answer":"The Queen's Gambit","acceptable":["Queen's Gambit","Queens Gambit"]}
   ]
 }

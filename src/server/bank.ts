@@ -1,6 +1,13 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { ROUND_VALUES, type CatalogEntry, type CatalogFinal, type Category } from '../shared/types.js'
+import {
+  ROUND_VALUES,
+  type CatalogEntry,
+  type CatalogFinal,
+  type Category,
+  type CategoryLevel,
+  type GameDifficulty,
+} from '../shared/types.js'
 
 export type { CatalogEntry, CatalogFinal }
 
@@ -49,11 +56,13 @@ export type BankCategory = {
   title: string
   tier: 1 | 2
   topic: string
+  level?: CategoryLevel
   clues: BankClue[]
 }
 
 export type BankFinal = {
   category: string
+  level?: CategoryLevel
   prompt: string
   answer: string
   acceptable: string[]
@@ -283,6 +292,7 @@ export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] 
           title: c.title,
           tier: c.tier,
           topic: c.topic,
+          level: c.level ?? 'adult',
           plays: usage.categories[c.title] ?? 0,
           freshSets,
           freshClues,
@@ -298,7 +308,12 @@ export const catalog = (): { categories: CatalogEntry[]; finals: CatalogFinal[] 
           a.title.localeCompare(b.title),
       ),
     finals: bank.finals
-      .map((f) => ({ answer: f.answer, category: f.category, plays: usage.finals[f.answer] ?? 0 }))
+      .map((f) => ({
+        answer: f.answer,
+        category: f.category,
+        level: f.level ?? 'adult',
+        plays: usage.finals[f.answer] ?? 0,
+      }))
       .sort((a, b) => a.plays - b.plays || a.category.localeCompare(b.category)),
   }
 }
@@ -309,6 +324,7 @@ export const buildBoard = (
   round2: string[],
   finalAnswer: string | null,
   record = true,
+  difficulty: GameDifficulty = 'all',
 ): AssembledBoard | null => {
   const bank = loadBank()
   const byTitle = new Map(bank.categories.map((c) => [c.title, c]))
@@ -324,10 +340,15 @@ export const buildBoard = (
   if (!r1 || !r2) return null
 
   const usage = readUsage(bank)
+  const matchingFinals =
+    difficulty === 'all'
+      ? bank.finals
+      : bank.finals.filter((f) => (f.level ?? 'adult') === difficulty)
+  const finalPool = matchingFinals.length > 0 ? matchingFinals : bank.finals
   const final =
     bank.finals.find((f) => f.answer === finalAnswer) ??
-    // No explicit choice: take the least-played final.
-    [...bank.finals].sort(
+    // No explicit choice: take the least-played final in the selected difficulty bucket.
+    [...finalPool].sort(
       (a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0),
     )[0]
   if (!final) return null
@@ -339,18 +360,30 @@ export const buildBoard = (
 
 /**
  * Auto-deal, kept as a shortcut for when the host doesn't want to choose.
- * Categories with fresh game sets first, least-played first, spreading across topics.
+ * Filters by `difficulty` when specified (falling back gracefully if a tier has < 6),
+ * preferring categories with fresh game sets, least-played first, spreading across topics.
  */
-export const assembleBoard = (record = true): AssembledBoard | null => {
+export const assembleBoard = (
+  record = true,
+  difficulty: GameDifficulty = 'all',
+): AssembledBoard | null => {
   const bank = loadBank()
   const usage = readUsage(bank)
-  const tier1 = bank.categories.filter((c) => c.tier === 1)
-  const tier2 = bank.categories.filter((c) => c.tier === 2)
-  if (tier1.length < 6 || tier2.length < 6 || bank.finals.length === 0) return null
+  const allT1 = bank.categories.filter((c) => c.tier === 1)
+  const allT2 = bank.categories.filter((c) => c.tier === 2)
+  if (allT1.length < 6 || allT2.length < 6 || bank.finals.length === 0) return null
 
-  const r1 = draw(tier1, 6, usage)
-  const r2 = draw(tier2, 6, usage)
-  const final = [...bank.finals]
+  const filterLevel = <T extends { level?: CategoryLevel }>(items: T[]) =>
+    difficulty === 'all' ? items : items.filter((item) => (item.level ?? 'adult') === difficulty)
+
+  const matchT1 = filterLevel(allT1)
+  const matchT2 = filterLevel(allT2)
+  const matchFinals = filterLevel(bank.finals)
+
+  const r1 = draw(matchT1.length >= 6 ? matchT1 : allT1, 6, usage)
+  const r2 = draw(matchT2.length >= 6 ? matchT2 : allT2, 6, usage)
+  const finalPool = matchFinals.length > 0 ? matchFinals : bank.finals
+  const final = [...finalPool]
     .sort(() => Math.random() - 0.5)
     .sort((a, b) => (usage.finals[a.answer] ?? 0) - (usage.finals[b.answer] ?? 0))[0]!
 

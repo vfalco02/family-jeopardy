@@ -1,4 +1,4 @@
-import type { CatalogEntry } from './types.js'
+import type { CatalogEntry, GameDifficulty } from './types.js'
 
 /** Format a 1–5 difficulty tier as stars (★–★★★★★). */
 export const starsFor = (difficulty: number): string =>
@@ -57,19 +57,23 @@ export const computeClassicDelta = (
 
 /**
  * Auto-fill open category slots (up to 6) for Round 1 or Round 2, preferring
- * categories with fresh game sets, diverse topics, and avoiding `avoid` titles.
+ * categories matching `difficulty`, with fresh game sets, diverse topics, and
+ * avoiding `avoid` titles.
  */
 export const fillTierCategories = (
   categories: CatalogEntry[],
   tier: 1 | 2,
   current: string[],
   avoid: string[] = [],
+  difficulty: GameDifficulty = 'all',
 ): string[] => {
   const need = 6 - current.length
   if (need <= 0) return current
   const avoidSet = new Set(avoid)
   const rank = (c: CatalogEntry) =>
-    (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays) + (avoidSet.has(c.title) ? 10 : 0)
+    (difficulty !== 'all' && c.level !== difficulty ? 100 : 0) +
+    (c.freshSets > 0 ? (c.plays === 0 ? 0 : 1) : 2 + c.plays) +
+    (avoidSet.has(c.title) ? 10 : 0)
   const pool = categories
     .filter((c) => c.tier === tier && !current.includes(c.title))
     .sort(() => Math.random() - 0.5)

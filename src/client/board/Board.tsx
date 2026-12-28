@@ -262,6 +262,7 @@ export default function Board() {
         players={state.players}
         teamMode={state.teamMode}
         gameMode={state.gameMode}
+        difficulty={state.difficulty}
         onlineMembers={onlineMembers}
         sub="Waiting on the host to pick categories · Press ◀ ▶ to switch Player / Host QR"
       />
@@ -301,6 +302,15 @@ export default function Board() {
           </span>
           {state.gameMode === 'wager' && (
             <span className="mode-banner">🎰 Wager Mode</span>
+          )}
+          {state.difficulty && state.difficulty !== 'all' && (
+            <span className={`diff-banner diff-${state.difficulty}`}>
+              {state.difficulty === 'family'
+                ? '👨‍👩‍👧 Family 10+'
+                : state.difficulty === 'adult'
+                  ? '🍸 Adult 18+'
+                  : '🔥 Extreme'}
+            </span>
           )}
         </div>
         <div className="top-right">
@@ -526,6 +536,7 @@ export default function Board() {
           players={state.players}
           teamMode={state.teamMode}
           gameMode={state.gameMode}
+          difficulty={state.difficulty}
           onlineMembers={onlineMembers}
           sub="Pick a clue or hide QR on host · Press ◀ ▶ to switch Player / Host QR"
         />

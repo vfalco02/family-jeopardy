@@ -113,6 +113,7 @@ describe('shared rules & helpers', () => {
       title: `Cat ${i + 1}`,
       tier: 1,
       topic: `topic-${i % 6}`,
+      level: i < 6 ? 'family' : 'extreme',
       plays: 0,
       freshSets: 2,
       freshClues: 10,
@@ -124,6 +125,12 @@ describe('shared rules & helpers', () => {
     for (const avoided of ['Cat 3', 'Cat 4', 'Cat 5', 'Cat 6']) {
       assert.equal(filled.includes(avoided), false)
     }
+    const familyOnly = fillTierCategories(entries, 1, [], [], 'family')
+    assert.equal(familyOnly.length, 6)
+    assert.ok(familyOnly.every((t) => entries.find((e) => e.title === t)!.level === 'family'))
+    const extremeOnly = fillTierCategories(entries, 1, [], [], 'extreme')
+    assert.equal(extremeOnly.length, 6)
+    assert.ok(extremeOnly.every((t) => entries.find((e) => e.title === t)!.level === 'extreme'))
   })
 
   it('validates ClientMsg payloads with Zod schema', () => {

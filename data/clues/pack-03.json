@@ -1,6 +1,6 @@
 {
   "categories": [
-    { "title": "BUGS & CRAWLIES", "tier": 1, "topic": "nature", "clues": [
+    { "title": "BUGS & CRAWLIES", "tier": 1, "topic": "nature", "level": "family", "clues": [
       {"difficulty":1,"prompt":"These insects live in colonies with a queen and make honey.","answer":"Bees","acceptable":["Bee","Honeybees"]},
       {"difficulty":2,"prompt":"This red beetle with black spots is considered good luck.","answer":"A ladybug","acceptable":["Ladybug","Ladybird"]},
       {"difficulty":3,"prompt":"Spiders have this many legs.","answer":"Eight","acceptable":["8"]},
@@ -12,7 +12,7 @@
       {"difficulty":4,"prompt":"Spending either 13 or 17 years feeding on tree roots underground, the periodical kind of this loud summer insect finally emerges all at once to sing from the treetops.","answer":"A cicada","acceptable":[]},
       {"difficulty":5,"prompt":"Derived from the Greek word for 'cut into'—a nod to insects' segmented bodies—this branch of zoology is the scientific study of insects.","answer":"Entomology","acceptable":[]}
     ]},
-    { "title": "PIRATE SEAS", "tier": 1, "topic": "history", "clues": [
+    { "title": "PIRATE SEAS", "tier": 1, "topic": "history", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Pirates flew this black flag with a skull and crossbones.","answer":"The Jolly Roger","acceptable":["Jolly Roger"]},
       {"difficulty":2,"prompt":"An X on this kind of document marks buried treasure.","answer":"A map","acceptable":["Map","Treasure map"]},
       {"difficulty":3,"prompt":"This pirate captain with a famously dark beard terrorized the Caribbean.","answer":"Blackbeard","acceptable":["Edward Teach"]},
@@ -24,7 +24,7 @@
       {"difficulty":4,"prompt":"Sailing under a government permit called a letter of marque, this kind of \"legal pirate\" was authorized to raid enemy merchant ships during wartime.","answer":"A privateer","acceptable":["Privateer"]},
       {"difficulty":5,"prompt":"Notorious in the 1600s as the \"wickedest city on Earth,\" this bustling Jamaican pirate hub largely slipped underwater during a catastrophic 1692 earthquake.","answer":"Port Royal","acceptable":[]}
     ]},
-    { "title": "AT THE ZOO", "tier": 1, "topic": "animals", "clues": [
+    { "title": "AT THE ZOO", "tier": 1, "topic": "animals", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This grey animal has the largest ears and the longest nose at the zoo.","answer":"An elephant","acceptable":["Elephant"]},
       {"difficulty":2,"prompt":"These pink birds stand on one leg and get their color from what they eat.","answer":"Flamingos","acceptable":["Flamingo"]},
       {"difficulty":3,"prompt":"This great ape from Borneo has long orange hair.","answer":"An orangutan","acceptable":["Orangutan"]},
@@ -41,7 +41,7 @@
       {"difficulty":5,"prompt":"Looking like a cross between a pig and a small elephant, this shy forest browser sports a short, flexible snout it can use like a snorkel while swimming.","answer":"A tapir","acceptable":[]},
       {"difficulty":5,"prompt":"With velvety dark-brown fur and zebra-striped legs, this elusive rainforest dweller from the Democratic Republic of the Congo is the giraffe's only living relative.","answer":"An okapi","acceptable":[]}
     ]},
-    { "title": "SWEET TREATS", "tier": 1, "topic": "food", "clues": [
+    { "title": "SWEET TREATS", "tier": 1, "topic": "food", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This frozen dessert comes in cones, cups and sundaes.","answer":"Ice cream","acceptable":[]},
       {"difficulty":2,"prompt":"You blow out these on top of a birthday cake.","answer":"Candles","acceptable":["Candle"]},
       {"difficulty":3,"prompt":"These small cakes in paper cups wear a swirl of frosting.","answer":"Cupcakes","acceptable":["Cupcake"]},
@@ -53,7 +53,7 @@
       {"difficulty":4,"prompt":"Layered with mascarpone cheese and espresso-soaked ladyfingers, this Italian dessert gets its name from a phrase meaning 'pick me up' or 'cheer me up.'","answer":"Tiramisu","acceptable":[]},
       {"difficulty":5,"prompt":"With a crisp meringue shell, pillowy center, and fresh fruit topping, this airy dessert claimed by both Australia and New Zealand honors a famous Russian ballerina.","answer":"Pavlova","acceptable":[]}
     ]},
-    { "title": "HOGWARTS 101", "tier": 1, "topic": "books", "clues": [
+    { "title": "HOGWARTS 101", "tier": 1, "topic": "books", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This hat sorts new students into their houses.","answer":"The Sorting Hat","acceptable":["Sorting Hat"]},
       {"difficulty":2,"prompt":"Harry's two best friends are Ron Weasley and this clever witch.","answer":"Hermione Granger","acceptable":["Hermione"]},
       {"difficulty":3,"prompt":"Players chase the golden snitch in this airborne sport.","answer":"Quidditch","acceptable":[]},
@@ -70,7 +70,7 @@
       {"difficulty":5,"prompt":"Arriving in a powder-blue carriage pulled by giant winged horses, Madame Maxime leads students from this French wizarding academy to the Triwizard Tournament.","answer":"Beauxbatons","acceptable":["Beauxbatons Academy","Beauxbatons Academy of Magic"]},
       {"difficulty":5,"prompt":"On Dobby's tip in the novels, Harry swallows this slimy aquatic plant to sprout gills and webbed limbs during the Triwizard Tournament's second task.","answer":"Gillyweed","acceptable":[]}
     ]},
-    { "title": "TRANSPORTATION", "tier": 1, "topic": "tech", "clues": [
+    { "title": "TRANSPORTATION", "tier": 1, "topic": "tech", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This two-wheeled vehicle is powered by pedaling.","answer":"A bicycle","acceptable":["Bicycle","Bike"]},
       {"difficulty":2,"prompt":"Trains run along these parallel metal lines.","answer":"Tracks","acceptable":["Rails","Train tracks"]},
       {"difficulty":3,"prompt":"This vehicle takes off straight up using spinning blades on top.","answer":"A helicopter","acceptable":["Helicopter"]},
@@ -82,7 +82,7 @@
       {"difficulty":4,"prompt":"Riding on a cushion of pressurized air trapped inside a flexible rubber skirt, this amphibious vehicle skims smoothly over water, ice, mud, or flat land.","answer":"A hovercraft","acceptable":["hovercraft"]},
       {"difficulty":5,"prompt":"Short for 'magnetic levitation,' this ultra-fast passenger train glides without wheels touching a rail—letting Shanghai's airport line top 260 miles per hour.","answer":"A maglev","acceptable":["maglev","maglev train","magnetic levitation train"]}
     ]},
-    { "title": "PLANT LIFE", "tier": 1, "topic": "science", "clues": [
+    { "title": "PLANT LIFE", "tier": 1, "topic": "science", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This part of a plant grows underground and drinks up water.","answer":"The roots","acceptable":["Roots","Root"]},
       {"difficulty":2,"prompt":"Rings inside a tree trunk tell you this about the tree.","answer":"Its age","acceptable":["Age","How old it is"]},
       {"difficulty":3,"prompt":"Bees move this yellow powder between flowers so plants can make seeds.","answer":"Pollen","acceptable":[]},
@@ -94,7 +94,7 @@
       {"difficulty":4,"prompt":"Orchard growers join a branch cutting from a prized apple tree onto the rooted trunk of another tree in this clever horticultural technique.","answer":"Grafting","acceptable":[]},
       {"difficulty":5,"prompt":"Twisted high in California's White Mountains, Methuselah—more than 4,800 years old—is one of these ancient evergreens, among the longest-lived non-clonal organisms on Earth.","answer":"A bristlecone pine","acceptable":["Bristlecone pine","Great Basin bristlecone pine"]}
     ]},
-    { "title": "PIXAR PICTURES", "tier": 1, "topic": "screen", "clues": [
+    { "title": "PIXAR PICTURES", "tier": 1, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Woody and Buzz Lightyear star in this Pixar series.","answer":"Toy Story","acceptable":[]},
       {"difficulty":2,"prompt":"A clownfish father searches the ocean for his son in this film.","answer":"Finding Nemo","acceptable":["Nemo"]},
       {"difficulty":3,"prompt":"In this film an old man flies his house away using thousands of balloons.","answer":"Up","acceptable":[]},
@@ -106,7 +106,7 @@
       {"difficulty":4,"prompt":"Rebellious Scottish princess and archer Merida accidentally transforms her mother, Queen Elinor, into a bear with a witch's spell in this 2012 Pixar adventure.","answer":"Brave","acceptable":[]},
       {"difficulty":5,"prompt":"After falling down a New York manhole right before his dream jazz gig, middle-school band teacher Joe Gardner fights to reunite his spirit with his body in this 2020 Oscar winner.","answer":"Soul","acceptable":[]}
     ]},
-    { "title": "MARVEL DEEP CUTS", "tier": 2, "topic": "comics", "clues": [
+    { "title": "MARVEL DEEP CUTS", "tier": 2, "topic": "comics", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Bruce Banner turns into this green giant when he gets angry.","answer":"The Hulk","acceptable":["Hulk"]},
       {"difficulty":2,"prompt":"This master archer never misses and goes by a bird's name.","answer":"Hawkeye","acceptable":["Clint Barton"]},
       {"difficulty":3,"prompt":"Doctor Strange guards the Time Stone inside this amulet.","answer":"The Eye of Agamotto","acceptable":["Eye of Agamotto"]},
@@ -118,7 +118,7 @@
       {"difficulty":4,"prompt":"In Marvel Comics and the Disney+ series 'What If...?', this bald, ancient cosmic being observes alternate realities while sworn never to interfere.","answer":"The Watcher","acceptable":["Uatu","Uatu the Watcher"]},
       {"difficulty":5,"prompt":"Introduced in 'Giant-Size X-Men' No. 1 in 1975 as a sentient island that traps the original team, this living landmass was reborn in 2019 as a sovereign mutant nation.","answer":"Krakoa","acceptable":[]}
     ]},
-    { "title": "PRESIDENTS & LEADERS", "tier": 2, "topic": "history", "clues": [
+    { "title": "PRESIDENTS & LEADERS", "tier": 2, "topic": "history", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"This civil rights leader gave the 'I Have a Dream' speech in 1963.","answer":"Martin Luther King Jr.","acceptable":["MLK","Martin Luther King"]},
       {"difficulty":2,"prompt":"This South African leader spent 27 years in prison and then became president.","answer":"Nelson Mandela","acceptable":["Mandela"]},
       {"difficulty":3,"prompt":"This British prime minister led the country through the Second World War.","answer":"Winston Churchill","acceptable":["Churchill"]},
@@ -130,7 +130,7 @@
       {"difficulty":4,"prompt":"Known as \"El Libertador,\" this Caracas-born general led independence campaigns across northern South America that helped free Colombia, Venezuela, Ecuador, and Peru.","answer":"Simón Bolívar","acceptable":["Simon Bolivar","Bolivar"]},
       {"difficulty":5,"prompt":"After the Ottoman Empire collapsed, this military leader founded the modern Republic of Turkey in 1923 and introduced sweeping reforms that replaced Arabic script with a Latin-based alphabet.","answer":"Mustafa Kemal Atatürk","acceptable":["Ataturk","Atatürk","Mustafa Kemal","Mustafa Kemal Ataturk"]}
     ]},
-    { "title": "CHEMISTRY SET", "tier": 2, "topic": "science", "clues": [
+    { "title": "CHEMISTRY SET", "tier": 2, "topic": "science", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Two hydrogen atoms and one oxygen atom make this everyday molecule.","answer":"Water","acceptable":["H2O"]},
       {"difficulty":2,"prompt":"This chart arranges all the known elements by atomic number.","answer":"The periodic table","acceptable":["Periodic table"]},
       {"difficulty":3,"prompt":"Vinegar and lemon juice are examples of these sour substances.","answer":"Acids","acceptable":["Acid"]},
@@ -147,7 +147,7 @@
       {"difficulty":5,"prompt":"Often called the father of modern chemistry, this 18th-century French scientist named oxygen and hydrogen and proved mass is conserved in chemical reactions.","answer":"Antoine Lavoisier","acceptable":["Lavoisier"]},
       {"difficulty":5,"prompt":"Named for a French chemist, this principle predicts that if you disturb a reaction at equilibrium—by altering pressure, heat, or concentration—it shifts to counteract the change.","answer":"Le Chatelier's principle","acceptable":["Le Chatelier principle"]}
     ]},
-    { "title": "GREEK MYTHOLOGY", "tier": 2, "topic": "myth", "clues": [
+    { "title": "GREEK MYTHOLOGY", "tier": 2, "topic": "myth", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"This god of the sea carries a three-pronged trident.","answer":"Poseidon","acceptable":[]},
       {"difficulty":2,"prompt":"He flew too close to the Sun on wings of wax and feathers.","answer":"Icarus","acceptable":[]},
       {"difficulty":3,"prompt":"This goddess of wisdom sprang fully armored from the head of Zeus.","answer":"Athena","acceptable":[]},
@@ -164,7 +164,7 @@
       {"difficulty":5,"prompt":"Abandoned on a mountainside as a baby and nursed by a she-bear, this swift Greek huntress only agreed to marry after Hippomenes outran her using three golden apples.","answer":"Atalanta","acceptable":[]},
       {"difficulty":5,"prompt":"This blind prophet of Thebes warned kings across generations and famously kept his clear foresight even among the shades when Odysseus consulted him in the underworld.","answer":"Tiresias","acceptable":["Teiresias"]}
     ]},
-    { "title": "ASIA ON THE MAP", "tier": 2, "topic": "geography", "clues": [
+    { "title": "ASIA ON THE MAP", "tier": 2, "topic": "geography", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"This is the most populous country in the world and its capital is Beijing.","answer":"China","acceptable":[]},
       {"difficulty":2,"prompt":"This Southeast Asian country is home to Angkor Wat.","answer":"Cambodia","acceptable":[]},
       {"difficulty":3,"prompt":"The Gobi Desert stretches across northern China and this landlocked country.","answer":"Mongolia","acceptable":[]},
@@ -176,7 +176,7 @@
       {"difficulty":4,"prompt":"Asia's largest island — and the third-largest on Earth — is divided politically among three nations: Indonesia, Malaysia, and Brunei.","answer":"Borneo","acceptable":[]},
       {"difficulty":5,"prompt":"Occupying the eastern half of an island north of Australia, this nation became Asia's youngest sovereign country in 2002.","answer":"Timor-Leste","acceptable":["East Timor"]}
     ]},
-    { "title": "WORD ORIGINS", "tier": 2, "topic": "language", "clues": [
+    { "title": "WORD ORIGINS", "tier": 2, "topic": "language", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"This word for a big lizard comes from Greek words meaning 'terrible lizard'.","answer":"Dinosaur","acceptable":[]},
       {"difficulty":2,"prompt":"'Sandwich' is named after an English earl who held this title and wanted to eat while playing cards.","answer":"The Earl of Sandwich","acceptable":["Earl of Sandwich","An earl"]},
       {"difficulty":3,"prompt":"The word 'robot' entered English from a 1920s play written in this language.","answer":"Czech","acceptable":[]},
@@ -193,7 +193,7 @@
       {"difficulty":5,"prompt":"This term for a dark cut-paper profile portrait recalls a penny-pinching 1759 French finance minister whose surname became slang for anything done on the cheap.","answer":"Silhouette","acceptable":["A silhouette"]},
       {"difficulty":5,"prompt":"Later overshadowed by hypnosis, this spellbinding verb derives from the surname of the German doctor who promoted 'animal magnetism' in 18th-century Paris.","answer":"Mesmerize","acceptable":["Mesmerise","To mesmerize"]}
     ]},
-    { "title": "GAME WORLDS", "tier": 2, "topic": "games", "clues": [
+    { "title": "GAME WORLDS", "tier": 2, "topic": "games", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Players race karts and throw shells in this Nintendo series.","answer":"Mario Kart","acceptable":[]},
       {"difficulty":2,"prompt":"This blue hedgehog runs at supersonic speed for Sega.","answer":"Sonic","acceptable":["Sonic the Hedgehog"]},
       {"difficulty":3,"prompt":"In this farming game you inherit your grandfather's run-down plot in Stardew Valley.","answer":"Stardew Valley","acceptable":["Stardew"]},
@@ -205,7 +205,7 @@
       {"difficulty":4,"prompt":"Containing provinces like Skyrim, Morrowind, and Cyrodiil, this sprawling continent is the main setting of Bethesda's 'Elder Scrolls' series.","answer":"Tamriel","acceptable":[]},
       {"difficulty":5,"prompt":"Ringed by eight massive Mako reactors, this circular, two-tiered industrial metropolis is the iconic opening city of 'Final Fantasy VII'.","answer":"Midgar","acceptable":[]}
     ]},
-    { "title": "THE SPORTING LIFE", "tier": 2, "topic": "sports", "clues": [
+    { "title": "THE SPORTING LIFE", "tier": 2, "topic": "sports", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This sport is played on ice with sticks and a puck.","answer":"Hockey","acceptable":["Ice hockey"]},
       {"difficulty":2,"prompt":"A score of zero in tennis goes by this word.","answer":"Love","acceptable":[]},
       {"difficulty":3,"prompt":"In American football, crossing into the end zone is worth this many points.","answer":"Six","acceptable":["6"]},
@@ -224,11 +224,11 @@
     ]}
   ],
   "finals": [
-    {"category":"TALL BUILDINGS","prompt":"Rising over half a mile in Dubai, it has been the tallest building in the world since 2010.","answer":"The Burj Khalifa","acceptable":["Burj Khalifa"]},
-    {"category":"THE ANIMAL WORLD","prompt":"This African animal is the tallest in the world and has the same number of neck bones as a human.","answer":"The giraffe","acceptable":["Giraffe"]},
-    {"category":"EXPLORERS","prompt":"Sponsored by Spain in 1492, he reached the Caribbean while looking for a westward route to Asia.","answer":"Christopher Columbus","acceptable":["Columbus"]},
-    {"category":"ISLANDS","prompt":"The largest island on Earth, it is mostly covered in ice and is governed by Denmark.","answer":"Greenland","acceptable":[]},
-    {"category":"MUSIC HISTORY","prompt":"This Austrian child prodigy wrote his first symphony at eight and 'The Magic Flute' before dying at 35.","answer":"Mozart","acceptable":["Wolfgang Amadeus Mozart"]},
-    {"category":"INVENTIVE MINDS","prompt":"This American founding father flew a kite in a thunderstorm and invented the lightning rod.","answer":"Benjamin Franklin","acceptable":["Ben Franklin","Franklin"]}
+    {"category":"TALL BUILDINGS","level":"adult","prompt":"Rising over half a mile in Dubai, it has been the tallest building in the world since 2010.","answer":"The Burj Khalifa","acceptable":["Burj Khalifa"]},
+    {"category":"THE ANIMAL WORLD","level":"family","prompt":"This African animal is the tallest in the world and has the same number of neck bones as a human.","answer":"The giraffe","acceptable":["Giraffe"]},
+    {"category":"EXPLORERS","level":"family","prompt":"Sponsored by Spain in 1492, he reached the Caribbean while looking for a westward route to Asia.","answer":"Christopher Columbus","acceptable":["Columbus"]},
+    {"category":"ISLANDS","level":"family","prompt":"The largest island on Earth, it is mostly covered in ice and is governed by Denmark.","answer":"Greenland","acceptable":[]},
+    {"category":"MUSIC HISTORY","level":"adult","prompt":"This Austrian child prodigy wrote his first symphony at eight and 'The Magic Flute' before dying at 35.","answer":"Mozart","acceptable":["Wolfgang Amadeus Mozart"]},
+    {"category":"INVENTIVE MINDS","level":"family","prompt":"This American founding father flew a kite in a thunderstorm and invented the lightning rod.","answer":"Benjamin Franklin","acceptable":["Ben Franklin","Franklin"]}
   ]
 }

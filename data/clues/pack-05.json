@@ -1,154 +1,1040 @@
 {
   "categories": [
-    { "title": "OUTER SPACE FACTS", "tier": 1, "topic": "space", "clues": [
-      {"difficulty":1,"prompt":"Famous for its wide rings of ice and rock, this gas giant is the sixth planet from the Sun.","answer":"Saturn","acceptable":[]},
-      {"difficulty":2,"prompt":"The largest planet in our solar system, it is home to the swirling Great Red Spot.","answer":"Jupiter","acceptable":[]},
-      {"difficulty":3,"prompt":"This tiny cratered world is the closest planet to the Sun.","answer":"Mercury","acceptable":[]},
-      {"difficulty":4,"prompt":"This icy visitor grows a glowing tail whenever its orbit swings close to the Sun.","answer":"A comet","acceptable":["Comet"]},
-      {"difficulty":5,"prompt":"Once called the ninth planet, this icy dwarf world orbits out in the Kuiper Belt.","answer":"Pluto","acceptable":[]},
-      {"difficulty":1,"prompt":"Sitting roughly 93 million miles from Earth, this blazing yellow dwarf star holds more than 99 percent of our solar system's mass.","answer":"The Sun","acceptable":["Sun"]},
-      {"difficulty":2,"prompt":"Whipped by supersonic winds above 1,200 miles per hour, this deep-blue ice giant is the farthest recognized planet from the Sun.","answer":"Neptune","acceptable":[]},
-      {"difficulty":3,"prompt":"Made up of seven bright stars inside the constellation Ursa Major, this familiar ladle-shaped pattern helps skywatchers point toward the North Star.","answer":"The Big Dipper","acceptable":["Big Dipper"]},
-      {"difficulty":4,"prompt":"Standing roughly two and a half times taller than Mount Everest, this colossal Martian landmark is the largest volcano in the solar system.","answer":"Olympus Mons","acceptable":[]},
-      {"difficulty":5,"prompt":"Covered in a smooth, crack-lined shell of ice, this moon of Jupiter likely hides a vast liquid saltwater ocean beneath its frozen crust.","answer":"Europa","acceptable":[]}
-    ]},
-    { "title": "WORLD CUISINE", "tier": 1, "topic": "food", "clues": [
-      {"difficulty":1,"prompt":"Folded tortillas filled with seasoned meat, cheese, and salsa are this Mexican favorite.","answer":"Tacos","acceptable":["A taco","Taco"]},
-      {"difficulty":2,"prompt":"Long, thin Italian noodles often topped with marinara sauce and meatballs go by this name.","answer":"Spaghetti","acceptable":[]},
-      {"difficulty":3,"prompt":"Steamed or pan-fried pockets of dough stuffed with meat or vegetables are known as these.","answer":"Dumplings","acceptable":["A dumpling","Dumpling","Potstickers"]},
-      {"difficulty":4,"prompt":"This Japanese noodle soup is served in a rich savory broth with scallions and a soft-boiled egg.","answer":"Ramen","acceptable":[]},
-      {"difficulty":5,"prompt":"This Spanish rice dish is cooked in a wide shallow pan with saffron, vegetables, and seafood or chicken.","answer":"Paella","acceptable":[]},
-      {"difficulty":1,"prompt":"Unlike their folded cousin the taco, these hearty Mexican wraps roll rice, beans, and meat completely inside a large flour tortilla.","answer":"Burritos","acceptable":[]},
-      {"difficulty":2,"prompt":"Tossed in a hot wok with rice noodles, egg, bean sprouts, tamarind sauce, and crushed peanuts, this tangy stir-fry is Thailand's signature street dish.","answer":"Pad Thai","acceptable":[]},
-      {"difficulty":3,"prompt":"Served in a sizzling stone bowl, this colorful Korean dish's name literally means 'mixed rice,' stirring veggies, gochujang, beef, and an egg together at the table.","answer":"Bibimbap","acceptable":[]},
-      {"difficulty":4,"prompt":"A national pride of Peru, this zesty coastal dish 'cooks' fresh raw fish without heat by marinating it in bright, acidic citrus juice.","answer":"Ceviche","acceptable":["cebiche","seviche"]},
-      {"difficulty":5,"prompt":"This slow-simmered Moroccan stew of spiced meat, dried fruit, and olives shares its name with the tall conical earthenware pot it cooks in.","answer":"Tagine","acceptable":["tajine"]}
-    ]},
-    { "title": "WINTER WONDERLAND", "tier": 1, "topic": "nature", "clues": [
-      {"difficulty":1,"prompt":"This huge white Arctic bear has black skin under its fur to soak up warmth.","answer":"A polar bear","acceptable":["Polar bear"]},
-      {"difficulty":2,"prompt":"Every one of these falling ice crystals forms with six sides and a unique pattern.","answer":"A snowflake","acceptable":["Snowflake"]},
-      {"difficulty":3,"prompt":"This slow-moving river of compacted snow and ice carves deep valleys over centuries.","answer":"A glacier","acceptable":["Glacier"]},
-      {"difficulty":4,"prompt":"Glowing curtains of green and purple light dancing across polar night skies are called this.","answer":"The Northern Lights","acceptable":["Northern Lights","Aurora borealis","Aurora"]},
-      {"difficulty":5,"prompt":"Bears, groundhogs, and hedgehogs survive freezing winters by entering this deep energy-saving sleep.","answer":"Hibernation","acceptable":[]},
-      {"difficulty":1,"prompt":"When melting snow drips off a sunny roof edge and refreezes in chilly air, it builds one of these pointy hanging spears of ice.","answer":"An icicle","acceptable":["Icicle"]},
-      {"difficulty":2,"prompt":"This small northern canine typically trades its brown summer coat for snowy white fur in winter, and its stubby ears help hold in body heat.","answer":"An arctic fox","acceptable":["Arctic fox"]},
-      {"difficulty":3,"prompt":"In the United States, the National Weather Service reserves this fierce storm name for falling or blowing snow with winds of at least 35 mph and visibility under a quarter mile lasting three hours or more.","answer":"A blizzard","acceptable":["Blizzard"]},
-      {"difficulty":4,"prompt":"Beneath vast stretches of Alaska, Canada, and Siberia lies this layer of soil, rock, and sediment that stays at or below freezing for at least two consecutive years.","answer":"Permafrost","acceptable":[]},
-      {"difficulty":5,"prompt":"Water vapor can skip the liquid phase on freezing nights, turning straight into feathery white crystals known as this frost, from an Old English word meaning 'gray' or 'aged.'","answer":"Hoarfrost","acceptable":["Hoar frost"]}
-    ]},
-    { "title": "ANIMATED HITS", "tier": 1, "topic": "screen", "clues": [
-      {"difficulty":1,"prompt":"This grumpy green ogre just wants to be left alone in his swamp with Donkey.","answer":"Shrek","acceptable":[]},
-      {"difficulty":2,"prompt":"Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.","answer":"The Minions","acceptable":["Minions","Minion"]},
-      {"difficulty":3,"prompt":"A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.","answer":"How to Train Your Dragon","acceptable":[]},
-      {"difficulty":4,"prompt":"Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.","answer":"Zootopia","acceptable":[]},
-      {"difficulty":5,"prompt":"In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.","answer":"Spider-Man: Into the Spider-Verse","acceptable":["Into the Spider-Verse","Spider-Verse"]},
-      {"difficulty":1,"prompt":"Ariel trades her voice to sea witch Ursula for a pair of human legs—with help from crab Sebastian and fish Flounder—in this 1989 Disney Renaissance classic.","answer":"The Little Mermaid","acceptable":["Little Mermaid"]},
-      {"difficulty":2,"prompt":"Grumpy woolly mammoth Manny, clumsy sloth Sid, and saber-toothed tiger Diego team up to return a lost human baby in this 2002 Blue Sky Studios smash.","answer":"Ice Age","acceptable":[]},
-      {"difficulty":3,"prompt":"Robotics prodigy Hiro Hamada teams up with Baymax, a gentle inflatable healthcare companion built by his late brother, in the futuristic city of San Fransokyo.","answer":"Big Hero 6","acceptable":["Big Hero Six"]},
-      {"difficulty":4,"prompt":"Voiced by Will Ferrell, a giant blue-headed supervillain finally defeats his rival Metro Man—then grows bored and creates a new hero to fight—in this 2010 DreamWorks comedy.","answer":"Megamind","acceptable":[]},
-      {"difficulty":5,"prompt":"Still the highest-grossing stop-motion animated film ever made, this 2000 Aardman comedy follows spirited hen Ginger and fast-talking rooster Rocky hatching a daring escape from Mrs. Tweedy's farm.","answer":"Chicken Run","acceptable":[]}
-    ]},
-    { "title": "BODY SHOP", "tier": 1, "topic": "science", "clues": [
-      {"difficulty":1,"prompt":"This fist-sized muscular organ pumps blood around your entire body day and night.","answer":"The heart","acceptable":["Heart"]},
-      {"difficulty":2,"prompt":"This pair of spongy organs in your chest fills with air every time you breathe.","answer":"The lungs","acceptable":["Lungs","Lung"]},
-      {"difficulty":3,"prompt":"Tiny sensors on your tongue let you detect sweet, salty, sour, and bitter flavors.","answer":"Taste buds","acceptable":["Taste bud"]},
-      {"difficulty":4,"prompt":"This strong cord at the back of your ankle is named after a legendary Greek warrior.","answer":"The Achilles tendon","acceptable":["Achilles tendon","Achilles"]},
-      {"difficulty":5,"prompt":"This hard, shiny white outer layer covering your teeth is the strongest substance in your body.","answer":"Enamel","acceptable":["Tooth enamel"]},
-      {"difficulty":1,"prompt":"This hard bony helmet surrounding your head is actually built from more than 20 separate bones fused together to shield your brain.","answer":"The skull","acceptable":["Skull"]},
-      {"difficulty":2,"prompt":"This stretchy J-shaped pouch churns food with strong acid and enzymes, while a slick coat of mucus keeps it from digesting itself.","answer":"The stomach","acceptable":["Stomach"]},
-      {"difficulty":3,"prompt":"Running from your hip down to your knee, this thigh bone is the longest and strongest bone in the human body.","answer":"The femur","acceptable":["Femur","Thigh bone","Thighbone"]},
-      {"difficulty":4,"prompt":"This clear dome-shaped window covers the front of your eye and bends incoming light to help focus what you see.","answer":"The cornea","acceptable":["Cornea"]},
-      {"difficulty":5,"prompt":"No larger than a grain of rice, this tiny middle-ear bone shaped like a horseback rider's footrest is the smallest bone in the human body.","answer":"The stapes","acceptable":["Stapes","The stirrup","Stirrup"]}
-    ]},
-    { "title": "STORYBOOK HEROES", "tier": 1, "topic": "books", "clues": [
-      {"difficulty":1,"prompt":"This honey-loving bear lives in the Hundred Acre Wood with Piglet and Tigger.","answer":"Winnie-the-Pooh","acceptable":["Winnie the Pooh","Pooh"]},
-      {"difficulty":2,"prompt":"This boy who refuses to grow up flies to Neverland alongside Tinker Bell.","answer":"Peter Pan","acceptable":[]},
-      {"difficulty":3,"prompt":"Roald Dahl created this brilliant young bookworm who discovers she can move objects with her mind.","answer":"Matilda","acceptable":[]},
-      {"difficulty":4,"prompt":"Four siblings step through an old wardrobe into a snowy magical kingdom in this C.S. Lewis series.","answer":"The Chronicles of Narnia","acceptable":["Narnia","The Lion, the Witch and the Wardrobe"]},
-      {"difficulty":5,"prompt":"This sharp Victorian detective lives at 221B Baker Street with his partner Dr. Watson.","answer":"Sherlock Holmes","acceptable":["Holmes"]},
-      {"difficulty":1,"prompt":"Brought to the big city by the Man with the Yellow Hat, this famously mischievous, tailless little monkey can't resist peeking into everything.","answer":"Curious George","acceptable":[]},
-      {"difficulty":2,"prompt":"Disobeying his mother's strict warning, this blue-jacketed bunny slips into Mr. McGregor's garden to nibble lettuces, French beans, and radishes in Beatrix Potter's 1902 classic.","answer":"Peter Rabbit","acceptable":[]},
-      {"difficulty":3,"prompt":"Astrid Lindgren created this freckled girl in mismatched stockings who is strong enough to lift a horse and shares Villa Villekulla with her monkey, Mr. Nilsson.","answer":"Pippi Longstocking","acceptable":["Pippi"]},
-      {"difficulty":4,"prompt":"Sent to Green Gables by mistake when Matthew and Marilla Cuthbert asked for a farm boy, this imaginative redhead wins over Avonlea on Prince Edward Island.","answer":"Anne Shirley","acceptable":["Anne of Green Gables","Anne"]},
-      {"difficulty":5,"prompt":"Eleven-year-old Harriet M. Welsch fills secret composition notebooks with blunt observations of her Manhattan classmates in this classic 1964 Louise Fitzhugh novel.","answer":"Harriet the Spy","acceptable":[]}
-    ]},
-    { "title": "DC COMICS WORLD", "tier": 2, "topic": "comics", "clues": [
-      {"difficulty":1,"prompt":"This Scarlet Speedster taps into the Speed Force to outrun lightning.","answer":"The Flash","acceptable":["Flash","Barry Allen"]},
-      {"difficulty":2,"prompt":"With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.","answer":"The Joker","acceptable":["Joker"]},
-      {"difficulty":3,"prompt":"This Atlantean hero commands sea creatures and wields a golden trident.","answer":"Aquaman","acceptable":["Arthur Curry"]},
-      {"difficulty":4,"prompt":"Glowing green fragments of Superman's destroyed home planet drain his powers.","answer":"Kryptonite","acceptable":[]},
-      {"difficulty":5,"prompt":"Members of this intergalactic police force create solid emerald constructs using willpower rings.","answer":"The Green Lantern Corps","acceptable":["Green Lantern","Green Lanterns"]},
-      {"difficulty":1,"prompt":"Bald billionaire genius and head of LexCorp, this scheming industrialist has spent decades as Superman's greatest earthly rival.","answer":"Lex Luthor","acceptable":[]},
-      {"difficulty":2,"prompt":"Once a psychiatrist at Arkham Asylum, this mallet-swinging DC antihero fell for the Joker before striking out on her own.","answer":"Harley Quinn","acceptable":["Harleen Quinzel"]},
-      {"difficulty":3,"prompt":"Shrouded by magic and hidden from the modern world, this mythic island nation is home to the Amazons and Wonder Woman.","answer":"Themyscira","acceptable":["Paradise Island"]},
-      {"difficulty":4,"prompt":"Ruling the fiery industrial world of Apokolips, this stone-skinned DC tyrant hunts the Anti-Life Equation and fires zigzagging Omega Beams.","answer":"Darkseid","acceptable":["Uxas"]},
-      {"difficulty":5,"prompt":"Debuting in 1960's 'The Brave and the Bold' No. 28 against the original Justice League, this giant mind-controlling alien starfish spawns smaller copies that latch onto faces.","answer":"Starro","acceptable":["Starro the Conqueror"]}
-    ]},
-    { "title": "SOUTH AMERICA", "tier": 2, "topic": "geography", "clues": [
-      {"difficulty":1,"prompt":"Famous for Carnival in Rio de Janeiro, this is the largest country in South America.","answer":"Brazil","acceptable":[]},
-      {"difficulty":2,"prompt":"Stretching more than 2,600 miles down the western coast, this long narrow country borders the Pacific.","answer":"Chile","acceptable":[]},
-      {"difficulty":3,"prompt":"This country takes its name from the imaginary line around Earth's middle that runs right through it.","answer":"Ecuador","acceptable":[]},
-      {"difficulty":4,"prompt":"This large coastal capital of Peru shares its name with a pale green bean.","answer":"Lima","acceptable":[]},
-      {"difficulty":5,"prompt":"Stretching across northern Chile, this plateau is the driest non-polar desert on Earth.","answer":"The Atacama Desert","acceptable":["Atacama","Atacama Desert"]},
-      {"difficulty":1,"prompt":"The ancient Inca citadel of Machu Picchu sits high in the mountains of this South American nation.","answer":"Peru","acceptable":[]},
-      {"difficulty":2,"prompt":"Named for Christopher Columbus, this South American country is the only one with coastlines on both the Pacific Ocean and the Caribbean Sea.","answer":"Colombia","acceptable":[]},
-      {"difficulty":3,"prompt":"Tucked between Brazil and Argentina on the Río de la Plata, this small nation hosted and won the very first FIFA World Cup in 1930.","answer":"Uruguay","acceptable":[]},
-      {"difficulty":4,"prompt":"Straddling the border of Peru and Bolivia at over 12,500 feet above sea level, this is the world's highest navigable lake for large vessels.","answer":"Lake Titicaca","acceptable":["Titicaca"]},
-      {"difficulty":5,"prompt":"Formerly known as Dutch Guiana, this small nation on South America's northern coast is the only sovereign country outside Europe where Dutch is the official language.","answer":"Suriname","acceptable":[]}
-    ]},
-    { "title": "HOW STUFF WORKS", "tier": 2, "topic": "tech", "clues": [
-      {"difficulty":1,"prompt":"This kitchen appliance heats food quickly by vibrating water molecules with invisible waves.","answer":"A microwave","acceptable":["Microwave","Microwave oven"]},
-      {"difficulty":2,"prompt":"Satellites orbiting Earth pinpoint your phone's location on a map using this three-letter system.","answer":"GPS","acceptable":["Global Positioning System"]},
-      {"difficulty":3,"prompt":"Panels mounted on rooftops turn sunlight directly into electricity using silicon cells called these.","answer":"Solar panels","acceptable":["Solar cells","Photovoltaic cells","Solar panel"]},
-      {"difficulty":4,"prompt":"Ships and submarines bounce sound pulses through water to map the ocean floor using this technology.","answer":"Sonar","acceptable":[]},
-      {"difficulty":5,"prompt":"Named after a 10th-century Danish king, this short-range wireless tech connects headphones to phones.","answer":"Bluetooth","acceptable":[]},
-      {"difficulty":1,"prompt":"This wall-mounted climate gadget senses your room's temperature—traditionally with a coiled bimetallic strip—and clicks the heater or air conditioner on and off.","answer":"A thermostat","acceptable":["thermostat"]},
-      {"difficulty":2,"prompt":"Built-in microphones sample steady engine rumbles and play back an upside-down sound wave to cancel them out in these travel-friendly gadgets.","answer":"Noise-canceling headphones","acceptable":["noise cancelling headphones","active noise cancellation","ANC headphones"]},
-      {"difficulty":3,"prompt":"Undersea internet cables beam pulses of laser light across oceans by trapping them inside hair-thin glass strands through total internal reflection, a technology called this.","answer":"Fiber optics","acceptable":["fiber optic cables","optical fiber","optical fibers","fibre optics"]},
-      {"difficulty":4,"prompt":"Instead of using a glowing heating coil, this magnet-powered kitchen range sends an alternating magnetic field into iron or steel pans so the cookware heats itself via eddy currents.","answer":"An induction stove","acceptable":["induction stove","induction cooktop","induction range","induction cooking","induction"]},
-      {"difficulty":5,"prompt":"Named for a 19th-century British physicist, this conductive shell or wire mesh redistributes electric charges on its exterior to block fields—the principle behind MRI-room shielding and RFID-blocking sleeves.","answer":"A Faraday cage","acceptable":["Faraday cage","Faraday shield"]}
-    ]},
-    { "title": "POP MUSIC ICONS", "tier": 2, "topic": "music", "clues": [
-      {"difficulty":1,"prompt":"Fans known as Swifties packed stadiums worldwide for her record-breaking Eras Tour.","answer":"Taylor Swift","acceptable":["Swift"]},
-      {"difficulty":2,"prompt":"Known as the King of Pop, he popularized the moonwalk and released 'Thriller'.","answer":"Michael Jackson","acceptable":["Jackson"]},
-      {"difficulty":3,"prompt":"Known as the King of Rock and Roll, he made Graceland famous and recorded 'Jailhouse Rock'.","answer":"Elvis Presley","acceptable":["Elvis"]},
-      {"difficulty":4,"prompt":"This superstar singer from Houston rose to fame in Destiny's Child before releasing 'Lemonade'.","answer":"Beyoncé","acceptable":["Beyonce"]},
-      {"difficulty":5,"prompt":"This Swedish quartet won Eurovision in 1974 and recorded 'Dancing Queen' and 'Mamma Mia'.","answer":"ABBA","acceptable":[]},
-      {"difficulty":1,"prompt":"After dominating radio with 'Umbrella' and 'Diamonds,' this Barbadian superstar headlined the 2023 Super Bowl Halftime Show and built the Fenty Beauty empire.","answer":"Rihanna","acceptable":[]},
-      {"difficulty":2,"prompt":"Showcasing a four-octave range and a half-mic-stand strut on 'Bohemian Rhapsody,' this Zanzibar-born Queen frontman famously stole the show at Live Aid in 1985.","answer":"Freddie Mercury","acceptable":[]},
-      {"difficulty":3,"prompt":"Credited with playing 27 instruments on his 1978 debut 'For You,' this fiercely prolific Minneapolis visionary later won an Oscar for 'Purple Rain.'","answer":"Prince","acceptable":[]},
-      {"difficulty":4,"prompt":"Partnering with producer Timbaland on futuristic tracks like 'Work It' and 'Get Ur Freak On,' this Virginia trailblazer became the first female rapper inducted into the Rock and Roll Hall of Fame in 2023.","answer":"Missy Elliott","acceptable":[]},
-      {"difficulty":5,"prompt":"After fronting Iceland's alt-rock band The Sugarcubes, this avant-garde art-pop visionary wore a famous swan dress to the 2001 Oscars and starred in 'Dancer in the Dark.'","answer":"Björk","acceptable":["Bjork"]}
-    ]},
-    { "title": "WORLD HISTORY", "tier": 2, "topic": "history", "clues": [
-      {"difficulty":1,"prompt":"In 1789 citizens of Paris stormed this fortress-prison, igniting the French Revolution.","answer":"The Bastille","acceptable":["Bastille"]},
-      {"difficulty":2,"prompt":"This Venetian merchant traveled to Asia in the 1200s and wrote a famous account of Kublai Khan's court.","answer":"Marco Polo","acceptable":[]},
-      {"difficulty":3,"prompt":"This cultural rebirth began in Italy in the 1300s and produced Leonardo da Vinci and Michelangelo.","answer":"The Renaissance","acceptable":["Renaissance"]},
-      {"difficulty":4,"prompt":"Signed in England in 1215, this historic charter placed legal limits on a king's power.","answer":"The Magna Carta","acceptable":["Magna Carta"]},
-      {"difficulty":5,"prompt":"In 1519 Ferdinand Magellan launched the first expedition to do this all the way around Earth.","answer":"Circumnavigate","acceptable":["Sail around the world","Circumnavigate the globe","Circumnavigation"]},
-      {"difficulty":1,"prompt":"A teenage peasant girl from northeastern France, she rallied royal troops in 1429 to lift the siege of Orléans during the Hundred Years' War.","answer":"Joan of Arc","acceptable":["Saint Joan of Arc","St. Joan of Arc"]},
-      {"difficulty":2,"prompt":"Ignited by the 1957 launch of Sputnik, this tense Cold War contest between the U.S. and Soviet Union reached a triumphant climax with the 1969 Moon landing.","answer":"The Space Race","acceptable":["Space Race"]},
-      {"difficulty":3,"prompt":"This 17th- and 18th-century European intellectual movement championed reason, science, and individual liberty through thinkers like Voltaire and John Locke.","answer":"The Age of Enlightenment","acceptable":["The Enlightenment","Enlightenment"]},
-      {"difficulty":4,"prompt":"King Philip II sent roughly 130 warships in this massive 1588 fleet to invade England, only for agile defenders and fierce North Atlantic storms to scatter it.","answer":"The Spanish Armada","acceptable":["Spanish Armada"]},
-      {"difficulty":5,"prompt":"Decades before Vasco da Gama sailed around Africa, this Ming Dynasty admiral led seven monumental \"treasure fleet\" voyages across the Indian Ocean to East Africa between 1405 and 1433.","answer":"Zheng He","acceptable":[]}
-    ]},
-    { "title": "NINTENDO CLASSICS", "tier": 2, "topic": "games", "clues": [
-      {"difficulty":1,"prompt":"Mario's taller, green-capped younger brother hunts ghosts in 'Luigi's Mansion'.","answer":"Luigi","acceptable":[]},
-      {"difficulty":2,"prompt":"This round pink Nintendo hero inhales enemies to copy their powers.","answer":"Kirby","acceptable":[]},
-      {"difficulty":3,"prompt":"This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.","answer":"Donkey Kong","acceptable":["DK"]},
-      {"difficulty":4,"prompt":"Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.","answer":"Super Smash Bros.","acceptable":["Smash Bros","Super Smash Brothers","Smash"]},
-      {"difficulty":5,"prompt":"Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.","answer":"Metroid","acceptable":[]},
-      {"difficulty":1,"prompt":"This cheerful green dinosaur uses a sticky tongue to gulp enemies, flutter-jumps in his own adventures, and debuted carrying Mario across Dinosaur Land.","answer":"Yoshi","acceptable":[]},
-      {"difficulty":2,"prompt":"Launched in March 2017, this hybrid console docks beside your TV or plays on the go with detachable Joy-Con controllers.","answer":"Nintendo Switch","acceptable":["The Nintendo Switch","Switch"]},
-      {"difficulty":3,"prompt":"Ace pilot Fox McCloud leads Falco, Peppy, and Slippy aboard Arwing jets across the Lylat System in this classic Nintendo rail-shooter series.","answer":"Star Fox","acceptable":["Starfox"]},
-      {"difficulty":4,"prompt":"Displaying stereoscopic 3D graphics solely in harsh red and black LEDs, this notorious 1995 tabletop system was discontinued in Japan after just five months.","answer":"Virtual Boy","acceptable":["The Virtual Boy"]},
-      {"difficulty":5,"prompt":"Founded in Kyoto in 1889, Nintendo spent its earliest decades crafting these traditional Japanese playing cards whose name translates to 'flower cards'.","answer":"Hanafuda","acceptable":["Hanafuda cards"]}
-    ]}
+    {
+      "title": "OUTER SPACE FACTS",
+      "tier": 1,
+      "topic": "space",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Famous for its wide rings of ice and rock, this gas giant is the sixth planet from the Sun.",
+          "answer": "Saturn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The largest planet in our solar system, it is home to the swirling Great Red Spot.",
+          "answer": "Jupiter",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tiny cratered world is the closest planet to the Sun.",
+          "answer": "Mercury",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This icy visitor grows a glowing tail whenever its orbit swings close to the Sun.",
+          "answer": "A comet",
+          "acceptable": [
+            "Comet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Once called the ninth planet, this icy dwarf world orbits out in the Kuiper Belt.",
+          "answer": "Pluto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sitting roughly 93 million miles from Earth, this blazing yellow dwarf star holds more than 99 percent of our solar system's mass.",
+          "answer": "The Sun",
+          "acceptable": [
+            "Sun"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whipped by supersonic winds above 1,200 miles per hour, this deep-blue ice giant is the farthest recognized planet from the Sun.",
+          "answer": "Neptune",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Made up of seven bright stars inside the constellation Ursa Major, this familiar ladle-shaped pattern helps skywatchers point toward the North Star.",
+          "answer": "The Big Dipper",
+          "acceptable": [
+            "Big Dipper"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Standing roughly two and a half times taller than Mount Everest, this colossal Martian landmark is the largest volcano in the solar system.",
+          "answer": "Olympus Mons",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Covered in a smooth, crack-lined shell of ice, this moon of Jupiter likely hides a vast liquid saltwater ocean beneath its frozen crust.",
+          "answer": "Europa",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "WORLD CUISINE",
+      "tier": 1,
+      "topic": "food",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Folded tortillas filled with seasoned meat, cheese, and salsa are this Mexican favorite.",
+          "answer": "Tacos",
+          "acceptable": [
+            "A taco",
+            "Taco"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Long, thin Italian noodles often topped with marinara sauce and meatballs go by this name.",
+          "answer": "Spaghetti",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Steamed or pan-fried pockets of dough stuffed with meat or vegetables are known as these.",
+          "answer": "Dumplings",
+          "acceptable": [
+            "A dumpling",
+            "Dumpling",
+            "Potstickers"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Japanese noodle soup is served in a rich savory broth with scallions and a soft-boiled egg.",
+          "answer": "Ramen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Spanish rice dish is cooked in a wide shallow pan with saffron, vegetables, and seafood or chicken.",
+          "answer": "Paella",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike their folded cousin the taco, these hearty Mexican wraps roll rice, beans, and meat completely inside a large flour tortilla.",
+          "answer": "Burritos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tossed in a hot wok with rice noodles, egg, bean sprouts, tamarind sauce, and crushed peanuts, this tangy stir-fry is Thailand's signature street dish.",
+          "answer": "Pad Thai",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Served in a sizzling stone bowl, this colorful Korean dish's name literally means 'mixed rice,' stirring veggies, gochujang, beef, and an egg together at the table.",
+          "answer": "Bibimbap",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A national pride of Peru, this zesty coastal dish 'cooks' fresh raw fish without heat by marinating it in bright, acidic citrus juice.",
+          "answer": "Ceviche",
+          "acceptable": [
+            "cebiche",
+            "seviche"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This slow-simmered Moroccan stew of spiced meat, dried fruit, and olives shares its name with the tall conical earthenware pot it cooks in.",
+          "answer": "Tagine",
+          "acceptable": [
+            "tajine"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WINTER WONDERLAND",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This huge white Arctic bear has black skin under its fur to soak up warmth.",
+          "answer": "A polar bear",
+          "acceptable": [
+            "Polar bear"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Every one of these falling ice crystals forms with six sides and a unique pattern.",
+          "answer": "A snowflake",
+          "acceptable": [
+            "Snowflake"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This slow-moving river of compacted snow and ice carves deep valleys over centuries.",
+          "answer": "A glacier",
+          "acceptable": [
+            "Glacier"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Glowing curtains of green and purple light dancing across polar night skies are called this.",
+          "answer": "The Northern Lights",
+          "acceptable": [
+            "Northern Lights",
+            "Aurora borealis",
+            "Aurora"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bears, groundhogs, and hedgehogs survive freezing winters by entering this deep energy-saving sleep.",
+          "answer": "Hibernation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When melting snow drips off a sunny roof edge and refreezes in chilly air, it builds one of these pointy hanging spears of ice.",
+          "answer": "An icicle",
+          "acceptable": [
+            "Icicle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This small northern canine typically trades its brown summer coat for snowy white fur in winter, and its stubby ears help hold in body heat.",
+          "answer": "An arctic fox",
+          "acceptable": [
+            "Arctic fox"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In the United States, the National Weather Service reserves this fierce storm name for falling or blowing snow with winds of at least 35 mph and visibility under a quarter mile lasting three hours or more.",
+          "answer": "A blizzard",
+          "acceptable": [
+            "Blizzard"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Beneath vast stretches of Alaska, Canada, and Siberia lies this layer of soil, rock, and sediment that stays at or below freezing for at least two consecutive years.",
+          "answer": "Permafrost",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Water vapor can skip the liquid phase on freezing nights, turning straight into feathery white crystals known as this frost, from an Old English word meaning 'gray' or 'aged.'",
+          "answer": "Hoarfrost",
+          "acceptable": [
+            "Hoar frost"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ANIMATED HITS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This grumpy green ogre just wants to be left alone in his swamp with Donkey.",
+          "answer": "Shrek",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Tiny yellow creatures in denim overalls speak gibberish and work for Gru in 'Despicable Me'.",
+          "answer": "The Minions",
+          "acceptable": [
+            "Minions",
+            "Minion"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A young Viking named Hiccup befriends a Night Fury named Toothless in this DreamWorks movie.",
+          "answer": "How to Train Your Dragon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Judy Hopps becomes the first bunny police officer in this bustling Disney city of animals.",
+          "answer": "Zootopia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In this Oscar-winning animated film, Miles Morales teams up with alternate-dimension Spider-heroes.",
+          "answer": "Spider-Man: Into the Spider-Verse",
+          "acceptable": [
+            "Into the Spider-Verse",
+            "Spider-Verse"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ariel trades her voice to sea witch Ursula for a pair of human legs—with help from crab Sebastian and fish Flounder—in this 1989 Disney Renaissance classic.",
+          "answer": "The Little Mermaid",
+          "acceptable": [
+            "Little Mermaid"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Grumpy woolly mammoth Manny, clumsy sloth Sid, and saber-toothed tiger Diego team up to return a lost human baby in this 2002 Blue Sky Studios smash.",
+          "answer": "Ice Age",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Robotics prodigy Hiro Hamada teams up with Baymax, a gentle inflatable healthcare companion built by his late brother, in the futuristic city of San Fransokyo.",
+          "answer": "Big Hero 6",
+          "acceptable": [
+            "Big Hero Six"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Voiced by Will Ferrell, a giant blue-headed supervillain finally defeats his rival Metro Man—then grows bored and creates a new hero to fight—in this 2010 DreamWorks comedy.",
+          "answer": "Megamind",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Still the highest-grossing stop-motion animated film ever made, this 2000 Aardman comedy follows spirited hen Ginger and fast-talking rooster Rocky hatching a daring escape from Mrs. Tweedy's farm.",
+          "answer": "Chicken Run",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "BODY SHOP",
+      "tier": 1,
+      "topic": "science",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This fist-sized muscular organ pumps blood around your entire body day and night.",
+          "answer": "The heart",
+          "acceptable": [
+            "Heart"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This pair of spongy organs in your chest fills with air every time you breathe.",
+          "answer": "The lungs",
+          "acceptable": [
+            "Lungs",
+            "Lung"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tiny sensors on your tongue let you detect sweet, salty, sour, and bitter flavors.",
+          "answer": "Taste buds",
+          "acceptable": [
+            "Taste bud"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This strong cord at the back of your ankle is named after a legendary Greek warrior.",
+          "answer": "The Achilles tendon",
+          "acceptable": [
+            "Achilles tendon",
+            "Achilles"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This hard, shiny white outer layer covering your teeth is the strongest substance in your body.",
+          "answer": "Enamel",
+          "acceptable": [
+            "Tooth enamel"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This hard bony helmet surrounding your head is actually built from more than 20 separate bones fused together to shield your brain.",
+          "answer": "The skull",
+          "acceptable": [
+            "Skull"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This stretchy J-shaped pouch churns food with strong acid and enzymes, while a slick coat of mucus keeps it from digesting itself.",
+          "answer": "The stomach",
+          "acceptable": [
+            "Stomach"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Running from your hip down to your knee, this thigh bone is the longest and strongest bone in the human body.",
+          "answer": "The femur",
+          "acceptable": [
+            "Femur",
+            "Thigh bone",
+            "Thighbone"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This clear dome-shaped window covers the front of your eye and bends incoming light to help focus what you see.",
+          "answer": "The cornea",
+          "acceptable": [
+            "Cornea"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "No larger than a grain of rice, this tiny middle-ear bone shaped like a horseback rider's footrest is the smallest bone in the human body.",
+          "answer": "The stapes",
+          "acceptable": [
+            "Stapes",
+            "The stirrup",
+            "Stirrup"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "STORYBOOK HEROES",
+      "tier": 1,
+      "topic": "books",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This honey-loving bear lives in the Hundred Acre Wood with Piglet and Tigger.",
+          "answer": "Winnie-the-Pooh",
+          "acceptable": [
+            "Winnie the Pooh",
+            "Pooh"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This boy who refuses to grow up flies to Neverland alongside Tinker Bell.",
+          "answer": "Peter Pan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Roald Dahl created this brilliant young bookworm who discovers she can move objects with her mind.",
+          "answer": "Matilda",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Four siblings step through an old wardrobe into a snowy magical kingdom in this C.S. Lewis series.",
+          "answer": "The Chronicles of Narnia",
+          "acceptable": [
+            "Narnia",
+            "The Lion, the Witch and the Wardrobe"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This sharp Victorian detective lives at 221B Baker Street with his partner Dr. Watson.",
+          "answer": "Sherlock Holmes",
+          "acceptable": [
+            "Holmes"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Brought to the big city by the Man with the Yellow Hat, this famously mischievous, tailless little monkey can't resist peeking into everything.",
+          "answer": "Curious George",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Disobeying his mother's strict warning, this blue-jacketed bunny slips into Mr. McGregor's garden to nibble lettuces, French beans, and radishes in Beatrix Potter's 1902 classic.",
+          "answer": "Peter Rabbit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Astrid Lindgren created this freckled girl in mismatched stockings who is strong enough to lift a horse and shares Villa Villekulla with her monkey, Mr. Nilsson.",
+          "answer": "Pippi Longstocking",
+          "acceptable": [
+            "Pippi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Sent to Green Gables by mistake when Matthew and Marilla Cuthbert asked for a farm boy, this imaginative redhead wins over Avonlea on Prince Edward Island.",
+          "answer": "Anne Shirley",
+          "acceptable": [
+            "Anne of Green Gables",
+            "Anne"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Eleven-year-old Harriet M. Welsch fills secret composition notebooks with blunt observations of her Manhattan classmates in this classic 1964 Louise Fitzhugh novel.",
+          "answer": "Harriet the Spy",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "DC COMICS WORLD",
+      "tier": 2,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This Scarlet Speedster taps into the Speed Force to outrun lightning.",
+          "answer": "The Flash",
+          "acceptable": [
+            "Flash",
+            "Barry Allen"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With green hair and a maniacal laugh, this clown is Batman's most famous nemesis.",
+          "answer": "The Joker",
+          "acceptable": [
+            "Joker"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Atlantean hero commands sea creatures and wields a golden trident.",
+          "answer": "Aquaman",
+          "acceptable": [
+            "Arthur Curry"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Glowing green fragments of Superman's destroyed home planet drain his powers.",
+          "answer": "Kryptonite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Members of this intergalactic police force create solid emerald constructs using willpower rings.",
+          "answer": "The Green Lantern Corps",
+          "acceptable": [
+            "Green Lantern",
+            "Green Lanterns"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bald billionaire genius and head of LexCorp, this scheming industrialist has spent decades as Superman's greatest earthly rival.",
+          "answer": "Lex Luthor",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Once a psychiatrist at Arkham Asylum, this mallet-swinging DC antihero fell for the Joker before striking out on her own.",
+          "answer": "Harley Quinn",
+          "acceptable": [
+            "Harleen Quinzel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shrouded by magic and hidden from the modern world, this mythic island nation is home to the Amazons and Wonder Woman.",
+          "answer": "Themyscira",
+          "acceptable": [
+            "Paradise Island"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ruling the fiery industrial world of Apokolips, this stone-skinned DC tyrant hunts the Anti-Life Equation and fires zigzagging Omega Beams.",
+          "answer": "Darkseid",
+          "acceptable": [
+            "Uxas"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Debuting in 1960's 'The Brave and the Bold' No. 28 against the original Justice League, this giant mind-controlling alien starfish spawns smaller copies that latch onto faces.",
+          "answer": "Starro",
+          "acceptable": [
+            "Starro the Conqueror"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SOUTH AMERICA",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Famous for Carnival in Rio de Janeiro, this is the largest country in South America.",
+          "answer": "Brazil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching more than 2,600 miles down the western coast, this long narrow country borders the Pacific.",
+          "answer": "Chile",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This country takes its name from the imaginary line around Earth's middle that runs right through it.",
+          "answer": "Ecuador",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This large coastal capital of Peru shares its name with a pale green bean.",
+          "answer": "Lima",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Stretching across northern Chile, this plateau is the driest non-polar desert on Earth.",
+          "answer": "The Atacama Desert",
+          "acceptable": [
+            "Atacama",
+            "Atacama Desert"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The ancient Inca citadel of Machu Picchu sits high in the mountains of this South American nation.",
+          "answer": "Peru",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for Christopher Columbus, this South American country is the only one with coastlines on both the Pacific Ocean and the Caribbean Sea.",
+          "answer": "Colombia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Tucked between Brazil and Argentina on the Río de la Plata, this small nation hosted and won the very first FIFA World Cup in 1930.",
+          "answer": "Uruguay",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Straddling the border of Peru and Bolivia at over 12,500 feet above sea level, this is the world's highest navigable lake for large vessels.",
+          "answer": "Lake Titicaca",
+          "acceptable": [
+            "Titicaca"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formerly known as Dutch Guiana, this small nation on South America's northern coast is the only sovereign country outside Europe where Dutch is the official language.",
+          "answer": "Suriname",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "HOW STUFF WORKS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This kitchen appliance heats food quickly by vibrating water molecules with invisible waves.",
+          "answer": "A microwave",
+          "acceptable": [
+            "Microwave",
+            "Microwave oven"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Satellites orbiting Earth pinpoint your phone's location on a map using this three-letter system.",
+          "answer": "GPS",
+          "acceptable": [
+            "Global Positioning System"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Panels mounted on rooftops turn sunlight directly into electricity using silicon cells called these.",
+          "answer": "Solar panels",
+          "acceptable": [
+            "Solar cells",
+            "Photovoltaic cells",
+            "Solar panel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ships and submarines bounce sound pulses through water to map the ocean floor using this technology.",
+          "answer": "Sonar",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named after a 10th-century Danish king, this short-range wireless tech connects headphones to phones.",
+          "answer": "Bluetooth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This wall-mounted climate gadget senses your room's temperature—traditionally with a coiled bimetallic strip—and clicks the heater or air conditioner on and off.",
+          "answer": "A thermostat",
+          "acceptable": [
+            "thermostat"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built-in microphones sample steady engine rumbles and play back an upside-down sound wave to cancel them out in these travel-friendly gadgets.",
+          "answer": "Noise-canceling headphones",
+          "acceptable": [
+            "noise cancelling headphones",
+            "active noise cancellation",
+            "ANC headphones"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Undersea internet cables beam pulses of laser light across oceans by trapping them inside hair-thin glass strands through total internal reflection, a technology called this.",
+          "answer": "Fiber optics",
+          "acceptable": [
+            "fiber optic cables",
+            "optical fiber",
+            "optical fibers",
+            "fibre optics"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Instead of using a glowing heating coil, this magnet-powered kitchen range sends an alternating magnetic field into iron or steel pans so the cookware heats itself via eddy currents.",
+          "answer": "An induction stove",
+          "acceptable": [
+            "induction stove",
+            "induction cooktop",
+            "induction range",
+            "induction cooking",
+            "induction"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a 19th-century British physicist, this conductive shell or wire mesh redistributes electric charges on its exterior to block fields—the principle behind MRI-room shielding and RFID-blocking sleeves.",
+          "answer": "A Faraday cage",
+          "acceptable": [
+            "Faraday cage",
+            "Faraday shield"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "POP MUSIC ICONS",
+      "tier": 2,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Fans known as Swifties packed stadiums worldwide for her record-breaking Eras Tour.",
+          "answer": "Taylor Swift",
+          "acceptable": [
+            "Swift"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the King of Pop, he popularized the moonwalk and released 'Thriller'.",
+          "answer": "Michael Jackson",
+          "acceptable": [
+            "Jackson"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Known as the King of Rock and Roll, he made Graceland famous and recorded 'Jailhouse Rock'.",
+          "answer": "Elvis Presley",
+          "acceptable": [
+            "Elvis"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This superstar singer from Houston rose to fame in Destiny's Child before releasing 'Lemonade'.",
+          "answer": "Beyoncé",
+          "acceptable": [
+            "Beyonce"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Swedish quartet won Eurovision in 1974 and recorded 'Dancing Queen' and 'Mamma Mia'.",
+          "answer": "ABBA",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After dominating radio with 'Umbrella' and 'Diamonds,' this Barbadian superstar headlined the 2023 Super Bowl Halftime Show and built the Fenty Beauty empire.",
+          "answer": "Rihanna",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Showcasing a four-octave range and a half-mic-stand strut on 'Bohemian Rhapsody,' this Zanzibar-born Queen frontman famously stole the show at Live Aid in 1985.",
+          "answer": "Freddie Mercury",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Credited with playing 27 instruments on his 1978 debut 'For You,' this fiercely prolific Minneapolis visionary later won an Oscar for 'Purple Rain.'",
+          "answer": "Prince",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Partnering with producer Timbaland on futuristic tracks like 'Work It' and 'Get Ur Freak On,' this Virginia trailblazer became the first female rapper inducted into the Rock and Roll Hall of Fame in 2023.",
+          "answer": "Missy Elliott",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After fronting Iceland's alt-rock band The Sugarcubes, this avant-garde art-pop visionary wore a famous swan dress to the 2001 Oscars and starred in 'Dancer in the Dark.'",
+          "answer": "Björk",
+          "acceptable": [
+            "Bjork"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "WORLD HISTORY",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In 1789 citizens of Paris stormed this fortress-prison, igniting the French Revolution.",
+          "answer": "The Bastille",
+          "acceptable": [
+            "Bastille"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Venetian merchant traveled to Asia in the 1200s and wrote a famous account of Kublai Khan's court.",
+          "answer": "Marco Polo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This cultural rebirth began in Italy in the 1300s and produced Leonardo da Vinci and Michelangelo.",
+          "answer": "The Renaissance",
+          "acceptable": [
+            "Renaissance"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed in England in 1215, this historic charter placed legal limits on a king's power.",
+          "answer": "The Magna Carta",
+          "acceptable": [
+            "Magna Carta"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1519 Ferdinand Magellan launched the first expedition to do this all the way around Earth.",
+          "answer": "Circumnavigate",
+          "acceptable": [
+            "Sail around the world",
+            "Circumnavigate the globe",
+            "Circumnavigation"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A teenage peasant girl from northeastern France, she rallied royal troops in 1429 to lift the siege of Orléans during the Hundred Years' War.",
+          "answer": "Joan of Arc",
+          "acceptable": [
+            "Saint Joan of Arc",
+            "St. Joan of Arc"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Ignited by the 1957 launch of Sputnik, this tense Cold War contest between the U.S. and Soviet Union reached a triumphant climax with the 1969 Moon landing.",
+          "answer": "The Space Race",
+          "acceptable": [
+            "Space Race"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 17th- and 18th-century European intellectual movement championed reason, science, and individual liberty through thinkers like Voltaire and John Locke.",
+          "answer": "The Age of Enlightenment",
+          "acceptable": [
+            "The Enlightenment",
+            "Enlightenment"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "King Philip II sent roughly 130 warships in this massive 1588 fleet to invade England, only for agile defenders and fierce North Atlantic storms to scatter it.",
+          "answer": "The Spanish Armada",
+          "acceptable": [
+            "Spanish Armada"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Decades before Vasco da Gama sailed around Africa, this Ming Dynasty admiral led seven monumental \"treasure fleet\" voyages across the Indian Ocean to East Africa between 1405 and 1433.",
+          "answer": "Zheng He",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "NINTENDO CLASSICS",
+      "tier": 2,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Mario's taller, green-capped younger brother hunts ghosts in 'Luigi's Mansion'.",
+          "answer": "Luigi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This round pink Nintendo hero inhales enemies to copy their powers.",
+          "answer": "Kirby",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This tie-wearing gorilla started out tossing barrels at Mario in a 1981 arcade hit.",
+          "answer": "Donkey Kong",
+          "acceptable": [
+            "DK"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Mario, Link, Pikachu, and dozens of gaming icons battle on floating stages in this fighting series.",
+          "answer": "Super Smash Bros.",
+          "acceptable": [
+            "Smash Bros",
+            "Super Smash Brothers",
+            "Smash"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Armored bounty hunter Samus Aran explores alien worlds in this sci-fi Nintendo series.",
+          "answer": "Metroid",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This cheerful green dinosaur uses a sticky tongue to gulp enemies, flutter-jumps in his own adventures, and debuted carrying Mario across Dinosaur Land.",
+          "answer": "Yoshi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Launched in March 2017, this hybrid console docks beside your TV or plays on the go with detachable Joy-Con controllers.",
+          "answer": "Nintendo Switch",
+          "acceptable": [
+            "The Nintendo Switch",
+            "Switch"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ace pilot Fox McCloud leads Falco, Peppy, and Slippy aboard Arwing jets across the Lylat System in this classic Nintendo rail-shooter series.",
+          "answer": "Star Fox",
+          "acceptable": [
+            "Starfox"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Displaying stereoscopic 3D graphics solely in harsh red and black LEDs, this notorious 1995 tabletop system was discontinued in Japan after just five months.",
+          "answer": "Virtual Boy",
+          "acceptable": [
+            "The Virtual Boy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded in Kyoto in 1889, Nintendo spent its earliest decades crafting these traditional Japanese playing cards whose name translates to 'flower cards'.",
+          "answer": "Hanafuda",
+          "acceptable": [
+            "Hanafuda cards"
+          ]
+        }
+      ]
+    }
   ],
   "finals": [
-    {"category":"WORLD CAPITALS","prompt":"Home to the Louvre and the Seine River, this European capital is nicknamed the City of Light.","answer":"Paris","acceptable":[]},
-    {"category":"OCEAN GIANTS","prompt":"Despite its fierce-sounding name, this spotted creature is the largest fish in the ocean and eats only tiny plankton.","answer":"The whale shark","acceptable":["Whale shark"]},
-    {"category":"THE NIGHT SKY","prompt":"Sailors navigated the northern seas for centuries by spotting this bright star at the tip of the Little Dipper's handle.","answer":"Polaris","acceptable":["The North Star","North Star"]},
-    {"category":"FAMOUS INVENTORS","prompt":"A painter, sculptor, and engineer of the Italian Renaissance, he filled notebooks with early designs for flying machines and submarines.","answer":"Leonardo da Vinci","acceptable":["Da Vinci","Leonardo"]}
+    {
+      "category": "WORLD CAPITALS",
+      "level": "family",
+      "prompt": "Home to the Louvre and the Seine River, this European capital is nicknamed the City of Light.",
+      "answer": "Paris",
+      "acceptable": []
+    },
+    {
+      "category": "OCEAN GIANTS",
+      "level": "family",
+      "prompt": "Despite its fierce-sounding name, this spotted creature is the largest fish in the ocean and eats only tiny plankton.",
+      "answer": "The whale shark",
+      "acceptable": [
+        "Whale shark"
+      ]
+    },
+    {
+      "category": "THE NIGHT SKY",
+      "level": "family",
+      "prompt": "Sailors navigated the northern seas for centuries by spotting this bright star at the tip of the Little Dipper's handle.",
+      "answer": "Polaris",
+      "acceptable": [
+        "The North Star",
+        "North Star"
+      ]
+    },
+    {
+      "category": "FAMOUS INVENTORS",
+      "level": "adult",
+      "prompt": "A painter, sculptor, and engineer of the Italian Renaissance, he filled notebooks with early designs for flying machines and submarines.",
+      "answer": "Leonardo da Vinci",
+      "acceptable": [
+        "Da Vinci",
+        "Leonardo"
+      ]
+    }
   ]
 }

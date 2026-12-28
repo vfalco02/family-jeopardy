@@ -3,6 +3,7 @@ import type { ClientMsg } from './protocol.js'
 
 const powerUpKind = z.enum(['hint', 'shield', 'double', 'skip', 'halve'])
 const gameMode = z.enum(['classic', 'wager'])
+const gameDifficulty = z.enum(['all', 'family', 'adult', 'extreme'])
 
 const settingsPatch = z
   .object({
@@ -50,6 +51,7 @@ const otherMsgSchema = z.discriminatedUnion('t', [
   }),
   z.object({ t: z.literal('game:teamMode'), enabled: z.boolean() }),
   z.object({ t: z.literal('game:mode'), mode: gameMode }),
+  z.object({ t: z.literal('game:difficulty'), difficulty: gameDifficulty }),
   z.object({ t: z.literal('player:junior'), id: z.string(), junior: z.boolean() }),
   z.object({
     t: z.literal('power:use'),

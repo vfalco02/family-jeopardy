@@ -1,214 +1,1493 @@
 {
   "categories": [
-    { "title": "DINOSAUR DAYS", "tier": 1, "topic": "nature", "clues": [
-      {"difficulty":1,"prompt":"This three-horned dinosaur had a huge bony frill around its neck.","answer":"Triceratops","acceptable":[]},
-      {"difficulty":2,"prompt":"The name of this famous predator means 'tyrant lizard king'.","answer":"Tyrannosaurus rex","acceptable":["T. rex","T-rex"]},
-      {"difficulty":3,"prompt":"This plated dinosaur had four sharp spikes on the end of its tail.","answer":"Stegosaurus","acceptable":[]},
-      {"difficulty":4,"prompt":"Scientists who dig up and study dinosaur bones work in this field.","answer":"Paleontology","acceptable":["Paleontologist"]},
-      {"difficulty":5,"prompt":"Most scientists now agree that birds are the living descendants of this group of dinosaurs.","answer":"Theropods","acceptable":["Theropod"]},
-      {"difficulty":1,"prompt":"Made famous by the movies as man-sized pack hunters, the real version of this feathered Mongolian predator was only about the size of a large turkey.","answer":"Velociraptor","acceptable":["a velociraptor"]},
-      {"difficulty":2,"prompt":"Its Greek name means 'arm lizard' because its front legs were longer than its back legs, giving this towering plant-eater a gentle giraffe-like slope toward the treetops.","answer":"Brachiosaurus","acceptable":["a brachiosaurus"]},
-      {"difficulty":3,"prompt":"Though it shared the skies with dinosaurs, this winged Mesozoic reptile—whose largest species rivaled a small plane in wingspan—wasn't actually a dinosaur at all.","answer":"A pterosaur","acceptable":["pterosaurs","pterodactyl"]},
-      {"difficulty":4,"prompt":"Longer head-to-tail than T. rex and sporting a huge sail along its back, this sharp-snouted, fish-eating predator of North Africa hunted rivers during the Cretaceous.","answer":"Spinosaurus","acceptable":["a spinosaurus"]},
-      {"difficulty":5,"prompt":"Sitting squarely between the Triassic and the Cretaceous, this middle period of the Mesozoic Era—named for limestone mountains along the French-Swiss border—was home to Stegosaurus and Allosaurus.","answer":"The Jurassic","acceptable":["Jurassic","Jurassic period","The Jurassic period"]}
-    ]},
-    { "title": "COLORS & LIGHT", "tier": 1, "topic": "science", "clues": [
-      {"difficulty":1,"prompt":"Mixing red and yellow paint gives you this color.","answer":"Orange","acceptable":[]},
-      {"difficulty":2,"prompt":"Rain and sunshine together can bend light into this arc of seven colors.","answer":"A rainbow","acceptable":["Rainbow"]},
-      {"difficulty":3,"prompt":"Red, yellow and blue are known as these kinds of colors, because you cannot mix them from others.","answer":"Primary colors","acceptable":["Primary"]},
-      {"difficulty":4,"prompt":"This triangle of glass splits white light into a spread of colors.","answer":"A prism","acceptable":["Prism"]},
-      {"difficulty":5,"prompt":"The sky looks blue because air scatters short wavelengths, an effect named for this British physicist.","answer":"Rayleigh","acceptable":["Lord Rayleigh","Rayleigh scattering"]},
-      {"difficulty":1,"prompt":"Mix blue and yellow paint together, or look at healthy grass and tree leaves powered by chlorophyll, and you get this color.","answer":"Green","acceptable":[]},
-      {"difficulty":1,"prompt":"When your body steps between a bright flashlight and the sidewalk, blocking the rays creates this dark outline matching your shape.","answer":"A shadow","acceptable":["Shadow"]},
-      {"difficulty":2,"prompt":"Peep into this twisting tube lined with angled mirrors and watch tumbling glass beads multiply into symmetrical bursts of color.","answer":"A kaleidoscope","acceptable":["Kaleidoscope"]},
-      {"difficulty":2,"prompt":"Whereas mixing lots of paint colors yields murky brown or black, blending red, green, and blue beams of light at full strength produces this bright color.","answer":"White","acceptable":["White light"]},
-      {"difficulty":3,"prompt":"Sitting just past violet at the short-wavelength end of visible light, these invisible rays from the sun cause sunburns—and help bees spot patterns on flowers.","answer":"Ultraviolet","acceptable":["UV","UV light","Ultraviolet light","Ultraviolet rays","UV rays"]},
-      {"difficulty":3,"prompt":"Short for 'light amplification by stimulated emission of radiation,' this tightly focused beam sends light waves marching in step and in a single color.","answer":"A laser","acceptable":["Laser"]},
-      {"difficulty":4,"prompt":"Using chemical reactions inside their own bodies, creatures from deep-sea anglerfish to glowing crystal jellyfish produce this eerie 'living light.'","answer":"Bioluminescence","acceptable":[]},
-      {"difficulty":4,"prompt":"Along with light-sensitive rods for dim vision, the human retina holds millions of these color-detecting cells—tuned most strongly to red, green, or blue light.","answer":"Cone cells","acceptable":["Cones","Cone"]},
-      {"difficulty":5,"prompt":"Peacock feathers, soap bubbles, and blue Morpho butterfly wings owe their shimmering color shifts not to pigment alone, but to light waves interfering with microscopic structures in this effect.","answer":"Iridescence","acceptable":[]},
-      {"difficulty":5,"prompt":"Glare-cutting sunglasses block horizontally vibrating light waves bouncing off water or roads, putting this optical property to work.","answer":"Polarization","acceptable":[]}
-    ]},
-    { "title": "FRUITS & VEGGIES", "tier": 1, "topic": "food", "clues": [
-      {"difficulty":1,"prompt":"This orange root vegetable is a favorite of both rabbits and snowmen.","answer":"Carrot","acceptable":[]},
-      {"difficulty":2,"prompt":"Bunches of these small green or purple fruits are dried to make raisins.","answer":"Grapes","acceptable":["Grape"]},
-      {"difficulty":3,"prompt":"Botanically a fruit, this red ingredient is the base of ketchup and pizza sauce.","answer":"Tomato","acceptable":[]},
-      {"difficulty":4,"prompt":"Cutting into this vegetable releases a gas that makes cooks cry.","answer":"Onion","acceptable":[]},
-      {"difficulty":5,"prompt":"This spiky tropical fruit grows from the ground on a low plant, not on a tree.","answer":"Pineapple","acceptable":[]},
-      {"difficulty":1,"prompt":"Nicknamed 'little trees' by kids, this crunchy green vegetable is actually a tight cluster of edible flower buds.","answer":"Broccoli","acceptable":[]},
-      {"difficulty":2,"prompt":"More than 90 percent H2O, this giant picnic fruit hides bright pink flesh inside a striped green rind.","answer":"Watermelon","acceptable":[]},
-      {"difficulty":3,"prompt":"Rich in healthy fats and once called an 'alligator pear' for its bumpy skin, this creamy green fruit holds a single huge pit.","answer":"Avocado","acceptable":[]},
-      {"difficulty":4,"prompt":"Called an aubergine in Britain and a brinjal in South Asia, this glossy purple nightshade got its American name from early small white varieties.","answer":"Eggplant","acceptable":["aubergine"]},
-      {"difficulty":5,"prompt":"Treated like a fruit in spring pies and British crumbles, this tart crimson stalk is technically a vegetable whose green leaves are toxic to eat.","answer":"Rhubarb","acceptable":[]}
-    ]},
-    { "title": "ON FOUR LEGS", "tier": 1, "topic": "animals", "clues": [
-      {"difficulty":1,"prompt":"This striped African animal looks like a horse in pyjamas.","answer":"Zebra","acceptable":[]},
-      {"difficulty":2,"prompt":"A baby of this animal is a joey, and it carries it in a pouch.","answer":"Kangaroo","acceptable":[]},
-      {"difficulty":3,"prompt":"This desert animal stores fat, not water, in the hump on its back.","answer":"Camel","acceptable":[]},
-      {"difficulty":4,"prompt":"The black-and-white bear of the Chinese mountains eats almost nothing but bamboo.","answer":"Giant panda","acceptable":["Panda"]},
-      {"difficulty":5,"prompt":"This South American relative of the camel is famous for spitting when annoyed.","answer":"Llama","acceptable":[]},
-      {"difficulty":1,"prompt":"Measured in 'hands' of four inches each, this galloping farm animal can doze standing up thanks to a locking mechanism in its legs.","answer":"A horse","acceptable":[]},
-      {"difficulty":2,"prompt":"The largest living member of the deer family, this tall northern browser grows palm-shaped antlers that can span more than five feet across.","answer":"A moose","acceptable":[]},
-      {"difficulty":3,"prompt":"Built low to the ground with powerful digging claws and distinctive black-and-white facial markings, this member of the weasel family is known in North America for teaming up with coyotes to hunt.","answer":"A badger","acceptable":[]},
-      {"difficulty":4,"prompt":"Often mistakenly called an antelope, this tan-and-white North American sprinter is the Western Hemisphere's fastest land mammal, hitting speeds up to 55 miles per hour.","answer":"A pronghorn","acceptable":[]},
-      {"difficulty":5,"prompt":"Its name means 'earth pig' in Afrikaans, though this long-nosed, nocturnal African termite hunter isn't related to pigs at all—its closest kin include elephants and manatees.","answer":"An aardvark","acceptable":[]}
-    ]},
-    { "title": "MAP OF THE U.S.A.", "tier": 1, "topic": "geography", "clues": [
-      {"difficulty":1,"prompt":"This sunny state at the far southeast is shaped like a long peninsula.","answer":"Florida","acceptable":[]},
-      {"difficulty":2,"prompt":"The Statue of Liberty stands in the harbor of this city.","answer":"New York City","acceptable":["New York"]},
-      {"difficulty":3,"prompt":"This state is the largest by area and was bought from Russia in 1867.","answer":"Alaska","acceptable":[]},
-      {"difficulty":4,"prompt":"This mile-deep canyon in Arizona was carved by the Colorado River.","answer":"The Grand Canyon","acceptable":["Grand Canyon"]},
-      {"difficulty":5,"prompt":"Four presidents' faces are carved into this South Dakota mountain.","answer":"Mount Rushmore","acceptable":["Rushmore"]},
-      {"difficulty":1,"prompt":"Known as the Lone Star State, it is the second-largest U.S. state by both area and population.","answer":"Texas","acceptable":[]},
-      {"difficulty":2,"prompt":"This West Coast state holds more people than any other and is home to Hollywood and Silicon Valley.","answer":"California","acceptable":[]},
-      {"difficulty":3,"prompt":"Bordering Minnesota, Wisconsin, and Michigan, this is the largest of the five Great Lakes by surface area.","answer":"Lake Superior","acceptable":["Superior"]},
-      {"difficulty":4,"prompt":"This Rocky Mountain state has the highest average elevation of any U.S. state — even its lowest point sits above 3,300 feet.","answer":"Colorado","acceptable":[]},
-      {"difficulty":5,"prompt":"This New England state is the only one in the country that shares a border with just one other U.S. state — New Hampshire.","answer":"Maine","acceptable":[]}
-    ]},
-    { "title": "BOARD GAME NIGHT", "tier": 1, "topic": "games", "clues": [
-      {"difficulty":1,"prompt":"In this property game you can land on Boardwalk or go straight to jail.","answer":"Monopoly","acceptable":[]},
-      {"difficulty":2,"prompt":"This game's pieces include a king, a queen, and eight pawns per side.","answer":"Chess","acceptable":[]},
-      {"difficulty":3,"prompt":"Players spell words on a 15-by-15 grid for points in this tile game.","answer":"Scrabble","acceptable":[]},
-      {"difficulty":4,"prompt":"In this mystery game you accuse someone in the ballroom with the candlestick.","answer":"Clue","acceptable":["Cluedo"]},
-      {"difficulty":5,"prompt":"This Japanese number puzzle fills a nine-by-nine grid without repeating a digit.","answer":"Sudoku","acceptable":[]},
-      {"difficulty":1,"prompt":"Played on the same 64-square board as chess, this diagonal-jumping classic rewards any piece that reaches the opposite back row by crowning it a 'king.'","answer":"Checkers","acceptable":["draughts"]},
-      {"difficulty":2,"prompt":"Armed with metal tweezers, players carefully pull goofy ailments like 'writer's cramp' and 'funny bone' from Cavity Sam without lighting up his buzzing red nose.","answer":"Operation","acceptable":[]},
-      {"difficulty":3,"prompt":"Rolling attack and defense dice across a 42-territory world map, players try to take over entire continents like Australia and South America in this classic strategy game.","answer":"Risk","acceptable":[]},
-      {"difficulty":4,"prompt":"First created by Milton Bradley in 1860, this classic was updated a century later with a rainbow spinner and little plastic cars packed with pink and blue pegs.","answer":"The Game of Life","acceptable":["Life"]},
-      {"difficulty":5,"prompt":"One of the oldest board games still played today, this two-player race moves 15 checkers per side across 24 narrow triangles called points using dice and a doubling cube.","answer":"Backgammon","acceptable":[]}
-    ]},
-    { "title": "IDIOMS & SAYINGS", "tier": 1, "topic": "language", "clues": [
-      {"difficulty":1,"prompt":"If it is raining very hard, people say it is raining these two animals.","answer":"Cats and dogs","acceptable":[]},
-      {"difficulty":2,"prompt":"To 'let the cat out of the bag' means to do this.","answer":"Reveal a secret","acceptable":["Give away a secret","Tell a secret"]},
-      {"difficulty":3,"prompt":"Doing something very rarely is doing it 'once in a' one of these moons.","answer":"Blue moon","acceptable":["A blue moon"]},
-      {"difficulty":4,"prompt":"'Break a leg' is what you tell a performer instead of wishing them this.","answer":"Good luck","acceptable":["Luck"]},
-      {"difficulty":5,"prompt":"To 'bite off more than you can chew' means you have taken on too much of this.","answer":"Work","acceptable":["Too much work","A task"]},
-      {"difficulty":1,"prompt":"When a friend says they're feeling 'under the weather,' it's a familiar way of saying they're feeling this.","answer":"Sick","acceptable":["Ill","Unwell"]},
-      {"difficulty":2,"prompt":"An old proverb cautions against assuming success too soon by warning you not to count these barnyard birds before they hatch.","answer":"Chickens","acceptable":[]},
-      {"difficulty":3,"prompt":"Losing your nerve right before a big leap—like a wedding, audition, or skydiving jump—is known as getting these chilly body parts.","answer":"Cold feet","acceptable":[]},
-      {"difficulty":4,"prompt":"Popularized by William Cobbett's 1807 story about distracting hounds with a pungent smoked fish, this two-word phrase names a misleading clue.","answer":"Red herring","acceptable":["A red herring"]},
-      {"difficulty":5,"prompt":"In Shakespeare's 'Othello,' Iago warns his general to beware of jealousy by coining this colorful three-word phrase for the envy-fueled beast.","answer":"Green-eyed monster","acceptable":["The green-eyed monster","A green-eyed monster"]}
-    ]},
-    { "title": "SUPERHERO SCHOOL", "tier": 1, "topic": "comics", "clues": [
-      {"difficulty":1,"prompt":"This caped hero from Krypton is faster than a speeding bullet.","answer":"Superman","acceptable":["Clark Kent"]},
-      {"difficulty":2,"prompt":"This hero fights crime in Gotham City and has no superpowers at all.","answer":"Batman","acceptable":["Bruce Wayne"]},
-      {"difficulty":3,"prompt":"This Amazon princess carries a golden lasso that forces people to tell the truth.","answer":"Wonder Woman","acceptable":["Diana"]},
-      {"difficulty":4,"prompt":"Batman's young partner goes by this bird's name.","answer":"Robin","acceptable":[]},
-      {"difficulty":5,"prompt":"This bald professor runs a school for mutants in the X-Men stories.","answer":"Professor X","acceptable":["Charles Xavier","Professor Xavier"]},
-      {"difficulty":1,"prompt":"A beloved member of the Guardians of the Galaxy, this tree-like alien hero speaks almost exclusively using the same three-word phrase.","answer":"Groot","acceptable":[]},
-      {"difficulty":2,"prompt":"Powered by Pym Particles in a specialized suit, this Marvel hero shrinks down to insect size—or grows toweringly tall—while keeping full strength.","answer":"Ant-Man","acceptable":["Scott Lang","Hank Pym"]},
-      {"difficulty":3,"prompt":"Robin leads this upbeat young DC superhero team alongside Starfire, Cyborg, Raven, and shape-shifting Beast Boy.","answer":"Teen Titans","acceptable":["The Teen Titans"]},
-      {"difficulty":4,"prompt":"Able to bend and control any metal with his mind, this helmet-wearing mutant is the longtime rival and frenemy of Professor X.","answer":"Magneto","acceptable":["Erik Lehnsherr","Max Eisenhardt"]},
-      {"difficulty":5,"prompt":"Hidden in the icy Arctic, this gleaming crystalline sanctuary serves as Superman's secret hideout and museum of Kryptonian history.","answer":"The Fortress of Solitude","acceptable":["Fortress of Solitude"]}
-    ]},
-    { "title": "ANCIENT EGYPT", "tier": 2, "topic": "history", "clues": [
-      {"difficulty":1,"prompt":"Egyptian rulers went by this title.","answer":"Pharaoh","acceptable":[]},
-      {"difficulty":2,"prompt":"This boy king's untouched tomb was found in 1922, packed with gold.","answer":"Tutankhamun","acceptable":["King Tut","Tut"]},
-      {"difficulty":3,"prompt":"Egyptians preserved bodies by this drying-and-wrapping process.","answer":"Mummification","acceptable":["Mummifying","Embalming"]},
-      {"difficulty":4,"prompt":"This giant statue near Giza has a lion's body and a human head.","answer":"The Sphinx","acceptable":["Sphinx","Great Sphinx"]},
-      {"difficulty":5,"prompt":"The last active ruler of ancient Egypt, she allied with Rome and lost.","answer":"Cleopatra","acceptable":[]},
-      {"difficulty":1,"prompt":"Ancient Egyptians sliced, pressed, and dried the stems of this tall reed growing along the Nile to craft early sheets for writing.","answer":"Papyrus","acceptable":[]},
-      {"difficulty":2,"prompt":"Modeled after a dung beetle symbolizing the rising sun and rebirth, this carved stone amulet was often placed over a mummy's heart.","answer":"A scarab","acceptable":["Scarab","Scarab beetle","A scarab beetle"]},
-      {"difficulty":3,"prompt":"During embalming, internal organs—the liver, lungs, stomach, and intestines—were sealed inside a set of four of these lidded vessels.","answer":"Canopic jars","acceptable":["Canopic jar"]},
-      {"difficulty":4,"prompt":"One of the few women to rule with the full titles of king, this 18th Dynasty pharaoh was often depicted wearing a ceremonial false beard and built a grand terraced temple at Deir el-Bahari.","answer":"Hatshepsut","acceptable":["Queen Hatshepsut","Pharaoh Hatshepsut"]},
-      {"difficulty":5,"prompt":"Chancellor to King Djoser in the 27th century BCE, this polymath designed the Step Pyramid at Saqqara and was later deified as a god of medicine and healing.","answer":"Imhotep","acceptable":[]}
-    ]},
-    { "title": "CELLS & GENES", "tier": 2, "topic": "science", "clues": [
-      {"difficulty":1,"prompt":"This twisted ladder molecule carries the instructions for building a living thing.","answer":"DNA","acceptable":[]},
-      {"difficulty":2,"prompt":"Often called the powerhouse of the cell, this part makes its energy.","answer":"Mitochondria","acceptable":["Mitochondrion"]},
-      {"difficulty":3,"prompt":"Plants make their own food from sunlight through this process.","answer":"Photosynthesis","acceptable":[]},
-      {"difficulty":4,"prompt":"This Austrian monk worked out how traits pass on by breeding pea plants.","answer":"Gregor Mendel","acceptable":["Mendel"]},
-      {"difficulty":5,"prompt":"Green plant cells contain this pigment, which absorbs light for photosynthesis.","answer":"Chlorophyll","acceptable":[]},
-      {"difficulty":1,"prompt":"Found in eukaryotic cells, this membrane-bound organelle houses the cell's DNA and acts as its control center.","answer":"The nucleus","acceptable":["nucleus","cell nucleus"]},
-      {"difficulty":2,"prompt":"A typical human body cell packs its DNA into 46 of these thread-like structures, inherited in 23 pairs—half from each parent.","answer":"Chromosomes","acceptable":["a chromosome","chromosome"]},
-      {"difficulty":3,"prompt":"Unlike mitosis, which creates two identical body cells, this two-stage cell division halves the chromosome count to produce haploid cells for sexual reproduction.","answer":"Meiosis","acceptable":[]},
-      {"difficulty":4,"prompt":"This British chemist supervised the 1952 X-ray diffraction work at King's College London that produced Photo 51, a key clue to DNA's double-helix shape.","answer":"Rosalind Franklin","acceptable":["Franklin"]},
-      {"difficulty":5,"prompt":"In messenger RNA, one of these three-nucleotide sequences specifies a single amino acid or signals the cell to stop building a protein chain.","answer":"A codon","acceptable":["codon","codons"]}
-    ]},
-    { "title": "NORSE MYTHOLOGY", "tier": 2, "topic": "myth", "clues": [
-      {"difficulty":1,"prompt":"One-eyed and wise, he is the chief of the Norse gods.","answer":"Odin","acceptable":[]},
-      {"difficulty":2,"prompt":"This rainbow bridge connects Asgard to the world of humans.","answer":"Bifrost","acceptable":["The Bifrost"]},
-      {"difficulty":3,"prompt":"Warriors who died bravely feasted in this great hall.","answer":"Valhalla","acceptable":[]},
-      {"difficulty":4,"prompt":"This enormous ash tree holds all nine worlds in its branches and roots.","answer":"Yggdrasil","acceptable":[]},
-      {"difficulty":5,"prompt":"Norse myth calls the final battle that destroys and remakes the world by this name.","answer":"Ragnarok","acceptable":["Ragnarök"]},
-      {"difficulty":1,"prompt":"This Norse goddess of love, beauty, and magic rides across the heavens in a chariot pulled by two large cats and wears the glowing necklace Brísingamen.","answer":"Freya","acceptable":["Freyja"]},
-      {"difficulty":2,"prompt":"With senses keen enough to hear grass growing, this watchman of the rainbow bridge Bifrost stands ready to blow his horn Gjallarhorn when Ragnarok arrives.","answer":"Heimdall","acceptable":["Heimdallr"]},
-      {"difficulty":3,"prompt":"To bind this colossal wolf child of Loki, the Norse gods used Gleipnir, a silky ribbon forged from six impossible things including the sound of a cat's footsteps.","answer":"Fenrir","acceptable":["Fenris","Fenrisulfr"]},
-      {"difficulty":4,"prompt":"Endowed with eight swift legs, this legendary gray stallion carries Odin across the nine realms—and even down to the gates of the underworld.","answer":"Sleipnir","acceptable":[]},
-      {"difficulty":5,"prompt":"This gossipy squirrel darts constantly up and down the World Tree Yggdrasil, relaying spiteful messages between an eagle in its crown and the serpent Nidhogg below.","answer":"Ratatoskr","acceptable":["Ratatosk"]}
-    ]},
-    { "title": "CODES & COMPUTERS", "tier": 2, "topic": "tech", "clues": [
-      {"difficulty":1,"prompt":"Computers store everything using only these two digits.","answer":"0 and 1","acceptable":["Zero and one","Binary"]},
-      {"difficulty":2,"prompt":"Eight bits together make up one of these.","answer":"A byte","acceptable":["Byte"]},
-      {"difficulty":3,"prompt":"This British mathematician cracked the Enigma code and helped invent computer science.","answer":"Alan Turing","acceptable":["Turing"]},
-      {"difficulty":4,"prompt":"A mistake in a program goes by this insect's name.","answer":"A bug","acceptable":["Bug"]},
-      {"difficulty":5,"prompt":"This language, named after a snake, is one of the most popular for beginners.","answer":"Python","acceptable":[]},
-      {"difficulty":1,"prompt":"This 19th-century telegraph system encodes letters as short dots and long dashes, turning the distress call SOS into three dots, three dashes, and three dots.","answer":"Morse code","acceptable":[]},
-      {"difficulty":1,"prompt":"Like a precise recipe for sorting socks or picking your next song, this term names a step-by-step set of instructions a computer follows to solve a problem.","answer":"An algorithm","acceptable":["algorithm"]},
-      {"difficulty":2,"prompt":"Web browsers build headings, paragraphs, and hyperlinks by reading angle-bracketed tags written in this four-letter markup language.","answer":"HTML","acceptable":["HyperText Markup Language"]},
-      {"difficulty":2,"prompt":"Named after a construction barrier meant to stop blazes from spreading, this network security tool inspects incoming and outgoing traffic to block unwanted access.","answer":"A firewall","acceptable":["firewall"]},
-      {"difficulty":3,"prompt":"Pronounced like paper money, this speedy temporary storage area keeps copies of frequently accessed files or web pages so your device doesn't have to fetch them again.","answer":"A cache","acceptable":["cache"]},
-      {"difficulty":3,"prompt":"Named for a Roman dictator who shifted letters three spots down the alphabet to hide military dispatches, this simple code turns A into D and B into E.","answer":"A Caesar cipher","acceptable":["Caesar cipher","shift cipher","a shift cipher"]},
-      {"difficulty":4,"prompt":"Like Russian nesting dolls opening to reveal smaller copies inside, this programming technique solves a problem by having a function call itself until it hits a base case.","answer":"Recursion","acceptable":[]},
-      {"difficulty":4,"prompt":"Web designers write pure red as #FF0000 using this base-16 number system, which counts from 0 to 9 before borrowing the letters A through F.","answer":"Hexadecimal","acceptable":["hex","base 16","base-16"]},
-      {"difficulty":5,"prompt":"Long nicknamed 'the unbreakable cipher,' this polyalphabetic code uses a repeating keyword and a grid of shifted alphabets to defeat simple letter-frequency attacks.","answer":"The Vigenère cipher","acceptable":["Vigenère cipher","Vigenere cipher","the Vigenere cipher"]},
-      {"difficulty":5,"prompt":"In computer science, expressions like O(n log n) and O(n²) belong to this system for describing how an algorithm's runtime or memory scales as inputs grow huge.","answer":"Big O notation","acceptable":["Big-O notation","Big O","Big-O"]}
-    ]},
-    { "title": "RIVERS & MOUNTAINS", "tier": 2, "topic": "geography", "clues": [
-      {"difficulty":1,"prompt":"This mountain range separates France from Spain.","answer":"The Pyrenees","acceptable":["Pyrenees"]},
-      {"difficulty":2,"prompt":"The longest river in the United States shares its name with a state.","answer":"The Missouri River","acceptable":["Missouri"]},
-      {"difficulty":3,"prompt":"Japan's tallest mountain is this snow-capped volcano near Tokyo.","answer":"Mount Fuji","acceptable":["Fuji"]},
-      {"difficulty":4,"prompt":"This African river's name means 'great river' and it plunges over Victoria Falls.","answer":"The Zambezi","acceptable":["Zambezi"]},
-      {"difficulty":5,"prompt":"Tanzania's highest point is this free-standing volcano, snow-capped despite the equator.","answer":"Mount Kilimanjaro","acceptable":["Kilimanjaro"]},
-      {"difficulty":1,"prompt":"Mont Blanc and the Matterhorn tower over this iconic mountain range that stretches across eight European countries.","answer":"The Alps","acceptable":["Alps"]},
-      {"difficulty":2,"prompt":"Stretching roughly 3,000 miles from New Mexico up into western Canada, this major range forms much of North America's Continental Divide.","answer":"The Rocky Mountains","acceptable":["Rocky Mountains","The Rockies","Rockies"]},
-      {"difficulty":3,"prompt":"Passing through four capitals — including Vienna, Budapest, and Belgrade — this river touches ten European countries on its way to the Black Sea.","answer":"The Danube","acceptable":["Danube","Danube River","The Danube River"]},
-      {"difficulty":4,"prompt":"Born on the Tibetan Plateau, this roughly 2,700-mile Southeast Asian river flows past Phnom Penh and forms a vast rice-growing delta in southern Vietnam.","answer":"The Mekong","acceptable":["Mekong","Mekong River","The Mekong River"]},
-      {"difficulty":5,"prompt":"Rising 22,837 feet in western Argentina's Andes, this peak is the tallest mountain in the world outside of Asia.","answer":"Aconcagua","acceptable":["Mount Aconcagua"]}
-    ]},
-    { "title": "MUSICAL NOTES", "tier": 2, "topic": "music", "clues": [
-      {"difficulty":1,"prompt":"A standard piano has 88 of these, black and white.","answer":"Keys","acceptable":["Key"]},
-      {"difficulty":2,"prompt":"This deaf German composer wrote nine symphonies, including the Ninth with its 'Ode to Joy'.","answer":"Beethoven","acceptable":["Ludwig van Beethoven"]},
-      {"difficulty":3,"prompt":"A standard orchestra is led by this person holding a baton.","answer":"The conductor","acceptable":["Conductor"]},
-      {"difficulty":4,"prompt":"This four-piece band from Liverpool recorded 'Hey Jude' and 'Let It Be'.","answer":"The Beatles","acceptable":["Beatles"]},
-      {"difficulty":5,"prompt":"This Italian word on sheet music tells a player to perform very quietly.","answer":"Pianissimo","acceptable":[]},
-      {"difficulty":1,"prompt":"A song or instrumental piece written to be performed by exactly two musicians goes by this name.","answer":"A duet","acceptable":["Duet"]},
-      {"difficulty":2,"prompt":"Musicians switch on this ticking, pyramid-shaped or digital gadget to hold a rock-steady beat while practicing.","answer":"A metronome","acceptable":["Metronome"]},
-      {"difficulty":3,"prompt":"Shaped like an ornate letter G curling around the second line from the bottom, this clef marks higher-pitched notes on a musical staff.","answer":"The treble clef","acceptable":["Treble clef","G clef","The G clef"]},
-      {"difficulty":4,"prompt":"Resembling a dot tucked beneath a curved arc like a watchful eye, this Italian symbol instructs players to hold a note longer than its written value.","answer":"A fermata","acceptable":["Fermata"]},
-      {"difficulty":5,"prompt":"From the Italian word for 'stolen,' this expressive technique lets a performer subtly stretch and speed up the phrasing around the underlying pulse.","answer":"Rubato","acceptable":["Tempo rubato"]}
-    ]},
-    { "title": "GREAT INVENTIONS", "tier": 2, "topic": "tech", "clues": [
-      {"difficulty":1,"prompt":"The Wright brothers made the first powered flight in one of these in 1903.","answer":"An airplane","acceptable":["Airplane","Aeroplane","Plane"]},
-      {"difficulty":2,"prompt":"Alexander Graham Bell is credited with inventing this device for talking at a distance.","answer":"The telephone","acceptable":["Telephone","Phone"]},
-      {"difficulty":3,"prompt":"This Serbian-American inventor championed alternating current against Edison.","answer":"Nikola Tesla","acceptable":["Tesla"]},
-      {"difficulty":4,"prompt":"Johannes Gutenberg's press used this reusable technology to print books quickly.","answer":"Movable type","acceptable":["The printing press","Printing press"]},
-      {"difficulty":5,"prompt":"This scientist accidentally discovered penicillin on a moldy dish in 1928.","answer":"Alexander Fleming","acceptable":["Fleming"]},
-      {"difficulty":1,"prompt":"After picking stubborn burdock burrs off his clothes and his dog's fur during an Alpine hike, Swiss engineer George de Mestral invented this hook-and-loop fastener.","answer":"Velcro","acceptable":["hook-and-loop fastener","hook and loop"]},
-      {"difficulty":2,"prompt":"French physician René Laennec first improvised this medical listening tool from a rolled-up sheet of paper so he could hear a patient's heartbeat more clearly.","answer":"The stethoscope","acceptable":["stethoscope"]},
-      {"difficulty":3,"prompt":"At a New York exposition in 1854, Elisha Otis had an assistant cut the rope on a platform he stood on—shouting 'All safe!' as his brake saved this invention, making skyscrapers practical.","answer":"The safety elevator","acceptable":["elevator","an elevator","the elevator","safety elevator"]},
-      {"difficulty":4,"prompt":"First developed to keep French wine from turning sour before later being applied to milk, this gentle heat-treatment process is named for a 19th-century chemist who tamed spoilage microbes.","answer":"Pasteurization","acceptable":[]},
-      {"difficulty":5,"prompt":"Unveiled in France in 1804, this automated silk-weaving machine read patterns from chains of punched cards, later inspiring Charles Babbage and early computing.","answer":"The Jacquard loom","acceptable":["Jacquard loom","Jacquard machine"]}
-    ]},
-    { "title": "TRACK & FIELD", "tier": 2, "topic": "sports", "clues": [
-      {"difficulty":1,"prompt":"A marathon covers this many miles, rounded to the nearest whole number.","answer":"26","acceptable":["26 miles","26.2","26.2 miles"]},
-      {"difficulty":2,"prompt":"This Jamaican sprinter set world records in the 100m and 200m that still stand.","answer":"Usain Bolt","acceptable":["Bolt"]},
-      {"difficulty":3,"prompt":"In this event athletes clear a bar using a long flexible pole.","answer":"Pole vault","acceptable":["The pole vault"]},
-      {"difficulty":4,"prompt":"Four runners hand off a baton in this kind of race.","answer":"A relay","acceptable":["Relay","Relay race"]},
-      {"difficulty":5,"prompt":"This American won four gold medals at the 1936 Berlin Olympics.","answer":"Jesse Owens","acceptable":["Owens"]},
-      {"difficulty":1,"prompt":"Track sprinters leap over ten evenly spaced barriers per lane in the 100-meter, 110-meter, and 400-meter versions of this event.","answer":"Hurdles","acceptable":["Hurdling","The hurdles"]},
-      {"difficulty":2,"prompt":"Athletes sprint down a runway and hurl this sleek, spear-like shaft as far as possible down a grass sector.","answer":"Javelin","acceptable":["Javelin throw","The javelin"]},
-      {"difficulty":3,"prompt":"Modeled on an ancient Greek event immortalized in bronze sculpture, this throwing contest sends a heavy, saucer-shaped plate spinning across the field.","answer":"Discus","acceptable":["Discus throw","The discus"]},
-      {"difficulty":4,"prompt":"Challenging runners with 28 barriers and seven water jumps, the 3,000-meter Olympic version of this race demands stamina and leaping skill.","answer":"Steeplechase","acceptable":["The steeplechase","3,000-meter steeplechase","3000m steeplechase"]},
-      {"difficulty":5,"prompt":"On May 6, 1954, at Oxford's Iffley Road Track, this British medical student ran 3:59.4 to become the first person to break the four-minute mile.","answer":"Roger Bannister","acceptable":["Bannister","Sir Roger Bannister"]}
-    ]}
+    {
+      "title": "DINOSAUR DAYS",
+      "tier": 1,
+      "topic": "nature",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This three-horned dinosaur had a huge bony frill around its neck.",
+          "answer": "Triceratops",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The name of this famous predator means 'tyrant lizard king'.",
+          "answer": "Tyrannosaurus rex",
+          "acceptable": [
+            "T. rex",
+            "T-rex"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This plated dinosaur had four sharp spikes on the end of its tail.",
+          "answer": "Stegosaurus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Scientists who dig up and study dinosaur bones work in this field.",
+          "answer": "Paleontology",
+          "acceptable": [
+            "Paleontologist"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Most scientists now agree that birds are the living descendants of this group of dinosaurs.",
+          "answer": "Theropods",
+          "acceptable": [
+            "Theropod"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Made famous by the movies as man-sized pack hunters, the real version of this feathered Mongolian predator was only about the size of a large turkey.",
+          "answer": "Velociraptor",
+          "acceptable": [
+            "a velociraptor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Its Greek name means 'arm lizard' because its front legs were longer than its back legs, giving this towering plant-eater a gentle giraffe-like slope toward the treetops.",
+          "answer": "Brachiosaurus",
+          "acceptable": [
+            "a brachiosaurus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Though it shared the skies with dinosaurs, this winged Mesozoic reptile—whose largest species rivaled a small plane in wingspan—wasn't actually a dinosaur at all.",
+          "answer": "A pterosaur",
+          "acceptable": [
+            "pterosaurs",
+            "pterodactyl"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Longer head-to-tail than T. rex and sporting a huge sail along its back, this sharp-snouted, fish-eating predator of North Africa hunted rivers during the Cretaceous.",
+          "answer": "Spinosaurus",
+          "acceptable": [
+            "a spinosaurus"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sitting squarely between the Triassic and the Cretaceous, this middle period of the Mesozoic Era—named for limestone mountains along the French-Swiss border—was home to Stegosaurus and Allosaurus.",
+          "answer": "The Jurassic",
+          "acceptable": [
+            "Jurassic",
+            "Jurassic period",
+            "The Jurassic period"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "COLORS & LIGHT",
+      "tier": 1,
+      "topic": "science",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Mixing red and yellow paint gives you this color.",
+          "answer": "Orange",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rain and sunshine together can bend light into this arc of seven colors.",
+          "answer": "A rainbow",
+          "acceptable": [
+            "Rainbow"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Red, yellow and blue are known as these kinds of colors, because you cannot mix them from others.",
+          "answer": "Primary colors",
+          "acceptable": [
+            "Primary"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This triangle of glass splits white light into a spread of colors.",
+          "answer": "A prism",
+          "acceptable": [
+            "Prism"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The sky looks blue because air scatters short wavelengths, an effect named for this British physicist.",
+          "answer": "Rayleigh",
+          "acceptable": [
+            "Lord Rayleigh",
+            "Rayleigh scattering"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mix blue and yellow paint together, or look at healthy grass and tree leaves powered by chlorophyll, and you get this color.",
+          "answer": "Green",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When your body steps between a bright flashlight and the sidewalk, blocking the rays creates this dark outline matching your shape.",
+          "answer": "A shadow",
+          "acceptable": [
+            "Shadow"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Peep into this twisting tube lined with angled mirrors and watch tumbling glass beads multiply into symmetrical bursts of color.",
+          "answer": "A kaleidoscope",
+          "acceptable": [
+            "Kaleidoscope"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Whereas mixing lots of paint colors yields murky brown or black, blending red, green, and blue beams of light at full strength produces this bright color.",
+          "answer": "White",
+          "acceptable": [
+            "White light"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sitting just past violet at the short-wavelength end of visible light, these invisible rays from the sun cause sunburns—and help bees spot patterns on flowers.",
+          "answer": "Ultraviolet",
+          "acceptable": [
+            "UV",
+            "UV light",
+            "Ultraviolet light",
+            "Ultraviolet rays",
+            "UV rays"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Short for 'light amplification by stimulated emission of radiation,' this tightly focused beam sends light waves marching in step and in a single color.",
+          "answer": "A laser",
+          "acceptable": [
+            "Laser"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Using chemical reactions inside their own bodies, creatures from deep-sea anglerfish to glowing crystal jellyfish produce this eerie 'living light.'",
+          "answer": "Bioluminescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Along with light-sensitive rods for dim vision, the human retina holds millions of these color-detecting cells—tuned most strongly to red, green, or blue light.",
+          "answer": "Cone cells",
+          "acceptable": [
+            "Cones",
+            "Cone"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Peacock feathers, soap bubbles, and blue Morpho butterfly wings owe their shimmering color shifts not to pigment alone, but to light waves interfering with microscopic structures in this effect.",
+          "answer": "Iridescence",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Glare-cutting sunglasses block horizontally vibrating light waves bouncing off water or roads, putting this optical property to work.",
+          "answer": "Polarization",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "FRUITS & VEGGIES",
+      "tier": 1,
+      "topic": "food",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This orange root vegetable is a favorite of both rabbits and snowmen.",
+          "answer": "Carrot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Bunches of these small green or purple fruits are dried to make raisins.",
+          "answer": "Grapes",
+          "acceptable": [
+            "Grape"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Botanically a fruit, this red ingredient is the base of ketchup and pizza sauce.",
+          "answer": "Tomato",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Cutting into this vegetable releases a gas that makes cooks cry.",
+          "answer": "Onion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This spiky tropical fruit grows from the ground on a low plant, not on a tree.",
+          "answer": "Pineapple",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Nicknamed 'little trees' by kids, this crunchy green vegetable is actually a tight cluster of edible flower buds.",
+          "answer": "Broccoli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "More than 90 percent H2O, this giant picnic fruit hides bright pink flesh inside a striped green rind.",
+          "answer": "Watermelon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rich in healthy fats and once called an 'alligator pear' for its bumpy skin, this creamy green fruit holds a single huge pit.",
+          "answer": "Avocado",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called an aubergine in Britain and a brinjal in South Asia, this glossy purple nightshade got its American name from early small white varieties.",
+          "answer": "Eggplant",
+          "acceptable": [
+            "aubergine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Treated like a fruit in spring pies and British crumbles, this tart crimson stalk is technically a vegetable whose green leaves are toxic to eat.",
+          "answer": "Rhubarb",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "ON FOUR LEGS",
+      "tier": 1,
+      "topic": "animals",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This striped African animal looks like a horse in pyjamas.",
+          "answer": "Zebra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A baby of this animal is a joey, and it carries it in a pouch.",
+          "answer": "Kangaroo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This desert animal stores fat, not water, in the hump on its back.",
+          "answer": "Camel",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "The black-and-white bear of the Chinese mountains eats almost nothing but bamboo.",
+          "answer": "Giant panda",
+          "acceptable": [
+            "Panda"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This South American relative of the camel is famous for spitting when annoyed.",
+          "answer": "Llama",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Measured in 'hands' of four inches each, this galloping farm animal can doze standing up thanks to a locking mechanism in its legs.",
+          "answer": "A horse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The largest living member of the deer family, this tall northern browser grows palm-shaped antlers that can span more than five feet across.",
+          "answer": "A moose",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built low to the ground with powerful digging claws and distinctive black-and-white facial markings, this member of the weasel family is known in North America for teaming up with coyotes to hunt.",
+          "answer": "A badger",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often mistakenly called an antelope, this tan-and-white North American sprinter is the Western Hemisphere's fastest land mammal, hitting speeds up to 55 miles per hour.",
+          "answer": "A pronghorn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Its name means 'earth pig' in Afrikaans, though this long-nosed, nocturnal African termite hunter isn't related to pigs at all—its closest kin include elephants and manatees.",
+          "answer": "An aardvark",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "MAP OF THE U.S.A.",
+      "tier": 1,
+      "topic": "geography",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This sunny state at the far southeast is shaped like a long peninsula.",
+          "answer": "Florida",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The Statue of Liberty stands in the harbor of this city.",
+          "answer": "New York City",
+          "acceptable": [
+            "New York"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This state is the largest by area and was bought from Russia in 1867.",
+          "answer": "Alaska",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This mile-deep canyon in Arizona was carved by the Colorado River.",
+          "answer": "The Grand Canyon",
+          "acceptable": [
+            "Grand Canyon"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Four presidents' faces are carved into this South Dakota mountain.",
+          "answer": "Mount Rushmore",
+          "acceptable": [
+            "Rushmore"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known as the Lone Star State, it is the second-largest U.S. state by both area and population.",
+          "answer": "Texas",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This West Coast state holds more people than any other and is home to Hollywood and Silicon Valley.",
+          "answer": "California",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bordering Minnesota, Wisconsin, and Michigan, this is the largest of the five Great Lakes by surface area.",
+          "answer": "Lake Superior",
+          "acceptable": [
+            "Superior"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Rocky Mountain state has the highest average elevation of any U.S. state — even its lowest point sits above 3,300 feet.",
+          "answer": "Colorado",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This New England state is the only one in the country that shares a border with just one other U.S. state — New Hampshire.",
+          "answer": "Maine",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "BOARD GAME NIGHT",
+      "tier": 1,
+      "topic": "games",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "In this property game you can land on Boardwalk or go straight to jail.",
+          "answer": "Monopoly",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This game's pieces include a king, a queen, and eight pawns per side.",
+          "answer": "Chess",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Players spell words on a 15-by-15 grid for points in this tile game.",
+          "answer": "Scrabble",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this mystery game you accuse someone in the ballroom with the candlestick.",
+          "answer": "Clue",
+          "acceptable": [
+            "Cluedo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Japanese number puzzle fills a nine-by-nine grid without repeating a digit.",
+          "answer": "Sudoku",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Played on the same 64-square board as chess, this diagonal-jumping classic rewards any piece that reaches the opposite back row by crowning it a 'king.'",
+          "answer": "Checkers",
+          "acceptable": [
+            "draughts"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Armed with metal tweezers, players carefully pull goofy ailments like 'writer's cramp' and 'funny bone' from Cavity Sam without lighting up his buzzing red nose.",
+          "answer": "Operation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rolling attack and defense dice across a 42-territory world map, players try to take over entire continents like Australia and South America in this classic strategy game.",
+          "answer": "Risk",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First created by Milton Bradley in 1860, this classic was updated a century later with a rainbow spinner and little plastic cars packed with pink and blue pegs.",
+          "answer": "The Game of Life",
+          "acceptable": [
+            "Life"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "One of the oldest board games still played today, this two-player race moves 15 checkers per side across 24 narrow triangles called points using dice and a doubling cube.",
+          "answer": "Backgammon",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "IDIOMS & SAYINGS",
+      "tier": 1,
+      "topic": "language",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "If it is raining very hard, people say it is raining these two animals.",
+          "answer": "Cats and dogs",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "To 'let the cat out of the bag' means to do this.",
+          "answer": "Reveal a secret",
+          "acceptable": [
+            "Give away a secret",
+            "Tell a secret"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Doing something very rarely is doing it 'once in a' one of these moons.",
+          "answer": "Blue moon",
+          "acceptable": [
+            "A blue moon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "'Break a leg' is what you tell a performer instead of wishing them this.",
+          "answer": "Good luck",
+          "acceptable": [
+            "Luck"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "To 'bite off more than you can chew' means you have taken on too much of this.",
+          "answer": "Work",
+          "acceptable": [
+            "Too much work",
+            "A task"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "When a friend says they're feeling 'under the weather,' it's a familiar way of saying they're feeling this.",
+          "answer": "Sick",
+          "acceptable": [
+            "Ill",
+            "Unwell"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "An old proverb cautions against assuming success too soon by warning you not to count these barnyard birds before they hatch.",
+          "answer": "Chickens",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Losing your nerve right before a big leap—like a wedding, audition, or skydiving jump—is known as getting these chilly body parts.",
+          "answer": "Cold feet",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Popularized by William Cobbett's 1807 story about distracting hounds with a pungent smoked fish, this two-word phrase names a misleading clue.",
+          "answer": "Red herring",
+          "acceptable": [
+            "A red herring"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Shakespeare's 'Othello,' Iago warns his general to beware of jealousy by coining this colorful three-word phrase for the envy-fueled beast.",
+          "answer": "Green-eyed monster",
+          "acceptable": [
+            "The green-eyed monster",
+            "A green-eyed monster"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SUPERHERO SCHOOL",
+      "tier": 1,
+      "topic": "comics",
+      "level": "family",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This caped hero from Krypton is faster than a speeding bullet.",
+          "answer": "Superman",
+          "acceptable": [
+            "Clark Kent"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This hero fights crime in Gotham City and has no superpowers at all.",
+          "answer": "Batman",
+          "acceptable": [
+            "Bruce Wayne"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Amazon princess carries a golden lasso that forces people to tell the truth.",
+          "answer": "Wonder Woman",
+          "acceptable": [
+            "Diana"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Batman's young partner goes by this bird's name.",
+          "answer": "Robin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This bald professor runs a school for mutants in the X-Men stories.",
+          "answer": "Professor X",
+          "acceptable": [
+            "Charles Xavier",
+            "Professor Xavier"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A beloved member of the Guardians of the Galaxy, this tree-like alien hero speaks almost exclusively using the same three-word phrase.",
+          "answer": "Groot",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Powered by Pym Particles in a specialized suit, this Marvel hero shrinks down to insect size—or grows toweringly tall—while keeping full strength.",
+          "answer": "Ant-Man",
+          "acceptable": [
+            "Scott Lang",
+            "Hank Pym"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Robin leads this upbeat young DC superhero team alongside Starfire, Cyborg, Raven, and shape-shifting Beast Boy.",
+          "answer": "Teen Titans",
+          "acceptable": [
+            "The Teen Titans"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Able to bend and control any metal with his mind, this helmet-wearing mutant is the longtime rival and frenemy of Professor X.",
+          "answer": "Magneto",
+          "acceptable": [
+            "Erik Lehnsherr",
+            "Max Eisenhardt"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hidden in the icy Arctic, this gleaming crystalline sanctuary serves as Superman's secret hideout and museum of Kryptonian history.",
+          "answer": "The Fortress of Solitude",
+          "acceptable": [
+            "Fortress of Solitude"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ANCIENT EGYPT",
+      "tier": 2,
+      "topic": "history",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Egyptian rulers went by this title.",
+          "answer": "Pharaoh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This boy king's untouched tomb was found in 1922, packed with gold.",
+          "answer": "Tutankhamun",
+          "acceptable": [
+            "King Tut",
+            "Tut"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Egyptians preserved bodies by this drying-and-wrapping process.",
+          "answer": "Mummification",
+          "acceptable": [
+            "Mummifying",
+            "Embalming"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This giant statue near Giza has a lion's body and a human head.",
+          "answer": "The Sphinx",
+          "acceptable": [
+            "Sphinx",
+            "Great Sphinx"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The last active ruler of ancient Egypt, she allied with Rome and lost.",
+          "answer": "Cleopatra",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ancient Egyptians sliced, pressed, and dried the stems of this tall reed growing along the Nile to craft early sheets for writing.",
+          "answer": "Papyrus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Modeled after a dung beetle symbolizing the rising sun and rebirth, this carved stone amulet was often placed over a mummy's heart.",
+          "answer": "A scarab",
+          "acceptable": [
+            "Scarab",
+            "Scarab beetle",
+            "A scarab beetle"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "During embalming, internal organs—the liver, lungs, stomach, and intestines—were sealed inside a set of four of these lidded vessels.",
+          "answer": "Canopic jars",
+          "acceptable": [
+            "Canopic jar"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "One of the few women to rule with the full titles of king, this 18th Dynasty pharaoh was often depicted wearing a ceremonial false beard and built a grand terraced temple at Deir el-Bahari.",
+          "answer": "Hatshepsut",
+          "acceptable": [
+            "Queen Hatshepsut",
+            "Pharaoh Hatshepsut"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Chancellor to King Djoser in the 27th century BCE, this polymath designed the Step Pyramid at Saqqara and was later deified as a god of medicine and healing.",
+          "answer": "Imhotep",
+          "acceptable": []
+        }
+      ]
+    },
+    {
+      "title": "CELLS & GENES",
+      "tier": 2,
+      "topic": "science",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This twisted ladder molecule carries the instructions for building a living thing.",
+          "answer": "DNA",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often called the powerhouse of the cell, this part makes its energy.",
+          "answer": "Mitochondria",
+          "acceptable": [
+            "Mitochondrion"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Plants make their own food from sunlight through this process.",
+          "answer": "Photosynthesis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Austrian monk worked out how traits pass on by breeding pea plants.",
+          "answer": "Gregor Mendel",
+          "acceptable": [
+            "Mendel"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Green plant cells contain this pigment, which absorbs light for photosynthesis.",
+          "answer": "Chlorophyll",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Found in eukaryotic cells, this membrane-bound organelle houses the cell's DNA and acts as its control center.",
+          "answer": "The nucleus",
+          "acceptable": [
+            "nucleus",
+            "cell nucleus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A typical human body cell packs its DNA into 46 of these thread-like structures, inherited in 23 pairs—half from each parent.",
+          "answer": "Chromosomes",
+          "acceptable": [
+            "a chromosome",
+            "chromosome"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Unlike mitosis, which creates two identical body cells, this two-stage cell division halves the chromosome count to produce haploid cells for sexual reproduction.",
+          "answer": "Meiosis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This British chemist supervised the 1952 X-ray diffraction work at King's College London that produced Photo 51, a key clue to DNA's double-helix shape.",
+          "answer": "Rosalind Franklin",
+          "acceptable": [
+            "Franklin"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In messenger RNA, one of these three-nucleotide sequences specifies a single amino acid or signals the cell to stop building a protein chain.",
+          "answer": "A codon",
+          "acceptable": [
+            "codon",
+            "codons"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NORSE MYTHOLOGY",
+      "tier": 2,
+      "topic": "myth",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "One-eyed and wise, he is the chief of the Norse gods.",
+          "answer": "Odin",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This rainbow bridge connects Asgard to the world of humans.",
+          "answer": "Bifrost",
+          "acceptable": [
+            "The Bifrost"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Warriors who died bravely feasted in this great hall.",
+          "answer": "Valhalla",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This enormous ash tree holds all nine worlds in its branches and roots.",
+          "answer": "Yggdrasil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Norse myth calls the final battle that destroys and remakes the world by this name.",
+          "answer": "Ragnarok",
+          "acceptable": [
+            "Ragnarök"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Norse goddess of love, beauty, and magic rides across the heavens in a chariot pulled by two large cats and wears the glowing necklace Brísingamen.",
+          "answer": "Freya",
+          "acceptable": [
+            "Freyja"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "With senses keen enough to hear grass growing, this watchman of the rainbow bridge Bifrost stands ready to blow his horn Gjallarhorn when Ragnarok arrives.",
+          "answer": "Heimdall",
+          "acceptable": [
+            "Heimdallr"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To bind this colossal wolf child of Loki, the Norse gods used Gleipnir, a silky ribbon forged from six impossible things including the sound of a cat's footsteps.",
+          "answer": "Fenrir",
+          "acceptable": [
+            "Fenris",
+            "Fenrisulfr"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Endowed with eight swift legs, this legendary gray stallion carries Odin across the nine realms—and even down to the gates of the underworld.",
+          "answer": "Sleipnir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This gossipy squirrel darts constantly up and down the World Tree Yggdrasil, relaying spiteful messages between an eagle in its crown and the serpent Nidhogg below.",
+          "answer": "Ratatoskr",
+          "acceptable": [
+            "Ratatosk"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CODES & COMPUTERS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Computers store everything using only these two digits.",
+          "answer": "0 and 1",
+          "acceptable": [
+            "Zero and one",
+            "Binary"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Eight bits together make up one of these.",
+          "answer": "A byte",
+          "acceptable": [
+            "Byte"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This British mathematician cracked the Enigma code and helped invent computer science.",
+          "answer": "Alan Turing",
+          "acceptable": [
+            "Turing"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A mistake in a program goes by this insect's name.",
+          "answer": "A bug",
+          "acceptable": [
+            "Bug"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This language, named after a snake, is one of the most popular for beginners.",
+          "answer": "Python",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This 19th-century telegraph system encodes letters as short dots and long dashes, turning the distress call SOS into three dots, three dashes, and three dots.",
+          "answer": "Morse code",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Like a precise recipe for sorting socks or picking your next song, this term names a step-by-step set of instructions a computer follows to solve a problem.",
+          "answer": "An algorithm",
+          "acceptable": [
+            "algorithm"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Web browsers build headings, paragraphs, and hyperlinks by reading angle-bracketed tags written in this four-letter markup language.",
+          "answer": "HTML",
+          "acceptable": [
+            "HyperText Markup Language"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named after a construction barrier meant to stop blazes from spreading, this network security tool inspects incoming and outgoing traffic to block unwanted access.",
+          "answer": "A firewall",
+          "acceptable": [
+            "firewall"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pronounced like paper money, this speedy temporary storage area keeps copies of frequently accessed files or web pages so your device doesn't have to fetch them again.",
+          "answer": "A cache",
+          "acceptable": [
+            "cache"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a Roman dictator who shifted letters three spots down the alphabet to hide military dispatches, this simple code turns A into D and B into E.",
+          "answer": "A Caesar cipher",
+          "acceptable": [
+            "Caesar cipher",
+            "shift cipher",
+            "a shift cipher"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Like Russian nesting dolls opening to reveal smaller copies inside, this programming technique solves a problem by having a function call itself until it hits a base case.",
+          "answer": "Recursion",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Web designers write pure red as #FF0000 using this base-16 number system, which counts from 0 to 9 before borrowing the letters A through F.",
+          "answer": "Hexadecimal",
+          "acceptable": [
+            "hex",
+            "base 16",
+            "base-16"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Long nicknamed 'the unbreakable cipher,' this polyalphabetic code uses a repeating keyword and a grid of shifted alphabets to defeat simple letter-frequency attacks.",
+          "answer": "The Vigenère cipher",
+          "acceptable": [
+            "Vigenère cipher",
+            "Vigenere cipher",
+            "the Vigenere cipher"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In computer science, expressions like O(n log n) and O(n²) belong to this system for describing how an algorithm's runtime or memory scales as inputs grow huge.",
+          "answer": "Big O notation",
+          "acceptable": [
+            "Big-O notation",
+            "Big O",
+            "Big-O"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "RIVERS & MOUNTAINS",
+      "tier": 2,
+      "topic": "geography",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This mountain range separates France from Spain.",
+          "answer": "The Pyrenees",
+          "acceptable": [
+            "Pyrenees"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "The longest river in the United States shares its name with a state.",
+          "answer": "The Missouri River",
+          "acceptable": [
+            "Missouri"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Japan's tallest mountain is this snow-capped volcano near Tokyo.",
+          "answer": "Mount Fuji",
+          "acceptable": [
+            "Fuji"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This African river's name means 'great river' and it plunges over Victoria Falls.",
+          "answer": "The Zambezi",
+          "acceptable": [
+            "Zambezi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tanzania's highest point is this free-standing volcano, snow-capped despite the equator.",
+          "answer": "Mount Kilimanjaro",
+          "acceptable": [
+            "Kilimanjaro"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mont Blanc and the Matterhorn tower over this iconic mountain range that stretches across eight European countries.",
+          "answer": "The Alps",
+          "acceptable": [
+            "Alps"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stretching roughly 3,000 miles from New Mexico up into western Canada, this major range forms much of North America's Continental Divide.",
+          "answer": "The Rocky Mountains",
+          "acceptable": [
+            "Rocky Mountains",
+            "The Rockies",
+            "Rockies"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Passing through four capitals — including Vienna, Budapest, and Belgrade — this river touches ten European countries on its way to the Black Sea.",
+          "answer": "The Danube",
+          "acceptable": [
+            "Danube",
+            "Danube River",
+            "The Danube River"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born on the Tibetan Plateau, this roughly 2,700-mile Southeast Asian river flows past Phnom Penh and forms a vast rice-growing delta in southern Vietnam.",
+          "answer": "The Mekong",
+          "acceptable": [
+            "Mekong",
+            "Mekong River",
+            "The Mekong River"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Rising 22,837 feet in western Argentina's Andes, this peak is the tallest mountain in the world outside of Asia.",
+          "answer": "Aconcagua",
+          "acceptable": [
+            "Mount Aconcagua"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MUSICAL NOTES",
+      "tier": 2,
+      "topic": "music",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A standard piano has 88 of these, black and white.",
+          "answer": "Keys",
+          "acceptable": [
+            "Key"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This deaf German composer wrote nine symphonies, including the Ninth with its 'Ode to Joy'.",
+          "answer": "Beethoven",
+          "acceptable": [
+            "Ludwig van Beethoven"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A standard orchestra is led by this person holding a baton.",
+          "answer": "The conductor",
+          "acceptable": [
+            "Conductor"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This four-piece band from Liverpool recorded 'Hey Jude' and 'Let It Be'.",
+          "answer": "The Beatles",
+          "acceptable": [
+            "Beatles"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This Italian word on sheet music tells a player to perform very quietly.",
+          "answer": "Pianissimo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A song or instrumental piece written to be performed by exactly two musicians goes by this name.",
+          "answer": "A duet",
+          "acceptable": [
+            "Duet"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Musicians switch on this ticking, pyramid-shaped or digital gadget to hold a rock-steady beat while practicing.",
+          "answer": "A metronome",
+          "acceptable": [
+            "Metronome"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Shaped like an ornate letter G curling around the second line from the bottom, this clef marks higher-pitched notes on a musical staff.",
+          "answer": "The treble clef",
+          "acceptable": [
+            "Treble clef",
+            "G clef",
+            "The G clef"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Resembling a dot tucked beneath a curved arc like a watchful eye, this Italian symbol instructs players to hold a note longer than its written value.",
+          "answer": "A fermata",
+          "acceptable": [
+            "Fermata"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From the Italian word for 'stolen,' this expressive technique lets a performer subtly stretch and speed up the phrasing around the underlying pulse.",
+          "answer": "Rubato",
+          "acceptable": [
+            "Tempo rubato"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "GREAT INVENTIONS",
+      "tier": 2,
+      "topic": "tech",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "The Wright brothers made the first powered flight in one of these in 1903.",
+          "answer": "An airplane",
+          "acceptable": [
+            "Airplane",
+            "Aeroplane",
+            "Plane"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alexander Graham Bell is credited with inventing this device for talking at a distance.",
+          "answer": "The telephone",
+          "acceptable": [
+            "Telephone",
+            "Phone"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Serbian-American inventor championed alternating current against Edison.",
+          "answer": "Nikola Tesla",
+          "acceptable": [
+            "Tesla"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Johannes Gutenberg's press used this reusable technology to print books quickly.",
+          "answer": "Movable type",
+          "acceptable": [
+            "The printing press",
+            "Printing press"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This scientist accidentally discovered penicillin on a moldy dish in 1928.",
+          "answer": "Alexander Fleming",
+          "acceptable": [
+            "Fleming"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "After picking stubborn burdock burrs off his clothes and his dog's fur during an Alpine hike, Swiss engineer George de Mestral invented this hook-and-loop fastener.",
+          "answer": "Velcro",
+          "acceptable": [
+            "hook-and-loop fastener",
+            "hook and loop"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "French physician René Laennec first improvised this medical listening tool from a rolled-up sheet of paper so he could hear a patient's heartbeat more clearly.",
+          "answer": "The stethoscope",
+          "acceptable": [
+            "stethoscope"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At a New York exposition in 1854, Elisha Otis had an assistant cut the rope on a platform he stood on—shouting 'All safe!' as his brake saved this invention, making skyscrapers practical.",
+          "answer": "The safety elevator",
+          "acceptable": [
+            "elevator",
+            "an elevator",
+            "the elevator",
+            "safety elevator"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First developed to keep French wine from turning sour before later being applied to milk, this gentle heat-treatment process is named for a 19th-century chemist who tamed spoilage microbes.",
+          "answer": "Pasteurization",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Unveiled in France in 1804, this automated silk-weaving machine read patterns from chains of punched cards, later inspiring Charles Babbage and early computing.",
+          "answer": "The Jacquard loom",
+          "acceptable": [
+            "Jacquard loom",
+            "Jacquard machine"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TRACK & FIELD",
+      "tier": 2,
+      "topic": "sports",
+      "level": "adult",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "A marathon covers this many miles, rounded to the nearest whole number.",
+          "answer": "26",
+          "acceptable": [
+            "26 miles",
+            "26.2",
+            "26.2 miles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Jamaican sprinter set world records in the 100m and 200m that still stand.",
+          "answer": "Usain Bolt",
+          "acceptable": [
+            "Bolt"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In this event athletes clear a bar using a long flexible pole.",
+          "answer": "Pole vault",
+          "acceptable": [
+            "The pole vault"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Four runners hand off a baton in this kind of race.",
+          "answer": "A relay",
+          "acceptable": [
+            "Relay",
+            "Relay race"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This American won four gold medals at the 1936 Berlin Olympics.",
+          "answer": "Jesse Owens",
+          "acceptable": [
+            "Owens"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Track sprinters leap over ten evenly spaced barriers per lane in the 100-meter, 110-meter, and 400-meter versions of this event.",
+          "answer": "Hurdles",
+          "acceptable": [
+            "Hurdling",
+            "The hurdles"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Athletes sprint down a runway and hurl this sleek, spear-like shaft as far as possible down a grass sector.",
+          "answer": "Javelin",
+          "acceptable": [
+            "Javelin throw",
+            "The javelin"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Modeled on an ancient Greek event immortalized in bronze sculpture, this throwing contest sends a heavy, saucer-shaped plate spinning across the field.",
+          "answer": "Discus",
+          "acceptable": [
+            "Discus throw",
+            "The discus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Challenging runners with 28 barriers and seven water jumps, the 3,000-meter Olympic version of this race demands stamina and leaping skill.",
+          "answer": "Steeplechase",
+          "acceptable": [
+            "The steeplechase",
+            "3,000-meter steeplechase",
+            "3000m steeplechase"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On May 6, 1954, at Oxford's Iffley Road Track, this British medical student ran 3:59.4 to become the first person to break the four-minute mile.",
+          "answer": "Roger Bannister",
+          "acceptable": [
+            "Bannister",
+            "Sir Roger Bannister"
+          ]
+        }
+      ]
+    }
   ],
   "finals": [
-    {"category":"THE ELEMENTS","prompt":"It is the lightest and most abundant element in the universe, and it fuels the Sun.","answer":"Hydrogen","acceptable":[]},
-    {"category":"FAMOUS SHIPS","prompt":"Called unsinkable, this ocean liner struck an iceberg on its first voyage in 1912.","answer":"The Titanic","acceptable":["Titanic"]},
-    {"category":"ANIMAL RECORDS","prompt":"The fastest animal of any kind, it reaches over 200 miles an hour in a hunting dive.","answer":"The peregrine falcon","acceptable":["Peregrine falcon","Falcon"]},
-    {"category":"GREAT WALLS","prompt":"Built over centuries to keep out northern invaders, it winds thousands of miles across Asia.","answer":"The Great Wall of China","acceptable":["Great Wall of China","The Great Wall"]},
-    {"category":"SPACE FIRSTS","prompt":"In 1961 this Soviet cosmonaut became the first human to travel into space.","answer":"Yuri Gagarin","acceptable":["Gagarin"]},
-    {"category":"AMERICAN SYMBOLS","prompt":"This bird was chosen as the national emblem of the United States in 1782.","answer":"The bald eagle","acceptable":["Bald eagle","Eagle"]}
+    {
+      "category": "THE ELEMENTS",
+      "level": "family",
+      "prompt": "It is the lightest and most abundant element in the universe, and it fuels the Sun.",
+      "answer": "Hydrogen",
+      "acceptable": []
+    },
+    {
+      "category": "FAMOUS SHIPS",
+      "level": "family",
+      "prompt": "Called unsinkable, this ocean liner struck an iceberg on its first voyage in 1912.",
+      "answer": "The Titanic",
+      "acceptable": [
+        "Titanic"
+      ]
+    },
+    {
+      "category": "ANIMAL RECORDS",
+      "level": "family",
+      "prompt": "The fastest animal of any kind, it reaches over 200 miles an hour in a hunting dive.",
+      "answer": "The peregrine falcon",
+      "acceptable": [
+        "Peregrine falcon",
+        "Falcon"
+      ]
+    },
+    {
+      "category": "GREAT WALLS",
+      "level": "family",
+      "prompt": "Built over centuries to keep out northern invaders, it winds thousands of miles across Asia.",
+      "answer": "The Great Wall of China",
+      "acceptable": [
+        "Great Wall of China",
+        "The Great Wall"
+      ]
+    },
+    {
+      "category": "SPACE FIRSTS",
+      "level": "extreme",
+      "prompt": "In 1961 this Soviet cosmonaut became the first human to travel into space.",
+      "answer": "Yuri Gagarin",
+      "acceptable": [
+        "Gagarin"
+      ]
+    },
+    {
+      "category": "AMERICAN SYMBOLS",
+      "level": "family",
+      "prompt": "This bird was chosen as the national emblem of the United States in 1782.",
+      "answer": "The bald eagle",
+      "acceptable": [
+        "Bald eagle",
+        "Eagle"
+      ]
+    }
   ]
 }

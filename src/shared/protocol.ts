@@ -1,6 +1,7 @@
 import type {
   CatalogEntry,
   CatalogFinal,
+  GameDifficulty,
   GameMode,
   GameSettings,
   GameState,
@@ -35,6 +36,8 @@ export type ClientMsg =
   | { t: 'game:teamMode'; enabled: boolean }
   /** Switch between Classic Jeopardy and All-Play Wager Mode (lobby only). */
   | { t: 'game:mode'; mode: GameMode }
+  /** Switch the category difficulty bucket (all / family / adult / extreme) in the lobby. */
+  | { t: 'game:difficulty'; difficulty: GameDifficulty }
   /** Toggle ⭐ Junior tier on a player/team (half miss-penalty + Mischief & extra Boost cards). */
   | { t: 'player:junior'; id: string; junior: boolean }
   /** Play a power-up or mischief card on the currently open clue. */

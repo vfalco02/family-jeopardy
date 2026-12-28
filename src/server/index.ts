@@ -201,7 +201,7 @@ wss.on('connection', (ws) => {
 
     if (msg.t === 'game:build') {
       if (role !== 'host') return
-      const board = buildBoard(msg.round1, msg.round2, msg.finalAnswer, false)
+      const board = buildBoard(msg.round1, msg.round2, msg.finalAnswer, false, game.state.difficulty)
       if (!board) {
         game.state.genError = 'That board could not be built — pick 6 categories per round.'
       } else {

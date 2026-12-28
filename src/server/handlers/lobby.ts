@@ -51,6 +51,14 @@ export const handleLobby = (
       return true
     }
 
+    case 'game:difficulty': {
+      if (from !== 'host' || s.phase !== 'lobby') return false
+      if (s.difficulty === msg.difficulty) return false
+      ctx.snapshot()
+      s.difficulty = msg.difficulty
+      return true
+    }
+
     case 'player:junior': {
       if (from !== 'host') return false
       const player = s.players.find((p) => p.id === msg.id)
@@ -220,7 +228,9 @@ export const handleLobby = (
     case 'game:new': {
       if (from !== 'host') return false
       ctx.snapshot()
-      ctx.resetSession(newGame(s.settings.dailyDoubles && s.gameMode === 'classic', false))
+      ctx.resetSession(
+        newGame(s.settings.dailyDoubles && s.gameMode === 'classic', false, s.difficulty),
+      )
       return true
     }
 

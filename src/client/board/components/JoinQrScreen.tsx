@@ -1,6 +1,13 @@
 import { useMemo } from 'react'
 import { formatMembers } from '../../lib/format.js'
 import { qrSvgData } from '../../lib/qr.js'
+import type { GameDifficulty } from '../../../shared/types.js'
+
+const DIFF_LABEL: Record<Exclude<GameDifficulty, 'all'>, string> = {
+  family: '👨‍👩‍👧 Family 10+',
+  adult: '🍸 Adult 18+',
+  extreme: '🔥 Extreme',
+}
 
 export function JoinQrScreen({
   origin,
@@ -9,6 +16,7 @@ export function JoinQrScreen({
   players,
   teamMode,
   gameMode,
+  difficulty = 'all',
   onlineMembers,
   sub,
 }: {
@@ -18,6 +26,7 @@ export function JoinQrScreen({
   players: { id: string; name: string; junior?: boolean }[]
   teamMode: boolean
   gameMode: 'classic' | 'wager'
+  difficulty?: GameDifficulty
   onlineMembers: Record<string, string[]>
   sub: string
 }) {
@@ -28,7 +37,9 @@ export function JoinQrScreen({
   return (
     <div className="final-screen qr-screen">
       <div className="kicker">
-        Family Jeopardy {gameMode === 'wager' ? '· 🎰 Wager Mode' : ''}
+        Family Jeopardy
+        {gameMode === 'wager' ? ' · 🎰 Wager Mode' : ''}
+        {difficulty !== 'all' ? ` · ${DIFF_LABEL[difficulty]}` : ''}
       </div>
       <div className="qr-layout">
         <div className="qr-col">

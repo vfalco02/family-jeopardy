@@ -1,6 +1,6 @@
 {
   "categories": [
-    { "title": "FAIRY TALES", "tier": 1, "topic": "books", "clues": [
+    { "title": "FAIRY TALES", "tier": 1, "topic": "books", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Leaving a glass slipper behind at the royal ball leads a prince right to her.","answer":"Cinderella","acceptable":[]},
       {"difficulty":2,"prompt":"Locked in a tall tower, she lets down her impossibly long hair so visitors can climb up.","answer":"Rapunzel","acceptable":[]},
       {"difficulty":3,"prompt":"This wooden puppet's nose grows longer every time he tells a lie.","answer":"Pinocchio","acceptable":[]},
@@ -17,7 +17,7 @@
       {"difficulty":5,"prompt":"In Slavic folklore, this sharp-toothed forest witch soars through the woods in a mortar and dwells in a hut perched on chicken legs.","answer":"Baba Yaga","acceptable":[]},
       {"difficulty":5,"prompt":"Never actually reaching their intended city, a donkey, dog, cat, and rooster scare robbers from a forest cottage by stacking atop one another in this Grimm tale.","answer":"The Bremen Town Musicians","acceptable":["Bremen Town Musicians","Town Musicians of Bremen"]}
     ]},
-    { "title": "INSTRUMENT CHECK", "tier": 1, "topic": "music", "clues": [
+    { "title": "INSTRUMENT CHECK", "tier": 1, "topic": "music", "level": "family", "clues": [
       {"difficulty":1,"prompt":"You strum or pluck the six strings of this popular instrument.","answer":"A guitar","acceptable":["Guitar"]},
       {"difficulty":2,"prompt":"You hit these round stretched skins with sticks to keep the beat in a band.","answer":"Drums","acceptable":["A drum","Drum","Drum set"]},
       {"difficulty":3,"prompt":"This small wooden string instrument is tucked under the chin and played with a bow.","answer":"A violin","acceptable":["Violin","Fiddle"]},
@@ -34,7 +34,7 @@
       {"difficulty":5,"prompt":"Invented by a Russian physicist in 1920, this eerie electronic instrument is played without being touched—just by waving hands near two metal antennas.","answer":"A theremin","acceptable":["Theremin"]},
       {"difficulty":5,"prompt":"Built with a gourd resonator, movable curved frets, and shimmering sympathetic strings underneath, this long-necked lute anchors classic North Indian music.","answer":"A sitar","acceptable":["Sitar"]}
     ]},
-    { "title": "OCEANS & ISLANDS", "tier": 1, "topic": "geography", "clues": [
+    { "title": "OCEANS & ISLANDS", "tier": 1, "topic": "geography", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This ocean separates North America from Europe.","answer":"The Atlantic Ocean","acceptable":["Atlantic","Atlantic Ocean","The Atlantic"]},
       {"difficulty":2,"prompt":"Penguins and research stations occupy this frozen continent at the bottom of the globe.","answer":"Antarctica","acceptable":[]},
       {"difficulty":3,"prompt":"Lemurs live in the wild only on this large island off the southeastern coast of Africa.","answer":"Madagascar","acceptable":[]},
@@ -51,7 +51,7 @@
       {"difficulty":5,"prompt":"Midway between mainland Norway and the North Pole, this icy Arctic archipelago is home to Longyearbyen and the Global Seed Vault.","answer":"Svalbard","acceptable":[]},
       {"difficulty":5,"prompt":"Dubbed the 'Galápagos of the Indian Ocean,' this remote Yemeni island is home to bizarre umbrella-shaped dragon's blood trees.","answer":"Socotra","acceptable":[]}
     ]},
-    { "title": "TAKING FLIGHT", "tier": 1, "topic": "animals", "clues": [
+    { "title": "TAKING FLIGHT", "tier": 1, "topic": "animals", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This nocturnal bird can turn its head almost all the way around and says 'hoo'.","answer":"An owl","acceptable":["Owl"]},
       {"difficulty":2,"prompt":"This bright tropical bird is famous for mimicking human speech.","answer":"A parrot","acceptable":["Parrot"]},
       {"difficulty":3,"prompt":"The only mammal capable of true powered flight, it hangs upside down to sleep.","answer":"A bat","acceptable":["Bat"]},
@@ -68,7 +68,7 @@
       {"difficulty":5,"prompt":"Each year, this slender seabird zigzags from near the North Pole to Antarctica and back—a round-trip migration of roughly 44,000 miles, the longest of any known animal.","answer":"The Arctic tern","acceptable":["Arctic tern","an Arctic tern"]},
       {"difficulty":5,"prompt":"Scientists fitted tiny trackers on this sleek, scythe-winged relative of hummingbirds and discovered it can stay continuously airborne for up to ten months at a time without landing.","answer":"The common swift","acceptable":["swift","a swift"]}
     ]},
-    { "title": "ROCKS & EARTH", "tier": 1, "topic": "science", "clues": [
+    { "title": "ROCKS & EARTH", "tier": 1, "topic": "science", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Molten rock that erupts out of a volcano and flows across the ground is called this.","answer":"Lava","acceptable":[]},
       {"difficulty":2,"prompt":"Sudden shaking of the ground caused by shifting underground rock plates is called this.","answer":"An earthquake","acceptable":["Earthquake"]},
       {"difficulty":3,"prompt":"Preserved remains or prints of ancient plants and animals turned to stone are called these.","answer":"Fossils","acceptable":["Fossil","A fossil"]},
@@ -85,7 +85,7 @@
       {"difficulty":5,"prompt":"Churning slowly nearly 1,800 miles beneath our feet, this liquid layer of molten iron and nickel acts like a giant dynamo to generate Earth's protective magnetic field.","answer":"The outer core","acceptable":["Outer core"]},
       {"difficulty":5,"prompt":"Far wider than a simple volcanic crater, this huge bowl-shaped basin forms when a volcano collapses inward after a massive eruption empties its magma chamber—Oregon's Crater Lake fills one.","answer":"A caldera","acceptable":["Caldera"]}
     ]},
-    { "title": "SNACK ATTACK", "tier": 1, "topic": "food", "clues": [
+    { "title": "SNACK ATTACK", "tier": 1, "topic": "food", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Movie theaters smell like this puffed-up snack heated until the kernels burst.","answer":"Popcorn","acceptable":[]},
       {"difficulty":2,"prompt":"Baked into a twisted knot and sprinkled with coarse salt, this snack comes both soft and crunchy.","answer":"A pretzel","acceptable":["Pretzel"]},
       {"difficulty":3,"prompt":"This green Mexican dip is mashed together from ripe avocados, lime, and salt.","answer":"Guacamole","acceptable":["Guac"]},
@@ -102,7 +102,7 @@
       {"difficulty":5,"prompt":"Named after the Italian word for 'little oranges,' these crisp Sicilian street snacks are stuffed risotto balls coated in breadcrumbs and fried golden.","answer":"Arancini","acceptable":[]},
       {"difficulty":5,"prompt":"Similar to hummus but smoky instead of nutty, this silky Levantine dip swaps chickpeas for fire-roasted eggplant blended with tahini, lemon, and garlic.","answer":"Baba ghanoush","acceptable":["baba ganoush","baba ghanouj"]}
     ]},
-    { "title": "MARVEL AT THE MOVIES", "tier": 2, "topic": "screen", "clues": [
+    { "title": "MARVEL AT THE MOVIES", "tier": 2, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Tony Stark's polite AI assistant in the early Iron Man and Avengers films goes by this name.","answer":"J.A.R.V.I.S.","acceptable":["JARVIS","Jarvis"]},
       {"difficulty":2,"prompt":"The glowing blue cube fought over in 'Captain America' and 'The Avengers' hides the Space Stone and goes by this name.","answer":"The Tesseract","acceptable":["Tesseract"]},
       {"difficulty":3,"prompt":"Forged on Nidavellir with a handle made from Groot's arm, this battle-axe replaces Mjolnir in 'Avengers: Infinity War'.","answer":"Stormbreaker","acceptable":[]},
@@ -119,7 +119,7 @@
       {"difficulty":4,"prompt":"Disguised as an ordinary orange tabby named Goose in 'Captain Marvel,' this alien species conceals pocket-dimension tentacles inside its mouth.","answer":"Flerken","acceptable":["A Flerken","Flerkens"]},
       {"difficulty":5,"prompt":"Named after Peter Quill's childhood crush from 'Who's the Boss?,' this orange-and-blue M-class starship carries the Guardians of the Galaxy into deep space across their first two films.","answer":"The Milano","acceptable":["Milano"]}
     ]},
-    { "title": "STARS & GALAXIES", "tier": 2, "topic": "space", "clues": [
+    { "title": "STARS & GALAXIES", "tier": 2, "topic": "space", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Earth and our entire solar system live inside this spiral galaxy.","answer":"The Milky Way","acceptable":["Milky Way","Milky Way galaxy"]},
       {"difficulty":2,"prompt":"This region of space has gravity so strong that not even light can escape it.","answer":"A black hole","acceptable":["Black hole"]},
       {"difficulty":3,"prompt":"Seen from Earth, this event happens when the Moon passes directly in front of the Sun.","answer":"A solar eclipse","acceptable":["Solar eclipse","Eclipse"]},
@@ -136,7 +136,7 @@
       {"difficulty":5,"prompt":"First noticed in 1967 by graduate student Jocelyn Bell, this rapidly spinning, magnetized neutron star sweeps beams of radio waves past Earth like a cosmic lighthouse.","answer":"A pulsar","acceptable":["pulsar","pulsars"]},
       {"difficulty":5,"prompt":"Short for 'parallax of one arcsecond,' this astronomical distance unit equals about 3.26 light-years—even if Han Solo made it sound like a unit of time.","answer":"A parsec","acceptable":["parsec","parsecs"]}
     ]},
-    { "title": "ANCIENT WORLDS", "tier": 2, "topic": "history", "clues": [
+    { "title": "ANCIENT WORLDS", "tier": 2, "topic": "history", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"These seafaring warriors and explorers sailed longships out of Scandinavia over a thousand years ago.","answer":"The Vikings","acceptable":["Vikings","Viking"]},
       {"difficulty":2,"prompt":"Ancient Greeks hid soldiers inside this giant hollow wooden gift to sneak into Troy.","answer":"The Trojan Horse","acceptable":["Trojan Horse"]},
       {"difficulty":3,"prompt":"The Inca built this famous stone mountain city high in the Andes of Peru.","answer":"Machu Picchu","acceptable":[]},
@@ -153,7 +153,7 @@
       {"difficulty":5,"prompt":"Built around 2500 BCE in the Indus Valley of modern-day Pakistan, this planned brick metropolis boasted covered street drains and a waterproofed pool called the Great Bath.","answer":"Mohenjo-daro","acceptable":["Mohenjo Daro"]},
       {"difficulty":5,"prompt":"Begun by Darius I around 518 BCE in modern-day Iran, this ceremonial Persian capital showcased the colossal Apadana audience hall before burning during Alexander the Great's campaign in 330 BCE.","answer":"Persepolis","acceptable":[]}
     ]},
-    { "title": "PLAYING WITH WORDS", "tier": 2, "topic": "language", "clues": [
+    { "title": "PLAYING WITH WORDS", "tier": 2, "topic": "language", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Words like 'racecar' and 'kayak' that read the same forwards and backwards go by this name.","answer":"Palindromes","acceptable":["A palindrome","Palindrome"]},
       {"difficulty":2,"prompt":"Words with opposite meanings, like 'hot' and 'cold', are called these.","answer":"Antonyms","acceptable":["An antonym","Antonym"]},
       {"difficulty":3,"prompt":"Rearranging the letters of 'listen' to spell 'silent' creates one of these.","answer":"An anagram","acceptable":["Anagram"]},
@@ -170,7 +170,7 @@
       {"difficulty":5,"prompt":"Ernest Vincent Wright's 1939 novel 'Gadsby'—over 50,000 words written without a single letter 'E'—is a famous feat of this constrained-writing form.","answer":"Lipogram","acceptable":["A lipogram","Lipograms"]},
       {"difficulty":5,"prompt":"Words like 'dust' (to add or wipe off powder) and 'cleave' (to split apart or cling tight) bear this term for words that act as their own opposite.","answer":"Contronym","acceptable":["A contronym","Auto-antonym","An auto-antonym","Janus word","A Janus word"]}
     ]},
-    { "title": "BASEBALL DIAMOND", "tier": 2, "topic": "sports", "clues": [
+    { "title": "BASEBALL DIAMOND", "tier": 2, "topic": "sports", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Hitting a fair ball over the outfield fence lets the batter jog around all the bases for one of these.","answer":"A home run","acceptable":["Home run","Homer"]},
       {"difficulty":2,"prompt":"A standard major league baseball game lasts this many innings unless it is tied.","answer":"Nine","acceptable":["9","9 innings","Nine innings"]},
       {"difficulty":3,"prompt":"A home run hit when all three bases are loaded scores four runs and is called this.","answer":"A grand slam","acceptable":["Grand slam"]},
@@ -182,7 +182,7 @@
       {"difficulty":4,"prompt":"Between May and July of 1941, this Yankees center fielder hit safely in 56 consecutive games, crafting baseball's most storied streak.","answer":"Joe DiMaggio","acceptable":["DiMaggio"]},
       {"difficulty":5,"prompt":"On October 8, 1956, this Yankees right-hander retired all 27 Brooklyn Dodgers he faced to throw the only perfect game in World Series history.","answer":"Don Larsen","acceptable":["Larsen"]}
     ]},
-    { "title": "ART & ARCHITECTURE", "tier": 2, "topic": "misc", "clues": [
+    { "title": "ART & ARCHITECTURE", "tier": 2, "topic": "misc", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"Built for the 1889 World's Fair, this iron lattice tower is the most famous landmark in Paris.","answer":"The Eiffel Tower","acceptable":["Eiffel Tower"]},
       {"difficulty":2,"prompt":"Dutch painter Vincent van Gogh painted this swirling night sky scene over a village.","answer":"The Starry Night","acceptable":["Starry Night"]},
       {"difficulty":3,"prompt":"This famous Italian bell tower tilts noticeably to one side because of soft ground underneath.","answer":"The Leaning Tower of Pisa","acceptable":["Leaning Tower of Pisa","Tower of Pisa"]},
@@ -196,9 +196,9 @@
     ]}
   ],
   "finals": [
-    {"category":"FAMOUS BRIDGES","prompt":"Spanning the strait into San Francisco Bay, this suspension bridge is painted a bright orange-red called International Orange.","answer":"The Golden Gate Bridge","acceptable":["Golden Gate Bridge","Golden Gate"]},
-    {"category":"CHILDREN'S BOOKS","prompt":"In this classic novel by Lewis Carroll, a curious girl falls down a rabbit hole into a world of talking cards and a grinning cat.","answer":"Alice's Adventures in Wonderland","acceptable":["Alice in Wonderland"]},
-    {"category":"ANCIENT MONUMENTS","prompt":"Built on Salisbury Plain in England over 4,000 years ago, this prehistoric ring of massive standing stones aligns with the summer solstice sunrise.","answer":"Stonehenge","acceptable":[]},
-    {"category":"AVIATION FIRSTS","prompt":"In 1932 she became the first woman to fly solo nonstop across the Atlantic Ocean.","answer":"Amelia Earhart","acceptable":["Earhart"]}
+    {"category":"FAMOUS BRIDGES","level":"family","prompt":"Spanning the strait into San Francisco Bay, this suspension bridge is painted a bright orange-red called International Orange.","answer":"The Golden Gate Bridge","acceptable":["Golden Gate Bridge","Golden Gate"]},
+    {"category":"CHILDREN'S BOOKS","level":"family","prompt":"In this classic novel by Lewis Carroll, a curious girl falls down a rabbit hole into a world of talking cards and a grinning cat.","answer":"Alice's Adventures in Wonderland","acceptable":["Alice in Wonderland"]},
+    {"category":"ANCIENT MONUMENTS","level":"family","prompt":"Built on Salisbury Plain in England over 4,000 years ago, this prehistoric ring of massive standing stones aligns with the summer solstice sunrise.","answer":"Stonehenge","acceptable":[]},
+    {"category":"AVIATION FIRSTS","level":"family","prompt":"In 1932 she became the first woman to fly solo nonstop across the Atlantic Ocean.","answer":"Amelia Earhart","acceptable":["Earhart"]}
   ]
 }

@@ -205,6 +205,7 @@ export const blankGame = (): GameState => ({
   tvSoundOn: true,
   teamMode: false,
   gameMode: 'classic',
+  difficulty: 'all',
   wagerClue: null,
   cluePowers: null,
   lastSkippedIds: [],
@@ -221,12 +222,17 @@ export const blankGame = (): GameState => ({
  * Boards come from the local clue bank — instant, offline and free. The
  * hard-coded sample is only a fallback for an empty or unreadable data/clues.
  */
-export const newGame = (dailyDoubles = true, startNow = false): GameState => {
-  const dealt = assembleBoard(startNow)
+export const newGame = (
+  dailyDoubles = true,
+  startNow = false,
+  difficulty: GameState['difficulty'] = 'all',
+): GameState => {
+  const dealt = assembleBoard(startNow, difficulty)
   const rounds = dealt?.rounds ?? sampleRounds()
   return {
     ...blankGame(),
     phase: startNow ? 'board' : 'lobby',
+    difficulty,
     rounds: dailyDoubles ? placeDailyDoubles(rounds) : rounds,
     boardId: dealt?.id ?? null,
     bankFinal: dealt?.final ?? null,
@@ -250,6 +256,7 @@ export const resetSession = (s: GameState, overrides: Partial<GameState> = {}): 
     tvSoundOn: s.tvSoundOn,
     teamMode: s.teamMode,
     gameMode: s.gameMode,
+    difficulty: s.difficulty,
     settings,
   }
 }

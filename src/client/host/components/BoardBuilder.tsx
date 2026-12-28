@@ -1,7 +1,14 @@
 import { useState } from 'react'
 import type { ClientMsg } from '../../../shared/protocol.js'
 import { fillTierCategories } from '../../../shared/rules.js'
-import type { CatalogEntry, CatalogFinal } from '../../../shared/types.js'
+import type { CatalogEntry, CatalogFinal, GameDifficulty } from '../../../shared/types.js'
+
+const LEVEL_TABS: { id: GameDifficulty; label: string }[] = [
+  { id: 'all', label: '🌐 All' },
+  { id: 'family', label: '👨‍👩‍👧 Family (10+)' },
+  { id: 'adult', label: '🍸 Adult (18+)' },
+  { id: 'extreme', label: '🔥 Extreme' },
+]
 
 /**
  * The host chooses six categories per round from the bank. Anything already
@@ -10,6 +17,7 @@ import type { CatalogEntry, CatalogFinal } from '../../../shared/types.js'
  */
 export function BoardBuilder({
   catalog,
+  difficulty,
   r1,
   r2,
   finalAnswer,
@@ -22,6 +30,7 @@ export function BoardBuilder({
   onClose,
 }: {
   catalog: { categories: CatalogEntry[]; finals: CatalogFinal[] } | null
+  difficulty: GameDifficulty
   r1: string[]
   r2: string[]
   finalAnswer: string | null
@@ -33,6 +42,7 @@ export function BoardBuilder({
   send: (m: ClientMsg) => void
   onClose: () => void
 }) {
+  const [levelFilter, setLevelFilter] = useState<GameDifficulty>(difficulty)
   const [topicFilter, setTopicFilter] = useState<string>('all')
 
   if (!catalog) {
@@ -54,10 +64,17 @@ export function BoardBuilder({
     a === 'all' ? -1 : b === 'all' ? 1 : a.localeCompare(b),
   )
 
-  const tier = (n: 1 | 2) =>
+  const tier = (n: 1 | 2, selected: string[]) =>
     catalog.categories.filter(
-      (c) => c.tier === n && (topicFilter === 'all' || c.topic === topicFilter),
+      (c) =>
+        c.tier === n &&
+        (selected.includes(c.title) ||
+          ((levelFilter === 'all' || c.level === levelFilter) &&
+            (topicFilter === 'all' || c.topic === topicFilter))),
     )
+  const visibleFinals = catalog.finals.filter(
+    (f) => f.answer === finalAnswer || levelFilter === 'all' || f.level === levelFilter,
+  )
   const pickedCount = r1.length + r2.length
   const remaining = 12 - pickedCount
   const ready = remaining === 0
@@ -69,7 +86,7 @@ export function BoardBuilder({
         <span className={`count${list.length === 6 ? ' done' : ''}`}>{list.length} of 6</span>
       </div>
       <div className="chips">
-        {tier(n).map((c) => {
+        {tier(n, list).map((c) => {
           const on = list.includes(c.title)
           const exhausted = c.freshSets === 0
           const hasReusableSet = c.plays > 0 && c.freshSets > 0
@@ -89,6 +106,7 @@ export function BoardBuilder({
             >
               <span>
                 <span className="t">{c.title}</span>
+                <span className={`lvl-tag lvl-${c.level}`}>{c.level}</span>
                 <br />
                 <span className="m">{metaParts.join(' · ')}</span>
               </span>
@@ -130,6 +148,22 @@ export function BoardBuilder({
       </div>
 
       <div className="topic-bar">
+        {LEVEL_TABS.map((lvl) => (
+          <button
+            key={lvl.id}
+            type="button"
+            className={`topic-pill diff-pill-${lvl.id}${levelFilter === lvl.id ? ' active' : ''}`}
+            onClick={() => {
+              setLevelFilter(lvl.id)
+              send({ t: 'game:difficulty', difficulty: lvl.id })
+            }}
+          >
+            {lvl.label}
+          </button>
+        ))}
+      </div>
+
+      <div className="topic-bar">
         {topics.map((t) => (
           <button
             key={t}
@@ -149,7 +183,7 @@ export function BoardBuilder({
         <span className="count">{finalAnswer ? 'chosen' : 'auto · least played'}</span>
       </div>
       <div className="chips">
-        {catalog.finals.map((f) => {
+        {visibleFinals.map((f) => {
           const on = finalAnswer === f.answer
           return (
             <button
@@ -157,7 +191,10 @@ export function BoardBuilder({
               className={`chip${on ? ' on' : ''}${f.plays > 0 && !on ? ' used' : ''}`}
               onClick={() => setFinalAnswer(on ? null : f.answer)}
             >
-              <span className="t">{f.category}</span>
+              <span>
+                <span className="t">{f.category}</span>
+                <span className={`lvl-tag lvl-${f.level}`}>{f.level}</span>
+              </span>
               {on ? (
                 <span className="tick">✓</span>
               ) : (
@@ -186,8 +223,8 @@ export function BoardBuilder({
             <button
               type="button"
               onClick={() => {
-                setR1((prev) => fillTierCategories(catalog.categories, 1, prev))
-                setR2((prev) => fillTierCategories(catalog.categories, 2, prev))
+                setR1((prev) => fillTierCategories(catalog.categories, 1, prev, [], levelFilter))
+                setR2((prev) => fillTierCategories(catalog.categories, 2, prev, [], levelFilter))
               }}
             >
               Preview auto-fill ({remaining})

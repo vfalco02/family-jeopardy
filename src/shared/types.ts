@@ -27,6 +27,12 @@ export type Category = {
 
 export type GameMode = 'classic' | 'wager'
 
+/** Audience/difficulty bucket for categories and Final Jeopardy clues. */
+export type CategoryLevel = 'family' | 'adult' | 'extreme'
+
+/** Host-selected game difficulty filter ('all' mixes every bucket). */
+export type GameDifficulty = 'all' | CategoryLevel
+
 export type PowerUpKind = 'hint' | 'shield' | 'double' | 'skip' | 'halve'
 
 export type PowerInventory = Record<PowerUpKind, number>
@@ -241,6 +247,8 @@ export type GameState = {
   teamMode: boolean
   /** Classic Jeopardy buzzers vs All-Play Bankroll Wager Mode. */
   gameMode: GameMode
+  /** Selected category difficulty bucket for dealing & auto-filling boards. */
+  difficulty: GameDifficulty
   /** Active Wager Mode clue state machine when a square is open in Wager Mode; null otherwise. */
   wagerClue: WagerClueState | null
   /** Active power-ups / mischief effects on the currently open clue; null when no clue is open. */
@@ -354,6 +362,7 @@ export type CatalogEntry = {
   title: string
   tier: 1 | 2
   topic: string
+  level: CategoryLevel
   plays: number
   /** Complete unplayed 5-clue game sets (difficulties 1–5) left in this category. */
   freshSets: number
@@ -363,4 +372,4 @@ export type CatalogEntry = {
   totalClues: number
 }
 
-export type CatalogFinal = { answer: string; category: string; plays: number }
+export type CatalogFinal = { answer: string; category: string; level: CategoryLevel; plays: number }

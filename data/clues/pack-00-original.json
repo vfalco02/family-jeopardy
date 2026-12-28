@@ -1,6 +1,6 @@
 {
   "categories": [
-    { "title": "ANIMAL PLANET", "tier": 1, "topic": "nature", "clues": [
+    { "title": "ANIMAL PLANET", "tier": 1, "topic": "nature", "level": "family", "clues": [
       {"difficulty":1,"prompt":"The male of this big African cat grows a thick mane around his head.","answer":"The lion","acceptable":["Lion"]},
       {"difficulty":2,"prompt":"This black-and-white bird cannot fly, but it swims and huddles in Antarctica.","answer":"The penguin","acceptable":["Penguin"]},
       {"difficulty":3,"prompt":"This lizard is famous for changing color to match its surroundings.","answer":"The chameleon","acceptable":["Chameleon"]},
@@ -12,7 +12,7 @@
       {"difficulty":4,"prompt":"Roaming a handful of sun-baked islands in Indonesia, this heavy-bodied predator—which can top 150 pounds—is the world's largest living lizard.","answer":"The Komodo dragon","acceptable":["Komodo dragon"]},
       {"difficulty":5,"prompt":"Sporting a bony helmet called a casque and three-toed feet tipped with dagger-like inner claws, this tall, flightless blue-necked bird roams the rainforests of New Guinea and northern Australia.","answer":"The cassowary","acceptable":["cassowary","a cassowary"]}
     ]},
-    { "title": "SATURDAY CARTOONS", "tier": 1, "topic": "screen", "clues": [
+    { "title": "SATURDAY CARTOONS", "tier": 1, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This yellow sponge lives in a pineapple under the sea.","answer":"SpongeBob SquarePants","acceptable":["SpongeBob"]},
       {"difficulty":2,"prompt":"Phineas builds summer inventions with this stepbrother while their platypus fights evil.","answer":"Ferb","acceptable":[]},
       {"difficulty":3,"prompt":"A boy named Finn and a stretchy dog named Jake explore the Land of Ooo in this show.","answer":"Adventure Time","acceptable":[]},
@@ -24,7 +24,7 @@
       {"difficulty":4,"prompt":"Slackers Mordecai, a blue jay, and Rigby, a raccoon, work as park groundskeepers whose lazy shortcuts spiral into absurd supernatural chaos in this 2010–2017 Cartoon Network series.","answer":"Regular Show","acceptable":[]},
       {"difficulty":5,"prompt":"Created by Genndy Tartakovsky, this 2001 Cartoon Network series—revived in 2017—follows a Japanese prince flung into the distant future by the shape-shifting demon Aku.","answer":"Samurai Jack","acceptable":[]}
     ]},
-    { "title": "THE SOLAR SYSTEM", "tier": 1, "topic": "space", "clues": [
+    { "title": "THE SOLAR SYSTEM", "tier": 1, "topic": "space", "level": "family", "clues": [
       {"difficulty":1,"prompt":"It is Earth's only natural satellite.","answer":"The Moon","acceptable":["Moon"]},
       {"difficulty":2,"prompt":"Dusty and red, this neighbor of Earth is nicknamed the Red Planet.","answer":"Mars","acceptable":[]},
       {"difficulty":3,"prompt":"Almost exactly the size of Earth, it is the hottest planet in the solar system.","answer":"Venus","acceptable":[]},
@@ -36,7 +36,7 @@
       {"difficulty":4,"prompt":"Circling Jupiter, this icy world is the largest moon in our entire solar system—even wider across than the planet Mercury.","answer":"Ganymede","acceptable":[]},
       {"difficulty":5,"prompt":"Discovered in 1801 between Mars and Jupiter, this largest object in the asteroid belt is the only recognized dwarf planet in the inner solar system.","answer":"Ceres","acceptable":[]}
     ]},
-    { "title": "AROUND THE WORLD", "tier": 1, "topic": "geography", "clues": [
+    { "title": "AROUND THE WORLD", "tier": 1, "topic": "geography", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Kangaroos and koalas live in the wild only on this country-sized continent.","answer":"Australia","acceptable":[]},
       {"difficulty":2,"prompt":"This South American river shares its name with the rainforest around it.","answer":"The Amazon","acceptable":["Amazon","Amazon River"]},
       {"difficulty":3,"prompt":"Mount Everest sits on the border of China and this country.","answer":"Nepal","acceptable":[]},
@@ -48,7 +48,7 @@
       {"difficulty":4,"prompt":"Sitting more than 1,400 feet below sea level between Jordan and Israel, this super-salty lake makes swimmers float effortlessly.","answer":"The Dead Sea","acceptable":["Dead Sea"]},
       {"difficulty":5,"prompt":"Sitting right on the Mid-Atlantic Ridge, this volcanic Nordic island nation generates virtually all of its electricity from geothermal and hydroelectric power.","answer":"Iceland","acceptable":[]}
     ]},
-    { "title": "IN THE KITCHEN", "tier": 1, "topic": "food", "clues": [
+    { "title": "IN THE KITCHEN", "tier": 1, "topic": "food", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Along with rice and wheat, this grain on the cob feeds more of the world than almost anything.","answer":"Corn","acceptable":["Maize"]},
       {"difficulty":2,"prompt":"This Italian favorite is a flat round of dough baked with sauce and cheese on top.","answer":"Pizza","acceptable":[]},
       {"difficulty":3,"prompt":"Chocolate is made from the roasted beans of this tropical tree.","answer":"Cacao","acceptable":["Cocoa","The cacao tree"]},
@@ -60,7 +60,7 @@
       {"difficulty":4,"prompt":"One of the world's costliest spices after saffron, this sweet flavoring comes from the cured seed pods of a climbing tropical orchid.","answer":"Vanilla","acceptable":["vanilla bean"]},
       {"difficulty":5,"prompt":"Grated fresh into eggnog and cream sauces, this warm spice shares its tropical evergreen seed with mace, which forms the lacy red coating around it.","answer":"Nutmeg","acceptable":[]}
     ]},
-    { "title": "SPORTS BALL", "tier": 1, "topic": "sports", "clues": [
+    { "title": "SPORTS BALL", "tier": 1, "topic": "sports", "level": "family", "clues": [
       {"difficulty":1,"prompt":"You score in this sport by putting a ball through a hoop ten feet off the floor.","answer":"Basketball","acceptable":[]},
       {"difficulty":2,"prompt":"A hat trick means scoring three of these in one game of hockey or soccer.","answer":"Goals","acceptable":["Goal"]},
       {"difficulty":3,"prompt":"Held every four years, these games use a logo of five interlocking rings.","answer":"The Olympics","acceptable":["Olympics","The Olympic Games"]},
@@ -72,7 +72,7 @@
       {"difficulty":4,"prompt":"A basketball player who posts at least ten in three stat categories—such as points, rebounds, and assists—achieves this standout line.","answer":"Triple-double","acceptable":["A triple-double","Triple double"]},
       {"difficulty":5,"prompt":"In rugby union, eight forwards from each team bind together heads-down and shove for possession in this packed restart.","answer":"Scrum","acceptable":["A scrum","Scrummage"]}
     ]},
-    { "title": "MARVEL UNIVERSE", "tier": 2, "topic": "screen", "clues": [
+    { "title": "MARVEL UNIVERSE", "tier": 2, "topic": "screen", "level": "family", "clues": [
       {"difficulty":1,"prompt":"Bitten by a radioactive spider, this teenager swings between New York skyscrapers.","answer":"Spider-Man","acceptable":["Spiderman","Peter Parker"]},
       {"difficulty":2,"prompt":"Trapped in a cave, Tony Stark builds the first suit of armor and becomes this hero.","answer":"Iron Man","acceptable":[]},
       {"difficulty":3,"prompt":"This Asgardian swings the hammer Mjolnir and calls down lightning.","answer":"Thor","acceptable":[]},
@@ -89,7 +89,7 @@
       {"difficulty":4,"prompt":"Distinct from Wakanda's vibranium, this nearly indestructible fictional alloy coats Wolverine's skeleton and claws—and, in classic comics, Ultron's outer shell.","answer":"Adamantium","acceptable":[]},
       {"difficulty":5,"prompt":"Once concealed in the Himalayas and later relocated to the Blue Area of the Moon, this advanced Marvel Comics city serves as the royal capital of Black Bolt and the Inhumans.","answer":"Attilan","acceptable":[]}
     ]},
-    { "title": "U.S. HISTORY", "tier": 2, "topic": "history", "clues": [
+    { "title": "U.S. HISTORY", "tier": 2, "topic": "history", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"He was the first president of the United States.","answer":"George Washington","acceptable":["Washington"]},
       {"difficulty":2,"prompt":"Adopted on July 4, 1776, it announced that the colonies were free of Britain.","answer":"The Declaration of Independence","acceptable":["Declaration of Independence"]},
       {"difficulty":3,"prompt":"He gave the Gettysburg Address and led the country through the Civil War.","answer":"Abraham Lincoln","acceptable":["Lincoln"]},
@@ -106,7 +106,7 @@
       {"difficulty":5,"prompt":"Passed by the Confederation Congress in 1787, this landmark law laid out the path to statehood for lands north of the Ohio River and prohibited slavery across that territory.","answer":"The Northwest Ordinance","acceptable":["Northwest Ordinance"]},
       {"difficulty":5,"prompt":"Signed by President Herbert Hoover in 1930 despite a petition signed by 1,028 economists, this protectionist law raised duties on over 20,000 imported goods and deepened the Great Depression.","answer":"The Smoot-Hawley Tariff","acceptable":["Smoot-Hawley Tariff","Smoot-Hawley Tariff Act","Hawley-Smoot Tariff"]}
     ]},
-    { "title": "MYTHS & LEGENDS", "tier": 2, "topic": "myth", "clues": [
+    { "title": "MYTHS & LEGENDS", "tier": 2, "topic": "myth", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"King of the Greek gods, he hurls lightning bolts from Mount Olympus.","answer":"Zeus","acceptable":[]},
       {"difficulty":2,"prompt":"This Greek strongman had to complete twelve labors.","answer":"Hercules","acceptable":["Heracles"]},
       {"difficulty":3,"prompt":"Half man and half bull, it prowled a labyrinth on the island of Crete.","answer":"The Minotaur","acceptable":["Minotaur"]},
@@ -118,7 +118,7 @@
       {"difficulty":4,"prompt":"In a beloved Japanese folktale, this boy born from a giant floating peach shares millet dumplings with a dog, monkey, and pheasant before sailing to Onigashima to battle ogres.","answer":"Momotaro","acceptable":[]},
       {"difficulty":5,"prompt":"Originally named Setanta, this Irish Ulster Cycle hero wielded the barbed spear Gáe Bulg and earned his famous name after replacing a smith's lost guard dog.","answer":"Cú Chulainn","acceptable":["Cu Chulainn","Cuchulain","Cuchulainn"]}
     ]},
-    { "title": "THE HUMAN BODY", "tier": 2, "topic": "science", "clues": [
+    { "title": "THE HUMAN BODY", "tier": 2, "topic": "science", "level": "family", "clues": [
       {"difficulty":1,"prompt":"An adult human skeleton contains 206 of these.","answer":"Bones","acceptable":["Bone"]},
       {"difficulty":2,"prompt":"Protected by the skull, this organ runs everything you think and do.","answer":"The brain","acceptable":["Brain"]},
       {"difficulty":3,"prompt":"Red blood cells carry this gas from your lungs out to the rest of your body.","answer":"Oxygen","acceptable":[]},
@@ -130,7 +130,7 @@
       {"difficulty":4,"prompt":"Tucked beneath the back of the brain and literally meaning 'little brain' in Latin, this wrinkly region fine-tunes your balance, posture, and smooth movement.","answer":"The cerebellum","acceptable":["cerebellum"]},
       {"difficulty":5,"prompt":"Wrapped around nerve fibers like insulation on a wire, this fatty sheath lets signals jump rapidly down axons between tiny gaps called nodes of Ranvier.","answer":"Myelin","acceptable":["myelin sheath","the myelin sheath"]}
     ]},
-    { "title": "VIDEO GAMES", "tier": 2, "topic": "games", "clues": [
+    { "title": "VIDEO GAMES", "tier": 2, "topic": "games", "level": "family", "clues": [
       {"difficulty":1,"prompt":"This mustachioed Nintendo plumber keeps rescuing Princess Peach.","answer":"Mario","acceptable":[]},
       {"difficulty":2,"prompt":"In this block-building game you mine, craft, and try not to meet a creeper.","answer":"Minecraft","acceptable":[]},
       {"difficulty":3,"prompt":"Pikachu and Charizard come from this Nintendo franchise about catching creatures.","answer":"Pokémon","acceptable":["Pokemon"]},
@@ -142,7 +142,7 @@
       {"difficulty":4,"prompt":"Blending the names of two classic exploration series, this genre locks interconnected maps behind abilities like double-jumps and grappling hooks.","answer":"Metroidvania","acceptable":["Metroidvanias"]},
       {"difficulty":5,"prompt":"Named after a cartoon predator who hangs in midair before plummeting, this brief grace window lets platformer players still jump for a few frames after leaving a ledge.","answer":"Coyote time","acceptable":[]}
     ]},
-    { "title": "BOOKS & AUTHORS", "tier": 2, "topic": "books", "clues": [
+    { "title": "BOOKS & AUTHORS", "tier": 2, "topic": "books", "level": "adult", "clues": [
       {"difficulty":1,"prompt":"This bear from darkest Peru turns up at a London train station loving marmalade.","answer":"Paddington","acceptable":["Paddington Bear"]},
       {"difficulty":2,"prompt":"He wrote 'The Cat in the Hat' and 'Green Eggs and Ham'.","answer":"Dr. Seuss","acceptable":["Theodor Geisel"]},
       {"difficulty":3,"prompt":"Katniss Everdeen volunteers as tribute in this trilogy by Suzanne Collins.","answer":"The Hunger Games","acceptable":["Hunger Games"]},
@@ -156,9 +156,9 @@
     ]}
   ],
   "finals": [
-    {"category":"GIANTS OF NATURE","prompt":"It is the largest animal that has ever lived on Earth — bigger than any dinosaur.","answer":"The blue whale","acceptable":["Blue whale","Whale"]},
-    {"category":"BRIGHT IDEAS","prompt":"Thomas Edison spent years perfecting this invention, which replaced candles and gas lamps in ordinary homes.","answer":"The light bulb","acceptable":["Light bulb","The lightbulb"]},
-    {"category":"WORLD LANDMARKS","prompt":"An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.","answer":"The Taj Mahal","acceptable":["Taj Mahal"]},
-    {"category":"THE SEVEN SEAS","prompt":"Covering about a third of the planet, it is the largest ocean on Earth.","answer":"The Pacific Ocean","acceptable":["Pacific","The Pacific"]}
+    {"category":"GIANTS OF NATURE","level":"family","prompt":"It is the largest animal that has ever lived on Earth — bigger than any dinosaur.","answer":"The blue whale","acceptable":["Blue whale","Whale"]},
+    {"category":"BRIGHT IDEAS","level":"family","prompt":"Thomas Edison spent years perfecting this invention, which replaced candles and gas lamps in ordinary homes.","answer":"The light bulb","acceptable":["Light bulb","The lightbulb"]},
+    {"category":"WORLD LANDMARKS","level":"family","prompt":"An emperor built this white marble building in India as a tomb for his wife, and it is now one of the most photographed places on Earth.","answer":"The Taj Mahal","acceptable":["Taj Mahal"]},
+    {"category":"THE SEVEN SEAS","level":"family","prompt":"Covering about a third of the planet, it is the largest ocean on Earth.","answer":"The Pacific Ocean","acceptable":["Pacific","The Pacific"]}
   ]
 }

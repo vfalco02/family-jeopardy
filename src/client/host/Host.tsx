@@ -106,10 +106,12 @@ export default function Host() {
     setPins({ r1: [], r2: [], final: null })
   }
 
+  const difficulty = state?.difficulty ?? 'all'
+
   const buildPickedBoard = () => {
     if (!catalog) return
-    const round1 = fillTierCategories(catalog.categories, 1, draftR1)
-    const round2 = fillTierCategories(catalog.categories, 2, draftR2)
+    const round1 = fillTierCategories(catalog.categories, 1, draftR1, [], difficulty)
+    const round2 = fillTierCategories(catalog.categories, 2, draftR2, [], difficulty)
     setPins({ r1: [...draftR1], r2: [...draftR2], final: draftFinal })
     send({ t: 'game:build', round1, round2, finalAnswer: draftFinal })
     clearDraft()
@@ -124,8 +126,8 @@ export default function Host() {
       const prevAutoR2 = (state?.rounds[1] ?? [])
         .map((c) => c.title)
         .filter((t) => !pinnedR2.includes(t))
-      const round1 = fillTierCategories(catalog.categories, 1, pinnedR1, prevAutoR1)
-      const round2 = fillTierCategories(catalog.categories, 2, pinnedR2, prevAutoR2)
+      const round1 = fillTierCategories(catalog.categories, 1, pinnedR1, prevAutoR1, difficulty)
+      const round2 = fillTierCategories(catalog.categories, 2, pinnedR2, prevAutoR2, difficulty)
       send({ t: 'game:build', round1, round2, finalAnswer: pinnedFinal })
     } else {
       clearPins()
@@ -175,6 +177,7 @@ export default function Host() {
     return (
       <BoardBuilder
         catalog={catalog}
+        difficulty={difficulty}
         r1={draftR1}
         r2={draftR2}
         finalAnswer={draftFinal}
@@ -576,10 +579,35 @@ export default function Host() {
                 👥 Teams
               </button>
             </div>
+            <div className="diff-toggle" role="group" aria-label="Category difficulty">
+              {(
+                [
+                  { id: 'all', label: '🌐 Mix' },
+                  { id: 'family', label: '👨‍👩‍👧 Family' },
+                  { id: 'adult', label: '🍸 Adult' },
+                  { id: 'extreme', label: '🔥 Extreme' },
+                ] as const
+              ).map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={`mode-opt diff-${opt.id}${difficulty === opt.id ? ' active' : ''}`}
+                  onClick={() => send({ t: 'game:difficulty', difficulty: opt.id })}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
             <div className="status" style={{ padding: '2px 0' }}>
-              {isWager
-                ? `Everyone starts with ${money(initScore)} and wagers on every clue. Tap ⭐ on kids for Junior perks & Mischief cards!`
-                : 'Tap ⭐ on any player to enable Junior perks (half miss-penalty + Mischief & extra Boost cards).'}
+              {difficulty === 'family'
+                ? 'Family (10+): kid-friendly categories for ages 10 and up.'
+                : difficulty === 'adult'
+                  ? 'Adult (18+): classic pub-trivia difficulty.'
+                  : difficulty === 'extreme'
+                    ? 'Extreme: hardest trivia-buff categories.'
+                    : isWager
+                      ? `Mix of all difficulties · Everyone starts with ${money(initScore)}.`
+                      : 'Mix of all difficulties · Tap ⭐ on kids for Junior perks.'}
             </div>
           </>
         )}

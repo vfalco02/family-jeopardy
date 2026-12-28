@@ -11,10 +11,15 @@ const problems: string[] = []
 const seenAnswer = new Map<string, string>()
 const seenTitle = new Set<string>()
 
+const VALID_LEVELS = new Set(['family', 'adult', 'extreme'])
+
 for (const cat of bank.categories) {
   if (cat.clues.length < 5) problems.push(`${cat.title}: ${cat.clues.length} clues, needs at least 5`)
   if (cat.title.length > 22) problems.push(`${cat.title}: title too long for the TV grid`)
   if (cat.tier !== 1 && cat.tier !== 2) problems.push(`${cat.title}: tier must be 1 or 2`)
+  if (!cat.level || !VALID_LEVELS.has(cat.level)) {
+    problems.push(`${cat.title}: invalid or missing level "${String(cat.level)}" (needs family/adult/extreme)`)
+  }
   if (seenTitle.has(cat.title)) problems.push(`${cat.title}: duplicate category title`)
   seenTitle.add(cat.title)
 
@@ -38,6 +43,9 @@ for (const cat of bank.categories) {
 }
 
 for (const f of bank.finals) {
+  if (!f.level || !VALID_LEVELS.has(f.level)) {
+    problems.push(`final "${f.category}": invalid or missing level "${String(f.level)}"`)
+  }
   const key = normalizeAnswer(f.answer)
   const prev = seenAnswer.get(key)
   if (prev) problems.push(`final "${f.answer}" duplicates ${prev}`)
@@ -48,7 +56,15 @@ const stats = bankStats()
 const topics = new Map<string, number>()
 for (const c of bank.categories) topics.set(c.topic, (topics.get(c.topic) ?? 0) + 1)
 
+const levelSummary = (['family', 'adult', 'extreme'] as const).map((lvl) => {
+  const t1 = bank.categories.filter((c) => c.level === lvl && c.tier === 1).length
+  const t2 = bank.categories.filter((c) => c.level === lvl && c.tier === 2).length
+  const fin = bank.finals.filter((f) => f.level === lvl).length
+  return `${lvl} ${t1 + t2} (T1:${t1} T2:${t2} F:${fin})`
+})
+
 console.log(`categories : ${stats.categories}  (tier 1: ${bank.categories.filter((c) => c.tier === 1).length}, tier 2: ${bank.categories.filter((c) => c.tier === 2).length})`)
+console.log(`levels     : ${levelSummary.join(' | ')}`)
 console.log(`clues      : ${stats.clues}`)
 console.log(`finals     : ${stats.finals}`)
 console.log(`topics     : ${[...topics].sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ')}`)

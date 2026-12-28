@@ -88,6 +88,12 @@ export class Game {
   restore(state: GameState) {
     const settings = sanitizeSettings(state.settings)
     const gameMode: GameMode = state.gameMode === 'wager' ? 'wager' : 'classic'
+    const difficulty =
+      state.difficulty === 'family' ||
+      state.difficulty === 'adult' ||
+      state.difficulty === 'extreme'
+        ? state.difficulty
+        : 'all'
     this.state = {
       ...state,
       players: (state.players ?? []).map((p) => ({
@@ -106,6 +112,7 @@ export class Game {
       tvSoundOn: state.tvSoundOn ?? true,
       teamMode: state.teamMode ?? false,
       gameMode,
+      difficulty,
       wagerClue: state.wagerClue ?? null,
       cluePowers: state.cluePowers ?? null,
       lastSkippedIds: state.lastSkippedIds ?? [],

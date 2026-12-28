@@ -198,4 +198,17 @@ describe('Game state machine', () => {
     assert.equal(g.state.players.find((p) => p.id === dad!.id)!.score, 3500)
     assert.equal(g.state.players.find((p) => p.id === mom!.id)!.score, 0)
   })
+
+  it('deals matching categories for family, adult, and extreme game difficulties', () => {
+    const g = new Game()
+    for (const diff of ['family', 'adult', 'extreme'] as const) {
+      assert.equal(g.apply({ t: 'game:lobby' }, 'host'), true)
+      assert.equal(g.apply({ t: 'game:difficulty', difficulty: diff }, 'host'), true)
+      assert.equal(g.apply({ t: 'game:new' }, 'host'), true)
+      assert.equal(g.state.phase, 'lobby')
+      assert.equal(g.state.difficulty, diff)
+      assert.equal(g.state.rounds[0]!.length, 6)
+      assert.equal(g.state.rounds[1]!.length, 6)
+    }
+  })
 })
