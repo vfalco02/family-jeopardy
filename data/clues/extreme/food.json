@@ -81,6 +81,128 @@
           "prompt": "Often paired with rich roast duck, this tangy French sweet-and-sour sauce is made by caramelizing sugar and deglazing the pan with vinegar.",
           "answer": "Gastrique",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This French-derived technique uses wine, stock, or vinegar to dissolve and lift the caramelized browned bits—known as fond—left in a pan after searing meat or vegetables.",
+          "answer": "Deglaze",
+          "acceptable": [
+            "Deglazing"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Briefly plunging vegetables into boiling water and immediately shocking them in an ice bath defines this technique used to lock in bright color or loosen skins for peeling.",
+          "answer": "Blanch",
+          "acceptable": [
+            "Blanching"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Taken to one of the finest classic French knife cuts, matchstick julienne strips are cross-cut into tiny uniform cubes roughly one-eighth inch per side to form this garnish.",
+          "answer": "Brunoise",
+          "acceptable": [
+            "Fine brunoise"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for the ancient Alexandrian alchemist Mary the Jewess, this heated water bath applies gentle, indirect heat to delicate custards and sauces without scorching or curdling.",
+          "answer": "Bain-marie",
+          "acceptable": [
+            "Balneum Mariae",
+            "Bain marie"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dispersing tiny droplets of one normally immiscible liquid into another—temporarily in a shaken vinaigrette or stably with egg-yolk lecithin in mayonnaise—produces this mixture.",
+          "answer": "Emulsion",
+          "acceptable": [
+            "Emulsification"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Derived from the French verb meaning \"to preserve,\" this gentle low-temperature cooking method submerges ingredients such as duck legs or garlic cloves entirely in fat.",
+          "answer": "Confit",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "One of Auguste Escoffier's five classic French mother sauces, this silky pale sauce thickens a blond roux with a light stock of chicken, veal, or fish rather than milk.",
+          "answer": "Velouté",
+          "acceptable": [
+            "Veloute",
+            "Sauce velouté",
+            "Sauce veloute"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Executed with a curved bird's-beak knife, this exacting classic French cut carves root vegetables into uniform two-inch football-like barrels with exactly seven equal sides.",
+          "answer": "Tourné",
+          "acceptable": [
+            "Tournée",
+            "Tourne",
+            "Tournee"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In classic French saucier work, this term describes a sauce or custard thickened just enough to coat the back of a spoon so a finger dragged across it leaves a clean, unbroken line.",
+          "answer": "Nappé",
+          "acceptable": [
+            "Nappe",
+            "Napper"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unlike a cooked roux, this raw paste of equal parts softened butter and flour kneaded together is whisked in small bits into simmering liquids to thicken them smoothly.",
+          "answer": "Beurre manié",
+          "acceptable": [
+            "Beurre manie"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for its conical silhouette resembling a traditional straw hat, this ultra-fine stainless-steel mesh sieve strains custards, sauces, and consommés to a velvety finish.",
+          "answer": "Chinois",
+          "acceptable": [
+            "Chinois strainer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This ancient Mesoamerican alkaline process cooks and steeps dried maize in limewater or wood ash, loosening the hulls, freeing bound niacin, and allowing the grain to bind into masa.",
+          "answer": "Nixtamalization",
+          "acceptable": [
+            "Nixtamalisation"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined in 1974 by French bread scientist Raymond Calvel, this rest mixes only flour and water before salt or yeast is added, letting protease and amylase enzymes naturally build extensibility.",
+          "answer": "Autolyse",
+          "acceptable": [
+            "Autolysis"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This three-word French finishing technique whisks cold cubes of whole butter into a hot reduced sauce off the heat to emulsify it and create a glossy sheen.",
+          "answer": "Monter au beurre",
+          "acceptable": [
+            "Monté au beurre"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Derived from the French word for bread, this starch-based paste—often bread soaked in milk or a cooked flour-and-liquid base—binds delicate forcemeats and keeps poached quenelles tender.",
+          "answer": "Panade",
+          "acceptable": []
         }
       ]
     }

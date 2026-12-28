@@ -85,6 +85,385 @@
           "acceptable": [
             "Centrifuge"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Typically run at 121 degrees Celsius and 15 psi above atmospheric pressure for 15 to 20 minutes, this pressurized steam chamber destroys bacterial endospores on glassware and culture media.",
+          "answer": "An autoclave",
+          "acceptable": [
+            "Autoclave",
+            "Steam sterilizer"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Equipped with a sliding glass sash and dedicated exhaust ductwork, this ventilated bench enclosure keeps toxic, volatile, or foul-smelling chemical vapors away from a researcher's breathing zone.",
+          "answer": "A fume hood",
+          "acceptable": [
+            "Fume hood",
+            "Fume cupboard",
+            "Fume closet"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Used during analytical titrations, this long, graduated glass tube ends in a precision stopcock so an analyst can dispense variable liquid volumes drop by drop.",
+          "answer": "A burette",
+          "acceptable": [
+            "Burette",
+            "Buret"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Usually stamped \"TC\" for \"to contain,\" this flat-bottomed, pear-shaped flask has a single etched ring on its narrow neck calibrated to hold one exact final solution volume.",
+          "answer": "A volumetric flask",
+          "acceptable": [
+            "Volumetric flask",
+            "Measuring flask",
+            "Graduated flask"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Colorless in acidic and neutral solutions, this classic acid-base indicator transitions to bright pink or magenta near pH 8.2.",
+          "answer": "Phenolphthalein",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for industrial chemist Ernst rather than Nobel laureate Eduard, this cylindrical porcelain funnel with a flat perforated plate sits atop a side-arm filter flask for vacuum suction filtration.",
+          "answer": "A Büchner funnel",
+          "acceptable": [
+            "Büchner funnel",
+            "Buchner funnel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First described by Lyman Craig's lab in 1950, this solvent-removal workhorse spins a round-bottom flask inside a heated water bath under reduced pressure to strip volatiles gently.",
+          "answer": "A rotary evaporator",
+          "acceptable": [
+            "Rotary evaporator",
+            "Rotovap",
+            "Rotavap",
+            "Rotavapor"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Featuring a precision-etched grid often credited to Otto Neubauer, this thick glass microscope slide holds a known tiny depth of suspension so biologists can tally cells per milliliter.",
+          "answer": "A hemocytometer",
+          "acceptable": [
+            "Hemocytometer",
+            "Haemocytometer",
+            "Counting chamber",
+            "Neubauer chamber"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Preserving heat-sensitive vaccines and proteins without cooking them, this laboratory dehydration process freezes a sample solid and pulls a deep vacuum so ice leaves by direct sublimation.",
+          "answer": "Lyophilization",
+          "acceptable": [
+            "Freeze-drying",
+            "Cryodesiccation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Invented in 1913 by a German chemist working with organometallics, this dual glass manifold alternates between a vacuum pump and an inert gas such as argon or nitrogen for handling air-sensitive reagents.",
+          "answer": "A Schlenk line",
+          "acceptable": [
+            "Schlenk line",
+            "Vacuum gas manifold"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This colorimetric protein-quantification method relies on Coomassie Brilliant Blue G-250 dye shifting its absorbance peak from 465 nm to 595 nm upon binding protein in acidic solution.",
+          "answer": "The Bradford assay",
+          "acceptable": [
+            "Bradford assay",
+            "Bradford protein assay",
+            "Bradford method"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Devised in 1879 originally to extract fat from milk solids, this continuous-reflux glassware uses a porous cellulose thimble and a siphon tube to repeatedly wash a solid sample with fresh warm solvent.",
+          "answer": "A Soxhlet extractor",
+          "acceptable": [
+            "Soxhlet extractor",
+            "Soxhlet apparatus",
+            "Soxhlet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced by two American chemists in 1920, this graduated side-arm glass trap pairs with a reflux condenser to collect and quantify water boiled off during azeotropic reactions.",
+          "answer": "A Dean-Stark trap",
+          "acceptable": [
+            "Dean-Stark trap",
+            "Dean-Stark apparatus",
+            "Dean-Stark receiver",
+            "Dean-Stark"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented in 1907 by German chemist Johannes, this looped, roughly triangular glass oil bath uses natural convection currents to circulate heated oil evenly around a melting-point capillary tube.",
+          "answer": "A Thiele tube",
+          "acceptable": [
+            "Thiele tube"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Developed at Copenhagen's Carlsberg Laboratory in 1883 to analyze brewing grains, this method digests organic samples in hot concentrated sulfuric acid to convert nitrogen into ammonium sulfate for protein estimation.",
+          "answer": "The Kjeldahl method",
+          "acceptable": [
+            "Kjeldahl method",
+            "Kjeldahl digestion",
+            "Kjeldahl"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "QUARKS & QUANTA",
+      "tier": 1,
+      "topic": "science",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Carrying the strong nuclear force between quarks, this massless gauge boson comes in eight color-charge states and keeps atomic nuclei bound together.",
+          "answer": "A gluon",
+          "acceptable": [
+            "Gluon",
+            "Gluons"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Detected at CERN's Large Hadron Collider in July 2012, this spin-0 particle is the excitation of the field that imparts mass to quarks and the W and Z bosons.",
+          "answer": "The Higgs boson",
+          "acceptable": [
+            "Higgs boson",
+            "The Higgs particle",
+            "Higgs"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Predicted by Paul Dirac in 1928 and spotted in cosmic rays by Carl Anderson in 1932, this positively charged antiparticle annihilates with an electron to produce gamma rays.",
+          "answer": "A positron",
+          "acceptable": [
+            "Positron",
+            "An antielectron",
+            "Antielectron"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Formulated in 1927, this foundational limit dictates that the product of the standard deviations in a particle's position and momentum can never be less than half the reduced Planck constant.",
+          "answer": "The Heisenberg uncertainty principle",
+          "acceptable": [
+            "Heisenberg uncertainty principle",
+            "Heisenberg's uncertainty principle",
+            "The uncertainty principle",
+            "Uncertainty principle"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Until measurement collapses its wave function, a quantum system—famously dramatized by Erwin Schrödinger's box-bound cat—occupies a linear combination of states called this.",
+          "answer": "Superposition",
+          "acceptable": [
+            "Quantum superposition"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This barrier-penetrating quantum phenomenon lets alpha particles escape atomic nuclei during radioactive decay and allows protons to fuse in the Sun's core despite lacking classical thermal energy.",
+          "answer": "Quantum tunneling",
+          "acceptable": [
+            "Tunneling",
+            "Quantum mechanical tunneling"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Roughly 207 times heavier than an electron with the same charge and spin, this second-generation lepton decays in 2.2 microseconds—yet cosmic-ray specimens reach Earth's surface via time dilation.",
+          "answer": "A muon",
+          "acceptable": [
+            "Muon",
+            "Muons"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Proposed in 1925 to explain atomic electron shells, this rule bars two identical fermions from sharing the same quantum state, supporting white dwarfs against gravitational collapse.",
+          "answer": "The Pauli exclusion principle",
+          "acceptable": [
+            "Pauli exclusion principle",
+            "The exclusion principle",
+            "Exclusion principle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Mocked by Einstein as \"spooky action at a distance,\" this nonlocal quantum link ensures measuring one particle immediately constrains its partner's state regardless of distance.",
+          "answer": "Quantum entanglement",
+          "acceptable": [
+            "Entanglement"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Proposed by Wolfgang Pauli in 1930 to save energy conservation in beta decay, this nearly massless, neutral lepton feels only gravity and the weak force, streaming through Earth by the trillions.",
+          "answer": "A neutrino",
+          "acceptable": [
+            "Neutrino",
+            "Neutrinos"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Firing single electrons through two narrow gaps in this landmark demonstration produces wave-like interference fringes that disappear whenever a detector reveals which path each electron took.",
+          "answer": "The double-slit experiment",
+          "acceptable": [
+            "Double-slit experiment",
+            "Young's double-slit experiment",
+            "The two-slit experiment"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Discovered at Fermilab's Tevatron in 1995, this heaviest known elementary particle—at roughly 173 GeV/c², nearly as massive as a gold atom—decays before it can bind into a hadron.",
+          "answer": "The top quark",
+          "acceptable": [
+            "Top quark",
+            "The truth quark",
+            "Truth quark"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First created in 1995 by Eric Cornell and Carl Wieman with rubidium atoms cooled to nanokelvins, this fifth state of matter puts macroscopic numbers of bosons into the same ground state.",
+          "answer": "A Bose–Einstein condensate",
+          "acceptable": [
+            "Bose-Einstein condensate",
+            "Bose–Einstein condensate",
+            "BEC"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Explaining this ejection of electrons from illuminated metals using discrete light quanta of energy hf—rather than classical wave intensity—won Albert Einstein the 1921 Nobel Prize in Physics.",
+          "answer": "The photoelectric effect",
+          "acceptable": [
+            "Photoelectric effect"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Introduced in 1948 to organize quantum electrodynamics calculations, this pictorial diagram draws matter particles with straight lines, force carriers with wavy or curly lines, and couplings at vertices.",
+          "answer": "A Feynman diagram",
+          "acceptable": [
+            "Feynman diagram",
+            "Feynman diagrams"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Predicted in 1948, this tiny attractive force between two uncharged, closely spaced conducting plates in vacuum arises because the gap restricts allowed virtual photon wavelengths.",
+          "answer": "The Casimir effect",
+          "acceptable": [
+            "Casimir effect"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Derived at CERN in 1964 by a Northern Irish physicist, this theorem proves no local hidden-variable theory can match all statistical predictions of quantum mechanics.",
+          "answer": "Bell's theorem",
+          "acceptable": [
+            "Bell's inequality",
+            "Bell inequalities"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Conducted in Frankfurt in 1922 by firing neutral silver atoms through an inhomogeneous magnetic field, this experiment split the beam into two discrete spots, revealing quantized electron spin.",
+          "answer": "The Stern–Gerlach experiment",
+          "acceptable": [
+            "Stern-Gerlach experiment",
+            "Stern–Gerlach experiment"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Measured in hydrogen in 1947 using wartime radar microwaves, this roughly 1,058 MHz split between the 2S1/2 and 2P1/2 levels defied the Dirac equation and spurred modern QED.",
+          "answer": "The Lamb shift",
+          "acceptable": [
+            "Lamb shift"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Predicted by Hideki Yukawa in 1935 to carry the residual strong force between nucleons and found in cosmic rays in 1947, this lightest meson pairs a first-generation quark with an antiquark.",
+          "answer": "A pion",
+          "acceptable": [
+            "Pion",
+            "Pi meson",
+            "A pi meson"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Proven in 1973 by Gross, Wilczek, and Politzer—winning the 2004 Nobel Prize—this hallmark of quantum chromodynamics makes the strong force between quarks grow weaker at shorter distances.",
+          "answer": "Asymptotic freedom",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Confirmed experimentally in 1960, this quantum phase shift alters the interference pattern of charged particles moving around a shielded solenoid even where the magnetic field is zero.",
+          "answer": "The Aharonov–Bohm effect",
+          "acceptable": [
+            "Aharonov-Bohm effect",
+            "Ehrenberg-Siday-Aharonov-Bohm effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Hypothesized in 1937 by an Italian physicist who vanished at sea a year later, this theoretical spin-1/2 particle is its own antiparticle, testable via neutrinoless double beta decay.",
+          "answer": "A Majorana fermion",
+          "acceptable": [
+            "Majorana fermion",
+            "Majorana particle",
+            "Majorana fermions"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First demonstrated with iridium-191 gamma rays—earning its discoverer the 1961 Nobel Prize at age 32—this recoilless nuclear resonance effect enabled the Pound–Rebka gravitational redshift test.",
+          "answer": "The Mössbauer effect",
+          "acceptable": [
+            "Mossbauer effect",
+            "The Mossbauer effect",
+            "Mössbauer effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Proposed in 1973 to explain CP violation by predicting a third family of quarks, this 3×3 unitary mixing matrix earned two of its namesakes half the 2008 Nobel Prize in Physics.",
+          "answer": "The CKM matrix",
+          "acceptable": [
+            "CKM matrix",
+            "The Cabibbo–Kobayashi–Maskawa matrix",
+            "Cabibbo-Kobayashi-Maskawa matrix"
+          ]
         }
       ]
     },
@@ -162,6 +541,96 @@
           "difficulty": 5,
           "prompt": "Named from the Greek word for 'artificial,' atomic number 43 is the lightest element with no stable isotopes and the first produced synthetically before traces were found in nature.",
           "answer": "Technetium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The most electronegative element on the periodic table, this pale yellow halogen ignites even water and glass, and takes its name from a Latin verb meaning \"to flow.\"",
+          "answer": "Fluorine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Making up nearly 1% of Earth's atmosphere, this noble gas was the first discovered, in 1894, and gets its name from the Greek word for \"lazy\" or \"idle.\"",
+          "answer": "Argon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "German miners blamed subterranean goblins for toxic fumes released when smelting ores of this ferromagnetic element, atomic number 27, long prized for deep blue glass pigments.",
+          "answer": "Cobalt",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Atomic number 83 forms iridescent hopper crystals and serves as the active ingredient in a famous pink stomach remedy—and in 2003, French physicists proved this metal undergoes ultra-slow alpha decay.",
+          "answer": "Bismuth",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Symbolized Sb from the Latin stibium, this metalloid—atomic number 51—expands slightly upon freezing, making it a traditional ingredient in printer's type metal.",
+          "answer": "Antimony",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named from the Greek for \"stranger,\" this heavy noble gas powers camera flash tubes and spacecraft ion thrusters—and in 1962, Neil Bartlett formed the first noble-gas compound with it.",
+          "answer": "Xenon",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Discovered in Germany in 1925 and named for the Rhine River, atomic number 75 was the last naturally occurring element with a stable isotope found, and boasts the highest boiling point of any element.",
+          "answer": "Rhenium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spotted spectroscopically by William Crookes in 1861 via an emerald-green emission line—its name means \"green shoot\"—this toxic element, atomic number 81, became notorious as \"the poisoner's poison.\"",
+          "answer": "Thallium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Predicted by Niels Bohr and isolated via X-ray spectroscopy in 1923 by Dirk Coster and Georg von Hevesy, atomic number 72 honors Copenhagen's Latin name and goes into nuclear control rods.",
+          "answer": "Hafnium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named from the Greek for \"unstable,\" atomic number 85 is Earth's rarest naturally occurring halogen; its longest-lived isotope has a half-life of only about 8.1 hours.",
+          "answer": "Astatine",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Originally dubbed \"columbium\" by Charles Hatchett in 1801 and long conflated with tantalum, atomic number 41 honors Tantalus's daughter and forms superconducting alloys for MRI magnets.",
+          "answer": "Niobium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Separated from \"didymium\" by Carl Auer von Welsbach in 1885, atomic number 59 gets its name from the Greek for \"green twin\" and helps glassblower goggles block yellow sodium glare.",
+          "answer": "Praseodymium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from the Greek for \"hard to get\" after Paul-Émile Lecoq de Boisbaudran endured over 30 precipitations to isolate it in 1886, atomic number 66 keeps EV motor magnets from demagnetizing under heat.",
+          "answer": "Dysprosium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Isolated at Kazan University in 1844 by Karl Ernst Claus and named for the medieval Latin name of Rus', this platinum-group metal, atomic number 44, anchors the Nobel-winning Grubbs metathesis catalyst.",
+          "answer": "Ruthenium",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First detected spectroscopically in 1878, atomic number 67 bears the Latin name of a Scandinavian capital and possesses the highest magnetic moment of any naturally occurring element.",
+          "answer": "Holmium",
           "acceptable": []
         }
       ]
@@ -283,6 +752,130 @@
           "acceptable": [
             "axial precession"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "The rotational analog of force, this twisting measure equals the cross product of position and applied force—explaining why a longer wrench loosens a stubborn bolt with less effort.",
+          "answer": "Torque",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Equal to the change in an object's momentum, this product of force and duration explains why car airbags lengthen collision time to cut peak impact force.",
+          "answer": "Impulse",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Conserved whenever zero net external torque acts, this rotational quantity lets figure skaters spin faster as they draw their arms inward.",
+          "answer": "Angular momentum",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Responsible for curling soccer free kicks and baseball pitches sideways in flight, this aerodynamic deflection occurs when a spinning object drags air faster on one side than the other.",
+          "answer": "The Magnus effect",
+          "acceptable": [
+            "Magnus effect"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Driven by a restoring force strictly proportional to displacement and opposite in sign, this periodic oscillation governs ideal mass-spring systems and small-angle pendulums.",
+          "answer": "Simple harmonic motion",
+          "acceptable": [
+            "SHM"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as the barycenter in orbital mechanics, this weighted-average position traces a smooth parabolic arc even as a tossed wrench tumbles erratically through the air.",
+          "answer": "The center of mass",
+          "acceptable": [
+            "Center of mass",
+            "Centre of mass"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Calculated by a French astronomer in 1848, this minimum orbital radius marks how close a self-gravitating body can venture to a larger planet before tidal forces rip it into rings.",
+          "answer": "The Roche limit",
+          "acceptable": [
+            "Roche limit"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First hung from the dome of the Panthéon in Paris in 1851, this tall, freely swinging bob gave the first direct, non-astronomical proof of Earth's rotation, its swing plane turning with the sine of latitude.",
+          "answer": "A Foucault pendulum",
+          "acceptable": [
+            "Foucault pendulum",
+            "Foucault's pendulum"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Symbolized I and determined by how mass is distributed around a rotation axis, this rotational analog of mass explains why a solid cylinder beats a hollow hoop rolling down a ramp.",
+          "answer": "The moment of inertia",
+          "acceptable": [
+            "Moment of inertia",
+            "Rotational inertia"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First noted by a rocketry pioneer in 1927, this astrodynamics principle holds that firing an engine deep in a gravity well—at peak speed—yields more usable kinetic energy than firing farther out.",
+          "answer": "The Oberth effect",
+          "acceptable": [
+            "Oberth effect"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Solved in 1696 in response to Johann Bernoulli's public challenge, this curve of fastest descent between two points under uniform gravity is not a straight line, but an inverted cycloid.",
+          "answer": "The brachistochrone",
+          "acceptable": [
+            "Brachistochrone",
+            "The brachistochrone curve",
+            "Brachistochrone curve"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Proven in 1752, this baffling fluid-mechanics result predicted zero drag on a body moving steadily through an inviscid, incompressible fluid—resolved by Ludwig Prandtl's 1904 boundary-layer theory.",
+          "answer": "D'Alembert's paradox",
+          "acceptable": [
+            "d'Alembert's paradox"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dramatized in 1985 when a Soviet cosmonaut watched a wing nut repeatedly flip 180 degrees midair aboard Salyut 7, this theorem proves rotation about a rigid body's intermediate principal axis is unstable.",
+          "answer": "The tennis racket theorem",
+          "acceptable": [
+            "Tennis racket theorem",
+            "The intermediate axis theorem",
+            "Intermediate axis theorem",
+            "Dzhanibekov effect",
+            "The Dzhanibekov effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Proven in 1918 by a mathematician in Göttingen, this landmark theorem links every continuous symmetry of a system's action to a conserved quantity—such as time-translation invariance to energy.",
+          "answer": "Noether's theorem",
+          "acceptable": [
+            "Noether's first theorem",
+            "Emmy Noether's theorem"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a Polish-Russian civil engineer who self-published it around 1900, this tiny recoil thrust from delayed infrared re-radiation slowly shifts spinning asteroids' orbits—including Bennu's.",
+          "answer": "The Yarkovsky effect",
+          "acceptable": [
+            "Yarkovsky effect"
+          ]
         }
       ]
     },
@@ -377,6 +970,137 @@
             "endosymbiotic theory",
             "the endosymbiotic theory",
             "symbiogenesis"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Lacking nucleic acids entirely, these misfolded infectious proteins cause scrapie in sheep, mad cow disease, and Creutzfeldt-Jakob disease, a discovery that earned Stanley Prusiner the 1997 Nobel Prize.",
+          "answer": "A prion",
+          "acceptable": [
+            "Prion",
+            "Prions"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Using 16S ribosomal RNA sequencing in 1977, Carl Woese and George Fox established this third domain of life, whose single-celled, often extremophilic members are distinct from bacteria.",
+          "answer": "Archaea",
+          "acceptable": [
+            "Archaebacteria"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "To overturn dogma linking peptic ulcers solely to stress, Barry Marshall drank a broth cultured with this corkscrew-shaped bacterium, later sharing the 2005 Nobel Prize with Robin Warren.",
+          "answer": "Helicobacter pylori",
+          "acceptable": [
+            "H. pylori",
+            "Campylobacter pylori"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Discovered independently in 1970 by Howard Temin and David Baltimore, this enzyme transcribes DNA from an RNA template, allowing retroviruses to integrate into host genomes.",
+          "answer": "Reverse transcriptase",
+          "acceptable": [
+            "RNA-dependent DNA polymerase"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "François Jacob and Jacques Monod introduced this model of prokaryotic gene clusters under a single promoter and operator, classically illustrated by the lactose-digesting lac system in E. coli.",
+          "answer": "An operon",
+          "acceptable": [
+            "Operon"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Popularly called \"jumping genes,\" these mobile DNA sequences can relocate within a genome and were first inferred from kernel color variegation in maize by Barbara McClintock.",
+          "answer": "A transposon",
+          "acceptable": [
+            "Transposon",
+            "Transposons",
+            "Transposable element",
+            "Transposable elements"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for the Japanese husband-and-wife biologists who reported them in 1968, these short RNA-primed DNA segments are synthesized discontinuously along the lagging strand during replication.",
+          "answer": "Okazaki fragments",
+          "acceptable": [
+            "Okazaki fragment"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Isolated from Mushroom Spring in Yellowstone National Park by Thomas Brock and Hudson Freeze in 1969, this thermophilic bacterium yields the heat-stable polymerase behind standard PCR.",
+          "answer": "Thermus aquaticus",
+          "acceptable": [
+            "T. aquaticus"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First studied in the bioluminescent marine bacterium Vibrio fischeri, this density-dependent chemical signaling system lets bacterial populations coordinate gene expression once autoinducers reach a threshold.",
+          "answer": "Quorum sensing",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First identified by Theodor Diener in 1971 as the cause of potato spindle tuber disease, this tiny subviral plant pathogen consists solely of a naked, circular strand of infectious RNA with no protein coat.",
+          "answer": "A viroid",
+          "acceptable": [
+            "Viroid",
+            "Viroids"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This widespread intracellular bacterial genus infects a huge fraction of insect species, triggers cytoplasmic incompatibility in hosts, and is released inside Aedes aegypti mosquitoes to curb dengue transmission.",
+          "answer": "Wolbachia",
+          "acceptable": [
+            "Wolbachia pipientis"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Called \"the most beautiful experiment in biology,\" this 1958 study grew E. coli in heavy nitrogen-15 and spun extracted DNA in a cesium chloride density gradient to prove semiconservative replication.",
+          "answer": "The Meselson-Stahl experiment",
+          "acceptable": [
+            "Meselson-Stahl experiment",
+            "Meselson-Stahl"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Published in 1974 by two Australian researchers, this purine-rich ribosome-binding site sits roughly 6 to 8 nucleotides upstream of the start codon on bacterial and archaeal mRNA, pairing with 16S rRNA.",
+          "answer": "The Shine-Dalgarno sequence",
+          "acceptable": [
+            "Shine-Dalgarno sequence",
+            "Shine-Dalgarno",
+            "Shine-Dalgarno box"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Proposed in 1964 to explain fungal genetic crossover, this mobile four-stranded branched DNA intermediate forms during homologous recombination and can migrate along paired duplexes.",
+          "answer": "The Holliday junction",
+          "acceptable": [
+            "Holliday junction",
+            "Holliday structure"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formed under nitrogen starvation by filamentous cyanobacteria such as Anabaena, this thick-walled specialized cell lacks oxygen-evolving Photosystem II so its nitrogenase enzyme can safely fix atmospheric nitrogen.",
+          "answer": "A heterocyst",
+          "acceptable": [
+            "Heterocyst",
+            "Heterocysts",
+            "Heterocyte",
+            "Heterocytes"
           ]
         }
       ]

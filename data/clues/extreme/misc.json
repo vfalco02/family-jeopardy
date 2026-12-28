@@ -1,6 +1,188 @@
 {
   "categories": [
     {
+      "title": "SCHOOLS OF THOUGHT",
+      "tier": 1,
+      "topic": "misc",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Founded in Athens by Zeno of Citium around 300 B.C., this Hellenistic philosophy took its name from the painted porch where his followers gathered.",
+          "answer": "Stoicism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Closely associated with Jean-Paul Sartre and Albert Camus, this 20th-century philosophical movement asserts that \"existence precedes essence.\"",
+          "answer": "Existentialism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Jeremy Bentham and John Stuart Mill championed this consequentialist ethical doctrine aiming for \"the greatest happiness for the greatest number.\"",
+          "answer": "Utilitarianism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "From the Latin for \"nothing,\" this radical doctrine explored by Friedrich Nietzsche and Ivan Turgenev's \"Fathers and Sons\" denies inherent meaning or moral value.",
+          "answer": "Nihilism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Championed by John B. Watson and B. F. Skinner, this psychological school argues that researchers should study only observable responses to external stimuli.",
+          "answer": "Behaviorism",
+          "acceptable": [
+            "Behaviourism"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often misrepresented as mere decadence, this ancient school taught that ataraxia, or tranquility, comes from modest desires and overcoming the fear of death.",
+          "answer": "Epicureanism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Developed in the United States by Charles Sanders Peirce, William James, and John Dewey, this philosophical tradition evaluates the truth of ideas by their practical consequences.",
+          "answer": "Pragmatism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Centered in 19th-century Concord, Massachusetts, this movement led by Ralph Waldo Emerson and Henry David Thoreau championed self-reliance and the spiritual unity of nature.",
+          "answer": "Transcendentalism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Derived from Latin words meaning \"alone\" and \"self,\" this extreme epistemological view contends that only one's own mind is certain to exist.",
+          "answer": "Solipsism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Reaching its zenith with Thomas Aquinas, this dominant medieval university method sought to harmonize Christian theology with Aristotelian logic.",
+          "answer": "Scholasticism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Advanced by the Vienna Circle in the 1920s, this movement maintained that a statement is cognitively meaningful only if empirically verifiable or true by definition.",
+          "answer": "Logical positivism",
+          "acceptable": [
+            "Logical empiricism"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Introduced by Jacques Derrida in \"Of Grammatology,\" this critical strategy exposes hidden binary oppositions and unstable meanings within texts.",
+          "answer": "Deconstruction",
+          "acceptable": [
+            "Deconstructionism"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pioneered by Edmund Husserl and reshaped by Martin Heidegger, this philosophical tradition investigates the structures of conscious experience from a first-person standpoint.",
+          "answer": "Phenomenology",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Taking its name from the Greek word for \"dog,\" this ascetic ancient school linked to Antisthenes reached its radical peak in Diogenes of Sinope living in a ceramic jar.",
+          "answer": "Cynicism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Synthesized by Han Feizi in Warring States China, this authoritarian school favored strict penal codes and bureaucratic technique over Confucian virtue.",
+          "answer": "Legalism",
+          "acceptable": [
+            "Fajia",
+            "Chinese Legalism"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In this Cartesian doctrine championed by Nicolas Malebranche, finite minds and bodies lack true causal power, so God acts as the sole cause linking every apparent interaction.",
+          "answer": "Occasionalism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named for a Greek thinker who traveled to India with Alexander the Great, this skeptical school practiced epoché, or suspension of judgment, to attain inner peace.",
+          "answer": "Pyrrhonism",
+          "acceptable": [
+            "Pyrrhonian skepticism"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Founded in 5th-century B.C. China as a major rival to Confucianism, this egalitarian school preached jian'ai, or impartial universal love, and fiercely opposed offensive warfare.",
+          "answer": "Mohism",
+          "acceptable": [
+            "Moism"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Proposed by a 16th-century Spanish Jesuit, this theological school reconciles divine providence with human free will via God's \"middle knowledge\" of counterfactual choices.",
+          "answer": "Molinism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Combining the Greek words for \"matter\" and \"form,\" this Aristotelian metaphysical doctrine holds that every physical substance is a compound of those two principles.",
+          "answer": "Hylomorphism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This ancient heterodox Indian materialist school rejected the Vedas, karma, and the afterlife, accepting only direct sensory perception as a valid source of knowledge.",
+          "answer": "Charvaka",
+          "acceptable": [
+            "Lokayata",
+            "Cārvāka"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Adopted as state creed during the Abbasid Mihna under Caliph al-Ma'mun, this rationalist Islamic theological school held that the Quran was created rather than co-eternal with God.",
+          "answer": "Mu'tazilism",
+          "acceptable": [
+            "Mutazilism",
+            "Mu'tazila",
+            "Mu'tazilites"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Condemned by Pope Innocent X's 1653 bull \"Cum Occasione,\" this rigorist Catholic movement centered on Port-Royal Abbey stressed divine grace and drew Blaise Pascal to its defense.",
+          "answer": "Jansenism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded by Nishida Kitarō, this 20th-century Japanese philosophical circle blended Zen Buddhism with Western phenomenology around the concept of \"absolute nothingness.\"",
+          "answer": "The Kyoto School",
+          "acceptable": [
+            "Kyoto School"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched by Marc Bloch and Lucien Febvre in 1929, this French historiographical movement shifted inquiry from political events toward social structures and the longue durée.",
+          "answer": "The Annales school",
+          "acceptable": [
+            "Annales school"
+          ]
+        }
+      ]
+    },
+    {
       "title": "ARCHITECTURAL TERMS",
       "tier": 2,
       "topic": "misc",
@@ -78,6 +260,132 @@
           "prompt": "Masterfully scaled at Istanbul's Hagia Sophia, this curved, triangular stone surface transitions smoothly from a square base of four arches up to a circular dome.",
           "answer": "Pendentive",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Crowning the front of classical temples like the Parthenon, this low triangular gable sits above the horizontal band supported by columns and often holds relief sculpture.",
+          "answer": "A pediment",
+          "acceptable": [
+            "Pediment"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This uppermost projecting horizontal molding caps an exterior wall or classical entablature, throwing rainwater clear of the facade below.",
+          "answer": "A cornice",
+          "acceptable": [
+            "Cornice"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Taking its name from the Italian for \"middle,\" this low intermediate floor sits between two main stories, frequently forming a balcony overlooking a lobby or auditorium.",
+          "answer": "A mezzanine",
+          "acceptable": [
+            "Mezzanine"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike a load-bearing freestanding column, this flat rectangular vertical strip projects only slightly from a wall to create the classical illusion of one.",
+          "answer": "A pilaster",
+          "acceptable": [
+            "Pilaster"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Prominent in Italian Renaissance palaces, this roofed gallery or corridor stands open on at least one side through a line of columns or arches.",
+          "answer": "A loggia",
+          "acceptable": [
+            "Loggia"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In a cruciform church floor plan, this crosswise section cuts perpendicularly across the nave to form the two side arms of the building.",
+          "answer": "A transept",
+          "acceptable": [
+            "Transept"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In early Christian and Byzantine basilicas, this enclosed porch or vestibule at the western entrance traditionally held penitents and unbaptized catechumens.",
+          "answer": "A narthex",
+          "acceptable": [
+            "Narthex"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Above the lintel of many Romanesque and Gothic cathedral portals sits this semicircular recessed panel, commonly carved with scenes of the Last Judgment.",
+          "answer": "A tympanum",
+          "acceptable": [
+            "Tympanum"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Projecting from a stone or brick wall, this stepped bracket—whose name comes from Old French for \"raven\"—supports overhanging beams, eaves, arches, or medieval battlements.",
+          "answer": "A corbel",
+          "acceptable": [
+            "Corbel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Serving the same transitional purpose as a pendentive, this angled arch or stepped masonry support bridges the upper corners of a square bay to carry an octagonal or circular dome.",
+          "answer": "A squinch",
+          "acceptable": [
+            "Squinch"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Alternating with carved metopes along a Doric frieze, this rectangular block features two full vertical channels flanked by two half-channels.",
+          "answer": "A triglyph",
+          "acceptable": [
+            "Triglyph"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often likened to honeycombs or stalactites, this tiered Islamic ornamental vaulting enriches domes and portals from Granada's Alhambra to Samarkand's Gur-e-Amir.",
+          "answer": "A muqarnas",
+          "acceptable": [
+            "Muqarnas",
+            "Mocárabes",
+            "Mocarabes"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Employed in traditional East Asian timber construction without nails, this interlocking network of wooden brackets transfers heavy overhanging roof loads onto columns.",
+          "answer": "A dougong",
+          "acceptable": [
+            "Dougong",
+            "Tou-kung"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Towering far higher than the inner shrine itself, this monumental, brightly sculpted entrance gateway dominates Dravidian temple complexes in southern India like Meenakshi Amman.",
+          "answer": "A gopuram",
+          "acceptable": [
+            "Gopuram",
+            "Gopura"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Mounted on a small plinth at the apex or lower corners of a classical Greek pediment, this decorative element often took the form of a palmette, tripod, or winged statue.",
+          "answer": "An acroterion",
+          "acceptable": [
+            "Acroterion",
+            "Acroterium",
+            "Acroteria"
+          ]
         }
       ]
     },
@@ -150,6 +458,115 @@
           "acceptable": [
             "Neoplasticism"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pioneered by Pablo Picasso and Georges Braque around 1907, this movement fractured subjects into interlocking geometric facets seen simultaneously from multiple viewpoints.",
+          "answer": "Cubism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Launched at Zurich's Cabaret Voltaire in 1916, this anti-war, anti-establishment movement embraced nonsense poetry and Marcel Duchamp's \"readymades.\"",
+          "answer": "Dada",
+          "acceptable": [
+            "Dadaism"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Defined by theatrical motion, emotional intensity, and dramatic chiaroscuro, this 17th-century European style counts Caravaggio and Gian Lorenzo Bernini among its leading figures.",
+          "answer": "Baroque",
+          "acceptable": [
+            "The Baroque"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Emerging in 18th-century France under Louis XV, this playful, pastel-hued, shell-ornamented style is epitomized by Jean-Honoré Fragonard's \"The Swing.\"",
+          "answer": "Rococo",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Stripping sculpture and painting down to austere industrial grids, monochrome surfaces, and pure geometric units, this 1960s American movement featured Donald Judd and Agnes Martin.",
+          "answer": "Minimalism",
+          "acceptable": [
+            "Minimal art"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Kicked off by Filippo Tommaso Marinetti's 1909 manifesto in \"Le Figaro,\" this Italian avant-garde movement glorified speed, machinery, youth, and modern warfare.",
+          "answer": "Futurism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Spanning the transition from High Renaissance harmony to the Baroque, this 16th-century style prized elongated figures and artifice, exemplified by Parmigianino's \"Madonna with the Long Neck.\"",
+          "answer": "Mannerism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Founded in London in 1848 by Dante Gabriel Rossetti, John Everett Millais, and William Holman Hunt, this society rejected academic conventions in favor of jewel-toned medieval detail.",
+          "answer": "The Pre-Raphaelite Brotherhood",
+          "acceptable": [
+            "Pre-Raphaelite Brotherhood",
+            "The Pre-Raphaelites",
+            "Pre-Raphaelites",
+            "PRB"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Nicknamed for its unvarnished depictions of gritty tenements, prizefights, and saloons, this early 20th-century American group centered on Robert Henri, John Sloan, and George Bellows.",
+          "answer": "The Ashcan School",
+          "acceptable": [
+            "Ashcan School"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced by Kazimir Malevich at Petrograd's December 1915 \"0,10\" exhibition with his stark \"Black Square,\" this Russian avant-garde movement reduced painting to pure geometric forms and color.",
+          "answer": "Suprematism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named by critic Germano Celant in 1967, this Italian movement rejected costly gallery mediums in favor of humble, everyday materials like soil, twigs, coal, and discarded rags.",
+          "answer": "Arte Povera",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Spearheaded in 1914 London by Wyndham Lewis and Ezra Pound through the bright magenta journal \"Blast,\" this short-lived British movement fused sharp angular abstraction with machine-age energy.",
+          "answer": "Vorticism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded near Osaka in 1954 by Jirō Yoshihara, this radical postwar Japanese group pioneered action-based works including wrestling in mud and bursting bodily through stretched paper screens.",
+          "answer": "Gutai",
+          "acceptable": [
+            "Gutai group",
+            "Gutai Art Association",
+            "Gutai Bijutsu Kyokai"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formed at a Paris café in November 1948, this spontaneous postwar avant-garde collective of Karel Appel and Asger Jorn drew its acronym from the three home capitals of its founding groups.",
+          "answer": "CoBrA",
+          "acceptable": [
+            "Cobra"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Coined by critic Édouard Dujardin in 1888 and inspired by medieval enamel metalwork, this style used by Émile Bernard and Paul Gauguin enclosed flat, vivid colors inside heavy dark outlines.",
+          "answer": "Cloisonnism",
+          "acceptable": []
         }
       ]
     },
@@ -232,6 +649,120 @@
           "prompt": "From the French for 'judgment', this finance strategy profits by simultaneously buying an asset cheaply in one market and selling it for more in another.",
           "answer": "Arbitrage",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This economic portmanteau names the painful 1970s combination of sluggish growth and high unemployment occurring alongside persistently rising prices.",
+          "answer": "Stagflation",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Traders executing this bearish maneuver borrow shares to sell at current prices, hoping to repurchase them later for less and pocket the difference.",
+          "answer": "Short selling",
+          "acceptable": [
+            "Shorting",
+            "Selling short"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ended for domestic U.S. redemptions in 1933 and internationally in 1971, this monetary regime directly anchors a currency's value to a fixed weight of precious metal.",
+          "answer": "The gold standard",
+          "acceptable": [
+            "Gold standard"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Deployed aggressively by central banks after the 2008 financial crisis, this unconventional policy expands the money supply by buying long-term bonds and other financial assets.",
+          "answer": "Quantitative easing",
+          "acceptable": [
+            "QE"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This financial term denotes either gradually extinguishing a loan through scheduled payments or allocating the cost of an intangible asset across its useful life.",
+          "answer": "Amortization",
+          "acceptable": [
+            "Amortisation"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named for a Tudor financier who advised Queen Elizabeth I and founded London's Royal Exchange, this monetary principle is pithily summarized by the maxim \"bad money drives out good.\"",
+          "answer": "Gresham's law",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Agreed upon at a 1944 New Hampshire conference of 44 Allied nations, this postwar monetary order pegged foreign currencies to the U.S. dollar and founded the IMF and World Bank.",
+          "answer": "The Bretton Woods system",
+          "acceptable": [
+            "Bretton Woods",
+            "Bretton Woods Agreement"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Rooted in the Old French for a feudal lord's minting prerogative, this term measures the revenue a government nets from the gap between a currency's face value and its production cost.",
+          "answer": "Seigniorage",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At the core of William Jennings Bryan's 1896 \"Cross of Gold\" address, this monetary standard defines a currency unit in terms of a fixed ratio between two metals, usually gold and silver.",
+          "answer": "Bimetallism",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Articulated in 1960 by a Belgian-American economist, this conflict holds that a country issuing the world's reserve currency must run persistent deficits to supply liquidity, undermining long-term trust in it.",
+          "answer": "The Triffin dilemma",
+          "acceptable": [
+            "Triffin paradox",
+            "Triffin's dilemma"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In commodity futures markets, this upward-sloping curve occurs when longer-dated contracts trade above the current spot price, typically reflecting storage, insurance, and financing costs.",
+          "answer": "Contango",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Operating outside formal banking networks on trust and honor across South Asia and the Middle East, this informal value-transfer system settles cross-border remittances without physically moving money.",
+          "answer": "Hawala",
+          "acceptable": [
+            "Hundi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for an 18th-century Irish-French banker who observed John Law's Mississippi Bubble, this theory argues that newly created money enriches its earliest recipients while eroding purchasing power for latecomers.",
+          "answer": "The Cantillon effect",
+          "acceptable": [
+            "Cantillon effect"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First issued in December 1789 as interest-bearing bonds secured by confiscated French Church lands, this Revolutionary paper currency deteriorated into hyperinflated legal tender before its 1796 abolition.",
+          "answer": "An assignat",
+          "acceptable": [
+            "Assignat",
+            "Assignats"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced in November 1923 under currency commissioner Hjalmar Schacht and backed by mortgages on German land and industry, this temporary unit halted Weimar hyperinflation at one trillion Papiermarks apiece.",
+          "answer": "The Rentenmark",
+          "acceptable": [
+            "Rentenmark"
+          ]
         }
       ]
     }

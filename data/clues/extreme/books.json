@@ -1,6 +1,219 @@
 {
   "categories": [
     {
+      "title": "ACT ONE, SCENE ONE",
+      "tier": 1,
+      "topic": "books",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Act I, Scene 1 of this 1959 Lorraine Hansberry drama opens in a cramped South Side Chicago apartment as Ruth Younger wakes her son Travis and argues with Walter Lee about buying a liquor store.",
+          "answer": "A Raisin in the Sun",
+          "acceptable": [
+            "Raisin in the Sun"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Act I, Scene 1 of this 1985 August Wilson play unfolds on a Friday payday in 1957 as Pittsburgh sanitation workers Troy Maxson and Jim Bono share a bottle of gin in the Maxsons' yard.",
+          "answer": "Fences",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Act I, Scene 1 of this Shakespeare comedy, Duke Orsino lounges in Illyria comparing an excess of music to a surfeit of appetite while pining for the mourning Olivia.",
+          "answer": "Twelfth Night",
+          "acceptable": [
+            "Twelfth Night, or What You Will"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Act I, Scene 1 of Hamlet, this sentinel speaks the play's anxious first two words—\"Who's there?\"—before relieving Francisco on the battlements of Elsinore.",
+          "answer": "Barnardo",
+          "acceptable": [
+            "Bernardo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Act I, Scene 1 of this Shakespeare tragedy opens not with the title monarch, but with the Earls of Kent and Gloucester trading wordplay over Edmund's illegitimate birth.",
+          "answer": "King Lear",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Act I, Scene 1 of this Pulitzer-winning David Mamet drama plays out in a Chicago Chinese restaurant booth, where desperate salesman Shelley Levene tries to bribe office manager John Williamson for better leads.",
+          "answer": "Glengarry Glen Ross",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Act I, Scene 1 of this Christopher Marlowe tragedy, the title scholar sits in his Wittenberg study and successively dismisses logic, medicine, law, and divinity before turning to necromancy.",
+          "answer": "Doctor Faustus",
+          "acceptable": [
+            "The Tragical History of Doctor Faustus",
+            "Dr. Faustus"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Act I, Scene 1 of this Molière comedy, first performed in 1664, begins with the matriarch Madame Pernelle storming out of her son Orgon's house, scolding every relative—and her maid Flipote—over their disdain for a pious houseguest.",
+          "answer": "Tartuffe",
+          "acceptable": [
+            "Tartuffe, or The Impostor",
+            "Le Tartuffe"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Immediately after its prologue, Act I, Scene 1 of this 1928 Brecht-Weill work opens with Jonathan Jeremiah Peachum singing his \"Morning Hymn\" in his Soho shop that outfits London beggars.",
+          "answer": "The Threepenny Opera",
+          "acceptable": [
+            "Threepenny Opera",
+            "Die Dreigroschenoper"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Peter Shaffer sets Act I, Scene 1 of this 1979 drama in Vienna in November 1823, where gossiping \"Venticelli\" whisper rumors that an aging Antonio Salieri murdered Mozart.",
+          "answer": "Amadeus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Act I, Scene 1 of Pierre Beaumarchais's 1778 comedy finds the title valet measuring a bedroom floor—19 feet by 26—while Susanna admires her bridal hat in a mirror.",
+          "answer": "The Marriage of Figaro",
+          "acceptable": [
+            "Marriage of Figaro",
+            "Le Mariage de Figaro",
+            "La Folle Journée"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Seated at a table with his account book in Act I, Scene 1 of this 1728 John Gay ballad opera, thief-taker Mr. Peachum sings \"Through all the employments of life.\"",
+          "answer": "The Beggar's Opera",
+          "acceptable": [
+            "Beggar's Opera"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Act I, Scene 1 of this 1777 Richard Brinsley Sheridan comedy of manners discovers Lady Sneerwell at her dressing table while her hired penman Snake drinks chocolate and plots malicious newspaper paragraphs.",
+          "answer": "The School for Scandal",
+          "acceptable": [
+            "School for Scandal"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "At 5 a.m. in 1936 Pittsburgh, Boy Willie and Lymon pound on Doaker Charles's door after driving from Mississippi with a truckload of watermelons in Act I, Scene 1 of this August Wilson play.",
+          "answer": "The Piano Lesson",
+          "acceptable": [
+            "Piano Lesson"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Act I, Scene 1 of this 1610 Ben Jonson comedy erupts mid-argument in Blackfriars as Face, Subtle, and Dol Common trade furious insults until Dol insists they preserve their \"venture tripartite.\"",
+          "answer": "The Alchemist",
+          "acceptable": [
+            "Alchemist"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Act I, Scene 1 of this 1836 Nikolai Gogol satire opens with a corrupt small-town mayor gathering local officials to deliver \"an unpleasant piece of news\": a government auditor from St. Petersburg is arriving incognito.",
+          "answer": "The Inspector General",
+          "acceptable": [
+            "Inspector General",
+            "The Government Inspector",
+            "Revizor"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Act I, Scene 1 of this 1675 William Wycherley Restoration comedy, Harry Horner instructs the Quack to spread a false rumor that a French surgeon's cure left him impotent so jealous husbands will leave him alone with their wives.",
+          "answer": "The Country Wife",
+          "acceptable": [
+            "Country Wife"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Act I, Scene 1 of this John Webster Jacobean tragedy opens as the newly returned steward Antonio praises the well-ordered French court to his friend Delio, likening a prince's court to a \"common fountain.\"",
+          "answer": "The Duchess of Malfi",
+          "acceptable": [
+            "Duchess of Malfi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Act I, Scene 1 of this 1700 William Congreve comedy, Mirabell and Fainall rise from a game of cards in a London chocolate-house as Mirabell frets over Lady Wishfort's control of Millamant's inheritance.",
+          "answer": "The Way of the World",
+          "acceptable": [
+            "Way of the World"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Act I, Scene 1 of this 1677 Jean Racine tragedy opens in Troezen, where Hippolytus tells his tutor Theramenes he must leave both to seek his missing father Theseus and to flee his forbidden love for Aricia.",
+          "answer": "Phèdre",
+          "acceptable": [
+            "Phaedra",
+            "Phedre"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dressed in men's riding clothes, Rosaura and her complaining servant Clarín tumble down a rocky Polish mountainside after being thrown by a runaway \"hippogriff\" in Act I, Scene 1 of this 1635 Calderón de la Barca drama.",
+          "answer": "Life Is a Dream",
+          "acceptable": [
+            "La vida es sueño",
+            "La vida es sueno"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Serving as an induction, Act I, Scene 1 of this circa 1587 Thomas Kyd drama introduces no living mortals—only the Ghost of Andrea and the personification of Revenge sitting down to watch the ensuing bloodshed.",
+          "answer": "The Spanish Tragedy",
+          "acceptable": [
+            "Spanish Tragedy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Holding a snuffbox in Act I, Scene 1 of this 1665 Molière tragicomedy, the valet Sganarelle tells Gusman that \"the man who lives without tobacco is not worthy to live\" before exposing his master's libertine betrayals.",
+          "answer": "Dom Juan",
+          "acceptable": [
+            "Don Juan",
+            "Dom Juan, ou le Festin de pierre",
+            "Don Juan, or the Feast with the Statue"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Act I, Scene 1 of this Heinrich von Kleist drama, set at Fehrbellin in 1675, the title Prussian general is discovered sleepwalking in a castle garden while weaving himself a laurel wreath.",
+          "answer": "The Prince of Homburg",
+          "acceptable": [
+            "Prince Friedrich of Homburg",
+            "Prinz Friedrich von Homburg",
+            "Prince of Homburg"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Act I, Scene 1 of this 1622 tragedy by Thomas Middleton and William Rowley opens outside a church in Alicante, where Alsemero abandons his planned voyage to Malta after falling at first sight for Beatrice-Joanna.",
+          "answer": "The Changeling",
+          "acceptable": [
+            "Changeling"
+          ]
+        }
+      ]
+    },
+    {
       "title": "CLASSIC NOVELS",
       "tier": 2,
       "topic": "books",
@@ -75,6 +288,120 @@
           "prompt": "Ralph Ellison's 1952 National Book Award winner centers on an unnamed narrator living in a Harlem basement illuminated by exactly 1,369 light bulbs.",
           "answer": "Invisible Man",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Emily Brontë's 1847 novel frames its tempestuous Yorkshire moors saga through the diary of tenant Mr. Lockwood and the recollections of longtime housekeeper Nelly Dean.",
+          "answer": "Wuthering Heights",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In this 1861 Charles Dickens novel, young Pip's secret benefactor turns out not to be Miss Havisham of decaying Satis House, but the escaped convict Abel Magwitch.",
+          "answer": "Great Expectations",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Subtitled \"A Study of Provincial Life,\" George Eliot's 1871–72 novel traces idealistic Dorothea Brooke's stifling marriage to the pedantic clergyman Edward Casaubon.",
+          "answer": "Middlemarch",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Alongside the downfall of the title aristocrat, Leo Tolstoy's 1878 novel anchors its moral arc in landowner Konstantin Levin and his courtship of Kitty Shcherbatskaya.",
+          "answer": "Anna Karenina",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Gustave Flaubert was tried and acquitted in 1857 for offending public morality over this novel set partly in Yonville-l'Abbaye, where a country doctor's wife takes lovers and swallows arsenic.",
+          "answer": "Madame Bovary",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Fyodor Dostoevsky's final novel revolves around the murder of buffoonish landowner Fyodor Pavlovich and contains Ivan's celebrated prose poem \"The Grand Inquisitor.\"",
+          "answer": "The Brothers Karamazov",
+          "acceptable": [
+            "Brothers Karamazov"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Subtitled \"A Novel Without a Hero,\" William Makepeace Thackeray's 1847–48 satire opens at Miss Pinkerton's Academy and follows Becky Sharp—who secretly marries Rawdon Crawley—alongside Amelia Sedley.",
+          "answer": "Vanity Fair",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Laurence Sterne's nine-volume metafictional novel famously prints a solid black mourning page for Parson Yorick in Volume I and delays its narrator's own birth until Volume III.",
+          "answer": "Tristram Shandy",
+          "acceptable": [
+            "The Life and Opinions of Tristram Shandy, Gentleman"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Ivan Turgenev popularized the term \"nihilist\" through medical student Yevgeny Bazarov, who clashes with the aristocratic Kirsanov brothers in this controversial 1862 Russian novel.",
+          "answer": "Fathers and Sons",
+          "acceptable": [
+            "Fathers and Children",
+            "Otsy i deti"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Hans Castorp climbs to the Berghof sanatorium in Davos for a three-week visit to his cousin Joachim and stays seven years in this 1924 Thomas Mann novel.",
+          "answer": "The Magic Mountain",
+          "acceptable": [
+            "Magic Mountain",
+            "Der Zauberberg"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Giuseppe Tomasi di Lampedusa's posthumous 1958 novel, Prince Fabrizio Corbera of Salina watches Sicily absorb the 1860 Risorgimento while his nephew Tancredi declares that \"everything must change\" so it can stay the same.",
+          "answer": "The Leopard",
+          "acceptable": [
+            "Leopard",
+            "Il Gattopardo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A cornerstone precursor of magical realism, Juan Rulfo's 1955 Mexican novel sends Juan Preciado to the ghost town of Comala to confront the tyrannical father he has never met.",
+          "answer": "Pedro Páramo",
+          "acceptable": [
+            "Pedro Paramo"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Left unfinished at Robert Musil's death in 1942, this monumental Austrian modernist novel follows mathematician Ulrich as pre-World War I Vienna plans its futile \"Parallel Campaign\" of 1913.",
+          "answer": "The Man Without Qualities",
+          "acceptable": [
+            "Man Without Qualities",
+            "Der Mann ohne Eigenschaften"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Joseph Roth's 1932 elegy for the Habsburg Empire tracks three generations of the Trotta family after a Slovenian lieutenant saves Emperor Franz Joseph at the Battle of Solferino.",
+          "answer": "The Radetzky March",
+          "acceptable": [
+            "Radetzky March",
+            "Radetzkymarsch"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Dictated in just 52 days between November and December 1838, this Stendhal novel opens with young Italian aristocrat Fabrizio del Dongo wandering bewildered through the Battle of Waterloo.",
+          "answer": "The Charterhouse of Parma",
+          "acceptable": [
+            "Charterhouse of Parma",
+            "La Chartreuse de Parme"
+          ]
         }
       ]
     }

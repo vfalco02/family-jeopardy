@@ -1,6 +1,222 @@
 {
   "categories": [
     {
+      "title": "ARIA & LIBRETTO",
+      "tier": 1,
+      "topic": "music",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Giuseppe Verdi's 1853 opera adapts Alexandre Dumas fils's novel La Dame aux Camélias, introducing the courtesan Violetta Valéry and the champagne-toast duet \"Libiamo ne' lieti calici.\"",
+          "answer": "La traviata",
+          "acceptable": [
+            "La Traviata",
+            "Traviata"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Gioachino Rossini's 1816 comic opera, the jack-of-all-trades Figaro struts onstage singing \"Largo al factotum\" before scheming to help Count Almaviva woo Rosina.",
+          "answer": "The Barber of Seville",
+          "acceptable": [
+            "Il barbiere di Siviglia",
+            "Barber of Seville"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Georges Bizet's 1875 opéra comique shocked opening-night patrons at Paris's Opéra-Comique while introducing both the habanera \"L'amour est un oiseau rebelle\" and the \"Toreador Song.\"",
+          "answer": "Carmen",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Act III of Puccini's Turandot, after the icy princess decrees that all of Peking must stay awake until a stranger's name is discovered, Prince Calaf sings this soaring tenor aria promising victory at dawn.",
+          "answer": "Nessun dorma",
+          "acceptable": [
+            "Nessun Dorma"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Mozart's 1791 Singspiel pairs the feather-clad bird-catcher Papageno with Prince Tamino and sends the Queen of the Night soaring to high F in \"Der Hölle Rache.\"",
+          "answer": "The Magic Flute",
+          "acceptable": [
+            "Die Zauberflöte",
+            "Magic Flute",
+            "Die Zauberflote"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Venetian-born librettist—who became Columbia College's first professor of Italian in 1825—wrote the words to Mozart's Le nozze di Figaro, Don Giovanni, and Così fan tutte.",
+          "answer": "Lorenzo Da Ponte",
+          "acceptable": [
+            "Da Ponte",
+            "Lorenzo da Ponte"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "At the close of Act I of Ruggero Leoncavallo's 1892 verismo tragedy Pagliacci, the cuckolded clown Canio breaks down in this aria about donning his costume and laughing through a shattered heart.",
+          "answer": "Vesti la giubba",
+          "acceptable": [
+            "Vesti la Giubba",
+            "On with the Motley"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Victor Hugo's censored play Le Roi s'amuse inspired this 1851 Verdi opera, whose philandering Duke of Mantua tosses off the cynically jaunty aria \"La donna è mobile.\"",
+          "answer": "Rigoletto",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Act II of Puccini's Madama Butterfly, Cio-Cio-San envisions a distant thread of smoke and Pinkerton's white warship steaming back into Nagasaki in this signature soprano aria.",
+          "answer": "Un bel dì, vedremo",
+          "acceptable": [
+            "Un bel dì",
+            "Un bel di, vedremo",
+            "Un bel di vedremo",
+            "Un bel di"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unfolding across three real Roman landmarks—Sant'Andrea della Valle, Palazzo Farnese, and Castel Sant'Angelo—this 1900 Puccini melodrama centers on a diva's desperate prayer \"Vissi d'arte.\"",
+          "answer": "Tosca",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Also remembered as the composer of Mefistofele, this Italian polymath served as Verdi's final librettist, distilling Shakespeare into the taut libretti for Otello and Falstaff.",
+          "answer": "Arrigo Boito",
+          "acceptable": [
+            "Boito"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Act I of Vincenzo Bellini's 1831 bel canto tragedy Norma, a Gaulish druid priestess prays to the silver moon for peace in this notoriously demanding soprano cavatina.",
+          "answer": "Casta diva",
+          "acceptable": [
+            "Casta Diva"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Set in Empress Maria Theresa's Vienna, this 1911 Richard Strauss opera sets a Hugo von Hofmannsthal libretto in which the Marschallin resigns herself to time passing and Octavian presents a silver rose.",
+          "answer": "Der Rosenkavalier",
+          "acceptable": [
+            "Rosenkavalier",
+            "The Knight of the Rose"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Modest Mussorgsky drew on Alexander Pushkin's verse drama and Nikolay Karamzin's chronicle for this brooding Russian opera—premiered in full in St. Petersburg in 1874—whose coronation bells toll outside the Kremlin.",
+          "answer": "Boris Godunov",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Handel's 1738 opera Serse opens with King Xerxes singing this serenely slow aria—popularly dubbed \"Handel's Largo\"—in tender praise of a beloved plane tree's shade.",
+          "answer": "Ombra mai fu",
+          "acceptable": [
+            "Handel's Largo",
+            "Largo from Xerxes"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This 18th-century Austrian imperial court poet authored 27 standard opera seria libretti—including Artaserse and La clemenza di Tito—that were set hundreds of times from Vivaldi to Mozart.",
+          "answer": "Pietro Metastasio",
+          "acceptable": [
+            "Metastasio"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Alban Berg turned Georg Büchner's unfinished play into this atonal 1925 opera, locking its three acts and 15 scenes inside a five-piece character suite, a five-movement symphony, and six inventions.",
+          "answer": "Wozzeck",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Premiered at Paris's Opéra-Comique in April 1902, Claude Debussy's only completed opera adapts Maurice Maeterlinck's symbolist drama in hushed, speech-inflected declamation.",
+          "answer": "Pelléas et Mélisande",
+          "acceptable": [
+            "Pelleas et Melisande",
+            "Pelléas and Mélisande",
+            "Pelleas and Melisande"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Montagu Slater adapted George Crabbe's poem The Borough into the libretto for this 1945 Benjamin Britten opera about an ostracized Suffolk fisherman whose apprentices meet tragic fates.",
+          "answer": "Peter Grimes",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Johann Friedrich Kind wrote the libretto to this 1821 Carl Maria von Weber landmark of German Romantic opera, climaxing in the Wolf's Glen casting of seven magic bullets—the last guided by Samiel.",
+          "answer": "Der Freischütz",
+          "acceptable": [
+            "Der Freischutz",
+            "The Freeshooter",
+            "The Marksman",
+            "Freischütz"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A member of the Florentine Camerata, this poet penned the libretti for Jacopo Peri's largely lost 1598 Dafne and surviving 1600 Euridice, making him history's first opera librettist.",
+          "answer": "Ottavio Rinuccini",
+          "acceptable": [
+            "Rinuccini"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Master of the \"well-made play,\" this prolific French dramatist wrote or co-wrote hundreds of stage works and grand opera libretti—including La Juive, Les Huguenots, and the Gustave III text later adapted into Verdi's Un ballo in maschera.",
+          "answer": "Eugène Scribe",
+          "acceptable": [
+            "Eugene Scribe",
+            "Scribe"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Francis Poulenc adapted a Georges Bernanos screenplay into this devastating 1957 opera, ending with the rhythmic crash of a guillotine silencing nuns chanting the Salve Regina one voice at a time.",
+          "answer": "Dialogues des Carmélites",
+          "acceptable": [
+            "Dialogues des Carmelites",
+            "Dialogues of the Carmelites"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Olivier Messiaen spent eight years writing both the French libretto and sprawling score for this 1983 opera—his only one—which calls for three electronic ondes Martenot to voice its celestial visions.",
+          "answer": "Saint François d'Assise",
+          "acceptable": [
+            "Saint Francois d'Assise",
+            "Saint Francis of Assisi",
+            "St. Francis of Assisi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Giovanni Faustini adapted Ovid's Metamorphoses into the libretto for this 1651 Venetian opera by Francesco Cavalli, in which Jupiter disguises himself as Diana to seduce an Arcadian nymph.",
+          "answer": "La Calisto",
+          "acceptable": [
+            "Calisto"
+          ]
+        }
+      ]
+    },
+    {
       "title": "MUSIC THEORY LAB",
       "tier": 2,
       "topic": "music",
@@ -82,6 +298,149 @@
           "acceptable": [
             "Dorian mode",
             "Dorian"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Derived from the Latin for \"point against point,\" this polyphonic craft combines two or more independent melodic lines—brought to its Baroque zenith in J. S. Bach's fugues and canons.",
+          "answer": "Counterpoint",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Built from just five pitches per octave—easily heard by playing only a piano's black keys—this gapped scale underlies folk traditions from Scotland to China.",
+          "answer": "A pentatonic scale",
+          "acceptable": [
+            "Pentatonic scale",
+            "Pentatonic"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Notated as a straight or wavy diagonal line connecting two pitches, this smooth slide across intermediate tones famously launches George Gershwin's Rhapsody in Blue on solo clarinet.",
+          "answer": "A glissando",
+          "acceptable": [
+            "Glissando",
+            "A gliss"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Raising the third of a minor-key work's final tonic chord from minor to major—brightening the close with a sudden major triad—takes its name from a northern French region.",
+          "answer": "A Picardy third",
+          "acceptable": [
+            "Picardy third",
+            "Tierce de Picardie",
+            "A tierce de Picardie"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "When a dominant V chord resolves unexpectedly to the submediant vi (or another non-tonic chord) instead of home to I, theorists label the harmonic feint this \"tricky\" cadence.",
+          "answer": "A deceptive cadence",
+          "acceptable": [
+            "Deceptive cadence",
+            "Interrupted cadence",
+            "An interrupted cadence",
+            "False cadence",
+            "A false cadence"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Grouping six beats first as two sets of three and then as three sets of two—making two 3/4 measures feel like one broad 3/2 bar, as in Leonard Bernstein's \"America\"—produces this rhythmic cross-accent.",
+          "answer": "A hemiola",
+          "acceptable": [
+            "Hemiola"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Stacking twelve pure 3:2 perfect fifths overshoots seven 2:1 octaves by roughly 23.46 cents, creating this tuning gap named for an ancient Greek mathematician-philosopher.",
+          "answer": "The Pythagorean comma",
+          "acceptable": [
+            "Pythagorean comma",
+            "Ditonic comma",
+            "The ditonic comma"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Built as a major triad on the lowered second scale degree—like D-flat major in C minor—and almost always voiced in first inversion, this chromatic predominant chord bears an Italian city's name.",
+          "answer": "A Neapolitan sixth",
+          "acceptable": [
+            "Neapolitan sixth",
+            "Neapolitan sixth chord",
+            "Neapolitan chord",
+            "A Neapolitan chord"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Pioneered by Arnold Schoenberg in the 1920s, this compositional method orders all twelve chromatic pitch classes into a tone row so no pitch class is freshly introduced before the other eleven have sounded.",
+          "answer": "Twelve-tone technique",
+          "acceptable": [
+            "Twelve-tone serialism",
+            "Dodecaphony",
+            "Serialism",
+            "Twelve-tone method",
+            "Twelve-tone music"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In quarter-comma meantone temperament, narrowing eleven fifths leaves the twelfth roughly 36 cents wider than pure—producing harsh beating that earned this canine moniker.",
+          "answer": "A wolf fifth",
+          "acceptable": [
+            "Wolf fifth",
+            "The wolf fifth",
+            "Wolf interval",
+            "A wolf interval"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Also known as a false relation, this stinging clash—favored in Tudor polyphony by Thomas Tallis and William Byrd—places a pitch and its chromatically altered form in two different voices in rapid succession.",
+          "answer": "A cross-relation",
+          "acceptable": [
+            "Cross-relation",
+            "False relation",
+            "A false relation"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Codified in 1935's posthumous Der freie Satz, this reductive approach peels away foreground surface detail and middleground layers to reveal a tonal masterwork's background Ursatz.",
+          "answer": "Schenkerian analysis",
+          "acceptable": [
+            "Schenkerian theory"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for a blind 14th-century Florentine organist, this Trecento formula ornaments a cadence by dropping the upper voice from the leading tone down to the sixth scale degree before leaping up to the tonic.",
+          "answer": "A Landini cadence",
+          "acceptable": [
+            "Landini cadence",
+            "Under-third cadence",
+            "Landini sixth",
+            "Landino sixth",
+            "A Landino cadence"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Johann Joseph Fux's 1725 Latin dialogue—which formalized the five species of counterpoint—took this metaphorical title meaning \"Steps to\" the sacred mountain of Apollo and the Muses.",
+          "answer": "Gradus ad Parnassum",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First sketched by Leonhard Euler in his 1739 Tentamen novae theoriae musicae and revived via Hugo Riemann's harmonic dualism, this geometric lattice maps pitches and triads along axes of fifths, major thirds, and minor thirds.",
+          "answer": "The Tonnetz",
+          "acceptable": [
+            "Tonnetz",
+            "Tone network"
           ]
         }
       ]

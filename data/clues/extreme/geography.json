@@ -1,6 +1,209 @@
 {
   "categories": [
     {
+      "title": "BORDERS & ENCLAVES",
+      "tier": 1,
+      "topic": "geography",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Completely surrounded by Italy along the border of Emilia-Romagna and Marche, this microstate centered on Mount Titano claims to be the world's oldest surviving sovereign republic.",
+          "answer": "San Marino",
+          "acceptable": [
+            "Republic of San Marino"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sitting on the Baltic Sea between Poland and Lithuania, this Russian exclave was known as Königsberg before the Soviet Union annexed it after World War II.",
+          "answer": "Kaliningrad",
+          "acceptable": [
+            "Kaliningrad Oblast"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Along with Lesotho, this southern African kingdom—officially renamed in 2018—is hemmed in almost entirely by South Africa, save for an eastern border with Mozambique.",
+          "answer": "Eswatini",
+          "acceptable": [
+            "Kingdom of Eswatini"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Accessible by land only by driving through British Columbia, this Whatcom County pene-exclave of Washington state lies south of the 49th parallel at the tip of the Tsawwassen Peninsula.",
+          "answer": "Point Roberts",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Born from a mapping error in the 1783 Treaty of Paris involving Lake of the Woods and the Mississippi's headwaters, this Minnesota land parcel holds the northernmost point of the contiguous United States.",
+          "answer": "The Northwest Angle",
+          "acceptable": [
+            "Northwest Angle"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Cut off from the rest of Angola by a narrow corridor of the Democratic Republic of the Congo along the Congo River, this oil-rich exclave borders the Republic of the Congo to the north.",
+          "answer": "Cabinda",
+          "acceptable": [
+            "Cabinda Province"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Carved out in 1893 as a Great Game buffer between British India and the Russian Empire, this narrow Afghan panhandle stretches eastward to give Afghanistan a tiny border with China.",
+          "answer": "The Wakhan Corridor",
+          "acceptable": [
+            "Wakhan Corridor"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Drawn in five weeks in 1947 by a British barrister who had never previously visited South Asia, this boundary line partitioned British India into India and Pakistan.",
+          "answer": "The Radcliffe Line",
+          "acceptable": [
+            "Radcliffe Line"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Agreed upon in 1893 between British India and Emir Abdur Rahman Khan, this roughly 1,640-mile frontier dividing Afghanistan and Pakistan remains formally unrecognized by Kabul.",
+          "answer": "The Durand Line",
+          "acceptable": [
+            "Durand Line"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "One of Spain's two autonomous cities in North Africa, this coastal enclave sits directly across the Strait of Gibraltar from mainland Europe and faces Morocco behind a double border fence.",
+          "answer": "Ceuta",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separated from mainland Azerbaijan by Armenia's Syunik Province, this landlocked autonomous republic touches Armenia, Iran, and an approximately 11-mile stretch of Turkey along the Aras River.",
+          "answer": "Nakhchivan",
+          "acceptable": [
+            "Nakhchivan Autonomous Republic",
+            "Nakhichevan"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Sitting inside the Dutch province of North Brabant, this Belgian municipality comprises 22 separate exclaves intricately interlaced with seven Dutch counter-exclaves.",
+          "answer": "Baarle-Hertog",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Because the 1659 Treaty of the Pyrenees ceded 33 northern Cerdanya \"villages\" rather than a royal \"town,\" this Catalan municipality remained a Spanish exclave entirely encircled by France.",
+          "answer": "Llívia",
+          "acceptable": [
+            "Llivia"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Occupying a hillside shore of Lake Lugano completely inside the Swiss canton of Ticino, this tiny Italian exclave historically ran on the Swiss franc and one of Europe's largest casinos.",
+          "answer": "Campione d'Italia",
+          "acceptable": [
+            "Campione"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Because conflicting 1899 and 1902 British maps force both Egypt and Sudan to disown it to keep claiming the Hala'ib Triangle, this 795-square-mile desert trapezoid is a rare terra nullius.",
+          "answer": "Bir Tawil",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Site of the 1659 Treaty of the Pyrenees, this uninhabited Bidasoa River islet is the world's oldest active condominium, alternating sovereignty between France and Spain every six months.",
+          "answer": "Pheasant Island",
+          "acceptable": [
+            "Île des Faisans",
+            "Isla de los Faisanes",
+            "Ile des Faisans"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Belonging to the Emirate of Sharjah, this tiny UAE village is a second-order enclave entirely surrounded by Oman's Madha exclave, which is itself completely surrounded by the UAE.",
+          "answer": "Nahwa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This German municipality on the north bank of the Rhine is entirely surrounded by Switzerland—ringed by the canton of Schaffhausen and facing Zürich and Thurgau across the river—and sits inside the Swiss customs union.",
+          "answer": "Büsingen am Hochrhein",
+          "acceptable": [
+            "Büsingen",
+            "Busingen am Hochrhein",
+            "Busingen"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "To bring Finland's 1885 lighthouse onto Finnish soil with an exact equal land swap, Sweden and Finland redrew this tiny Baltic skerry's dividing line into an S-shape in 1985.",
+          "answer": "Märket",
+          "acceptable": [
+            "Märket Island",
+            "Market Island",
+            "Market"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Site of the first Portuguese landings on the island, this coastal exclave of Timor-Leste sits on western Timor's north shore, cut off by Indonesia's East Nusa Tenggara province.",
+          "answer": "Oecusse",
+          "acceptable": [
+            "Oe-Cusse Ambeno",
+            "Oecusse-Ambeno",
+            "Oecussi"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Until the 2015 India–Bangladesh Land Boundary Agreement dissolved it, this roughly 1.7-acre plot of jute farmland in Rangpur was the world's only third-order enclave.",
+          "answer": "Dahala Khagrabari",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Under the 1919 Treaty of Versailles, Belgium received sovereignty over this former Prussian railway trackbed, creating a narrow corridor that still isolates five German exclaves inside Belgium.",
+          "answer": "Vennbahn",
+          "acceptable": [
+            "The Vennbahn"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Connected to the rest of Austria's Tyrol only at a single survey marker atop Mount Sorgschrofen, this Alpine pene-enclave is reachable by road exclusively through Bavaria.",
+          "answer": "Jungholz",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ending the friendly \"Whisky War\" of swapped schnapps and rye bottles, Canada and Denmark split this barren Nares Strait rock in June 2022, creating a roughly 0.8-mile land border.",
+          "answer": "Hans Island",
+          "acceptable": [
+            "Tartupaluk"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Agreed bilaterally by British India and Tibet during the 1913–14 Simla Convention but rejected by China, this roughly 550-mile Himalayan boundary separates Tibet from India's Arunachal Pradesh.",
+          "answer": "The McMahon Line",
+          "acceptable": [
+            "McMahon Line"
+          ]
+        }
+      ]
+    },
+    {
       "title": "FAMOUS PENINSULAS",
       "tier": 1,
       "topic": "geography",
@@ -96,6 +299,150 @@
             "Peloponnesus",
             "The Peloponnesus"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Separating the Gulf of Suez from the Gulf of Aqaba, this triangular peninsula is the Asian portion of an otherwise African nation.",
+          "answer": "The Sinai Peninsula",
+          "acceptable": [
+            "Sinai Peninsula",
+            "Sinai"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Europe's largest peninsula by area, it is split by a long mountain spine running between two constitutional monarchies whose capitals lie near its southern half.",
+          "answer": "The Scandinavian Peninsula",
+          "acceptable": [
+            "Scandinavian Peninsula",
+            "Scandinavia"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bounded by the Yellow Sea to the west and the Yalu and Tumen rivers along its northern border, this East Asian peninsula is bisected near the 38th parallel.",
+          "answer": "The Korean Peninsula",
+          "acceptable": [
+            "Korean Peninsula"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Linked to the mainland by the narrow Isthmus of Perekop, this Black Sea peninsula hosted both the 1854 Battle of Balaclava and the 1945 Yalta Conference.",
+          "answer": "The Crimean Peninsula",
+          "acceptable": [
+            "Crimean Peninsula",
+            "Crimea"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named from a Greek word meaning 'sunrise' or 'east,' this massive plateau peninsula stretches between the Black Sea, the Aegean, and the Mediterranean.",
+          "answer": "Anatolia",
+          "acceptable": [
+            "Asia Minor",
+            "The Anatolian Peninsula",
+            "Anatolian Peninsula"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Flanked by the Chesapeake Bay and the Atlantic Ocean, this East Coast peninsula bears a portmanteau name honoring the three states that share it.",
+          "answer": "The Delmarva Peninsula",
+          "acceptable": [
+            "Delmarva Peninsula",
+            "Delmarva"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This narrow peninsula in Eastern Thrace saw the disastrous 1915 ANZAC landings aimed at knocking the Ottoman Empire out of World War I.",
+          "answer": "The Gallipoli Peninsula",
+          "acceptable": [
+            "Gallipoli Peninsula",
+            "Gallipoli",
+            "Gelibolu Peninsula"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Lying almost entirely north of the Arctic Circle in Russia, this peninsula houses the ice-free port of Murmansk and the 12,262-meter SG-3 superdeep borehole.",
+          "answer": "The Kola Peninsula",
+          "acceptable": [
+            "Kola Peninsula",
+            "Kola"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separating the Gulf of Carpentaria from the Coral Sea, this remote tropical peninsula ends at the northernmost point on the Australian mainland.",
+          "answer": "The Cape York Peninsula",
+          "acceptable": [
+            "Cape York Peninsula",
+            "Cape York"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Projecting into the Arabian Sea in Gujarat, this peninsula includes Mahatma Gandhi's birthplace of Porbandar and the Gir Forest, last wild refuge of the Asiatic lion.",
+          "answer": "The Kathiawar Peninsula",
+          "acceptable": [
+            "Kathiawar Peninsula",
+            "Kathiawar",
+            "Saurashtra Peninsula",
+            "Saurashtra"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Separated from the rest of Oman by the United Arab Emirates, this rugged fjord-indented exclave juts into the Strait of Hormuz.",
+          "answer": "The Musandam Peninsula",
+          "acceptable": [
+            "Musandam Peninsula",
+            "Musandam"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "China ceded this Manchurian peninsula—home to Port Arthur—to Japan in the 1895 Treaty of Shimonoseki before the Triple Intervention forced its retrocession.",
+          "answer": "The Liaodong Peninsula",
+          "acceptable": [
+            "Liaodong Peninsula",
+            "Liaotung Peninsula",
+            "Liaodong"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ending at Cape Chelyuskin, the northernmost point on the Eurasian mainland, this Arctic Siberian peninsula separates the Kara Sea from the Laptev Sea.",
+          "answer": "The Taymyr Peninsula",
+          "acceptable": [
+            "Taymyr Peninsula",
+            "Taimyr Peninsula",
+            "Taymyr",
+            "Taimyr"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Jutting eastward into the Caspian Sea, this Azerbaijani peninsula hosts Baku and Yanar Dag, a hillside where natural gas flames burn without stopping.",
+          "answer": "The Absheron Peninsula",
+          "acceptable": [
+            "Absheron Peninsula",
+            "Apsheron Peninsula",
+            "Absheron",
+            "Apsheron"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Home to the matrilineal Wayuu people and the giant Cerrejón coal mine, this arid peninsula split between Colombia and Venezuela contains South America's northernmost mainland point.",
+          "answer": "The Guajira Peninsula",
+          "acceptable": [
+            "Guajira Peninsula",
+            "La Guajira Peninsula",
+            "Guajira"
+          ]
         }
       ]
     },
@@ -189,6 +536,147 @@
           "acceptable": [
             "Kiel Canal"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Measuring roughly 21 miles at its narrowest between Cap Gris-Nez and England's white chalk cliffs, this strait is the tightest choke point of the English Channel.",
+          "answer": "The Strait of Dover",
+          "acceptable": [
+            "Strait of Dover",
+            "Dover Strait",
+            "Pas de Calais"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unified and expanded under the Sui Dynasty, this 1,776-kilometer Chinese waterway linking Hangzhou and Beijing is the world's longest artificial canal.",
+          "answer": "The Grand Canal",
+          "acceptable": [
+            "Grand Canal",
+            "Beijing-Hangzhou Grand Canal",
+            "Beijing–Hangzhou Grand Canal"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Known to the ancient Greeks as the Hellespont, where Xerxes built a pontoon bridge in 480 BCE, this Turkish strait joins the Aegean Sea to the Sea of Marmara.",
+          "answer": "The Dardanelles",
+          "acceptable": [
+            "Dardanelles",
+            "The Hellespont",
+            "Hellespont"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Only about 3.1 kilometers wide at its narrowest, this passage between Calabria and a large Italian island was linked by Homer to Scylla and Charybdis.",
+          "answer": "The Strait of Messina",
+          "acceptable": [
+            "Strait of Messina",
+            "Messina Strait"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First attempted by Emperor Nero and finally completed in 1893, this sheer-walled 6.4-kilometer Greek canal slices through an isthmus to link the Ionian and Aegean seas.",
+          "answer": "The Corinth Canal",
+          "acceptable": [
+            "Corinth Canal"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "First charted by Europeans in 1770 during the voyage of HMS Endeavour, this stormy strait separates New Zealand's North and South Islands.",
+          "answer": "The Cook Strait",
+          "acceptable": [
+            "Cook Strait"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Bearing an Arabic name meaning 'Gate of Grief,' this strategic strait links the Red Sea and the Gulf of Aden between Yemen, Djibouti, and Eritrea.",
+          "answer": "The Bab-el-Mandeb",
+          "acceptable": [
+            "Bab-el-Mandeb",
+            "Bab al-Mandab",
+            "The Bab al-Mandab",
+            "Bab el-Mandeb"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Separating Java from Sumatra, this Indonesian strait is best remembered as the site of Krakatoa's cataclysmic 1883 eruption.",
+          "answer": "The Sunda Strait",
+          "acceptable": [
+            "Sunda Strait"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First opened in 1829 and rebuilt in its fourth version in 1932, this eight-lock Canadian ship canal lets St. Lawrence Seaway traffic bypass Niagara Falls.",
+          "answer": "The Welland Canal",
+          "acceptable": [
+            "Welland Canal"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Engineered by Pierre-Paul Riquet under Louis XIV and opened in 1681, this UNESCO-listed French canal links Toulouse on the Garonne to the Mediterranean.",
+          "answer": "The Canal du Midi",
+          "acceptable": [
+            "Canal du Midi"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Separating Honshu from Hokkaido, this Japanese strait is crossed beneath the seabed by the 53.85-kilometer Seikan Tunnel and marks Blakiston's Line in zoogeography.",
+          "answer": "The Tsugaru Strait",
+          "acceptable": [
+            "Tsugaru Strait"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Running 11 kilometers wide between Corsica and Sardinia, this treacherous Mediterranean strait claimed the French frigate Sémillante and over 700 lives in an 1855 storm.",
+          "answer": "The Strait of Bonifacio",
+          "acceptable": [
+            "Strait of Bonifacio",
+            "Bonifacio Strait"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Constructed from 1931 to 1933 with forced Gulag labor, this 227-kilometer Soviet waterway links Lake Onega northward into the Russian Arctic and lent its abbreviated name to a famous cigarette brand.",
+          "answer": "The White Sea–Baltic Canal",
+          "acceptable": [
+            "White Sea-Baltic Canal",
+            "White Sea–Baltic Canal",
+            "White Sea Baltic Canal",
+            "Belomorkanal"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Egypt's May 1967 blockade of Israeli-bound shipping through these narrow passages at the mouth of the Gulf of Aqaba served as a direct catalyst for the Six-Day War.",
+          "answer": "The Strait of Tiran",
+          "acceptable": [
+            "Strait of Tiran",
+            "Straits of Tiran",
+            "The Straits of Tiran",
+            "Tiran Strait"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Linking the Sea of Japan and the Sea of Okhotsk, this 42-kilometer passage between Hokkaido and Sakhalin honors the French naval explorer who charted it in 1787 before vanishing in the South Pacific.",
+          "answer": "The La Pérouse Strait",
+          "acceptable": [
+            "La Pérouse Strait",
+            "La Perouse Strait",
+            "Soya Strait",
+            "The Soya Strait",
+            "Sōya Strait"
+          ]
         }
       ]
     },
@@ -260,6 +748,110 @@
           "difficulty": 5,
           "prompt": "After Hurricane Hattie devastated Belize City in 1961, this planned inland city was built to replace it as Belize's capital in 1970.",
           "answer": "Belmopan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Dubai may boast the world's tallest skyscraper, but this oil-rich emirate to its southwest serves as the federal capital of the United Arab Emirates.",
+          "answer": "Abu Dhabi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Far smaller than Johannesburg, this jacaranda-lined city north of it serves as the executive and administrative capital of South Africa.",
+          "answer": "Pretoria",
+          "acceptable": [
+            "Tshwane"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Planned on a grid by Greek architect Constantinos Doxiadis in the 1960s, this northern city replaced Karachi as Pakistan's capital.",
+          "answer": "Islamabad",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Named Côte d'Ivoire's official capital in 1983 over the much larger Abidjan, this birthplace of Félix Houphouët-Boigny hosts the Basilica of Our Lady of Peace.",
+          "answer": "Yamoussoukro",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Myanmar's military junta secretly shifted ministries here from Yangon in November 2005 and unveiled the planned city's name—meaning 'Abode of Kings'—the following March.",
+          "answer": "Naypyidaw",
+          "acceptable": [
+            "Nay Pyi Taw",
+            "Naypyitaw"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Designated in 1974 to replace coastal Dar es Salaam, this central inland city finally became the seat of Tanzania's parliament in 1996.",
+          "answer": "Dodoma",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "While La Paz houses Bolivia's executive and legislative branches, this highland 'White City' remains the nation's constitutional and judicial capital.",
+          "answer": "Sucre",
+          "acceptable": [
+            "La Plata"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Neighboring commercial hub Colombo is far better known, but Sri Lanka's parliament moved to this official administrative capital in 1982.",
+          "answer": "Sri Jayawardenepura Kotte",
+          "acceptable": [
+            "Kotte",
+            "Sri Jayawardenapura Kotte"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Though coastal Douala is Cameroon's largest city and economic engine, this inland highland city—founded as a German station in the 1880s—is its political capital.",
+          "answer": "Yaoundé",
+          "acceptable": [
+            "Yaounde"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Established as Malaysia's federal administrative seat in 1999 and declared a Federal Territory in 2001, this planned city relieves congestion in Kuala Lumpur.",
+          "answer": "Putrajaya",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "While Cotonou acts as Benin's largest city and de facto seat of government, this smaller lagoon city to its east holds the title of official constitutional capital.",
+          "answer": "Porto-Novo",
+          "acceptable": [
+            "Porto Novo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In January 2019, Burundi designated this centrally located city as its political capital, demoting lakeside Bujumbura to economic-capital status.",
+          "answer": "Gitega",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Tucked inland on the island of Pohnpei, this town replaced coastal Kolonia in 1989 as the capital of the Federated States of Micronesia.",
+          "answer": "Palikir",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Located in Melekeok State, this tiny planned settlement crowned by a neoclassical capitol building replaced Koror as Palau's capital in October 2006.",
+          "answer": "Ngerulmud",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "While Mbabane handles Eswatini's administrative ministries, this valley town east of it serves as both the royal and legislative capital, housing parliament and the Queen Mother's residence.",
+          "answer": "Lobamba",
           "acceptable": []
         }
       ]

@@ -1,6 +1,256 @@
 {
   "categories": [
     {
+      "title": "CRACK THE CIPHER",
+      "tier": 1,
+      "topic": "tech",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Developed by German engineer Arthur Scherbius after World War I, this electromechanical rotor machine added a military plugboard called a Steckerbrett to multiply its daily key settings into the trillions.",
+          "answer": "The Enigma machine",
+          "acceptable": [
+            "Enigma",
+            "Enigma machine",
+            "Enigma cipher"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Popularized on Usenet in the 1980s to conceal spoilers and punchlines, this self-inverse shift cipher turns the word 'SECRET' into 'FRPERG' and back again with the exact same operation.",
+          "answer": "ROT13",
+          "acceptable": [
+            "ROT-13",
+            "ROT 13",
+            "Rotate by 13"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This ancient Hebrew mirror-alphabet substitution cipher swaps the first letter with the last, turning 'CIPHER' into 'XRKSVI' and disguising Babylon as 'Sheshach' in the Book of Jeremiah.",
+          "answer": "The Atbash cipher",
+          "acceptable": [
+            "Atbash",
+            "Atbash cipher"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1949, Claude Shannon proved that this encryption method achieves mathematically perfect secrecy, provided its truly random key is as long as the plaintext, kept secret, and never reused.",
+          "answer": "A one-time pad",
+          "acceptable": [
+            "One-time pad",
+            "OTP",
+            "The one-time pad"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Proposed by missionary son Philip Johnston and pioneered by 29 original Marine recruits in May 1942, this World War II Pacific unit used a tonal, unwritten Indigenous language to send rapid, unbroken tactical messages.",
+          "answer": "The Navajo code talkers",
+          "acceptable": [
+            "Navajo code talkers",
+            "Code talkers",
+            "Windtalkers",
+            "Diné code talkers"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sent in January 1917 by Germany's foreign secretary to propose an alliance with Mexico to reclaim Texas, New Mexico, and Arizona, this encrypted dispatch was decoded by Britain's Room 40.",
+          "answer": "The Zimmermann Telegram",
+          "acceptable": [
+            "Zimmermann Telegram",
+            "Zimmermann Note",
+            "Zimmerman Telegram"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Described in Plutarch's Life of Lysander, this ancient Spartan transposition device encrypted a message by wrapping a narrow parchment strip edge-to-edge around a wooden rod of matching diameter.",
+          "answer": "The Scytale",
+          "acceptable": [
+            "Scytale",
+            "Skytale",
+            "Scytale cipher"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Invented by Charles Wheatstone in 1854 and championed by his Scottish baron friend, this first practical digraph cipher encrypts letter pairs via a 5-by-5 grid that merges I and J; it later carried the rescue message for JFK's PT-109.",
+          "answer": "The Playfair cipher",
+          "acceptable": [
+            "Playfair",
+            "Playfair cipher",
+            "Wheatstone-Playfair cipher"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Also known as the Freemason's cipher, this geometric substitution system replaces letters with fragments of tic-tac-toe grids and X-shaped crosses, and even appears on 18th-century gravestones in Manhattan's Trinity Churchyard.",
+          "answer": "The Pigpen cipher",
+          "acceptable": [
+            "Pigpen",
+            "Pigpen cipher",
+            "Masonic cipher",
+            "Freemason's cipher",
+            "Tic-tac-toe cipher"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike cryptography, which scrambles a message's content, this concealment practice hides the very existence of a message inside invisible ink, microdots, or the least significant bits of a digital image.",
+          "answer": "Steganography",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Housed at Yale's Beinecke Library, this carbon-dated 15th-century vellum codex filled with fantastical botanical drawings and astronomical diagrams remains written in an undeciphered script nicknamed for the dealer who bought it in 1912.",
+          "answer": "The Voynich manuscript",
+          "acceptable": [
+            "Voynich manuscript",
+            "Voynich codex"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Writing plaintext diagonally in a zigzag across three horizontal lines and then reading off each row turns 'WEAREDISCOVEREDFLEEATONCE' into 'WECRLTEERDSOEEFEAOCAIVDEN' in this classic transposition cipher.",
+          "answer": "The Rail Fence cipher",
+          "acceptable": [
+            "Rail Fence",
+            "Rail Fence cipher",
+            "Zigzag cipher"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Exposed in 1586 after Francis Walsingham's codebreaker Thomas Phelippes deciphered letters smuggled in beer casks—and sketched a gallows on the final envelope—this conspiracy to assassinate Elizabeth I sealed the fate of Mary, Queen of Scots.",
+          "answer": "The Babington Plot",
+          "acceptable": [
+            "Babington Plot",
+            "Babington conspiracy"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This 9th-century Baghdad polymath authored 'A Manuscript on Deciphering Cryptographic Messages,' introducing the earliest known statistical method of frequency analysis to break substitution ciphers.",
+          "answer": "Al-Kindi",
+          "acceptable": [
+            "Al Kindi",
+            "Abu Yusuf Ya'qub ibn Ishaq al-Kindi",
+            "Alkindus"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Published in an 1885 Lynchburg pamphlet, this trio of numerical cryptograms supposedly locates buried gold and silver in Bedford County, Virginia; only the second has been solved, using the U.S. Declaration of Independence as a book cipher.",
+          "answer": "The Beale ciphers",
+          "acceptable": [
+            "Beale ciphers",
+            "Beale papers",
+            "The Beale papers"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced in expanded 6-by-6 form in June 1918 by German Lieutenant Fritz Nebel, this fractionating transposition field cipher outputs only six letters chosen for their distinctness in Morse code; French cryptanalyst Georges Painvin cracked its 'Radiogram of Victory' that same month.",
+          "answer": "The ADFGVX cipher",
+          "acceptable": [
+            "ADFGVX",
+            "ADFGVX cipher"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Set forth in an 1883 'Journal des sciences militaires' article, this cryptographic maxim holds that a cipher system should remain secure even if every detail of its design—except the secret key—is known to the enemy.",
+          "answer": "Kerckhoffs's principle",
+          "acceptable": [
+            "Kerckhoffs' principle",
+            "Kerckhoffs principle",
+            "Kerckhoffs's maxim"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In December 1932, this Polish Cipher Bureau mathematician applied permutation theory to documents supplied by spy Hans-Thilo Schmidt, reconstructing the internal rotor wiring of the military Enigma years before Bletchley Park began.",
+          "answer": "Marian Rejewski",
+          "acceptable": [
+            "Rejewski"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "U.S. Army cryptanalysts gave this colorful codename to Japan's Type B diplomatic machine, which used telephone stepping switches rather than rotors; Genevieve Grotjan's September 1940 breakthrough enabled Operation Magic to read Tokyo's dispatches.",
+          "answer": "PURPLE",
+          "acceptable": [
+            "The Purple cipher",
+            "Purple cipher",
+            "Purple machine",
+            "Type B Cipher Machine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bound in gold and green brocade paper, this 18th-century German manuscript of roughly 75,000 characters used unaccented Roman letters as meaningless nulls; cracked in 2011 by Kevin Knight, Beáta Megyesi, and Christiane Schaefer, it detailed initiation rites for an 'oculist' secret society.",
+          "answer": "The Copiale cipher",
+          "acceptable": [
+            "Copiale cipher",
+            "Copiale manuscript"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Still lacking a universally accepted solution, this 87-character note of oriented semicircles across three lines was penciled by composer Edward Elgar to his friend Dora Penny in July 1897.",
+          "answer": "The Dorabella cipher",
+          "acceptable": [
+            "Dorabella cipher",
+            "Dorabella"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First proposed in the 1550 treatise 'De Subtilitate' by the Milanese polymath famed for solving the cubic equation, this steganographic sheet pierced with irregular windows was placed over paper so innocent filler text concealed a hidden message.",
+          "answer": "The Cardan grille",
+          "acceptable": [
+            "Cardan grille",
+            "Cardano grille",
+            "Cardan grill"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Formalized publicly by Eli Biham and Adi Shamir in 1990, this chosen-plaintext attack tracks how input XOR changes propagate through block-cipher rounds; Don Coppersmith later revealed IBM's DES team had already designed S-boxes against it as the 'T-attack.'",
+          "answer": "Differential cryptanalysis",
+          "acceptable": [
+            "Differential attack",
+            "T-attack"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Running in deep secrecy from 1943 to 1980, this U.S. counterintelligence effort—sparked by linguist Meredith Gardner's breakthroughs—decrypted Soviet diplomatic cables made vulnerable by accidentally duplicated one-time pad pages, exposing atomic spies including Klaus Fuchs.",
+          "answer": "The Venona project",
+          "acceptable": [
+            "Venona",
+            "Venona project",
+            "Project Venona"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Devised by father-and-son cryptographers Antoine and Bonaventure Rossignol for Louis XIV, this syllabic French nomenclator went unbroken for over 200 years until Étienne Bazeries cracked it in the 1890s, unlocking Louvois's 1691 dispatch on General Vivien de Bulonde.",
+          "answer": "The Great Cipher",
+          "acceptable": [
+            "The Great Cipher",
+            "Great Cipher",
+            "Grand Chiffre",
+            "Le Grand Chiffre"
+          ]
+        }
+      ]
+    },
+    {
       "title": "CODE & SILICON",
       "tier": 2,
       "topic": "tech",
@@ -88,6 +338,142 @@
           "answer": "Claude Shannon",
           "acceptable": [
             "Shannon"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Stored on a motherboard chip, this legacy firmware initializes hardware during bootup and hands control to the operating system before UEFI began replacing it in the 2000s.",
+          "answer": "BIOS",
+          "acceptable": [
+            "Basic Input/Output System"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Sketched out at Xerox PARC by Bob Metcalfe and David Boggs in 1973 and named after a discredited physics medium, this wired local-area-network standard uses twisted-pair cables and RJ45 connectors.",
+          "answer": "Ethernet",
+          "acceptable": [
+            "IEEE 802.3"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Originally designed for Japan's Busicom calculator company by Federico Faggin's team, this 1971 4-bit silicon-gate chip packed roughly 2,300 transistors into a 16-pin package as the first commercial single-chip microprocessor.",
+          "answer": "The Intel 4004",
+          "acceptable": [
+            "Intel 4004",
+            "4004"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Built at the University of Pennsylvania by J. Presper Eckert and John Mauchly and unveiled in 1946, this 30-ton vacuum-tube giant originally programmed with plugboards and switches was built to compute artillery firing tables.",
+          "answer": "The ENIAC",
+          "acceptable": [
+            "ENIAC",
+            "Electronic Numerical Integrator and Computer"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Coined in a 1987 UC Berkeley report by David Patterson, Garth Gibson, and Randy Katz, this acronym combines multiple hard drives into striping or mirroring layouts—originally saying 'Inexpensive' before industry marketers swapped in 'Independent.'",
+          "answer": "RAID",
+          "acceptable": [
+            "Redundant Array of Independent Disks",
+            "Redundant Array of Inexpensive Disks"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Outlined in the 1945 EDVAC draft report, this classic computing design stores both program instructions and data in the same addressable memory, creating a famous shared-bus bottleneck.",
+          "answer": "The von Neumann architecture",
+          "acceptable": [
+            "Von Neumann architecture",
+            "Von Neumann model",
+            "Princeton architecture"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Headquartered in Veldhoven in the Netherlands, this company holds a global monopoly on extreme ultraviolet lithography machines that blast falling molten tin droplets 50,000 times a second to emit 13.5-nanometer light.",
+          "answer": "ASML",
+          "acceptable": [
+            "ASML Holding"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Designed in 1992 by Ken Thompson and Rob Pike on a New Jersey diner placemat so Bell Labs' Plan 9 OS could stay self-synchronizing and ASCII-compatible, this variable-length encoding now powers the vast majority of the web.",
+          "answer": "UTF-8",
+          "acceptable": [
+            "UTF8",
+            "FSS-UTF"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Engineered by Chuck Peddle's ex-Motorola team and famously sold for $25 at a San Francisco hotel in 1975, this bargain 8-bit processor powered the Apple II, Commodore 64, Atari 2600, and NES.",
+          "answer": "The MOS 6502",
+          "acceptable": [
+            "MOS 6502",
+            "6502",
+            "MOS Technology 6502",
+            "6502 microprocessor"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First commercialized in 1985 by Ross Freeman and Xilinx with the 64-logic-block XC2064, this reconfigurable semiconductor lets engineers wire lookup tables and flip-flops in the field by loading an SRAM bitstream.",
+          "answer": "An FPGA",
+          "acceptable": [
+            "FPGA",
+            "Field-programmable gate array",
+            "The FPGA"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Presented at an AFIPS conference in 1967 by an IBM mainframe architect, this theoretical bound states that if 10 percent of a program is strictly sequential, adding infinite parallel processors can never speed it up beyond 10x.",
+          "answer": "Amdahl's law",
+          "acceptable": [
+            "Amdahl law",
+            "Amdahl's argument"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Julius Blank, Victor Grinich, Jean Hoerni, Eugene Kleiner, Jay Last, Gordon Moore, Robert Noyce, and C. Sheldon Roberts earned this disloyal nickname from William Shockley when they bolted in 1957 to found Fairchild Semiconductor.",
+          "answer": "The Traitorous Eight",
+          "acceptable": [
+            "Traitorous Eight"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Conceived by Jean Hoerni at Fairchild Semiconductor in 1959, this manufacturing breakthrough left a flat layer of silicon dioxide intact to seal and passivate fragile p-n junctions, making monolithic integrated circuits practical.",
+          "answer": "The planar process",
+          "acceptable": [
+            "Planar process",
+            "Planar technology"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Set out in a landmark 1974 IBM IEEE paper on miniaturized MOSFETs, this observation held that shrinking dimensions and voltage proportionally keeps power density roughly constant; its mid-2000s breakdown forced the industry toward multicore CPUs.",
+          "answer": "Dennard scaling",
+          "acceptable": [
+            "MOSFET scaling",
+            "Dennard's law"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed for a small infant and officially called the SSEM, this British machine built by Frederic Williams, Tom Kilburn, and Geoff Tootill ran the first electronic stored program on June 21, 1948, finding the highest proper divisor of 2 to the 18th in 52 minutes.",
+          "answer": "The Manchester Baby",
+          "acceptable": [
+            "Manchester Baby",
+            "Small-Scale Experimental Machine",
+            "SSEM"
           ]
         }
       ]
@@ -220,6 +606,142 @@
             "Big O",
             "Big-O"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Unlike an interpreter that executes source lines on the fly, this program—such as GCC or clang—translates an entire high-level codebase into target machine code ahead of time.",
+          "answer": "A compiler",
+          "acceptable": [
+            "Compiler",
+            "The compiler"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Operating on a last-in, first-out discipline via 'push' and 'pop' operations, this linear data structure tracks active function calls in memory—and overflows when recursion runs unchecked.",
+          "answer": "A stack",
+          "acceptable": [
+            "Stack",
+            "Call stack",
+            "LIFO stack"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Originally named SEQUEL by IBM's Donald Chamberlin and Raymond Boyce in 1974 before a British aircraft trademark forced a shortening, this declarative language queries relational database tables.",
+          "answer": "SQL",
+          "acceptable": [
+            "Structured Query Language",
+            "SEQUEL"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Delivering constant-time average lookups by mapping arbitrary keys to array buckets, this associative data structure resolves collisions via techniques like separate chaining or open addressing.",
+          "answer": "A hash table",
+          "acceptable": [
+            "Hash table",
+            "Hash map",
+            "Hashmap"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Devised in 1956 by a Dutch computer scientist in roughly 20 minutes at an Amsterdam cafe, this greedy graph method finds shortest paths from a single source vertex when all edge weights are non-negative.",
+          "answer": "Dijkstra's algorithm",
+          "acceptable": [
+            "Dijkstra algorithm",
+            "Dijkstra's shortest path algorithm"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Illustrated by the Dining Philosophers problem, this concurrent-computing stalemate arises when processes block forever holding resources others need—requiring mutual exclusion, hold-and-wait, no preemption, and circular wait.",
+          "answer": "A deadlock",
+          "acceptable": [
+            "Deadlock",
+            "Deadly embrace"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carrying a $1 million Clay Mathematics Institute Millennium Prize, this central complexity question asks whether every decision problem whose answer can be verified in polynomial time can also be solved in polynomial time.",
+          "answer": "P versus NP",
+          "acceptable": [
+            "P vs NP",
+            "P = NP",
+            "P vs. NP",
+            "P versus NP problem"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created by John McCarthy in 1958 for artificial intelligence research, this second-oldest still-used high-level language treats code and data identically as nested parenthesized lists called S-expressions.",
+          "answer": "Lisp",
+          "acceptable": [
+            "LISP"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Conjectured by Eric Brewer in 2000 and proved in 2002 by Seth Gilbert and Nancy Lynch, this distributed-systems trade-off states that a networked data store can guarantee at most two of consistency, availability, and partition tolerance.",
+          "answer": "The CAP theorem",
+          "acceptable": [
+            "CAP theorem",
+            "Brewer's theorem"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Introduced in 1970, this space-efficient probabilistic structure uses a bit array and multiple hash functions to test set membership: false positives are possible, yet false negatives can never occur.",
+          "answer": "A Bloom filter",
+          "acceptable": [
+            "Bloom filter"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Invented in 1972 by Rudolf Bayer as a symmetric binary B-tree and given its colorful two-tone name in 1978 by Leonidas Guibas and Robert Sedgewick, this self-balancing binary search tree forbids adjacent nodes of its brighter hue.",
+          "answer": "A red-black tree",
+          "acceptable": [
+            "Red-black tree",
+            "Red black tree"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named after a Harvard philosopher and logician by Douglas Hofstadter in 'Gödel, Escher, Bach,' this self-replicating computer program outputs its own exact source code without taking any external input.",
+          "answer": "A quine",
+          "acceptable": [
+            "Quine"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Bridging 1934 combinatory logic with 1969 intuitionistic natural deduction, this structural isomorphism treats logical propositions as data types and proofs as computer programs, powering assistants like Coq and Lean.",
+          "answer": "The Curry-Howard correspondence",
+          "acceptable": [
+            "Curry-Howard correspondence",
+            "Curry-Howard isomorphism",
+            "Propositions-as-types"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Proved in 1953, this sweeping undecidability result generalizes the halting problem by establishing that no algorithm can decide any non-trivial semantic property describing what an arbitrary Turing machine computes.",
+          "answer": "Rice's theorem",
+          "acceptable": [
+            "Rice theorem"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Published in 1928 by a doctoral student of David Hilbert, this famously fast-growing computable function—whose value at (4, 2) dwarfs the number of atoms in the observable universe—is not primitive recursive.",
+          "answer": "The Ackermann function",
+          "acceptable": [
+            "Ackermann function",
+            "Ackermann-Péter function"
+          ]
         }
       ]
     },
@@ -316,6 +838,147 @@
           "acceptable": [
             "Faraday cage",
             "Faraday shield"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Pioneered in three-way form by Engelhard engineers Carl Keith and John Mooney in 1973, this honeycomb exhaust device uses platinum, palladium, and rhodium to turn carbon monoxide, hydrocarbons, and nitrogen oxides into cleaner gases.",
+          "answer": "A catalytic converter",
+          "acceptable": [
+            "Catalytic converter",
+            "Three-way catalytic converter"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "By routing refrigerant through a reversing valve, this HVAC unit transfers thermal energy outdoors during summer and pulls usable warmth indoors even from chilly winter air, delivering more heat energy than the electricity it consumes.",
+          "answer": "A heat pump",
+          "acceptable": [
+            "Heat pump",
+            "Air-source heat pump"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Inside the ionization variety of this household alarm, roughly 0.29 micrograms of radioactive americium-241 emits alpha particles that keep a tiny current flowing through air until combustion particles interrupt it.",
+          "answer": "A smoke detector",
+          "acceptable": [
+            "Smoke detector",
+            "Smoke alarm",
+            "Ionization smoke detector"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Soon after Seiko's 1969 Astron debuted at 8,192 Hz, this timepiece settled on a tiny tuning-fork crystal vibrating at 32,768 Hz—2 to the 15th power—so 15 binary flip-flops halve it neatly to one tick per second.",
+          "answer": "A quartz watch",
+          "acceptable": [
+            "Quartz watch",
+            "Quartz wristwatch",
+            "Quartz clock"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "By vaporizing a sample, stripping electrons, and steering charged fragments through electric or magnetic fields, this analytical instrument identifies molecules according to their mass-to-charge ratio.",
+          "answer": "A mass spectrometer",
+          "acceptable": [
+            "Mass spectrometer",
+            "Mass spec"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Unlike a belt-driven supercharger, this forced-induction car component harnesses otherwise wasted exhaust gas flow to spin a turbine coupled to an intake compressor, cramming denser air into the cylinders.",
+          "answer": "A turbocharger",
+          "acceptable": [
+            "Turbocharger",
+            "Turbo"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Mounted forward on an aircraft fuselage, this L-shaped probe compares stagnation pressure at its open tip with static pressure along its side ports to compute indicated airspeed via Bernoulli's equation.",
+          "answer": "A pitot tube",
+          "acceptable": [
+            "Pitot tube",
+            "Pitot-static tube",
+            "Pitot probe"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Replacing a dry friction clutch inside an automatic transmission, this fluid coupling uses an impeller, a turbine, and a bladed stator to let the engine idle while stopped and multiply twisting force at launch.",
+          "answer": "A torque converter",
+          "acceptable": [
+            "Torque converter"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "First demonstrated in Astoria, Queens on October 22, 1938 by Chester Carlson and Otto Kornei with a sulfur-coated plate and lycopodium powder, this dry electrostatic printing process gave birth to the office photocopier.",
+          "answer": "Xerography",
+          "acceptable": [
+            "Electrophotography",
+            "Xerographic process"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ernest Lawrence won the 1939 Nobel Prize in Physics for inventing this circular particle accelerator, where charged particles spiral outward inside two hollow D-shaped electrodes bathed in a uniform magnetic field.",
+          "answer": "A cyclotron",
+          "acceptable": [
+            "Cyclotron"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Patented in 1816 by a Scottish clergyman as a safer alternative to exploding steam boilers, this closed-cycle external-combustion machine shuttles trapped gas between hot and cold chambers with a displacer and a heat-recycling regenerator.",
+          "answer": "A Stirling engine",
+          "acceptable": [
+            "Stirling engine",
+            "Stirling hot-air engine"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Exploiting an 1834 thermoelectric effect across junctions of p-type and n-type semiconductors, this solid-state cooling module pumps heat from one face to the other under direct current with zero refrigerant or moving parts.",
+          "answer": "A Peltier cooler",
+          "acceptable": [
+            "Peltier cooler",
+            "Thermoelectric cooler",
+            "TEC",
+            "Peltier device",
+            "Peltier module"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Conceived independently by Frenchman Lucien Lévy in 1917 and U.S. Signal Corps captain Edwin Howard Armstrong in 1918, this dominant radio-receiver architecture mixes an incoming signal with a local oscillator to produce a fixed intermediate frequency.",
+          "answer": "A superheterodyne receiver",
+          "acceptable": [
+            "Superheterodyne receiver",
+            "Superheterodyne",
+            "Superhet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "First demonstrated with a square helium-neon cavity by William Macek and D.T.M. Davis in 1963, this inertial navigation sensor splits two counter-propagating optical beams to measure angular velocity via the Sagnac effect, with no spinning mechanical wheel.",
+          "answer": "A ring laser gyroscope",
+          "acceptable": [
+            "Ring laser gyroscope",
+            "RLG",
+            "Ring laser gyro"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named from a Greek verb for waves crashing on shore and invented by brothers Russell and Sigurd Varian at Stanford in 1937, this linear-beam vacuum tube amplifies high-power microwaves by velocity-modulating electrons into bunches between resonant cavities.",
+          "answer": "A klystron",
+          "acceptable": [
+            "Klystron",
+            "Klystron tube"
           ]
         }
       ]

@@ -1,0 +1,232 @@
+{
+  "categories": [
+    {
+      "title": "ARTHOUSE & AUTEURS",
+      "tier": 1,
+      "topic": "screen",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "This Swedish director's austere meditations on faith and mortality include \"Wild Strawberries,\" \"Persona,\" and \"The Seventh Seal,\" in which a medieval knight plays chess with Death.",
+          "answer": "Ingmar Bergman",
+          "acceptable": [
+            "Bergman",
+            "Ernst Ingmar Bergman"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Blending dynamic weather, wipe transitions, and Shakespearean tragedy, this Japanese master directed \"Rashomon,\" \"Seven Samurai,\" and \"Ran.\"",
+          "answer": "Akira Kurosawa",
+          "acceptable": [
+            "Kurosawa"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This Italian auteur's carnivalesque masterpieces include \"La Strada,\" \"Amarcord,\" \"8½,\" and \"La Dolce Vita,\" whose Trevi Fountain scene became an emblem of 1960s cinema.",
+          "answer": "Federico Fellini",
+          "acceptable": [
+            "Fellini"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Born out of criticism in the journal Cahiers du Cinéma, this late-1950s and 1960s movement embraced jump cuts, location shooting, and handheld cameras in classics like \"The 400 Blows\" and \"Breathless.\"",
+          "answer": "The French New Wave",
+          "acceptable": [
+            "French New Wave",
+            "Nouvelle Vague",
+            "La Nouvelle Vague"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Replacing the earlier Grand Prix in 1955, this golden leaf trophy is the highest competitive honor awarded at the Cannes Film Festival.",
+          "answer": "The Palme d'Or",
+          "acceptable": [
+            "Palme d'Or",
+            "Golden Palm"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Dubbed the \"grandmother\" of a famous 1960s French film movement, this Belgian-born director followed a pop singer awaiting biopsy results in real time in 1962's \"Cléo from 5 to 7\" and later made \"The Gleaners and I.\"",
+          "answer": "Agnès Varda",
+          "acceptable": [
+            "Varda",
+            "Agnes Varda"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Often collaborating with cinematographer Christopher Doyle, this Hong Kong auteur conjured neon-soaked longing and step-printed motion blur in \"Chungking Express\" and \"In the Mood for Love.\"",
+          "answer": "Wong Kar-wai",
+          "acceptable": [
+            "Kar-wai",
+            "Wong Kar Wai"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Calling filmmaking \"sculpting in time,\" this Soviet director wove lingering takes of rain, wind, and memory through \"Andrei Rublev,\" \"Solaris,\" and \"Stalker.\"",
+          "answer": "Andrei Tarkovsky",
+          "acceptable": [
+            "Tarkovsky",
+            "Andrey Tarkovsky"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Founded in 1984 with LaserDisc editions of \"Citizen Kane\" and \"King Kong,\" this boutique home-video label pioneered letterboxing and scholarly audio commentaries for cinephiles.",
+          "answer": "The Criterion Collection",
+          "acceptable": [
+            "Criterion Collection",
+            "Criterion"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "An enduring hallmark of Italian neorealism, this 1948 Vittorio De Sica classic follows a desperate postwar laborer and his young son scouring Rome for the title stolen livelihood.",
+          "answer": "Bicycle Thieves",
+          "acceptable": [
+            "The Bicycle Thief",
+            "Ladri di biciclette"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Japanese director framed quiet postwar family dramas like \"Late Spring\" and 1953's \"Tokyo Story\" with a famously static, low-mounted camera often called the \"tatami shot.\"",
+          "answer": "Yasujirō Ozu",
+          "acceptable": [
+            "Ozu",
+            "Yasujiro Ozu"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Best known for the luminous Bengali coming-of-age \"Apu Trilogy\" beginning with 1955's \"Pather Panchali,\" this Indian filmmaker received an Honorary Academy Award weeks before his death in 1992.",
+          "answer": "Satyajit Ray",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Launched in 1995 by Danish directors Lars von Trier and Thomas Vinterberg, this minimalist filmmaking manifesto enforced a ten-point \"Vow of Chastity\" forbidding artificial lighting, props, and added music.",
+          "answer": "Dogme 95",
+          "acceptable": [
+            "Dogma 95"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Blurred boundaries between documentary and fiction—often framed from inside moving cars—define this Iranian auteur behind \"Close-Up,\" the Koker trilogy, and 1997 Palme d'Or co-winner \"Taste of Cherry.\"",
+          "answer": "Abbas Kiarostami",
+          "acceptable": [
+            "Kiarostami"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This Soviet editing experiment juxtaposed the identical neutral face of actor Ivan Mosjoukine with shots of soup, a coffin, and a playing girl, proving viewers project emotion from context.",
+          "answer": "The Kuleshov effect",
+          "acceptable": [
+            "Kuleshov effect"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Belgian director's austere 201-minute 1975 masterpiece \"Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles\" became the first film by a woman to top Sight and Sound's decennial critics' poll in 2022.",
+          "answer": "Chantal Akerman",
+          "acceptable": [
+            "Akerman"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Often hailed as the \"father of African cinema,\" this Senegalese novelist-turned-filmmaker directed 1966's \"Black Girl,\" the first sub-Saharan African feature to win wide international acclaim.",
+          "answer": "Ousmane Sembène",
+          "acceptable": [
+            "Sembène",
+            "Ousmane Sembene",
+            "Sembene"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Danish director's stark silent classic \"The Passion of Joan of Arc\" (1928) is legendary for its unvarnished close-ups of Renée Jeanne Falconetti; he later directed \"Day of Wrath\" and \"Ordet.\"",
+          "answer": "Carl Theodor Dreyer",
+          "acceptable": [
+            "Dreyer",
+            "Carl Dreyer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A pillar of the Taiwanese New Wave, this director followed the nearly four-hour \"A Brighter Summer Day\" with 2000's \"Yi Yi,\" which earned him Best Director at Cannes.",
+          "answer": "Edward Yang",
+          "acceptable": [
+            "Yang",
+            "Yang Te-chang"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Adapting László Krasznahorkai's novel into the 439-minute black-and-white 1994 epic \"Sátántangó,\" this Hungarian master of slow cinema later collaborated with the author on \"Werckmeister Harmonies\" and \"The Turin Horse.\"",
+          "answer": "Béla Tarr",
+          "acceptable": [
+            "Tarr",
+            "Bela Tarr"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Known internationally as \"Joe,\" this Thai independent filmmaker blends jungle folklore, reincarnation, and meditative long takes, winning the 2010 Palme d'Or for \"Uncle Boonmee Who Can Recall His Past Lives.\"",
+          "answer": "Apichatpong Weerasethakul",
+          "acceptable": [
+            "Weerasethakul",
+            "Apichatpong"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Leading Brazil's Cinema Novo movement, this fiery filmmaker wrote the 1965 manifesto \"An Aesthetic of Hunger\" and directed \"Black God, White Devil\" and \"Entranced Earth.\"",
+          "answer": "Glauber Rocha",
+          "acceptable": [
+            "Rocha"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "A central rebel of the Czechoslovak New Wave, she directed the anarchic 1966 feminist collage satire \"Daisies,\" in which two young women named Marie declare that if the world is spoiled, they will be too.",
+          "answer": "Věra Chytilová",
+          "acceptable": [
+            "Chytilová",
+            "Vera Chytilova",
+            "Chytilova"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Pushed down Paris streets in a wheelchair while handholding a lightweight 35mm camera on \"Breathless,\" this French cinematographer shaped the look of Godard's 1960s features as well as Truffaut's \"Jules and Jim\" and Costa-Gavras's \"Z.\"",
+          "answer": "Raoul Coutard",
+          "acceptable": [
+            "Coutard"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Imprisoned repeatedly by Soviet authorities, this Armenian-born visionary crafted the 1969 poetic biography \"The Color of Pomegranates,\" portraying 18th-century troubadour Sayat-Nova in static, richly symbolic tableaux.",
+          "answer": "Sergei Parajanov",
+          "acceptable": [
+            "Parajanov",
+            "Sarkis Parajanyan",
+            "Sergei Paradjanov",
+            "Sergey Parajanov"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

@@ -82,6 +82,127 @@
             "OSIRIS-APEX",
             "OSIRIS REx"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Touching down on Chryse Planitia on July 20, 1976—seven years to the day after Apollo 11—this NASA lander returned the first clear surface photographs from Mars and conducted biological soil experiments.",
+          "answer": "Viking 1",
+          "acceptable": [
+            "Viking One"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Protected by a ceramic-fabric sunshield, this NASA probe became the first spacecraft to orbit Mercury in 2011, later confirming water ice tucked inside permanently shadowed polar craters.",
+          "answer": "MESSENGER",
+          "acceptable": [
+            "Messenger"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Powered by xenon ion thrusters, this NASA spacecraft became the first ever to orbit two distinct bodies beyond the Earth-Moon system: the asteroid belt protoplanet Vesta and the dwarf planet Ceres.",
+          "answer": "Dawn",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "On December 15, 1970, this Soviet probe became the first spacecraft to soft-land on another planet and radio back surface data, enduring Venus's heat and crushing pressure for 23 minutes.",
+          "answer": "Venera 7",
+          "acceptable": [
+            "Venera Seven"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Landing inside Von Kármán crater in January 2019, this Chinese mission achieved the first soft landing on the Moon's far side, relying on the Queqiao relay satellite at Earth-Moon L2.",
+          "answer": "Chang'e 4",
+          "acceptable": [
+            "Chang'e-4",
+            "Change 4",
+            "Chang e 4"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Released from the Cassini orbiter to parachute through hazy orange skies on January 14, 2005, this European Space Agency lander touched down on Saturn's moon Titan—the farthest landing from Earth ever achieved.",
+          "answer": "Huygens",
+          "acceptable": [
+            "The Huygens probe",
+            "Huygens probe"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Despite ion-engine glitches and failed reaction wheels, this pioneering JAXA spacecraft touched down on asteroid 25143 Itokawa and delivered humanity's first asteroid surface samples to Australia in 2010.",
+          "answer": "Hayabusa",
+          "acceptable": [
+            "Hayabusa 1",
+            "MUSES-C"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Flying through the coma of comet Wild 2 in 2004, this NASA mission trapped microscopic grains inside ultra-low-density silica aerogel and parachuted its return capsule back to Utah in January 2006.",
+          "answer": "Stardust",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After a year studying asteroid 433 Eros from orbit, this NASA probe executed an unplanned gentle touchdown onto the space rock in February 2001—the first spacecraft ever to land on an asteroid.",
+          "answer": "NEAR Shoemaker",
+          "acceptable": [
+            "NEAR",
+            "Near Earth Asteroid Rendezvous"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After collecting solar-wind particles at Sun-Earth L1 for over two years, this NASA sample-return capsule crashed into the Utah desert in September 2004 when four gravity switches installed backwards kept its parachutes from opening.",
+          "answer": "Genesis",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Launched in 2018 by ESA and JAXA, this dual-orbiter Mercury mission made nine planetary flybys before entering orbit in November 2026 and separating its MPO and Mio spacecraft the following month.",
+          "answer": "BepiColombo",
+          "acceptable": [
+            "Bepi Colombo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "On December 2, 1971, this Soviet descent craft achieved the first soft landing on Mars, only to stop transmitting after roughly 14 to 20 seconds of a featureless gray image during a planet-wide dust storm.",
+          "answer": "Mars 3",
+          "acceptable": [
+            "Mars Three"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Originally positioned at Sun-Earth L1 as ISEE-3, this spacecraft used five lunar swingbys to earn a new name and become the first probe ever to encounter a comet, flying through Giacobini-Zinner's tail on September 11, 1985.",
+          "answer": "The International Cometary Explorer",
+          "acceptable": [
+            "International Cometary Explorer",
+            "ICE",
+            "Explorer 59"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "After a failed main-engine burn left this JAXA Venus Climate Orbiter cruising around the Sun for five years starting in 2010, engineers pulled off a daring 2015 orbital insertion using only its tiny attitude-control thrusters.",
+          "answer": "Akatsuki",
+          "acceptable": [
+            "PLANET-C"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Launched in September 1968, this uncrewed Soviet circumlunar craft carried wine flies, mealworms, seeds, and two steppe tortoises around the Moon and safely back to splashdown, carrying the first Earth lifeforms to circle the Moon and return alive.",
+          "answer": "Zond 5",
+          "acceptable": [
+            "Zond Five"
+          ]
         }
       ]
     }

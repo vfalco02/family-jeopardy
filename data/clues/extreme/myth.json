@@ -75,6 +75,142 @@
             "Hy-Breasal",
             "I-Brasil"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Homer and Hesiod, this blissful afterlife realm for heroes and the virtuous sits at the western ends of the Earth, far from the gloom of ordinary shades.",
+          "answer": "Elysium",
+          "acceptable": [
+            "The Elysian Fields",
+            "Elysian Fields",
+            "Elysian Plain"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "According to Hesiod's Theogony, a bronze anvil takes nine days and nights to plunge from Earth to this deepest abyss, where the defeated Titans remain imprisoned.",
+          "answer": "Tartarus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Flanking the primordial void of Ginnungagap opposite fiery Muspelheim, this Norse realm of freezing mist and rime-ice contained the bubbling spring Hvergelmir.",
+          "answer": "Niflheim",
+          "acceptable": [
+            "Niflheimr"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Foretold in Tibetan Buddhism's Kalachakra Tantra, this hidden Himalayan kingdom of enlightened rulers helped inspire James Hilton's fictional Shangri-La.",
+          "answer": "Shambhala",
+          "acceptable": [
+            "Shambala",
+            "Shamballa"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Popularized in the 1920s by writer James Churchward after Augustus Le Plongeon misread Maya codices, this supposed lost landmass allegedly sank beneath the Pacific Ocean.",
+          "answer": "Mu",
+          "acceptable": [
+            "The Lost Continent of Mu",
+            "Continent of Mu"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Irish legend sends the Fenian warrior Oisín across the waves on Niamh's white horse Embarr to this paradise—whose name means \"Land of the Young\"—where three years mask three centuries back home.",
+          "answer": "Tír na nÓg",
+          "acceptable": [
+            "Tir na nOg",
+            "Tír na n-Óg",
+            "Tir na n-Og",
+            "Land of the Young"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Meaning \"place of herons\" or \"place of whiteness,\" this ancestral island homeland in a lake launched the Mexica migration that ended at Tenochtitlan.",
+          "answer": "Aztlán",
+          "acceptable": [
+            "Aztlan"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Hindu, Jain, and Buddhist cosmology, this golden five-peaked cosmic axis anchors the universe, ringed by concentric continents and oceans and crowned by Brahma's celestial city.",
+          "answer": "Mount Meru",
+          "acceptable": [
+            "Meru",
+            "Sumeru",
+            "Mount Sumeru"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Satirized in a 14th-century Middle English poem and painted by Pieter Bruegel the Elder, this medieval land of gluttonous plenty boasts roofs thatched with cakes and roast pigs begging to be eaten.",
+          "answer": "Cockaigne",
+          "acceptable": [
+            "Cockayne",
+            "Land of Cockaigne",
+            "The Land of Cockaigne"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Identified archaeologically with Bronze Age Bahrain, this pure Sumerian paradise—\"where the lion kills not\" and sickness is unknown—received the immortal flood hero Ziusudra.",
+          "answer": "Dilmun",
+          "acceptable": [
+            "Tilmun"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In Chinese legend, this immortal island mountain in the Bohai Sea tempted Emperor Qin Shi Huang into dispatching court alchemist Xu Fu to retrieve its elixir of eternal life.",
+          "answer": "Mount Penglai",
+          "acceptable": [
+            "Penglai",
+            "Penglai Shan",
+            "Penglai Mountain"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "First described by the 4th-century BCE Greek explorer Pytheas as a frozen island six days' sail north of Britain, this northernmost land lent its name to a Latin phrase for the utmost edge of the map.",
+          "answer": "Thule",
+          "acceptable": [
+            "Ultima Thule"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Founded by Grand Prince Yuri II of Vladimir in Russian folklore, this walled Christian sanctuary evaded Batu Khan's Mongol horde by miraculously vanishing intact beneath the waters of Lake Svetloyar.",
+          "answer": "Kitezh",
+          "acceptable": [
+            "Kitezhgrad",
+            "The Invisible City of Kitezh",
+            "Invisible City of Kitezh"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cited in Surah 89 (Al-Fajr) of the Quran as a lofty-columned city of the ancient 'Ad people, this fabled \"Atlantis of the Sands\" was supposedly buried by howling Arabian windstorms.",
+          "answer": "Iram of the Pillars",
+          "acceptable": [
+            "Iram",
+            "Irem",
+            "Iram Dhat al-Imad"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the First Branch of the Welsh Mabinogion, Prince Pwyll swaps bodies for a year and a day with King Arawn to rule this parallel Otherworld, famed for its red-eared white hunting hounds.",
+          "answer": "Annwn",
+          "acceptable": [
+            "Annwfn",
+            "Annwfyn"
+          ]
         }
       ]
     },
@@ -166,6 +302,141 @@
             "Til Eulenspiegel",
             "Eulenspiegel"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Published by Joel Chandler Harris in the 1880s from African American oral tradition, this quick-witted trickster escapes a sticky predicament by begging not to be thrown into the briar patch.",
+          "answer": "Br'er Rabbit",
+          "acceptable": [
+            "Brer Rabbit",
+            "Brother Rabbit"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Etched onto countless Southwestern canyon walls, this humpbacked Ancestral Puebloan and Hopi figure carries a flute while embodying fertility, mischief, and wandering trade.",
+          "answer": "Kokopelli",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This jovial Japanese raccoon-dog shapeshifter fools priests and merchants alike—and memorably transforms into an iron tea kettle in the beloved folktale Bunbuku Chagama.",
+          "answer": "Tanuki",
+          "acceptable": [
+            "A tanuki",
+            "Bake-danuki"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Walking between two inseparable friends' farms in a hat that is red on one side and black on the other, this Yoruba orisha of the crossroads provokes a furious quarrel purely over point of view.",
+          "answer": "Eshu",
+          "acceptable": [
+            "Esu",
+            "Exu",
+            "Eshu-Elegbara"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Sporting a diamond-patched costume and brandishing a wooden slapstick, this nimble, perpetually hungry servant from Bergamo is commedia dell'arte's archetypal comic trickster.",
+          "answer": "Arlecchino",
+          "acceptable": [
+            "Harlequin"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Serving as the sharpest-witted of Mughal Emperor Akbar's Nine Jewels, this Hindu court advisor anchors centuries of South Asian folktales in which clever riddles humble proud courtiers.",
+          "answer": "Birbal",
+          "acceptable": [
+            "Raja Birbal",
+            "Mahesh Das"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Lakota oral tradition, this shape-shifting spider trickster turns backfired pranks into moral lessons—and in one celebrated legend weaves a willow-hoop web that inspired the dreamcatcher.",
+          "answer": "Iktomi",
+          "acceptable": [
+            "Inktomi",
+            "Ikto"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "To reach fruit across a wide river in Malay and Indonesian folklore, this pint-sized mouse-deer convinces hungry crocodiles to line up head-to-tail as a living bridge so he can \"count\" them for the king.",
+          "answer": "Sang Kancil",
+          "acceptable": [
+            "Kancil",
+            "Si Kancil",
+            "Kantjil"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "This shape-shifting Anishinaabe and Ojibwe rabbit trickster and culture hero—later conflated with an Iroquois leader by Henry Rowe Schoolcraft—helped inspire Longfellow's The Song of Hiawatha.",
+          "answer": "Nanabozho",
+          "acceptable": [
+            "Nanabush",
+            "Manabozho",
+            "Nenabozho",
+            "Winabojo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Gifted in thievery and oath-twisting by his father Hermes, this Greek master thief—whose name means \"the wolf himself\"—named his grandson Odysseus and hosted the Mount Parnassus boar hunt that left the young hero's famous scar.",
+          "answer": "Autolycus",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Traveling inside spinning dust devils across rural Brazil, this one-legged, pipe-smoking boy draws vanish-at-will mischief from a magical red cap—and can be trapped with a sieve or rosary.",
+          "answer": "Saci-Pererê",
+          "acceptable": [
+            "Saci",
+            "Saci-Perere",
+            "Sacy"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Born in late-18th-century Ukraine, this legendary Yiddish folk wit served as court jester to the melancholic Hasidic Rebbe Baruch of Medzhybizh, puncturing pomposity with razor-sharp retorts.",
+          "answer": "Hershele Ostropoler",
+          "acceptable": [
+            "Hershel of Ostropol",
+            "Herschele Ostropoler",
+            "Hershele Ostropolier"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Nicknamed Nemthenga, or \"Poison-Tongue,\" this Ulster Cycle troublemaker sparks the chaos of his namesake feast by secretly promising the champion's portion to Cú Chulainn, Conall Cernach, and Lóegaire alike.",
+          "answer": "Bricriu",
+          "acceptable": [
+            "Bricriu Nemthenga",
+            "Bricrend"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally meaning \"the tricky one\" in Ho-Chunk, this shape-shifting Winnebago figure stars in the 49-episode cycle at the heart of anthropologist Paul Radin's landmark 1956 study The Trickster.",
+          "answer": "Wakdjunkaga",
+          "acceptable": [
+            "Wakjankaga",
+            "Wadjunkaga"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Literally translating as \"Peter, schemer of evils,\" this shape-shifting rogue of Iberian and Latin American folklore stars in a 1615 verse comedy by Miguel de Cervantes in which he joins a troupe of actors to \"be everything.\"",
+          "answer": "Pedro de Urdemalas",
+          "acceptable": [
+            "Pedro Urdemales",
+            "Urdemalas",
+            "Urdemales"
+          ]
         }
       ]
     },
@@ -247,6 +518,127 @@
           "prompt": "Supreme Slavic god of thunder and lightning, he was linked to sacred oak trees, swung a battle-axe from his sky chariot, and clashed endlessly with the underworld god Veles.",
           "answer": "Perun",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Completing the Hindu Trimurti alongside Vishnu and Shiva, this four-headed creator deity traditionally travels upon a white swan or goose called a hamsa.",
+          "answer": "Brahma",
+          "acceptable": [
+            "Lord Brahma"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This lioness-headed Egyptian goddess of war and pestilence nearly exterminated rebellious humanity before Ra tricked her into drinking red-dyed beer mistaken for blood.",
+          "answer": "Sekhmet",
+          "acceptable": [
+            "Sakhmet"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Banished from heaven after feuding with his sister Amaterasu, this Shinto storm god redeems himself in Izumo by slaying the eight-headed serpent Yamata no Orochi.",
+          "answer": "Susanoo",
+          "acceptable": [
+            "Susano'o",
+            "Susano-o",
+            "Susano"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In the Babylonian creation epic Enuma Elish, this city god rises to kingship by splitting the primordial salt-sea dragon Tiamat in two to fashion heaven and earth.",
+          "answer": "Marduk",
+          "acceptable": [
+            "Bel"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Known as \"Smoking Mirror\" for the obsidian disc replacing a foot lost to the earth monster Cipactli, this Aztec god of night, fate, and sorcery was Quetzalcoatl's enduring rival.",
+          "answer": "Tezcatlipoca",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Honored across Yorubaland as well as Vodou, Santería, and Candomblé, this formidable orisha presides over iron, metalworking, warfare, and clearing obstacles from the path.",
+          "answer": "Ogun",
+          "acceptable": [
+            "Ogoun",
+            "Ogum"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carved across Uxmal facades with a long, curling nose, this Maya rain god strikes storm clouds with a lightning axe and manifests in four color-coded directional aspects.",
+          "answer": "Chaac",
+          "acceptable": [
+            "Chac",
+            "Chaahk"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Revealed by the prophet Zarathustra in the Gathas, this supreme \"Wise Lord\" of Zoroastrianism embodies light and cosmic truth (asha) in eternal opposition to Angra Mainyu.",
+          "answer": "Ahura Mazda",
+          "acceptable": [
+            "Ormazd",
+            "Ohrmazd"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Inuit mythology, this mother of the sea dwells beneath the Arctic waves after her father cast her from a kayak and severed her fingers, which transformed into seals, whales, and walruses.",
+          "answer": "Sedna",
+          "acceptable": [
+            "Nuliajuk"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Invoked alongside the thunder god Perun in the Primary Chronicle's Rus'–Byzantine treaties, this Slavic \"cattle god\" presided over wealth, oaths, damp earth, and the underworld.",
+          "answer": "Veles",
+          "acceptable": [
+            "Volos"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Emerging from the sacred waters of Lake Titicaca in Inca cosmology, this supreme creator god traveled to Tiwanaku to raise the sun, moon, and stars and sculpt humanity out of stone.",
+          "answer": "Viracocha",
+          "acceptable": [
+            "Wiraqocha",
+            "Kon-Tiki Viracocha"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Named on the 1st-century Pillar of the Boatmen in Roman Paris and mirrored by an antlered, torc-holding figure on Denmark's Gundestrup Cauldron, this Gaulish deity presided over beasts and abundance.",
+          "answer": "Cernunnos",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In an Anatolian succession myth that prefigured Hesiod's account of Cronus, this Hurrian \"Father of the Gods\" bites off and swallows the sky god Anu's genitals, becoming pregnant with the storm god Teshub.",
+          "answer": "Kumarbi",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Born to Nana Buluku in Fon mythology of the former Kingdom of Dahomey, this dual moon-and-sun creator deity fuses cool female night and fiery male day, whose brief reunions cause eclipses.",
+          "answer": "Mawu-Lisa",
+          "acceptable": [
+            "Mawu Lisa",
+            "Mawu and Lisa"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In the opening canto of Finland's Kalevala, this virgin spirit of the air drifts across the primordial sea for 700 years until a waterbird lays seven eggs upon her knee—shattering into the cosmos before she births Väinämöinen.",
+          "answer": "Ilmatar",
+          "acceptable": [
+            "Luonnotar"
+          ]
         }
       ]
     },
@@ -327,6 +719,125 @@
           "prompt": "Ringed by a river of black water patrolled by a sacred swan, this Finnish underworld from the Kalevala inspired a haunting Jean Sibelius tone poem.",
           "answer": "Tuonela",
           "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Bitten by a viper shortly after her wedding, this wife of Orpheus was nearly led back from the underworld by her husband's lyre until he turned to look at her too soon.",
+          "answer": "Eurydice",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Departed souls in Greek myth drank from this underworld river of forgetfulness before reincarnation, inspiring an English word for sluggish apathy.",
+          "answer": "The River Lethe",
+          "acceptable": [
+            "Lethe",
+            "River Lethe"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Aztec souls journeyed four years through nine perilous levels—braving obsidian winds and crossing a river with the help of a Xoloitzcuintli dog—to reach this northern underworld.",
+          "answer": "Mictlan",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After dying while birthing the fire god Kagu-tsuchi, this Japanese creator goddess retreated to Yomi, where her decaying body horrified her visiting husband.",
+          "answer": "Izanami",
+          "acceptable": [
+            "Izanami-no-Mikoto"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In Sumerian myth, this older sister of Inanna ruled the dusty underworld Kur and famously hung her stripped, lifeless sister on a hook for three days.",
+          "answer": "Ereshkigal",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named as the first mortal to die in the Rigveda, this Hindu lord of death rides a black water buffalo and judges the dead with the aid of his scribe Chitragupta.",
+          "answer": "Yama",
+          "acceptable": [
+            "Yamaraja"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "At the Bridge of Forgetfulness in Chinese Diyu lore, this elderly lady serves her Five-Flavored Soup of Oblivion so souls forget their past lives before reincarnating.",
+          "answer": "Meng Po",
+          "acceptable": [
+            "Mengpo",
+            "Lady Meng"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Literally named \"flaming,\" this Greek underworld river of fire was reimagined by Dante as the seventh circle's trench of boiling blood for the violent.",
+          "answer": "Phlegethon",
+          "acceptable": [
+            "The River Phlegethon",
+            "River Phlegethon",
+            "Pyriphlegethon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A Cretan-born son of Zeus and Europa, this stern judge of the dead sat alongside Minos and Aeacus—and in the Aeneid, personally oversaw punishments in Tartarus.",
+          "answer": "Rhadamanthus",
+          "acceptable": [
+            "Rhadamanthys"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Zoroastrian eschatology, souls must cross this \"Bridge of the Separator,\" which widens for the righteous and narrows to a razor's edge for the wicked, plunging them into the House of Lies.",
+          "answer": "The Chinvat Bridge",
+          "acceptable": [
+            "Chinvat Bridge",
+            "Cinvat Bridge",
+            "Cinvat Puhl"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Inca cosmology, this ambivalent lord of death and subterranean minerals ruled Ukhu Pacha before Spanish priests co-opted his name for the Christian Devil.",
+          "answer": "Supay",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In Inuit belief, the dead spend a year of purification in this austere underworld beneath the land and ocean floor—the domain of the sea goddess Sedna—before rising to Qudlivun.",
+          "answer": "Adlivun",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In Greek mythology, this twin brother of Hypnos and son of Nyx helped carry Sarpedon's body from Troy in the Iliad and was briefly chained by King Sisyphus, halting human death until Ares freed him.",
+          "answer": "Thanatos",
+          "acceptable": [
+            "Thanatos"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In Book VI of Virgil's Aeneid, the Cumaean Sibyl warns that \"easy is the descent to\" this volcanic crater lake in Campania, believed in antiquity to be birdless from its toxic fumes and an entrance to the underworld.",
+          "answer": "Avernus",
+          "acceptable": [
+            "Avernus",
+            "Lake Avernus",
+            "Lago d'Averno"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In the Ugaritic Baal Cycle, this Canaanite god of death and drought swallows Baal before the goddess Anat splits him with a blade, winnows him with a sieve, grinds him with millstones, and sows him in the field.",
+          "answer": "Mot",
+          "acceptable": [
+            "Mot",
+            "Mōt"
+          ]
         }
       ]
     }

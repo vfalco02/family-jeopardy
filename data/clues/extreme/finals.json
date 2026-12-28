@@ -11,6 +11,54 @@
       ]
     },
     {
+      "category": "CELLULAR BIOLOGY",
+      "level": "extreme",
+      "prompt": "Inspired in 1943 as one researcher watched a colleague play a slot machine at a faculty party, this landmark test showed wide \"jackpot\" variation in phage-resistant E. coli colonies, proving genetic mutations arise spontaneously rather than from selective pressure.",
+      "answer": "The Luria–Delbrück experiment",
+      "acceptable": [
+        "Luria–Delbrück experiment",
+        "Luria-Delbrück experiment",
+        "Luria-Delbruck experiment",
+        "The Luria-Delbruck experiment",
+        "The fluctuation test",
+        "Fluctuation test"
+      ]
+    },
+    {
+      "category": "CLASSICAL OPERA",
+      "level": "extreme",
+      "prompt": "Breaking from mythological plots to dramatize Nero's ambition, this 1643 Venetian opera was Claudio Monteverdi's last, though scholars now doubt he wrote its rapturous final duet, \"Pur ti miro,\" whose text stems from Benedetto Ferrari's 1641 \"Il pastor regio.\"",
+      "answer": "L'incoronazione di Poppea",
+      "acceptable": [
+        "The Coronation of Poppea",
+        "L'Incoronazione di Poppea",
+        "Coronation of Poppea"
+      ]
+    },
+    {
+      "category": "DIPLOMATIC HISTORY",
+      "level": "extreme",
+      "prompt": "Ending the Great Turkish War in 1699, this peace treaty marking the Ottoman Empire's first major European territorial losses is remembered in diplomatic protocol for a round pavilion built with four doors so all delegations could enter simultaneously.",
+      "answer": "The Treaty of Karlowitz",
+      "acceptable": [
+        "Treaty of Karlowitz",
+        "Treaty of Carlowitz",
+        "The Treaty of Carlowitz",
+        "Peace of Karlowitz",
+        "The Peace of Karlowitz"
+      ]
+    },
+    {
+      "category": "HISTORICAL LINGUISTICS",
+      "level": "extreme",
+      "prompt": "Published in 1875, this phonetic law explained apparent exceptions to Grimm's law—such as why Old English \"fæder\" had a \"d\" where \"brōþor\" kept a \"þ\"—by linking consonant voicing to where stress originally fell in Proto-Indo-European.",
+      "answer": "Verner's law",
+      "acceptable": [
+        "Verner law",
+        "Karl Verner's law"
+      ]
+    },
+    {
       "category": "HISTORY OF SCIENCE",
       "level": "extreme",
       "prompt": "In 1869, this Russian chemist left deliberate gaps in his groundbreaking table, accurately predicting the density and atomic weight of elements like gallium and germanium years before they were discovered.",
@@ -19,6 +67,29 @@
         "Mendeleev",
         "Dmitry Mendeleev",
         "Mendeleyev"
+      ]
+    },
+    {
+      "category": "MEDIEVAL LITERATURE",
+      "level": "extreme",
+      "prompt": "Long thought lost after being dictated by an illiterate 15th-century mystic from King's Lynn, this earliest surviving autobiography in English turned up in 1934 inside a Derbyshire cupboard while a family looked for a replacement ping-pong ball.",
+      "answer": "The Book of Margery Kempe",
+      "acceptable": [
+        "Book of Margery Kempe",
+        "Margery Kempe's book"
+      ]
+    },
+    {
+      "category": "ORGANIC CHEMISTRY",
+      "level": "extreme",
+      "prompt": "Prompted in part by unexpected stereochemistry during the total synthesis of vitamin B12, these 1965 rules govern pericyclic reactions via the conservation of orbital symmetry; their surviving namesake shared the 1981 Nobel Prize in Chemistry with Kenichi Fukui.",
+      "answer": "The Woodward–Hoffmann rules",
+      "acceptable": [
+        "Woodward–Hoffmann rules",
+        "Woodward-Hoffmann rules",
+        "The Woodward-Hoffmann rules",
+        "Woodward–Hoffmann",
+        "Woodward-Hoffmann"
       ]
     },
     {

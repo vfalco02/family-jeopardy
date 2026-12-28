@@ -1,0 +1,252 @@
+{
+  "categories": [
+    {
+      "title": "SCRIPTS & ALPHABETS",
+      "tier": 1,
+      "topic": "language",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "Created in 1443 under King Sejong the Great and introduced in the Hunminjeongeum, this Korean featural alphabet groups phonetic jamo characters into square syllable blocks.",
+          "answer": "Hangul",
+          "acceptable": [
+            "Hangeul",
+            "Chosongul",
+            "The Hangul alphabet"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Though named for a Byzantine missionary saint, this Slavic script used for Russian, Bulgarian, and Serbian was actually developed by his disciples at the Preslav Literary School in the First Bulgarian Empire.",
+          "answer": "Cyrillic",
+          "acceptable": [
+            "The Cyrillic alphabet",
+            "Cyrillic alphabet",
+            "Cyrillic script"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "In 1824, a blind 15-year-old French student halved artillery officer Charles Barbier's 12-dot 'night writing' into the compact tactile six-dot cell still used worldwide today.",
+          "answer": "Braille",
+          "acceptable": [
+            "The Braille system",
+            "Braille alphabet"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "More angular than its cursive Japanese counterpart hiragana, this syllabary derived from fragments of kanji is primarily used for foreign loanwords, scientific names, onomatopoeia, and emphasis.",
+          "answer": "Katakana",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Recognizable by the continuous horizontal top bar called the shirorekha from which its characters hang, this abugida writes Hindi, Marathi, Nepali, and modern Sanskrit from left to right.",
+          "answer": "Devanagari",
+          "acceptable": [
+            "Nagari",
+            "The Devanagari script"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Completed around 1821 by the silversmith Sequoyah, this 85-character writing system sparked rapid literacy and appeared alongside English in the bilingual newspaper published at New Echota, Georgia.",
+          "answer": "The Cherokee syllabary",
+          "acceptable": [
+            "Cherokee syllabary",
+            "Cherokee script",
+            "The Cherokee script",
+            "Tsalagi syllabary"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Carved as groups of notches and strokes across the edges of early medieval Irish standing stones and typically read from bottom to top, this alphabet takes its name from a Celtic deity of eloquence.",
+          "answer": "Ogham",
+          "acceptable": [
+            "Ogam",
+            "The Ogham alphabet",
+            "Ogham script"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Used by Germanic peoples from roughly the 2nd to the 8th centuries, this oldest runic alphabet contained 24 characters and takes its name from the phonetic values of its first six runes.",
+          "answer": "Elder Futhark",
+          "acceptable": [
+            "The Elder Futhark",
+            "Older Futhark",
+            "Futhark",
+            "Germanic Futhark"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Standardized in the late 19th century by Paul Passy and a teachers' association to represent every distinctive sound of spoken language, this notation includes symbols like the schwa and upside-down r.",
+          "answer": "The International Phonetic Alphabet",
+          "acceptable": [
+            "International Phonetic Alphabet",
+            "IPA",
+            "The IPA"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Still preserved as the liturgical script of the Ethiopian and Eritrean Orthodox Tewahedo Churches, this ancient South Semitic abugida was adapted into the modern writing system for Amharic and Tigrinya.",
+          "answer": "Ge'ez",
+          "acceptable": [
+            "Ge'ez script",
+            "Geez",
+            "Ethiopic",
+            "Ethiopic script",
+            "Fidel"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Created in the 9th century by Saints Cyril and Methodius to translate Scripture for Great Moravia, this oldest known Slavic alphabet predated the more Greek-like script named in Cyril's honor.",
+          "answer": "Glagolitic",
+          "acceptable": [
+            "The Glagolitic alphabet",
+            "Glagolitic script",
+            "Glagolica"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Flourishing on Bronze Age Crete roughly from 1800 to 1450 BCE, this undeciphered writing system supplied many signs to the later Mycenaean syllabary cracked by Michael Ventris.",
+          "answer": "Linear A",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a garrison city in southern Iraq, this angular, geometric early Arabic calligraphic script adorned early Abbasid Qur'ans on vellum and monumental stone friezes across the Islamic world.",
+          "answer": "Kufic",
+          "acceptable": [
+            "Kufic script",
+            "Kufi",
+            "Cufic"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Developed in China in 1913 with 37 characters—21 initials and 16 finals—drawn from simplified strokes of ancient Chinese characters, this semi-syllabary is still used in Taiwan to teach Mandarin pronunciation.",
+          "answer": "Bopomofo",
+          "acceptable": [
+            "Zhuyin",
+            "Zhuyin Fuhao",
+            "Mandarin Phonetic Symbols"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Descended from ancient Libyco-Berber writing, this geometric consonantal script was kept alive by Tuareg communities in the Sahara and standardized in Morocco in 2003 to write Tamazight.",
+          "answer": "Tifinagh",
+          "acceptable": [
+            "Neo-Tifinagh"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Found incised on wooden tablets from Easter Island, this undeciphered glyph system is famous for its reverse boustrophedon layout, in which alternate lines are flipped upside down relative to their neighbors.",
+          "answer": "Rongorongo",
+          "acceptable": [
+            "Rongo-rongo"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Excavated starting in 1929 at Ras Shamra on Syria's coast, this 14th-century BCE Semitic abjad used Mesopotamian-style wedges pressed into clay yet streamlined writing down to just 30 characters.",
+          "answer": "Ugaritic",
+          "acceptable": [
+            "The Ugaritic alphabet",
+            "Ugaritic alphabet",
+            "Ugaritic script"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Created and used solely by women in Jiangyong County, Hunan Province, this slender, rhomboid Chinese syllabary was brushed onto fans and cloth for autobiographical songs and sworn-sister laotong correspondence.",
+          "answer": "Nüshu",
+          "acceptable": [
+            "Nushu",
+            "Nu shu",
+            "Nü shu"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Written from right to left for the Maldivian language Dhivehi, this abugida famously drew the shapes of its first nine base consonants from Arabic numerals and the next nine from local Indic numerals.",
+          "answer": "Thaana",
+          "acceptable": [
+            "Taana",
+            "Tāna"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Following the ecclesiastical Asomtavruli and Nuskhuri scripts, this flowing modern Georgian alphabet bears a name literally meaning 'cavalry' or 'military' because it originally served secular royal documents.",
+          "answer": "Mkhedruli",
+          "acceptable": [
+            "Mkhedruli script",
+            "The Mkhedruli script"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Existing in both hieroglyphic and cursive 23-sign alpha-syllabic forms across ancient Nubia's Kingdom of Kush, this script had its sound values cracked by Francis Llewellyn Griffith by 1911, though its language remains largely untranslated.",
+          "answer": "Meroitic",
+          "acceptable": [
+            "Meroitic script",
+            "The Meroitic script",
+            "Meroitic alphabet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Invented in Nzérékoré, Guinea, in 1989 by teenage brothers Ibrahima and Abdoulaye Barry for the Fulani language, this right-to-left script gets its name from an acronym meaning 'the alphabet that protects the peoples from vanishing.'",
+          "answer": "Adlam",
+          "acceptable": [
+            "ADLaM",
+            "Adlam script",
+            "Adlam alphabet"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Introduced in 1959 by Shong Lue Yang—a non-literate Laotian mystic hailed as 'Mother of Writing'—this semi-syllabary writes each spoken syllable's vowel-and-final rime before its initial consonant onset.",
+          "answer": "Pahawh Hmong",
+          "acceptable": [
+            "Pahawh",
+            "Phaj Hauj Hmoob",
+            "Ntawv Phaj Hauj",
+            "Phaj Hauj"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Promulgated around 1036 under Emperor Li Yuanhao of the Western Xia dynasty, this nearly 6,000-character logographic script looked Chinese yet baffled Chinese readers until the 1190 bilingual glossary Pearl in the Palm resurfaced.",
+          "answer": "Tangut",
+          "acceptable": [
+            "Tangut script"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Cracked in 1893 by Danish linguist Vilhelm Thomsen using the recurring word Tengri, this oldest known Turkic script was carved onto 8th-century granite memorial stelae in Mongolia for Kul Tigin and Bilge Khagan.",
+          "answer": "Orkhon",
+          "acceptable": [
+            "Orkhon script",
+            "Old Turkic",
+            "Old Turkic script",
+            "Old Turkic runes",
+            "Göktürk script"
+          ]
+        }
+      ]
+    }
+  ],
+  "finals": []
+}

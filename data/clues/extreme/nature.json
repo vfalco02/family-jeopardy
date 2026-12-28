@@ -86,6 +86,125 @@
             "The Moho",
             "Moho"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Composed mainly of calcium carbonate from marine shells and corals, this sedimentary rock fizzes in dilute hydrochloric acid, dissolves into karst caves, and metamorphoses into marble.",
+          "answer": "Limestone",
+          "acceptable": []
+        },
+        {
+          "difficulty": 1,
+          "prompt": "During the Mesozoic, this southern supercontinent broke apart into South America, Africa, India, Antarctica, and Australia, explaining shared Glossopteris fern fossils across those continents.",
+          "answer": "Gondwana",
+          "acceptable": [
+            "Gondwanaland"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Named by Roderick Murchison in 1841 for a Russian province near the Ural Mountains, this final period of the Paleozoic Era ended 252 million years ago with Earth's worst mass extinction.",
+          "answer": "The Permian",
+          "acceptable": [
+            "Permian",
+            "The Permian period"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Chemically identical to dark, fine-grained basalt, this coarse-grained intrusive igneous rock crystallizes slowly underground to form much of Earth's lower oceanic crust.",
+          "answer": "Gabbro",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Spanning roughly 419 to 359 million years ago, this Paleozoic period is nicknamed the \"Age of Fishes\" for its armored placoderms and the lobe-finned ancestors of tetrapods.",
+          "answer": "The Devonian",
+          "acceptable": [
+            "Devonian",
+            "The Devonian period"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In structural geology, this upward-arching, A-shaped fold places the oldest strata at its core and commonly acts as an underground trap for buoyant oil and natural gas.",
+          "answer": "An anticline",
+          "acceptable": [
+            "Anticline"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Named for a South African mining town, this volatile-rich igneous rock erupts rapidly from deep in the mantle through carrot-shaped pipes and is the chief host rock for diamonds.",
+          "answer": "Kimberlite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Far from any active plate boundary, this intraplate fault system centered near Missouri's bootheel unleashed major 1811–1812 earthquakes that temporarily forced parts of the Mississippi River backward.",
+          "answer": "The New Madrid Seismic Zone",
+          "acceptable": [
+            "New Madrid Seismic Zone",
+            "The New Madrid fault",
+            "New Madrid fault",
+            "New Madrid fault line"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Discovered in 1909 by Charles Doolittle Walcott in the Canadian Rockies, this 508-million-year-old fossil bed preserves soft-bodied Cambrian oddities including Hallucigenia and Opabinia.",
+          "answer": "The Burgess Shale",
+          "acceptable": [
+            "Burgess Shale"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ratified in 2004 as the first new geologic period named in over a century, this final interval of the Proterozoic is defined by quilted, soft-bodied organisms like Dickinsonia and Charnia.",
+          "answer": "The Ediacaran",
+          "acceptable": [
+            "Ediacaran",
+            "The Ediacaran period"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Assembling roughly a billion years ago during the Grenville orogeny, this Neoproterozoic supercontinent took its name from the Russian word for \"motherland.\"",
+          "answer": "Rodinia",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Observed in the Grand Canyon by John Wesley Powell in 1869, this vast gap in the rock record places Cambrian marine sediments directly over 1.7-billion-year-old Vishnu Schist, erasing over a billion years.",
+          "answer": "The Great Unconformity",
+          "acceptable": [
+            "Great Unconformity"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Erupted mainly in the Archean from a hotter mantle, this ultramafic lava contains over 18% magnesium oxide and displays blade-like olivine crystals called spinifex texture.",
+          "answer": "Komatiite",
+          "acceptable": []
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Between about 5.96 and 5.33 million years ago, tectonic closure near Gibraltar largely isolated and desiccated the Mediterranean basin in this evaporite-depositing event ended by the Zanclean flood.",
+          "answer": "The Messinian salinity crisis",
+          "acceptable": [
+            "Messinian salinity crisis",
+            "The Messinian event"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Thrust onto continental margins during plate collisions, this diagnostic slice of ancient oceanic lithosphere stacks pillow basalts and sheeted dike complexes above dark mantle peridotite.",
+          "answer": "An ophiolite",
+          "acceptable": [
+            "Ophiolite",
+            "An ophiolite suite",
+            "Ophiolite complex"
+          ]
         }
       ]
     }

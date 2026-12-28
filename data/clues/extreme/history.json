@@ -87,6 +87,367 @@
             "Friedrich Wilhelm von Steuben",
             "Steuben"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Once hailed as a hero of Saratoga and Fort Ticonderoga, this major general became synonymous with treason in 1780 after plotting to hand West Point to the British.",
+          "answer": "Benedict Arnold",
+          "acceptable": [
+            "Arnold"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "This October 1781 Virginia siege trapped Lord Cornwallis against a French naval blockade, ending major land combat in the Revolutionary War.",
+          "answer": "The Battle of Yorktown",
+          "acceptable": [
+            "Battle of Yorktown",
+            "Siege of Yorktown",
+            "Yorktown"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Fought mostly on nearby Breed's Hill in June 1775, this costly British victory inspired the legendary order not to fire until seeing the whites of the enemy's eyes.",
+          "answer": "The Battle of Bunker Hill",
+          "acceptable": [
+            "Battle of Bunker Hill",
+            "Bunker Hill"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Wounded at Brandywine after volunteering to serve on George Washington's staff without pay, this young French aristocrat became celebrated as the 'Hero of Two Worlds.'",
+          "answer": "Marquis de Lafayette",
+          "acceptable": [
+            "Lafayette",
+            "Gilbert du Motier, Marquis de Lafayette",
+            "The Marquis de Lafayette"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Commanding the burning Bonhomme Richard against HMS Serapis off Yorkshire in September 1779, this Scottish-born captain refused to surrender with a defiant seven-word vow.",
+          "answer": "John Paul Jones",
+          "acceptable": [
+            "Jones"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "A Yale-educated captain in Knowlton's Rangers, he was hanged for espionage on September 22, 1776, regretting he had only one life to lose for his country.",
+          "answer": "Nathan Hale",
+          "acceptable": [
+            "Hale"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In January 1781 in South Carolina, Daniel Morgan feigned a militia retreat to pull Banastre Tarleton's troops into a textbook double envelopment at this battle.",
+          "answer": "The Battle of Cowpens",
+          "acceptable": [
+            "Battle of Cowpens",
+            "Cowpens"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Organized by Major Benjamin Tallmadge in 1778, this Long Island and New York City espionage network used invisible ink and coded aliases to supply Washington with British secrets.",
+          "answer": "The Culper Ring",
+          "acceptable": [
+            "Culper Ring",
+            "Culper Spy Ring",
+            "The Culper Spy Ring"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Suspended from his Quaker meeting for turning soldier, this Rhode Island general bled Cornwallis's army at Guilford Courthouse in March 1781 before clearing most of the South.",
+          "answer": "Nathanael Greene",
+          "acceptable": [
+            "Greene",
+            "Nathaniel Greene"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "As Spanish governor of Louisiana, he funneled supplies to the Patriots and captured British forts at Baton Rouge, Mobile, and—in 1781—Pensacola.",
+          "answer": "Bernardo de Gálvez",
+          "acceptable": [
+            "Bernardo de Galvez",
+            "Galvez",
+            "Gálvez"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Largely drafted by John Dickinson in July 1775, this last-ditch plea of loyalty to George III was refused receipt by the king as the Crown declared the colonies in rebellion.",
+          "answer": "The Olive Branch Petition",
+          "acceptable": [
+            "Olive Branch Petition"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Patriot Overmountain Men destroyed Patrick Ferguson's Loyalist force—and killed Ferguson himself—at this October 1780 South Carolina ridge battle.",
+          "answer": "The Battle of Kings Mountain",
+          "acceptable": [
+            "Battle of Kings Mountain",
+            "Kings Mountain",
+            "King's Mountain"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Named for an Irish-born general who served both France and America before his leaked letter criticized Washington, this late-1777 faction sought to install Horatio Gates as Continental commander-in-chief.",
+          "answer": "The Conway Cabal",
+          "acceptable": [
+            "Conway Cabal"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sparked by anonymous letters from Gates's aide John Armstrong Jr. over unpaid officer pensions, this March 1783 mutiny threat ended with Washington's emotional speech at the Temple of Virtue.",
+          "answer": "The Newburgh Conspiracy",
+          "acceptable": [
+            "Newburgh Conspiracy"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sent across the Atlantic in 1778 after Saratoga and the French alliance, this British delegation offered to repeal the Coercive Acts and grant self-rule short of independence—only to be rejected by Congress.",
+          "answer": "The Carlisle Peace Commission",
+          "acceptable": [
+            "Carlisle Peace Commission",
+            "Carlisle Commission"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PEOPLE IN REVOLT",
+      "tier": 1,
+      "topic": "history",
+      "level": "extreme",
+      "clues": [
+        {
+          "difficulty": 1,
+          "prompt": "An enslaved preacher who interpreted a solar eclipse as a divine sign, he led the August 1831 rebellion in Southampton County, Virginia.",
+          "answer": "Nat Turner",
+          "acceptable": [
+            "Turner"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Before his December 1859 hanging for treason against Virginia, this radical abolitionist led a failed raid on the federal armory at Harpers Ferry.",
+          "answer": "John Brown",
+          "acceptable": [
+            "Brown"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Co-victor at the 1297 Battle of Stirling Bridge alongside Andrew Moray, this Scottish knight was executed at Smithfield in London in 1305.",
+          "answer": "William Wallace",
+          "acceptable": [
+            "Wallace"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "A brilliant self-educated former enslaved man who spearheaded the Haitian Revolution, he was deported by Napoleon's forces and died in France's Fort de Joux in 1803.",
+          "answer": "Toussaint Louverture",
+          "acceptable": [
+            "Toussaint L'Ouverture",
+            "Louverture",
+            "L'Ouverture",
+            "François-Dominique Toussaint Louverture"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Author of the 1911 Plan of Ayala demanding agrarian reform under 'Land and Liberty,' this Morelos peasant leader was ambushed at the Hacienda de Chinameca in 1919.",
+          "answer": "Emiliano Zapata",
+          "acceptable": [
+            "Zapata"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "After her husband Prasutagus died and Roman officials mistreated her family, this Iceni queen burned Camulodunum, Londinium, and Verulamium before Suetonius Paulinus crushed her revolt.",
+          "answer": "Boudica",
+          "acceptable": [
+            "Boudicca",
+            "Boadicea"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Arverni chieftain united warring Gallic tribes against Julius Caesar, holding out until his decisive surrender after the 52 BCE siege of Alesia.",
+          "answer": "Vercingetorix",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Leader of England's 1381 Peasants' Revolt, he was struck down at Smithfield by London's Lord Mayor William Walworth while parleying with young King Richard II.",
+          "answer": "Wat Tyler",
+          "acceptable": [
+            "Tyler",
+            "Walter Tyler"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This Shawnee leader forged a pan-Indigenous confederacy allied with Britain against U.S. expansion before falling at the Battle of the Thames in October 1813.",
+          "answer": "Tecumseh",
+          "acceptable": []
+        },
+        {
+          "difficulty": 2,
+          "prompt": "This master's mate led the April 1789 mutiny aboard HMS Bounty against Captain William Bligh, eventually settling with fellow mutineers on remote Pitcairn Island.",
+          "answer": "Fletcher Christian",
+          "acceptable": [
+            "Christian"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Born José Gabriel Condorcanqui, this Indigenous kuraka took the name of the last Inca ruler to lead a massive 1780–1781 revolt against Spanish Bourbon reforms in Peru.",
+          "answer": "Túpac Amaru II",
+          "acceptable": [
+            "Tupac Amaru II"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Convinced by fever dreams that he was the younger brother of Jesus Christ, this Hakka visionary founded the Taiping Heavenly Kingdom and launched a civil war that killed tens of millions.",
+          "answer": "Hong Xiuquan",
+          "acceptable": [
+            "Hung Hsiu-ch'üan",
+            "Hong Huoxiu"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "After British annexation triggered the Indian Rebellion of 1857, this Queen of Jhansi fought fiercely after fleeing the siege of her fort before dying in battle near Gwalior in June 1858.",
+          "answer": "Rani Lakshmibai",
+          "acceptable": [
+            "Lakshmibai",
+            "Rani of Jhansi",
+            "Queen of Jhansi",
+            "Manikarnika Tambe",
+            "Jhansi ki Rani"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A free Black carpenter who won $1,500 in a Charleston lottery in 1799 to buy his liberty, he was hanged in July 1822 for plotting a massive slave uprising.",
+          "answer": "Denmark Vesey",
+          "acceptable": [
+            "Vesey",
+            "Telemaque"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "A Polish-Lithuanian military engineer who fortified West Point during the American Revolution, he returned home to lead an ill-fated 1794 uprising highlighted by his victory at Racławice.",
+          "answer": "Tadeusz Kościuszko",
+          "acceptable": [
+            "Thaddeus Kosciuszko",
+            "Kosciuszko",
+            "Kościuszko",
+            "Andrzej Tadeusz Bonawentura Kościuszko"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Posing as the murdered Tsar Peter III, this illiterate Don Cossack ignited Russia's largest peasant rebellion from 1773 to 1775 before Catherine the Great had him executed in Moscow.",
+          "answer": "Yemelyan Pugachev",
+          "acceptable": [
+            "Emelyan Pugachev",
+            "Pugachev",
+            "Yemelyan Ivanovich Pugachev"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Métis leader headed provisional governments during Canada's Red River Resistance and the 1885 North-West Rebellion before being hanged for high treason in Regina.",
+          "answer": "Louis Riel",
+          "acceptable": [
+            "Riel"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "A radical Reformation theologian once allied with Martin Luther, he championed the German Peasants' War beneath a rainbow banner until his capture at Frankenhausen in May 1525.",
+          "answer": "Thomas Müntzer",
+          "acceptable": [
+            "Thomas Muntzer",
+            "Müntzer",
+            "Muntzer"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "After Britain's governor demanded the Ashanti Empire's most sacred throne in 1900, this Queen Mother of Ejisu rallied chiefs to fight the War of the Golden Stool.",
+          "answer": "Yaa Asantewaa",
+          "acceptable": []
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In 755, this Sogdian-Turkic general rebelled against Tang Emperor Xuanzong, seizing Luoyang and Chang'an and forcing imperial guards to demand the execution of consort Yang Guifei.",
+          "answer": "An Lushan",
+          "acceptable": [
+            "An Lu-shan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Victory at Prague's Vítkov Hill in 1420 cemented the fame of this Hussite general, who kept winning with armored wagon forts even after losing his remaining eye at Rabí Castle in 1421.",
+          "answer": "Jan Žižka",
+          "acceptable": [
+            "Jan Zizka",
+            "Žižka",
+            "Zizka"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "The last native Welshman to hold the title Prince of Wales, he rebelled against Henry IV in 1400 and signed the 1405 Tripartite Indenture plotting to carve up England.",
+          "answer": "Owain Glyndŵr",
+          "acceptable": [
+            "Owen Glendower",
+            "Owain Glyndwr",
+            "Owen Glyndwr"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "As third leader of the Caucasian Imamate, this Avar religious and military chief held off Tsarist armies for a quarter century until surrendering at the mountain village of Gunib in 1859.",
+          "answer": "Imam Shamil",
+          "acceptable": [
+            "Shamil",
+            "Sheikh Shamil"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "This mystic Javanese prince waged the devastating five-year Java War against Dutch rule until colonial officers arrested him under a truce flag at Magelang in 1830 and exiled him to Makassar.",
+          "answer": "Diponegoro",
+          "acceptable": [
+            "Prince Diponegoro",
+            "Dipanegara",
+            "Pangeran Diponegoro"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "An innkeeper from the Passeier Valley, he led the 1809 Tyrolean Rebellion against Bavarian and Napoleonic forces, winning at Bergisel before facing a firing squad in Mantua.",
+          "answer": "Andreas Hofer",
+          "acceptable": [
+            "Hofer"
+          ]
         }
       ]
     },
@@ -177,6 +538,148 @@
           "answer": "The Columbian Exchange",
           "acceptable": [
             "Columbian Exchange"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "On May 29, 1453, Ottoman Sultan Mehmed II breached the Theodosian Walls with massive bronze bombards, toppling the Byzantine capital after more than a millennium of Roman continuity.",
+          "answer": "The Fall of Constantinople",
+          "acceptable": [
+            "Fall of Constantinople",
+            "Conquest of Constantinople",
+            "Siege of Constantinople"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Fought July 1–3, 1863, this three-day clash in a Pennsylvania town climaxed with Pickett's Charge, halting Robert E. Lee's second invasion of the North and marking the Confederacy's high-water mark.",
+          "answer": "The Battle of Gettysburg",
+          "acceptable": [
+            "Battle of Gettysburg",
+            "Gettysburg"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ending in February 1943 with Field Marshal Friedrich Paulus's surrender after Operation Uranus encircled the German Sixth Army, this five-month struggle in a Volga River city turned the tide on the Eastern Front.",
+          "answer": "The Battle of Stalingrad",
+          "acceptable": [
+            "Battle of Stalingrad",
+            "Stalingrad"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Beginning around 10,000 BCE in the Fertile Crescent, this gradual shift from nomadic foraging to farming and animal domestication produced food surpluses that made permanent cities possible.",
+          "answer": "The Neolithic Revolution",
+          "acceptable": [
+            "Neolithic Revolution",
+            "First Agricultural Revolution",
+            "The First Agricultural Revolution"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "On October 21, 1805, off a cape in southwestern Spain, Vice Admiral Horatio Nelson died aboard HMS Victory while annihilating the combined Franco-Spanish fleet and securing a century of British naval supremacy.",
+          "answer": "The Battle of Trafalgar",
+          "acceptable": [
+            "Battle of Trafalgar",
+            "Trafalgar"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "In June 1942, after U.S. cryptanalysts broke Japan's JN-25 code and used a fake freshwater-shortage broadcast to verify target 'AF,' American dive bombers sank four Japanese fleet carriers near this Pacific atoll.",
+          "answer": "The Battle of Midway",
+          "acceptable": [
+            "Battle of Midway",
+            "Midway"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 1688, English parliamentarians invited William of Orange and Mary II to replace King James II in a largely bloodless upheaval that ushered in the 1689 Bill of Rights and constitutional monarchy.",
+          "answer": "The Glorious Revolution",
+          "acceptable": [
+            "Glorious Revolution",
+            "The Bloodless Revolution",
+            "The Revolution of 1688"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In 480 BCE, Themistocles lured Xerxes' much larger Persian navy into the narrow strait off an island in the Saronic Gulf, where bronze-rammed Greek triremes shattered the invasion fleet.",
+          "answer": "The Battle of Salamis",
+          "acceptable": [
+            "Battle of Salamis",
+            "Salamis"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "In spring 1954, Viet Minh commander Vo Nguyen Giap dragged heavy artillery up ridges surrounding a remote northern Vietnamese valley, forcing France's May 7 surrender and ending French Indochina.",
+          "answer": "The Battle of Dien Bien Phu",
+          "acceptable": [
+            "Battle of Dien Bien Phu",
+            "Dien Bien Phu"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "In August 1071 near Lake Van, Seljuk Sultan Alp Arslan defeated and captured Byzantine Emperor Romanos IV Diogenes, opening Anatolia to Turkic settlement and helping spark Western appeals for the First Crusade.",
+          "answer": "The Battle of Manzikert",
+          "acceptable": [
+            "Battle of Manzikert",
+            "Manzikert",
+            "Battle of Malazgirt"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Fought in a foggy Mino Province basin on October 21, 1600, this clash saw Kobayakawa Hideaki defect against Ishida Mitsunari's Western Army, clearing the way for Tokugawa Ieyasu's shogunate.",
+          "answer": "The Battle of Sekigahara",
+          "acceptable": [
+            "Battle of Sekigahara",
+            "Sekigahara"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "On March 1, 1896, forces under Emperor Menelik II and Empress Taytu Betul crushed an invading Italian army in northern Ethiopia, safeguarding African sovereignty during the Scramble for Africa.",
+          "answer": "The Battle of Adwa",
+          "acceptable": [
+            "Battle of Adwa",
+            "Adwa",
+            "Battle of Adowa",
+            "Adowa"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Sparked in 755 by a Sogdian-Turkic regional military governor, this eight-year civil war ravaged northern Tang China, crippled central authority, and permanently shifted China's economic center south toward the Yangtze.",
+          "answer": "The An Lushan Rebellion",
+          "acceptable": [
+            "An Lushan Rebellion",
+            "The An-Shi Rebellion",
+            "An-Shi Rebellion"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On September 3, 1260, near a spring meaning 'Goliath's Spring' in the Jezreel Valley, Mamluk leaders Qutuz and Baibars used a feigned retreat to destroy Kitbuqa's army, permanently halting Mongol expansion toward Egypt.",
+          "answer": "The Battle of Ain Jalut",
+          "acceptable": [
+            "Battle of Ain Jalut",
+            "Ain Jalut"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "On February 3, 1509, Portuguese Viceroy Francisco de Almeida destroyed a joint Mamluk-Gujarati-Calicut fleet backed by Venetian shipwrights off an Arabian Sea port island, launching European naval dominance in the Indian Ocean.",
+          "answer": "The Battle of Diu",
+          "acceptable": [
+            "Battle of Diu",
+            "Second Battle of Chaul"
           ]
         }
       ]
@@ -289,6 +792,170 @@
             "Aksumite Empire",
             "Axumite Empire"
           ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Spanning from the Balkans to the Indus under Darius I, this empire founded by Cyrus the Great organized its vast realm into provinces called satrapies linked by the Royal Road from Susa to Sardis.",
+          "answer": "The Persian Empire",
+          "acceptable": [
+            "Persian Empire",
+            "Persia",
+            "The Achaemenid Empire",
+            "Achaemenid Empire",
+            "First Persian Empire"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Founded in 802 CE by Jayavarman II, this Southeast Asian empire engineered vast reservoirs called barays around its capital Yasodharapura and built Angkor Wat as a state temple.",
+          "answer": "The Khmer Empire",
+          "acceptable": [
+            "Khmer Empire",
+            "Angkor Empire",
+            "The Angkor Empire"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Created by the Compromise of 1867 under Emperor Franz Joseph I, this dual monarchy united Vienna and Budapest until its dissolution at the end of World War I.",
+          "answer": "The Austro-Hungarian Empire",
+          "acceptable": [
+            "Austro-Hungarian Empire",
+            "Austria-Hungary",
+            "The Dual Monarchy"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Rising from Gao along the Niger River bend under Sonni Ali and Askia Muhammad I, this West African empire fell after Moroccan Saadian forces armed with arquebuses won the 1591 Battle of Tondibi.",
+          "answer": "The Songhai Empire",
+          "acceptable": [
+            "Songhai Empire",
+            "Songhai",
+            "Songhay Empire",
+            "The Songhay Empire"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Founded around 322 BCE by Chandragupta with the counsel of Kautilya, this Pataliputra-based empire peaked under Ashoka, whose edicts promoted dharma after the bloodshed of Kalinga.",
+          "answer": "The Maurya Empire",
+          "acceptable": [
+            "Maurya Empire",
+            "The Mauryan Empire",
+            "Mauryan Empire"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Reformed into a professional standing military machine by Tiglath-Pileser III, this Mesopotamian empire later reached its cultural peak under Ashurbanipal, whose Nineveh library preserved thousands of cuneiform tablets.",
+          "answer": "The Neo-Assyrian Empire",
+          "acceptable": [
+            "Neo-Assyrian Empire",
+            "Assyria",
+            "The Assyrian Empire",
+            "Assyrian Empire"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Carved out by a Diadochus general of Alexander the Great, this Hellenistic state ruled from Antioch before losing to Rome at Magnesia in 190 BCE and clashing with the Maccabees in Judea.",
+          "answer": "The Seleucid Empire",
+          "acceptable": [
+            "Seleucid Empire",
+            "The Seleucids",
+            "Seleucid Kingdom"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Centered at Palembang on Sumatra, this Buddhist maritime power controlled both the Strait of Malacca and the Sunda Strait from the 7th to 13th centuries, drawing the Tang pilgrim Yijing to study Sanskrit there.",
+          "answer": "The Srivijaya Empire",
+          "acceptable": [
+            "Srivijaya Empire",
+            "Srivijaya",
+            "Sriwijaya"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Founded in 1501 by Shah Ismail I, this Twelver Shia gunpowder dynasty clashed with the Ottomans at Chaldiran in 1514 and later transformed Isfahan into an architectural jewel under Shah Abbas I.",
+          "answer": "The Safavid Empire",
+          "acceptable": [
+            "Safavid Empire",
+            "Safavid Persia",
+            "Safavid Iran",
+            "The Safavid dynasty"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "This Tamil maritime dynasty built the granite Brihadisvara Temple at Thanjavur under Rajaraja I, and in 1025 his son Rajendra I launched an unprecedented naval raid across the Bay of Bengal against Srivijaya.",
+          "answer": "The Chola Empire",
+          "acceptable": [
+            "Chola Empire",
+            "Chola dynasty",
+            "The Chola dynasty",
+            "The Cholas"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Formed by Yuezhi nomads in Bactria, this Silk Road empire peaked under Kanishka I, ruling from twin capitals at Purushapura and Mathura while patronizing Gandharan Greco-Buddhist sculpture.",
+          "answer": "The Kushan Empire",
+          "acceptable": [
+            "Kushan Empire",
+            "Kushans",
+            "The Kushans",
+            "Kushana Empire"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Unified by Songtsen Gampo in the 7th century, this Himalayan empire erected Samye Monastery under Trisong Detsen and in 763 even occupied the Tang capital of Chang'an for about two weeks.",
+          "answer": "The Tibetan Empire",
+          "acceptable": [
+            "Tibetan Empire",
+            "Tibet",
+            "The Yarlung Empire",
+            "Bod Chen Po"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "In 1218, this Central Asian Persianate empire's governor Inalchuq executed a Mongol trade caravan at Otrar—a provocation backed by Shah Muhammad II that triggered Genghis Khan's westward invasion.",
+          "answer": "The Khwarazmian Empire",
+          "acceptable": [
+            "Khwarazmian Empire",
+            "Khwarezmian Empire",
+            "Khwarizmian Empire",
+            "Khwarazmshah Empire",
+            "The Khwarazmshah dynasty"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Ruled for centuries around Lake Chad by the Sayfawa dynasty, this Sahelian empire hit its military zenith in the late 1500s when Mai Idris Alooma imported Ottoman muskets and Turkish advisors via Tripoli.",
+          "answer": "The Kanem-Bornu Empire",
+          "acceptable": [
+            "Kanem-Bornu Empire",
+            "Kanem-Bornu",
+            "Kanem-Borno",
+            "The Bornu Empire",
+            "Bornu Empire"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "From its royal center at Mu'a, this Polynesian thalassocracy projected tribute networks to Samoa, Fiji, and Niue; around 1200, its 11th monarch Tu'itātui raised the megalithic Ha'amonga 'a Maui trilithon.",
+          "answer": "The Tu'i Tonga Empire",
+          "acceptable": [
+            "Tu'i Tonga Empire",
+            "Tu'i Tonga",
+            "Tui Tonga Empire",
+            "The Tongan Empire",
+            "Tongan Empire"
+          ]
         }
       ]
     },
@@ -389,6 +1056,155 @@
           "acceptable": [
             "Kellogg-Briand Pact",
             "Pact of Paris"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Signed on August 23, 1939, by the foreign ministers of Nazi Germany and the Soviet Union, this non-aggression pact carried a secret protocol dividing Poland and the Baltic states into spheres of influence.",
+          "answer": "The Molotov-Ribbentrop Pact",
+          "acceptable": [
+            "Molotov-Ribbentrop Pact",
+            "Hitler-Stalin Pact",
+            "The Hitler-Stalin Pact",
+            "Nazi-Soviet Pact",
+            "The Nazi-Soviet Pact",
+            "German-Soviet Nonaggression Pact"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Ending the Mexican-American War in February 1848, this treaty set the Rio Grande as the Texas border and ceded roughly 525,000 square miles to the United States for $15 million.",
+          "answer": "The Treaty of Guadalupe Hidalgo",
+          "acceptable": [
+            "Treaty of Guadalupe Hidalgo",
+            "Guadalupe Hidalgo"
+          ]
+        },
+        {
+          "difficulty": 1,
+          "prompt": "Finalized in Canada in 1987 and eventually ratified by every UN member state, this environmental pact phased out chlorofluorocarbons and other chemicals that deplete the stratospheric ozone layer.",
+          "answer": "The Montreal Protocol",
+          "acceptable": [
+            "Montreal Protocol"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Signed in March 1918 in a fortress city in modern-day Belarus, this treaty pulled Bolshevik Russia out of World War I at the cost of huge territories including Ukraine, Finland, and the Baltic provinces.",
+          "answer": "The Treaty of Brest-Litovsk",
+          "acceptable": [
+            "Treaty of Brest-Litovsk",
+            "Brest-Litovsk"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Ending the Russo-Japanese War on September 5, 1905, this accord mediated by Theodore Roosevelt was named for a New Hampshire city even though it was signed across the Piscataqua River in Kittery, Maine.",
+          "answer": "The Treaty of Portsmouth",
+          "acceptable": [
+            "Treaty of Portsmouth",
+            "Portsmouth Treaty"
+          ]
+        },
+        {
+          "difficulty": 2,
+          "prompt": "Signed in the Netherlands in February 1992, this landmark accord formally created the European Union and laid the legal and economic groundwork for a single currency, the euro.",
+          "answer": "The Maastricht Treaty",
+          "acceptable": [
+            "Maastricht Treaty",
+            "The Treaty on European Union",
+            "Treaty on European Union"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Signed aboard HMS Cornwallis in August 1842 to end the First Opium War, this 'unequal treaty' ceded Hong Kong Island to Britain in perpetuity and opened five treaty ports including Shanghai.",
+          "answer": "The Treaty of Nanjing",
+          "acceptable": [
+            "Treaty of Nanjing",
+            "The Treaty of Nanking",
+            "Treaty of Nanking"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Drafted in secret in 1916 by two British and French diplomats, this pact mapped out planned postwar spheres of influence across the Ottoman Empire's Arab provinces in the Levant and Mesopotamia.",
+          "answer": "The Sykes-Picot Agreement",
+          "acceptable": [
+            "Sykes-Picot Agreement",
+            "Sykes-Picot",
+            "The Sykes-Picot Pact"
+          ]
+        },
+        {
+          "difficulty": 3,
+          "prompt": "Concluded in a Dutch city in 1713 to end the War of the Spanish Succession, this series of accords ceded Gibraltar and Menorca to Britain and granted it the lucrative asiento slave-trade contract.",
+          "answer": "The Treaty of Utrecht",
+          "acceptable": [
+            "Treaty of Utrecht",
+            "The Peace of Utrecht",
+            "Peace of Utrecht"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Concluded around 1259 BCE between Ramesses II and Hattusili III, this accord is the oldest surviving written peace treaty; a copper bas-relief replica hangs at UN headquarters in New York.",
+          "answer": "The Treaty of Kadesh",
+          "acceptable": [
+            "Treaty of Kadesh",
+            "The Eternal Treaty",
+            "Egyptian-Hittite Peace Treaty",
+            "The Egyptian-Hittite Peace Treaty",
+            "Silver Treaty"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Signed on June 4, 1920, in a subsidiary palace at Versailles, this post-World War I treaty stripped Hungary of roughly 72 percent of its pre-war territory and nearly two-thirds of its population.",
+          "answer": "The Treaty of Trianon",
+          "acceptable": [
+            "Treaty of Trianon"
+          ]
+        },
+        {
+          "difficulty": 4,
+          "prompt": "Ending the First Sino-Japanese War in April 1895, this treaty forced Qing China to recognize Korean independence and cede Taiwan plus the Liaodong Peninsula—the latter reversed six days later by the Triple Intervention.",
+          "answer": "The Treaty of Shimonoseki",
+          "acceptable": [
+            "Treaty of Shimonoseki",
+            "The Treaty of Maguan",
+            "Treaty of Maguan"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Signed in July 1774 in what is now northeastern Bulgaria, this Russo-Turkish treaty opened the Black Sea to Russian ships, detached the Crimean Khanate from Ottoman rule, and gave Russia a pretext to protect Ottoman Orthodox Christians.",
+          "answer": "The Treaty of Küçük Kaynarca",
+          "acceptable": [
+            "Treaty of Küçük Kaynarca",
+            "Treaty of Kucuk Kaynarca",
+            "The Treaty of Kuchuk Kainarji",
+            "Treaty of Kuchuk Kainarji",
+            "Kuchuk Kainarji"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "China's first formal treaty with a European power, this 1689 border pact between the Kangxi Emperor and Tsardom of Russia had its official binding text drafted in Latin with help from Jesuits Thomas Pereira and Jean-François Gerbillon.",
+          "answer": "The Treaty of Nerchinsk",
+          "acceptable": [
+            "Treaty of Nerchinsk",
+            "Nerchinsk"
+          ]
+        },
+        {
+          "difficulty": 5,
+          "prompt": "Brokered in a Lombard town southeast of Milan in April 1454, this agreement between Venice and Francesco Sforza paved the way for the Italic League and 40 years of Renaissance balance of power until 1494.",
+          "answer": "The Peace of Lodi",
+          "acceptable": [
+            "Peace of Lodi",
+            "The Treaty of Lodi",
+            "Treaty of Lodi"
           ]
         }
       ]
