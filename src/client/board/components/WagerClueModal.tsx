@@ -134,7 +134,7 @@ export function WagerClueModal({
                   <div className="clue-answer-text">{revealedAnswer}</div>
                 </div>
               )}
-              <div className="wager-results">
+              <div className={`wager-results${players.length > 4 ? ' two-col' : ''}`}>
                 {players.map((p) => {
                   const isSkip = skipped.has(p.id)
                   const isHalf = halved.has(p.id)

@@ -60,7 +60,7 @@ export function FinalScreen({
         <div className="kicker">🏆 Final Jeopardy · Champion{winners.length > 1 ? 's' : ''}: {winners.join(' & ')}</div>
         <div className="body">
           <div className="solution">{final.answer}</div>
-          <div className="results">
+          <div className={`results${standings.length > 5 ? ' two-col' : ''}`}>
             {standings.map((p) => {
               const mark = final.marks[p.id]
               const resp = final.responses[p.id]

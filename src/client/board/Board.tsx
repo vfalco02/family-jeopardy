@@ -367,7 +367,19 @@ export default function Board() {
         </div>
       </div>
 
-      <div className="scores">
+      <div
+        className={`scores${state.players.length > 4 ? ' two-rows' : ''}`}
+        style={
+          {
+            '--score-cols':
+              state.players.length <= 4
+                ? Math.max(1, state.players.length)
+                : state.players.length <= 6
+                  ? 3
+                  : 4,
+          } as React.CSSProperties
+        }
+      >
         {state.players.length === 0 ? (
           <div className="player empty">
             {state.teamMode
@@ -522,7 +534,7 @@ export default function Board() {
       {state.phase === 'done' && !active && (
         <div className="overlay">
           <h1>Final Scores</h1>
-          <div className="final">
+          <div className={`final${state.players.length > 5 ? ' two-col' : ''}`}>
             {[...state.players].sort((a, b) => b.score - a.score).map((p) => (
               <div className="row" key={p.id}><span>{p.name}</span><span>{money(p.score)}</span></div>
             ))}

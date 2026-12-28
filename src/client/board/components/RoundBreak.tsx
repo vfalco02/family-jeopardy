@@ -8,7 +8,7 @@ export function RoundBreak({ state }: { state: PublicState }) {
       <div className="kicker">End of {ROUND_NAMES[state.round]}</div>
       <div className="body">
         <div className="category">{ROUND_NAMES[state.round + 1] ?? 'Final Jeopardy'} is next</div>
-        <div className="results">
+        <div className={`results${standings.length > 5 ? ' two-col' : ''}`}>
           {standings.map((p) => (
             <div key={p.id} className="row">
               <span>{p.name}</span>
